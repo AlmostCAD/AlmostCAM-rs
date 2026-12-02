@@ -1,0 +1,13 @@
+{"job": "G2-33", "dxf": true, "notes": true,
+ "standards": {"ends": {"s_and_drive": {"allow": 1.125}, "tdc": {"design_inset": 1.0}}},
+ "items": [
+  {"type": "radius_tee", "name": "RT1", "width": 20, "depth": 12, "length": 36, "fit_params": {"branch_width": 12, "branch_length": 10, "throat_radius": 4}},
+  {"type": "radius_tee", "name": "RT2", "width": 24, "depth": 10, "length": 40, "end_a": "tdc", "end_b": "raw", "fit_params": {"branch_width": 10, "branch_length": 12, "throat_radius": 3, "branch_offset": 4, "branch_end": "flange_out", "branch_flange": 1.5}},
+  {"type": "radius_tee", "name": "RT3", "width": 18, "depth": 8, "length": 30, "seam": "butt_weld", "qty": 2, "fit_params": {"branch_width": 10, "branch_length": 8}},
+  {"type": "radius_tee", "name": "RT4", "width": 18, "depth": 8, "length": 30, "fit_params": {"branch_width": 26, "branch_length": 8}},
+  {"type": "radius_tee", "name": "RT5", "width": 18, "depth": 8, "length": 30, "fit_params": {"branch_length": 8}},
+  {"type": "radius_tee", "name": "RT6", "width": 18, "depth": 8, "length": 30, "fit_params": {"branch_width": 10, "branch_length": 8, "throat_radius": 12}},
+  {"type": "radius_tee", "name": "RT7", "width": 18, "depth": 8, "length": 30, "fit_params": {"branch_width": 10, "branch_length": 8, "branch_end": "tdc"}},
+  {"type": "radius_tee", "name": "RT8", "width": 18, "depth": 8, "length": 30, "fit_params": {"branch_width": 10, "branch_length": 0.5, "branch_end": "tdc"}},
+  {"type": "radius_tee", "name": "RT9", "width": 18, "depth": 8, "length": 30, "fit_params": {"branch_width": 10, "branch_length": 8, "branch_end": "bogus"}}
+ ]}

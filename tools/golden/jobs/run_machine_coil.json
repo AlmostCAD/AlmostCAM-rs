@@ -1,0 +1,5 @@
+{"job": "MC-1", "machine": "plasma-a", "run": {"programs": false},
+ "items": [
+  {"type": "straight_rect", "name": "C-01", "width": 24, "depth": 12, "length": 56, "gauge": "22", "qty": 2},
+  {"type": "straight_rect", "name": "C-02", "width": 10, "depth": 8, "length": 30, "gauge": "20"}
+ ]}

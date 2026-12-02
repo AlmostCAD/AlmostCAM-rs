@@ -1,0 +1,9 @@
+{"job": "G2-7", "dxf": true, "notes": true,
+ "items": [
+  {"type": "oval_tap_rect", "name": "OT1", "width": 24, "depth": 14, "fit_params": {"branch_major": 10, "branch_minor": 6}},
+  {"type": "oval_tap_rect", "name": "OT2", "width": 20, "depth": 16, "length": 36, "fit_params": {"branch_major": 8, "branch_minor": 5, "way": "hard", "angle": 60, "face": "depth1", "position": 14}},
+  {"type": "oval_tap_rect", "name": "OT3", "width": 18, "depth": 12, "qty": 2, "end_a": "tdc", "end_b": "tdc", "fit_params": {"branch_shape": "round", "dia": 6, "branch_offset": 2, "branch_length": 5, "branch_end": "s_and_drive"}},
+  {"type": "oval_tap_rect", "name": "OT4", "width": 18, "depth": 12, "fit_params": {"branch_major": 6, "branch_minor": 6}},
+  {"type": "oval_tap_rect", "name": "OT5", "width": 18, "depth": 12, "fit_params": {"branch_shape": "rect", "dia": 6}},
+  {"type": "oval_tap_rect", "name": "OT6", "width": 12, "depth": 8, "fit_params": {"branch_major": 14, "branch_minor": 6}}
+ ]}

@@ -1,0 +1,18 @@
+{"job": "G2-12", "dxf": true, "notes": true,
+ "items": [
+  {"type": "round_y_branch", "name": "RY1", "fit_params": {"dia": 16, "dia_left": 10, "angle_left": 30}},
+  {"type": "round_y_branch", "name": "RY2", "length": 18, "end_b": "s_and_drive", "fit_params": {"dia": 14, "dia_left": 10, "dia_right": 8, "angle_left": 30, "angle_right": 40}},
+  {"type": "round_y_branch", "name": "RY3", "qty": 2, "end_a": "s_and_drive", "fit_params": {"dia": 12, "dia_left": 8, "angle_left": 35, "construction": "T3", "trunk": 3, "join_end": "drive"}},
+  {"type": "round_y_branch", "name": "RY4", "seam": "pittsburgh", "fit_params": {"dia": 12, "dia_left": 8, "angle_left": 30, "construction": "gusset", "gusset": 1.5}},
+  {"type": "round_y_branch", "name": "RY5", "fit_params": {"dia": 12, "dia_left": 8, "angle_left": 2, "angle_right": 2}},
+  {"type": "round_y_branch", "name": "RY6", "fit_params": {"dia": 12, "dia_left": 8, "angle_left": 85}},
+  {"type": "round_y_branch", "name": "RY7", "fit_params": {"dia": 12, "angle_left": 30}},
+  {"type": "round_y_branch", "name": "RY8", "length": 6, "fit_params": {"dia": 12, "dia_left": 10, "angle_left": 20}},
+  {"type": "round_y_branch", "name": "RY9", "fit_params": {"dia": 12, "dia_left": 8, "angle_left": 30, "construction": "box"}},
+  {"type": "round_y_branch", "name": "RY10", "fit_params": {"dia": 12, "dia_left": 8, "dia_right": 6, "angle_left": 30, "construction": "gusset"}},
+  {"type": "round_y_branch", "name": "RY11", "fit_params": {"dia": "twelve", "dia_left": 8, "angle_left": 30}},
+  {"type": "round_y_branch", "name": "RY12", "length": 20, "fit_params": {"dia": 12, "dia_left": 8, "angle_left": 30, "join_end": "nope", "trunk": 2}}
+,
+  {"type": "round_y_branch", "name": "RY13", "length": 12, "fit_params": {"dia": 16, "dia_left": 10, "dia_right": 8, "angle_left": 20, "angle_right": 30}},
+  {"type": "round_y_branch", "name": "RY14", "fit_params": {"dia": 16, "dia_left": 10, "dia_right": 8, "angle_left": 20, "angle_right": 30}}
+ ]}

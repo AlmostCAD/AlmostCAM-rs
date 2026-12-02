@@ -1,0 +1,3 @@
+{"job": "NT-1", "port_standards": true, "label_template": "no-such-label",
+ "write_job": {"skip_failed": false, "date": "11/30/2026", "generated": "2026-11-30T17:05:09+00:00"},
+ "items": [{"type": "straight_rect", "name": "N-01", "width": 20, "depth": 12, "length": 48}]}

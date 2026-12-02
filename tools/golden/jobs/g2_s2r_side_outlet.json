@@ -1,0 +1,12 @@
+{"job": "G2-74", "dxf": true, "notes": true,
+ "items": [
+  {"type": "s2r_side_outlet", "name": "SO1", "width": 20, "depth": 12, "length": 14, "fit_params": {"dia": 10}},
+  {"type": "s2r_side_outlet", "name": "SO2", "width": 16, "depth": 16, "length": 12, "end_a": "s_and_drive", "fit_params": {"dia": 10, "side": "Left", "reach": 10}},
+  {"type": "s2r_side_outlet", "name": "SO3", "width": 24, "depth": 14, "length": 12, "end_a": "s_and_drive", "fit_params": {"dia": 8, "side": "front", "reach": 9, "offset_x": 3}},
+  {"type": "s2r_side_outlet", "name": "SO4", "width": 24, "depth": 14, "length": 10, "qty": 2, "fit_params": {"dia": 8, "side": "back", "collar": false}},
+  {"type": "s2r_side_outlet", "name": "SO5", "width": 20, "depth": 12, "length": 14, "fit_params": {"dia": 10, "side": "top"}},
+  {"type": "s2r_side_outlet", "name": "SO6", "width": 20, "depth": 12, "length": 14, "fit_params": {"dia": 10, "reach": 6}},
+  {"type": "s2r_side_outlet", "name": "SO7", "width": 20, "depth": 12, "length": 4, "fit_params": {"dia": 10}},
+  {"type": "s2r_side_outlet", "name": "SO8", "width": 20, "depth": 12, "length": 14, "fit_params": {"dia": 10, "reach": -3}},
+  {"type": "s2r_side_outlet", "name": "SO9", "width": 20, "length": 14, "fit_params": {"dia": 10}}
+ ]}

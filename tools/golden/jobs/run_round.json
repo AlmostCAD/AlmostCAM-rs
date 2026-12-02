@@ -1,0 +1,5 @@
+{"job": "T-1011", "run": {}, "items": [
+ {"type": "straight_round", "name": "RR1", "diameter": 12, "length": 48, "qty": 2},
+ {"type": "gore_elbow", "name": "RR2", "diameter": 12, "fit_params": {"throat": 9, "angle": 90, "n_prof": 48}},
+ {"type": "straight_round", "name": "RR3", "diameter": 40, "length": 30, "gauge": "22"}
+]}

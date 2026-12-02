@@ -1,0 +1,11 @@
+{"job": "G2-8", "dxf": true, "notes": true,
+ "items": [
+  {"type": "round_cap_hole", "name": "CH1", "fit_params": {"dia": 14, "hole_dia": 6}},
+  {"type": "round_cap_hole", "name": "CH2", "diameter": 16, "fit_params": {"hole_dia": 5, "hole_x": 3, "hole_y": -2, "collar": "yes"}},
+  {"type": "round_cap_hole", "name": "CH3", "width": 24, "depth": 12, "qty": 2, "fit_params": {"cap_shape": "flat oval", "hole_dia": 6, "hole_x": 5, "collar": true, "collar_height": 2, "collar_lap": 0.75}},
+  {"type": "round_cap_hole", "name": "CH4", "width": 12, "depth": 20, "fit_params": {"cap_shape": "oval", "hole_dia": 4, "hole_y": -5}},
+  {"type": "round_cap_hole", "name": "CH5", "fit_params": {"dia": 10, "hole_dia": 8}},
+  {"type": "round_cap_hole", "name": "CH6", "fit_params": {"cap_shape": "rect", "dia": 10, "hole_dia": 4}},
+  {"type": "round_cap_hole", "name": "CH7", "width": 12, "depth": 12, "fit_params": {"cap_shape": "oval", "hole_dia": 4}},
+  {"type": "round_cap_hole", "name": "CH8", "fit_params": {"dia": 10}}
+ ]}

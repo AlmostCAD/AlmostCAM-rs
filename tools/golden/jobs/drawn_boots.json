@@ -1,0 +1,306 @@
+{
+ "job": "T-631",
+ "dxf": true,
+ "standards": {
+  "ends": {
+   "s_and_drive": {
+    "corner_designer": {
+     "female": {
+      "cut_depth": 0.9,
+      "seam": [
+       {
+        "angle": 12,
+        "pct": 60
+       },
+       {
+        "angle": 0,
+        "pct": 40
+       }
+      ],
+      "lines": [
+       {
+        "angle": 20,
+        "length": 0.3
+       },
+       {
+        "angle": -10,
+        "length": 0.2
+       }
+      ]
+     },
+     "male": {
+      "cut_depth": 0.6,
+      "seam": [
+       {
+        "angle": 30,
+        "pct": 100
+       }
+      ],
+      "lines": [
+       {
+        "angle": 15,
+        "length": 0.25
+       },
+       {
+        "angle": 0,
+        "length": 0
+       }
+      ]
+     },
+     "plain": {
+      "cut_depth": 0.5,
+      "lines": [
+       {
+        "angle": 40,
+        "length": 0.2
+       },
+       {
+        "angle": -5,
+        "length": 0.15
+       }
+      ]
+     }
+    }
+   },
+   "hem_half": {
+    "corner_designer": {
+     "plain": {
+      "cut_depth": 0.3,
+      "lines": [
+       {
+        "angle": 30,
+        "length": 0.15
+       }
+      ]
+     },
+     "male": {
+      "cut_depth": 0.25,
+      "lines": [
+       {
+        "angle": -20,
+        "length": 0.2
+       },
+       {
+        "angle": 10,
+        "length": 0
+       }
+      ]
+     }
+    }
+   },
+   "pocket_2": {
+    "corner_designer": {
+     "female": {
+      "cut_depth": 2.1,
+      "seam": [
+       {
+        "angle": 8,
+        "pct": 100
+       }
+      ],
+      "lines": [
+       {
+        "angle": 0,
+        "length": 0.8
+       },
+       {
+        "angle": 50,
+        "length": 4
+       }
+      ]
+     },
+     "male": {
+      "cut_depth": 1.5,
+      "lines": [
+       {
+        "angle": 10,
+        "length": 1.0
+       }
+      ]
+     }
+    }
+   },
+   "tdc": {
+    "corner_designer": {
+     "plain": {
+      "cut_depth": 0.3,
+      "lines": [
+       {
+        "angle": 30,
+        "length": 0.15
+       }
+      ]
+     },
+     "male": {
+      "cut_depth": 1.0,
+      "lines": [
+       {
+        "angle": 25,
+        "length": 0.5
+       }
+      ]
+     },
+     "female": {
+      "cut_depth": 1.2,
+      "lines": [
+       {
+        "angle": 5,
+        "length": 0.6
+       }
+      ]
+     }
+    }
+   },
+   "raw": {
+    "corner_designer": {
+     "plain": {
+      "cut_depth": 0.5,
+      "lines": [
+       {
+        "angle": 40,
+        "length": 0.2
+       }
+      ]
+     }
+    }
+   }
+  }
+ },
+ "items": [
+  {
+   "type": "boot_rect",
+   "name": "S1",
+   "width": 10,
+   "depth": 10,
+   "depth2": 6,
+   "length": 14,
+   "fit_params": {
+    "straight": 6
+   }
+  },
+  {
+   "type": "boot_rect",
+   "name": "S2",
+   "width": 10,
+   "depth": 10,
+   "depth2": 6,
+   "length": 14,
+   "fit_params": {
+    "straight": 6
+   },
+   "end_a": "flange_out",
+   "end_b": "s_and_drive",
+   "seam": "lg_pittsburgh"
+  },
+  {
+   "type": "boot_rect",
+   "name": "S3",
+   "width": 12,
+   "depth": 14,
+   "depth2": 8,
+   "length": 16,
+   "fit_params": {
+    "straight": 5
+   },
+   "end_a": "tdc",
+   "end_b": "pocket_2"
+  },
+  {
+   "type": "boot_rect",
+   "name": "S4",
+   "width": 12,
+   "depth": 14,
+   "depth2": 8,
+   "length": 16,
+   "fit_params": {
+    "straight": 5
+   },
+   "end_b": "hem_half"
+  },
+  {
+   "type": "boot_rect",
+   "name": "U1",
+   "width": 16,
+   "depth": 10,
+   "depth2": 6,
+   "length": 12
+  },
+  {
+   "type": "boot_rect",
+   "name": "U2",
+   "width": 14,
+   "depth": 8,
+   "length": 10,
+   "offset_x": 2
+  },
+  {
+   "type": "boot_rect",
+   "name": "U3",
+   "width": 16,
+   "depth": 10,
+   "depth2": 6,
+   "length": 12,
+   "back_flat": 0
+  },
+  {
+   "type": "transition_rect",
+   "name": "U4",
+   "fitting_id": "offset_boot_rect",
+   "width": 18,
+   "depth": 10,
+   "width2": 14,
+   "depth2": 10,
+   "length": 14,
+   "piece_construction": "two_piece_u",
+   "u_open_face": "RGT"
+  },
+  {
+   "type": "boot_rect",
+   "name": "U5",
+   "width": 16,
+   "depth": 10,
+   "depth2": 6,
+   "length": 12,
+   "piece_construction": "two_piece_u",
+   "u_gender": "u_female"
+  },
+  {
+   "type": "boot_rect",
+   "name": "U6",
+   "width": 14,
+   "depth": 12,
+   "depth2": 7,
+   "length": 14,
+   "end_a": "lap_weld"
+  },
+  {
+   "type": "boot_rect",
+   "name": "U7",
+   "width": 12,
+   "depth": 12,
+   "length": 10,
+   "piece_construction": "two_piece_u_scoop"
+  },
+  {
+   "type": "boot_rect",
+   "name": "U8",
+   "width": 16,
+   "depth": 10,
+   "depth2": 6,
+   "length": 12,
+   "end_a": "tdc",
+   "end_b": "pocket_2"
+  },
+  {
+   "type": "boot_rect",
+   "name": "U9",
+   "width": 16,
+   "depth": 10,
+   "depth2": 6,
+   "length": 12,
+   "end_a": "raw",
+   "end_b": "hem_half",
+   "seam": "butt_weld"
+  }
+ ]
+}

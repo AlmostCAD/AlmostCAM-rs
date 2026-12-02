@@ -1,0 +1,1316 @@
+{
+ "job": "G2-29",
+ "items": [
+  {
+   "name": "SK1",
+   "blanks": [
+    {
+     "name": "SK1 #1 SKIP",
+     "closed": true,
+     "outline": [
+      {
+       "t": "L",
+       "a": [
+        6.5,
+        0
+       ],
+       "b": [
+        30.5,
+        0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        30.5,
+        0
+       ],
+       "b": [
+        30.5,
+        6.5
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        30.5,
+        6.5
+       ],
+       "b": [
+        37.0,
+        6.5
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        37.0,
+        6.5
+       ],
+       "b": [
+        37.0,
+        24.5
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        37.0,
+        24.5
+       ],
+       "b": [
+        30.5,
+        24.5
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        30.5,
+        24.5
+       ],
+       "b": [
+        30.5,
+        31.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        30.5,
+        31.0
+       ],
+       "b": [
+        6.5,
+        31.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        6.5,
+        31.0
+       ],
+       "b": [
+        6.5,
+        24.5
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        6.5,
+        24.5
+       ],
+       "b": [
+        0,
+        24.5
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        0,
+        24.5
+       ],
+       "b": [
+        0,
+        6.5
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        0,
+        6.5
+       ],
+       "b": [
+        6.5,
+        6.5
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        6.5,
+        6.5
+       ],
+       "b": [
+        6.5,
+        0
+       ]
+      }
+     ],
+     "bend_lines": [
+      [
+       6.5,
+       6.5,
+       30.5,
+       6.5
+      ],
+      [
+       30.5,
+       6.5,
+       30.5,
+       24.5
+      ],
+      [
+       30.5,
+       24.5,
+       6.5,
+       24.5
+      ],
+      [
+       6.5,
+       24.5,
+       6.5,
+       6.5
+      ],
+      [
+       6.5,
+       0.5,
+       30.5,
+       0.5
+      ],
+      [
+       36.5,
+       6.5,
+       36.5,
+       24.5
+      ],
+      [
+       6.5,
+       30.5,
+       30.5,
+       30.5
+      ],
+      [
+       0.5,
+       6.5,
+       0.5,
+       24.5
+      ]
+     ],
+     "meta": {
+      "girth": 37.0,
+      "height": 6.0,
+      "drive_on": "depth",
+      "conn_side": "both",
+      "conn_role": "both",
+      "copy": 1
+     },
+     "item": {
+      "name": "SK1",
+      "width": 24.0,
+      "depth": 18.0,
+      "length": 6.0,
+      "diameter": 0.0,
+      "gauge": "24",
+      "gauge_table": "GALVANIZED",
+      "material": "galvanized",
+      "qty": 1,
+      "seam": "grooved",
+      "fitting": "Skip box"
+     }
+    }
+   ],
+   "warnings": [
+    "FIRST ARTICLE / VERIFY: no production file cuts this fitting; its edges, corners and allowances come from the standards file and the constructions already proven on production files, the shape itself is book geometry - cut one and check it before production.",
+    "VERIFY: the corners are cut open (the box/pan corner notch) for welding - no corner tab is cut"
+   ],
+   "notes": [
+    "Skip box 24 x 18 x 6: one open-corner pan, four sides folded up 6\", 0.5\" hem on the top edge (corners welded or riveted)"
+   ],
+   "dxf": "0\r\nSECTION\r\n2\r\nHEADER\r\n9\r\n$ACADVER\r\n1\r\nAC1009\r\n9\r\n$INSUNITS\r\n70\r\n1\r\n9\r\n$MEASUREMENT\r\n70\r\n0\r\n9\r\n$EXTMIN\r\n10\r\n0.000000\r\n20\r\n0.000000\r\n30\r\n0.0\r\n9\r\n$EXTMAX\r\n10\r\n37.000000\r\n20\r\n31.000000\r\n30\r\n0.0\r\n0\r\nENDSEC\r\n0\r\nSECTION\r\n2\r\nTABLES\r\n0\r\nTABLE\r\n2\r\nLAYER\r\n70\r\n3\r\n0\r\nLAYER\r\n2\r\nCUT\r\n70\r\n0\r\n62\r\n7\r\n6\r\nCONTINUOUS\r\n0\r\nLAYER\r\n2\r\nBEND\r\n70\r\n0\r\n62\r\n3\r\n6\r\nCONTINUOUS\r\n0\r\nLAYER\r\n2\r\nTEXT\r\n70\r\n0\r\n62\r\n2\r\n6\r\nCONTINUOUS\r\n0\r\nENDTAB\r\n0\r\nENDSEC\r\n0\r\nSECTION\r\n2\r\nENTITIES\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n6.500000\r\n20\r\n0.000000\r\n30\r\n0.0\r\n11\r\n30.500000\r\n21\r\n0.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n30.500000\r\n20\r\n0.000000\r\n30\r\n0.0\r\n11\r\n30.500000\r\n21\r\n6.500000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n30.500000\r\n20\r\n6.500000\r\n30\r\n0.0\r\n11\r\n37.000000\r\n21\r\n6.500000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n37.000000\r\n20\r\n6.500000\r\n30\r\n0.0\r\n11\r\n37.000000\r\n21\r\n24.500000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n37.000000\r\n20\r\n24.500000\r\n30\r\n0.0\r\n11\r\n30.500000\r\n21\r\n24.500000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n30.500000\r\n20\r\n24.500000\r\n30\r\n0.0\r\n11\r\n30.500000\r\n21\r\n31.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n30.500000\r\n20\r\n31.000000\r\n30\r\n0.0\r\n11\r\n6.500000\r\n21\r\n31.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n6.500000\r\n20\r\n31.000000\r\n30\r\n0.0\r\n11\r\n6.500000\r\n21\r\n24.500000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n6.500000\r\n20\r\n24.500000\r\n30\r\n0.0\r\n11\r\n0.000000\r\n21\r\n24.500000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n0.000000\r\n20\r\n24.500000\r\n30\r\n0.0\r\n11\r\n0.000000\r\n21\r\n6.500000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n0.000000\r\n20\r\n6.500000\r\n30\r\n0.0\r\n11\r\n6.500000\r\n21\r\n6.500000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n6.500000\r\n20\r\n6.500000\r\n30\r\n0.0\r\n11\r\n6.500000\r\n21\r\n0.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nBEND\r\n10\r\n6.500000\r\n20\r\n6.500000\r\n30\r\n0.0\r\n11\r\n30.500000\r\n21\r\n6.500000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nBEND\r\n10\r\n30.500000\r\n20\r\n6.500000\r\n30\r\n0.0\r\n11\r\n30.500000\r\n21\r\n24.500000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nBEND\r\n10\r\n30.500000\r\n20\r\n24.500000\r\n30\r\n0.0\r\n11\r\n6.500000\r\n21\r\n24.500000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nBEND\r\n10\r\n6.500000\r\n20\r\n24.500000\r\n30\r\n0.0\r\n11\r\n6.500000\r\n21\r\n6.500000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nBEND\r\n10\r\n6.500000\r\n20\r\n0.500000\r\n30\r\n0.0\r\n11\r\n30.500000\r\n21\r\n0.500000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nBEND\r\n10\r\n36.500000\r\n20\r\n6.500000\r\n30\r\n0.0\r\n11\r\n36.500000\r\n21\r\n24.500000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nBEND\r\n10\r\n6.500000\r\n20\r\n30.500000\r\n30\r\n0.0\r\n11\r\n30.500000\r\n21\r\n30.500000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nBEND\r\n10\r\n0.500000\r\n20\r\n6.500000\r\n30\r\n0.0\r\n11\r\n0.500000\r\n21\r\n24.500000\r\n31\r\n0.0\r\n0\r\nTEXT\r\n8\r\nTEXT\r\n10\r\n0.000000\r\n20\r\n-0.750000\r\n30\r\n0.0\r\n40\r\n0.250000\r\n1\r\nSK1 #1 SKIP\r\n0\r\nENDSEC\r\n0\r\nEOF\r\n"
+  },
+  {
+   "name": "SK2",
+   "blanks": [
+    {
+     "name": "SK2 #1 SKIP",
+     "closed": true,
+     "outline": [
+      {
+       "t": "L",
+       "a": [
+        8.0,
+        0
+       ],
+       "b": [
+        38.0,
+        0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        38.0,
+        0
+       ],
+       "b": [
+        38.0,
+        8.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        38.0,
+        8.0
+       ],
+       "b": [
+        46.0,
+        8.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        46.0,
+        8.0
+       ],
+       "b": [
+        46.0,
+        28.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        46.0,
+        28.0
+       ],
+       "b": [
+        38.0,
+        28.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        38.0,
+        28.0
+       ],
+       "b": [
+        38.0,
+        36.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        38.0,
+        36.0
+       ],
+       "b": [
+        8.0,
+        36.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        8.0,
+        36.0
+       ],
+       "b": [
+        8.0,
+        28.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        8.0,
+        28.0
+       ],
+       "b": [
+        0,
+        28.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        0,
+        28.0
+       ],
+       "b": [
+        0,
+        8.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        0,
+        8.0
+       ],
+       "b": [
+        8.0,
+        8.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        8.0,
+        8.0
+       ],
+       "b": [
+        8.0,
+        0
+       ]
+      }
+     ],
+     "bend_lines": [
+      [
+       8.0,
+       8.0,
+       38.0,
+       8.0
+      ],
+      [
+       38.0,
+       8.0,
+       38.0,
+       28.0
+      ],
+      [
+       38.0,
+       28.0,
+       8.0,
+       28.0
+      ],
+      [
+       8.0,
+       28.0,
+       8.0,
+       8.0
+      ]
+     ],
+     "meta": {
+      "girth": 46.0,
+      "height": 8.0,
+      "drive_on": "depth",
+      "conn_side": "both",
+      "conn_role": "both",
+      "copy": 1
+     },
+     "item": {
+      "name": "SK2",
+      "width": 30.0,
+      "depth": 20.0,
+      "length": 8.0,
+      "diameter": 0.0,
+      "gauge": "24",
+      "gauge_table": "GALVANIZED",
+      "material": "galvanized",
+      "qty": 1,
+      "seam": "grooved",
+      "fitting": "Skip box"
+     }
+    }
+   ],
+   "warnings": [
+    "FIRST ARTICLE / VERIFY: no production file cuts this fitting; its edges, corners and allowances come from the standards file and the constructions already proven on production files, the shape itself is book geometry - cut one and check it before production.",
+    "VERIFY: the corners are cut open (the box/pan corner notch) for welding - no corner tab is cut"
+   ],
+   "notes": [
+    "Skip box 30 x 20 x 8: one open-corner pan, four sides folded up 8\", 0\" hem on the top edge (corners welded or riveted)"
+   ],
+   "dxf": "0\r\nSECTION\r\n2\r\nHEADER\r\n9\r\n$ACADVER\r\n1\r\nAC1009\r\n9\r\n$INSUNITS\r\n70\r\n1\r\n9\r\n$MEASUREMENT\r\n70\r\n0\r\n9\r\n$EXTMIN\r\n10\r\n0.000000\r\n20\r\n0.000000\r\n30\r\n0.0\r\n9\r\n$EXTMAX\r\n10\r\n46.000000\r\n20\r\n36.000000\r\n30\r\n0.0\r\n0\r\nENDSEC\r\n0\r\nSECTION\r\n2\r\nTABLES\r\n0\r\nTABLE\r\n2\r\nLAYER\r\n70\r\n3\r\n0\r\nLAYER\r\n2\r\nCUT\r\n70\r\n0\r\n62\r\n7\r\n6\r\nCONTINUOUS\r\n0\r\nLAYER\r\n2\r\nBEND\r\n70\r\n0\r\n62\r\n3\r\n6\r\nCONTINUOUS\r\n0\r\nLAYER\r\n2\r\nTEXT\r\n70\r\n0\r\n62\r\n2\r\n6\r\nCONTINUOUS\r\n0\r\nENDTAB\r\n0\r\nENDSEC\r\n0\r\nSECTION\r\n2\r\nENTITIES\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n8.000000\r\n20\r\n0.000000\r\n30\r\n0.0\r\n11\r\n38.000000\r\n21\r\n0.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n38.000000\r\n20\r\n0.000000\r\n30\r\n0.0\r\n11\r\n38.000000\r\n21\r\n8.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n38.000000\r\n20\r\n8.000000\r\n30\r\n0.0\r\n11\r\n46.000000\r\n21\r\n8.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n46.000000\r\n20\r\n8.000000\r\n30\r\n0.0\r\n11\r\n46.000000\r\n21\r\n28.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n46.000000\r\n20\r\n28.000000\r\n30\r\n0.0\r\n11\r\n38.000000\r\n21\r\n28.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n38.000000\r\n20\r\n28.000000\r\n30\r\n0.0\r\n11\r\n38.000000\r\n21\r\n36.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n38.000000\r\n20\r\n36.000000\r\n30\r\n0.0\r\n11\r\n8.000000\r\n21\r\n36.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n8.000000\r\n20\r\n36.000000\r\n30\r\n0.0\r\n11\r\n8.000000\r\n21\r\n28.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n8.000000\r\n20\r\n28.000000\r\n30\r\n0.0\r\n11\r\n0.000000\r\n21\r\n28.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n0.000000\r\n20\r\n28.000000\r\n30\r\n0.0\r\n11\r\n0.000000\r\n21\r\n8.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n0.000000\r\n20\r\n8.000000\r\n30\r\n0.0\r\n11\r\n8.000000\r\n21\r\n8.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n8.000000\r\n20\r\n8.000000\r\n30\r\n0.0\r\n11\r\n8.000000\r\n21\r\n0.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nBEND\r\n10\r\n8.000000\r\n20\r\n8.000000\r\n30\r\n0.0\r\n11\r\n38.000000\r\n21\r\n8.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nBEND\r\n10\r\n38.000000\r\n20\r\n8.000000\r\n30\r\n0.0\r\n11\r\n38.000000\r\n21\r\n28.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nBEND\r\n10\r\n38.000000\r\n20\r\n28.000000\r\n30\r\n0.0\r\n11\r\n8.000000\r\n21\r\n28.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nBEND\r\n10\r\n8.000000\r\n20\r\n28.000000\r\n30\r\n0.0\r\n11\r\n8.000000\r\n21\r\n8.000000\r\n31\r\n0.0\r\n0\r\nTEXT\r\n8\r\nTEXT\r\n10\r\n0.000000\r\n20\r\n-0.750000\r\n30\r\n0.0\r\n40\r\n0.250000\r\n1\r\nSK2 #1 SKIP\r\n0\r\nENDSEC\r\n0\r\nEOF\r\n"
+  },
+  {
+   "name": "SK3",
+   "blanks": [
+    {
+     "name": "SK3 #1 SKIP",
+     "closed": true,
+     "outline": [
+      {
+       "t": "L",
+       "a": [
+        4.75,
+        0
+       ],
+       "b": [
+        20.75,
+        0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        20.75,
+        0
+       ],
+       "b": [
+        20.75,
+        4.75
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        20.75,
+        4.75
+       ],
+       "b": [
+        25.5,
+        4.75
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        25.5,
+        4.75
+       ],
+       "b": [
+        25.5,
+        20.75
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        25.5,
+        20.75
+       ],
+       "b": [
+        20.75,
+        20.75
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        20.75,
+        20.75
+       ],
+       "b": [
+        20.75,
+        25.5
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        20.75,
+        25.5
+       ],
+       "b": [
+        4.75,
+        25.5
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        4.75,
+        25.5
+       ],
+       "b": [
+        4.75,
+        20.75
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        4.75,
+        20.75
+       ],
+       "b": [
+        0,
+        20.75
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        0,
+        20.75
+       ],
+       "b": [
+        0,
+        4.75
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        0,
+        4.75
+       ],
+       "b": [
+        4.75,
+        4.75
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        4.75,
+        4.75
+       ],
+       "b": [
+        4.75,
+        0
+       ]
+      }
+     ],
+     "bend_lines": [
+      [
+       4.75,
+       4.75,
+       20.75,
+       4.75
+      ],
+      [
+       20.75,
+       4.75,
+       20.75,
+       20.75
+      ],
+      [
+       20.75,
+       20.75,
+       4.75,
+       20.75
+      ],
+      [
+       4.75,
+       20.75,
+       4.75,
+       4.75
+      ],
+      [
+       4.75,
+       0.75,
+       20.75,
+       0.75
+      ],
+      [
+       24.75,
+       4.75,
+       24.75,
+       20.75
+      ],
+      [
+       4.75,
+       24.75,
+       20.75,
+       24.75
+      ],
+      [
+       0.75,
+       4.75,
+       0.75,
+       20.75
+      ]
+     ],
+     "meta": {
+      "girth": 25.5,
+      "height": 4.0,
+      "drive_on": "depth",
+      "conn_side": "both",
+      "conn_role": "both",
+      "copy": 1
+     },
+     "item": {
+      "name": "SK3",
+      "width": 16.0,
+      "depth": 16.0,
+      "length": 4.0,
+      "diameter": 0.0,
+      "gauge": "24",
+      "gauge_table": "GALVANIZED",
+      "material": "galvanized",
+      "qty": 2,
+      "seam": "grooved",
+      "fitting": "Skip box"
+     }
+    },
+    {
+     "name": "SK3 #2 SKIP",
+     "closed": true,
+     "outline": [
+      {
+       "t": "L",
+       "a": [
+        4.75,
+        0
+       ],
+       "b": [
+        20.75,
+        0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        20.75,
+        0
+       ],
+       "b": [
+        20.75,
+        4.75
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        20.75,
+        4.75
+       ],
+       "b": [
+        25.5,
+        4.75
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        25.5,
+        4.75
+       ],
+       "b": [
+        25.5,
+        20.75
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        25.5,
+        20.75
+       ],
+       "b": [
+        20.75,
+        20.75
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        20.75,
+        20.75
+       ],
+       "b": [
+        20.75,
+        25.5
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        20.75,
+        25.5
+       ],
+       "b": [
+        4.75,
+        25.5
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        4.75,
+        25.5
+       ],
+       "b": [
+        4.75,
+        20.75
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        4.75,
+        20.75
+       ],
+       "b": [
+        0,
+        20.75
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        0,
+        20.75
+       ],
+       "b": [
+        0,
+        4.75
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        0,
+        4.75
+       ],
+       "b": [
+        4.75,
+        4.75
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        4.75,
+        4.75
+       ],
+       "b": [
+        4.75,
+        0
+       ]
+      }
+     ],
+     "bend_lines": [
+      [
+       4.75,
+       4.75,
+       20.75,
+       4.75
+      ],
+      [
+       20.75,
+       4.75,
+       20.75,
+       20.75
+      ],
+      [
+       20.75,
+       20.75,
+       4.75,
+       20.75
+      ],
+      [
+       4.75,
+       20.75,
+       4.75,
+       4.75
+      ],
+      [
+       4.75,
+       0.75,
+       20.75,
+       0.75
+      ],
+      [
+       24.75,
+       4.75,
+       24.75,
+       20.75
+      ],
+      [
+       4.75,
+       24.75,
+       20.75,
+       24.75
+      ],
+      [
+       0.75,
+       4.75,
+       0.75,
+       20.75
+      ]
+     ],
+     "meta": {
+      "girth": 25.5,
+      "height": 4.0,
+      "drive_on": "depth",
+      "conn_side": "both",
+      "conn_role": "both",
+      "copy": 2
+     },
+     "item": {
+      "name": "SK3",
+      "width": 16.0,
+      "depth": 16.0,
+      "length": 4.0,
+      "diameter": 0.0,
+      "gauge": "24",
+      "gauge_table": "GALVANIZED",
+      "material": "galvanized",
+      "qty": 2,
+      "seam": "grooved",
+      "fitting": "Skip box"
+     }
+    }
+   ],
+   "warnings": [
+    "FIRST ARTICLE / VERIFY: no production file cuts this fitting; its edges, corners and allowances come from the standards file and the constructions already proven on production files, the shape itself is book geometry - cut one and check it before production.",
+    "VERIFY: the corners are cut open (the box/pan corner notch) for welding - no corner tab is cut"
+   ],
+   "notes": [
+    "Skip box 16 x 16 x 4: one open-corner pan, four sides folded up 4\", 0.75\" hem on the top edge (corners welded or riveted)"
+   ],
+   "dxf": "0\r\nSECTION\r\n2\r\nHEADER\r\n9\r\n$ACADVER\r\n1\r\nAC1009\r\n9\r\n$INSUNITS\r\n70\r\n1\r\n9\r\n$MEASUREMENT\r\n70\r\n0\r\n9\r\n$EXTMIN\r\n10\r\n0.000000\r\n20\r\n0.000000\r\n30\r\n0.0\r\n9\r\n$EXTMAX\r\n10\r\n53.000000\r\n20\r\n25.500000\r\n30\r\n0.0\r\n0\r\nENDSEC\r\n0\r\nSECTION\r\n2\r\nTABLES\r\n0\r\nTABLE\r\n2\r\nLAYER\r\n70\r\n3\r\n0\r\nLAYER\r\n2\r\nCUT\r\n70\r\n0\r\n62\r\n7\r\n6\r\nCONTINUOUS\r\n0\r\nLAYER\r\n2\r\nBEND\r\n70\r\n0\r\n62\r\n3\r\n6\r\nCONTINUOUS\r\n0\r\nLAYER\r\n2\r\nTEXT\r\n70\r\n0\r\n62\r\n2\r\n6\r\nCONTINUOUS\r\n0\r\nENDTAB\r\n0\r\nENDSEC\r\n0\r\nSECTION\r\n2\r\nENTITIES\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n4.750000\r\n20\r\n0.000000\r\n30\r\n0.0\r\n11\r\n20.750000\r\n21\r\n0.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n20.750000\r\n20\r\n0.000000\r\n30\r\n0.0\r\n11\r\n20.750000\r\n21\r\n4.750000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n20.750000\r\n20\r\n4.750000\r\n30\r\n0.0\r\n11\r\n25.500000\r\n21\r\n4.750000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n25.500000\r\n20\r\n4.750000\r\n30\r\n0.0\r\n11\r\n25.500000\r\n21\r\n20.750000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n25.500000\r\n20\r\n20.750000\r\n30\r\n0.0\r\n11\r\n20.750000\r\n21\r\n20.750000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n20.750000\r\n20\r\n20.750000\r\n30\r\n0.0\r\n11\r\n20.750000\r\n21\r\n25.500000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n20.750000\r\n20\r\n25.500000\r\n30\r\n0.0\r\n11\r\n4.750000\r\n21\r\n25.500000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n4.750000\r\n20\r\n25.500000\r\n30\r\n0.0\r\n11\r\n4.750000\r\n21\r\n20.750000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n4.750000\r\n20\r\n20.750000\r\n30\r\n0.0\r\n11\r\n0.000000\r\n21\r\n20.750000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n0.000000\r\n20\r\n20.750000\r\n30\r\n0.0\r\n11\r\n0.000000\r\n21\r\n4.750000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n0.000000\r\n20\r\n4.750000\r\n30\r\n0.0\r\n11\r\n4.750000\r\n21\r\n4.750000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n4.750000\r\n20\r\n4.750000\r\n30\r\n0.0\r\n11\r\n4.750000\r\n21\r\n0.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nBEND\r\n10\r\n4.750000\r\n20\r\n4.750000\r\n30\r\n0.0\r\n11\r\n20.750000\r\n21\r\n4.750000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nBEND\r\n10\r\n20.750000\r\n20\r\n4.750000\r\n30\r\n0.0\r\n11\r\n20.750000\r\n21\r\n20.750000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nBEND\r\n10\r\n20.750000\r\n20\r\n20.750000\r\n30\r\n0.0\r\n11\r\n4.750000\r\n21\r\n20.750000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nBEND\r\n10\r\n4.750000\r\n20\r\n20.750000\r\n30\r\n0.0\r\n11\r\n4.750000\r\n21\r\n4.750000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nBEND\r\n10\r\n4.750000\r\n20\r\n0.750000\r\n30\r\n0.0\r\n11\r\n20.750000\r\n21\r\n0.750000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nBEND\r\n10\r\n24.750000\r\n20\r\n4.750000\r\n30\r\n0.0\r\n11\r\n24.750000\r\n21\r\n20.750000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nBEND\r\n10\r\n4.750000\r\n20\r\n24.750000\r\n30\r\n0.0\r\n11\r\n20.750000\r\n21\r\n24.750000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nBEND\r\n10\r\n0.750000\r\n20\r\n4.750000\r\n30\r\n0.0\r\n11\r\n0.750000\r\n21\r\n20.750000\r\n31\r\n0.0\r\n0\r\nTEXT\r\n8\r\nTEXT\r\n10\r\n0.000000\r\n20\r\n-0.750000\r\n30\r\n0.0\r\n40\r\n0.250000\r\n1\r\nSK3 #1 SKIP\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n32.250000\r\n20\r\n0.000000\r\n30\r\n0.0\r\n11\r\n48.250000\r\n21\r\n0.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n48.250000\r\n20\r\n0.000000\r\n30\r\n0.0\r\n11\r\n48.250000\r\n21\r\n4.750000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n48.250000\r\n20\r\n4.750000\r\n30\r\n0.0\r\n11\r\n53.000000\r\n21\r\n4.750000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n53.000000\r\n20\r\n4.750000\r\n30\r\n0.0\r\n11\r\n53.000000\r\n21\r\n20.750000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n53.000000\r\n20\r\n20.750000\r\n30\r\n0.0\r\n11\r\n48.250000\r\n21\r\n20.750000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n48.250000\r\n20\r\n20.750000\r\n30\r\n0.0\r\n11\r\n48.250000\r\n21\r\n25.500000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n48.250000\r\n20\r\n25.500000\r\n30\r\n0.0\r\n11\r\n32.250000\r\n21\r\n25.500000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n32.250000\r\n20\r\n25.500000\r\n30\r\n0.0\r\n11\r\n32.250000\r\n21\r\n20.750000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n32.250000\r\n20\r\n20.750000\r\n30\r\n0.0\r\n11\r\n27.500000\r\n21\r\n20.750000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n27.500000\r\n20\r\n20.750000\r\n30\r\n0.0\r\n11\r\n27.500000\r\n21\r\n4.750000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n27.500000\r\n20\r\n4.750000\r\n30\r\n0.0\r\n11\r\n32.250000\r\n21\r\n4.750000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n32.250000\r\n20\r\n4.750000\r\n30\r\n0.0\r\n11\r\n32.250000\r\n21\r\n0.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nBEND\r\n10\r\n32.250000\r\n20\r\n4.750000\r\n30\r\n0.0\r\n11\r\n48.250000\r\n21\r\n4.750000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nBEND\r\n10\r\n48.250000\r\n20\r\n4.750000\r\n30\r\n0.0\r\n11\r\n48.250000\r\n21\r\n20.750000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nBEND\r\n10\r\n48.250000\r\n20\r\n20.750000\r\n30\r\n0.0\r\n11\r\n32.250000\r\n21\r\n20.750000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nBEND\r\n10\r\n32.250000\r\n20\r\n20.750000\r\n30\r\n0.0\r\n11\r\n32.250000\r\n21\r\n4.750000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nBEND\r\n10\r\n32.250000\r\n20\r\n0.750000\r\n30\r\n0.0\r\n11\r\n48.250000\r\n21\r\n0.750000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nBEND\r\n10\r\n52.250000\r\n20\r\n4.750000\r\n30\r\n0.0\r\n11\r\n52.250000\r\n21\r\n20.750000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nBEND\r\n10\r\n32.250000\r\n20\r\n24.750000\r\n30\r\n0.0\r\n11\r\n48.250000\r\n21\r\n24.750000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nBEND\r\n10\r\n28.250000\r\n20\r\n4.750000\r\n30\r\n0.0\r\n11\r\n28.250000\r\n21\r\n20.750000\r\n31\r\n0.0\r\n0\r\nTEXT\r\n8\r\nTEXT\r\n10\r\n27.500000\r\n20\r\n-0.750000\r\n30\r\n0.0\r\n40\r\n0.250000\r\n1\r\nSK3 #2 SKIP\r\n0\r\nENDSEC\r\n0\r\nEOF\r\n"
+  },
+  {
+   "name": "SK4",
+   "blanks": [
+    {
+     "name": "SK4 #1 SKIP",
+     "closed": true,
+     "outline": [
+      {
+       "t": "L",
+       "a": [
+        5.5,
+        0
+       ],
+       "b": [
+        25.5,
+        0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        25.5,
+        0
+       ],
+       "b": [
+        25.5,
+        5.5
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        25.5,
+        5.5
+       ],
+       "b": [
+        31.0,
+        5.5
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        31.0,
+        5.5
+       ],
+       "b": [
+        31.0,
+        17.5
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        31.0,
+        17.5
+       ],
+       "b": [
+        25.5,
+        17.5
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        25.5,
+        17.5
+       ],
+       "b": [
+        25.5,
+        23.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        25.5,
+        23.0
+       ],
+       "b": [
+        5.5,
+        23.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        5.5,
+        23.0
+       ],
+       "b": [
+        5.5,
+        17.5
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        5.5,
+        17.5
+       ],
+       "b": [
+        0,
+        17.5
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        0,
+        17.5
+       ],
+       "b": [
+        0,
+        5.5
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        0,
+        5.5
+       ],
+       "b": [
+        5.5,
+        5.5
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        5.5,
+        5.5
+       ],
+       "b": [
+        5.5,
+        0
+       ]
+      }
+     ],
+     "bend_lines": [
+      [
+       5.5,
+       5.5,
+       25.5,
+       5.5
+      ],
+      [
+       25.5,
+       5.5,
+       25.5,
+       17.5
+      ],
+      [
+       25.5,
+       17.5,
+       5.5,
+       17.5
+      ],
+      [
+       5.5,
+       17.5,
+       5.5,
+       5.5
+      ],
+      [
+       5.5,
+       0.5,
+       25.5,
+       0.5
+      ],
+      [
+       30.5,
+       5.5,
+       30.5,
+       17.5
+      ],
+      [
+       5.5,
+       22.5,
+       25.5,
+       22.5
+      ],
+      [
+       0.5,
+       5.5,
+       0.5,
+       17.5
+      ]
+     ],
+     "meta": {
+      "girth": 31.0,
+      "height": 5.0,
+      "drive_on": "depth",
+      "conn_side": "both",
+      "conn_role": "both",
+      "copy": 1
+     },
+     "item": {
+      "name": "SK4",
+      "width": 20.0,
+      "depth": 12.0,
+      "length": 5.0,
+      "diameter": 0.0,
+      "gauge": "24",
+      "gauge_table": "GALVANIZED",
+      "material": "galvanized",
+      "qty": 1,
+      "seam": "grooved",
+      "end_a": "s_and_drive",
+      "fitting": "Skip box"
+     }
+    }
+   ],
+   "warnings": [
+    "FIRST ARTICLE / VERIFY: no production file cuts this fitting; its edges, corners and allowances come from the standards file and the constructions already proven on production files, the shape itself is book geometry - cut one and check it before production.",
+    "VERIFY: the corners are cut open (the box/pan corner notch) for welding - no corner tab is cut"
+   ],
+   "notes": [
+    "Skip box 20 x 12 x 5: one open-corner pan, four sides folded up 5\", 0.5\" hem on the top edge (corners welded or riveted)"
+   ],
+   "dxf": "0\r\nSECTION\r\n2\r\nHEADER\r\n9\r\n$ACADVER\r\n1\r\nAC1009\r\n9\r\n$INSUNITS\r\n70\r\n1\r\n9\r\n$MEASUREMENT\r\n70\r\n0\r\n9\r\n$EXTMIN\r\n10\r\n0.000000\r\n20\r\n0.000000\r\n30\r\n0.0\r\n9\r\n$EXTMAX\r\n10\r\n31.000000\r\n20\r\n23.000000\r\n30\r\n0.0\r\n0\r\nENDSEC\r\n0\r\nSECTION\r\n2\r\nTABLES\r\n0\r\nTABLE\r\n2\r\nLAYER\r\n70\r\n3\r\n0\r\nLAYER\r\n2\r\nCUT\r\n70\r\n0\r\n62\r\n7\r\n6\r\nCONTINUOUS\r\n0\r\nLAYER\r\n2\r\nBEND\r\n70\r\n0\r\n62\r\n3\r\n6\r\nCONTINUOUS\r\n0\r\nLAYER\r\n2\r\nTEXT\r\n70\r\n0\r\n62\r\n2\r\n6\r\nCONTINUOUS\r\n0\r\nENDTAB\r\n0\r\nENDSEC\r\n0\r\nSECTION\r\n2\r\nENTITIES\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n5.500000\r\n20\r\n0.000000\r\n30\r\n0.0\r\n11\r\n25.500000\r\n21\r\n0.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n25.500000\r\n20\r\n0.000000\r\n30\r\n0.0\r\n11\r\n25.500000\r\n21\r\n5.500000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n25.500000\r\n20\r\n5.500000\r\n30\r\n0.0\r\n11\r\n31.000000\r\n21\r\n5.500000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n31.000000\r\n20\r\n5.500000\r\n30\r\n0.0\r\n11\r\n31.000000\r\n21\r\n17.500000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n31.000000\r\n20\r\n17.500000\r\n30\r\n0.0\r\n11\r\n25.500000\r\n21\r\n17.500000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n25.500000\r\n20\r\n17.500000\r\n30\r\n0.0\r\n11\r\n25.500000\r\n21\r\n23.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n25.500000\r\n20\r\n23.000000\r\n30\r\n0.0\r\n11\r\n5.500000\r\n21\r\n23.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n5.500000\r\n20\r\n23.000000\r\n30\r\n0.0\r\n11\r\n5.500000\r\n21\r\n17.500000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n5.500000\r\n20\r\n17.500000\r\n30\r\n0.0\r\n11\r\n0.000000\r\n21\r\n17.500000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n0.000000\r\n20\r\n17.500000\r\n30\r\n0.0\r\n11\r\n0.000000\r\n21\r\n5.500000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n0.000000\r\n20\r\n5.500000\r\n30\r\n0.0\r\n11\r\n5.500000\r\n21\r\n5.500000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n5.500000\r\n20\r\n5.500000\r\n30\r\n0.0\r\n11\r\n5.500000\r\n21\r\n0.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nBEND\r\n10\r\n5.500000\r\n20\r\n5.500000\r\n30\r\n0.0\r\n11\r\n25.500000\r\n21\r\n5.500000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nBEND\r\n10\r\n25.500000\r\n20\r\n5.500000\r\n30\r\n0.0\r\n11\r\n25.500000\r\n21\r\n17.500000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nBEND\r\n10\r\n25.500000\r\n20\r\n17.500000\r\n30\r\n0.0\r\n11\r\n5.500000\r\n21\r\n17.500000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nBEND\r\n10\r\n5.500000\r\n20\r\n17.500000\r\n30\r\n0.0\r\n11\r\n5.500000\r\n21\r\n5.500000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nBEND\r\n10\r\n5.500000\r\n20\r\n0.500000\r\n30\r\n0.0\r\n11\r\n25.500000\r\n21\r\n0.500000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nBEND\r\n10\r\n30.500000\r\n20\r\n5.500000\r\n30\r\n0.0\r\n11\r\n30.500000\r\n21\r\n17.500000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nBEND\r\n10\r\n5.500000\r\n20\r\n22.500000\r\n30\r\n0.0\r\n11\r\n25.500000\r\n21\r\n22.500000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nBEND\r\n10\r\n0.500000\r\n20\r\n5.500000\r\n30\r\n0.0\r\n11\r\n0.500000\r\n21\r\n17.500000\r\n31\r\n0.0\r\n0\r\nTEXT\r\n8\r\nTEXT\r\n10\r\n0.000000\r\n20\r\n-0.750000\r\n30\r\n0.0\r\n40\r\n0.250000\r\n1\r\nSK4 #1 SKIP\r\n0\r\nENDSEC\r\n0\r\nEOF\r\n"
+  },
+  {
+   "name": "SK5",
+   "blanks": [
+    {
+     "name": "SK5 #1 SKIP",
+     "closed": true,
+     "outline": [
+      {
+       "t": "L",
+       "a": [
+        6.0,
+        0
+       ],
+       "b": [
+        26.0,
+        0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        26.0,
+        0
+       ],
+       "b": [
+        26.0,
+        6.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        26.0,
+        6.0
+       ],
+       "b": [
+        32.0,
+        6.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        32.0,
+        6.0
+       ],
+       "b": [
+        32.0,
+        18.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        32.0,
+        18.0
+       ],
+       "b": [
+        26.0,
+        18.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        26.0,
+        18.0
+       ],
+       "b": [
+        26.0,
+        24.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        26.0,
+        24.0
+       ],
+       "b": [
+        6.0,
+        24.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        6.0,
+        24.0
+       ],
+       "b": [
+        6.0,
+        18.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        6.0,
+        18.0
+       ],
+       "b": [
+        0,
+        18.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        0,
+        18.0
+       ],
+       "b": [
+        0,
+        6.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        0,
+        6.0
+       ],
+       "b": [
+        6.0,
+        6.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        6.0,
+        6.0
+       ],
+       "b": [
+        6.0,
+        0
+       ]
+      }
+     ],
+     "bend_lines": [
+      [
+       6.0,
+       6.0,
+       26.0,
+       6.0
+      ],
+      [
+       26.0,
+       6.0,
+       26.0,
+       18.0
+      ],
+      [
+       26.0,
+       18.0,
+       6.0,
+       18.0
+      ],
+      [
+       6.0,
+       18.0,
+       6.0,
+       6.0
+      ],
+      [
+       6.0,
+       1.0,
+       26.0,
+       1.0
+      ],
+      [
+       31.0,
+       6.0,
+       31.0,
+       18.0
+      ],
+      [
+       6.0,
+       23.0,
+       26.0,
+       23.0
+      ],
+      [
+       1.0,
+       6.0,
+       1.0,
+       18.0
+      ]
+     ],
+     "meta": {
+      "girth": 32.0,
+      "height": 5.0,
+      "drive_on": "depth",
+      "conn_side": "both",
+      "conn_role": "both",
+      "copy": 1
+     },
+     "item": {
+      "name": "SK5",
+      "width": 20.0,
+      "depth": 12.0,
+      "length": 5.0,
+      "diameter": 0.0,
+      "gauge": "24",
+      "gauge_table": "GALVANIZED",
+      "material": "galvanized",
+      "qty": 1,
+      "seam": "grooved",
+      "fitting": "Skip box"
+     }
+    }
+   ],
+   "warnings": [
+    "FIRST ARTICLE / VERIFY: no production file cuts this fitting; its edges, corners and allowances come from the standards file and the constructions already proven on production files, the shape itself is book geometry - cut one and check it before production.",
+    "VERIFY: the corners are cut open (the box/pan corner notch) for welding - no corner tab is cut"
+   ],
+   "notes": [
+    "Skip box 20 x 12 x 5: one open-corner pan, four sides folded up 5\", 1\" hem on the top edge (corners welded or riveted)"
+   ],
+   "dxf": "0\r\nSECTION\r\n2\r\nHEADER\r\n9\r\n$ACADVER\r\n1\r\nAC1009\r\n9\r\n$INSUNITS\r\n70\r\n1\r\n9\r\n$MEASUREMENT\r\n70\r\n0\r\n9\r\n$EXTMIN\r\n10\r\n0.000000\r\n20\r\n0.000000\r\n30\r\n0.0\r\n9\r\n$EXTMAX\r\n10\r\n32.000000\r\n20\r\n24.000000\r\n30\r\n0.0\r\n0\r\nENDSEC\r\n0\r\nSECTION\r\n2\r\nTABLES\r\n0\r\nTABLE\r\n2\r\nLAYER\r\n70\r\n3\r\n0\r\nLAYER\r\n2\r\nCUT\r\n70\r\n0\r\n62\r\n7\r\n6\r\nCONTINUOUS\r\n0\r\nLAYER\r\n2\r\nBEND\r\n70\r\n0\r\n62\r\n3\r\n6\r\nCONTINUOUS\r\n0\r\nLAYER\r\n2\r\nTEXT\r\n70\r\n0\r\n62\r\n2\r\n6\r\nCONTINUOUS\r\n0\r\nENDTAB\r\n0\r\nENDSEC\r\n0\r\nSECTION\r\n2\r\nENTITIES\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n6.000000\r\n20\r\n0.000000\r\n30\r\n0.0\r\n11\r\n26.000000\r\n21\r\n0.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n26.000000\r\n20\r\n0.000000\r\n30\r\n0.0\r\n11\r\n26.000000\r\n21\r\n6.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n26.000000\r\n20\r\n6.000000\r\n30\r\n0.0\r\n11\r\n32.000000\r\n21\r\n6.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n32.000000\r\n20\r\n6.000000\r\n30\r\n0.0\r\n11\r\n32.000000\r\n21\r\n18.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n32.000000\r\n20\r\n18.000000\r\n30\r\n0.0\r\n11\r\n26.000000\r\n21\r\n18.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n26.000000\r\n20\r\n18.000000\r\n30\r\n0.0\r\n11\r\n26.000000\r\n21\r\n24.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n26.000000\r\n20\r\n24.000000\r\n30\r\n0.0\r\n11\r\n6.000000\r\n21\r\n24.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n6.000000\r\n20\r\n24.000000\r\n30\r\n0.0\r\n11\r\n6.000000\r\n21\r\n18.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n6.000000\r\n20\r\n18.000000\r\n30\r\n0.0\r\n11\r\n0.000000\r\n21\r\n18.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n0.000000\r\n20\r\n18.000000\r\n30\r\n0.0\r\n11\r\n0.000000\r\n21\r\n6.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n0.000000\r\n20\r\n6.000000\r\n30\r\n0.0\r\n11\r\n6.000000\r\n21\r\n6.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n6.000000\r\n20\r\n6.000000\r\n30\r\n0.0\r\n11\r\n6.000000\r\n21\r\n0.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nBEND\r\n10\r\n6.000000\r\n20\r\n6.000000\r\n30\r\n0.0\r\n11\r\n26.000000\r\n21\r\n6.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nBEND\r\n10\r\n26.000000\r\n20\r\n6.000000\r\n30\r\n0.0\r\n11\r\n26.000000\r\n21\r\n18.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nBEND\r\n10\r\n26.000000\r\n20\r\n18.000000\r\n30\r\n0.0\r\n11\r\n6.000000\r\n21\r\n18.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nBEND\r\n10\r\n6.000000\r\n20\r\n18.000000\r\n30\r\n0.0\r\n11\r\n6.000000\r\n21\r\n6.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nBEND\r\n10\r\n6.000000\r\n20\r\n1.000000\r\n30\r\n0.0\r\n11\r\n26.000000\r\n21\r\n1.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nBEND\r\n10\r\n31.000000\r\n20\r\n6.000000\r\n30\r\n0.0\r\n11\r\n31.000000\r\n21\r\n18.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nBEND\r\n10\r\n6.000000\r\n20\r\n23.000000\r\n30\r\n0.0\r\n11\r\n26.000000\r\n21\r\n23.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nBEND\r\n10\r\n1.000000\r\n20\r\n6.000000\r\n30\r\n0.0\r\n11\r\n1.000000\r\n21\r\n18.000000\r\n31\r\n0.0\r\n0\r\nTEXT\r\n8\r\nTEXT\r\n10\r\n0.000000\r\n20\r\n-0.750000\r\n30\r\n0.0\r\n40\r\n0.250000\r\n1\r\nSK5 #1 SKIP\r\n0\r\nENDSEC\r\n0\r\nEOF\r\n"
+  },
+  {
+   "name": "SK6",
+   "error": "JobError",
+   "message": "SK6: a 8\" side with a 1/2\" hem on a 4\" x 4\" floor leaves no floor - make the side lower or the floor larger"
+  },
+  {
+   "name": "SK7",
+   "error": "JobError",
+   "message": "SK7: Skip box SKIP develops 101\" x 91\" - the table cuts parts up to 117-7/8\" long and 59-3/4\" across the coil; make the box smaller, cut it as flat panels (the panel type) joined on the job, or turn on OVERSIZE PIECES on the Nest (segmenting)"
+  },
+  {
+   "name": "SK8",
+   "error": "JobError",
+   "message": "SK8: hem depth -1 must not be negative"
+  }
+ ]
+}

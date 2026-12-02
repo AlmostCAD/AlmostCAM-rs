@@ -1,0 +1,21 @@
+{"job": "T-600", "dxf": true,
+ "standards": {"ends": {
+   "s_and_drive": {"corner_designer": {"female": {"cut_depth": 0.9, "seam": [{"angle": 12, "pct": 60}, {"angle": 0, "pct": 40}], "lines": [{"angle": 20, "length": 0.3}, {"angle": -10, "length": 0.2}]},
+     "male": {"cut_depth": 0.6, "seam": [{"angle": 30, "pct": 100}], "lines": [{"angle": 15, "length": 0.25}, {"angle": 0, "length": 0}]},
+     "plain": {"cut_depth": 0.5, "lines": [{"angle": 40, "length": 0.2}, {"angle": -5, "length": 0.15}]}}},
+   "hem_half": {"corner_designer": {"plain": {"cut_depth": 0.3, "lines": [{"angle": 30, "length": 0.15}]}, "male": {"cut_depth": 0.25, "lines": [{"angle": -20, "length": 0.2}, {"angle": 10, "length": 0}]}}},
+   "pocket_2": {"corner_designer": {"female": {"cut_depth": 2.1, "seam": [{"angle": 8, "pct": 100}], "lines": [{"angle": 0, "length": 0.8}, {"angle": 50, "length": 4}]}}},
+   "tdc": {"corner_designer": {"male": {"cut_depth": 1.0, "lines": [{"angle": 25, "length": 0.5}]}}}
+ }},
+ "items": [
+ {"type": "radius_elbow", "name": "R1", "width": 16, "depth": 10, "fit_params": {"throat": 6, "angle": 90}},
+ {"type": "radius_elbow", "name": "R2", "width": 24, "depth": 12, "fit_params": {"throat": 8, "angle": 45}, "end_a": "pocket_2", "end_b": "s_and_drive"},
+ {"type": "radius_elbow", "name": "R3", "width": 20, "depth": 14, "fit_params": {"throat": 10, "angle": 60}, "end_a": "tdc", "end_b": "raw"},
+ {"type": "radius_elbow", "name": "R4", "width": 20, "depth": 14, "fit_params": {"throat": 10, "angle": 60}, "seam": "butt_weld", "end_a": "hem_half", "end_b": "s_and_drive"},
+ {"type": "radius_elbow", "name": "R5", "width": 12, "depth": 8, "fit_params": {"throat": 0, "angle": 90}, "seam": "butt_weld", "end_a": "hem_half", "end_b": "hem_half"},
+ {"type": "radius_elbow", "name": "R6", "width": 16, "depth": 12, "fit_params": {"throat": 8, "angle": 90, "wrapper_breaks": 2}},
+ {"type": "radius_elbow", "name": "R7", "width": 14, "depth": 10, "fit_params": {"throat": 6, "angle": 90, "cheek_tab_return": "seam", "wrapper_ends": "none"}, "seam": "button_punch"},
+ {"type": "radius_elbow", "name": "R8", "width": 18, "depth": 10, "fit_params": {"throat": 9, "angle": 90}, "seam": "butt_weld", "end_a": "flange_out", "end_b": "hem_half", "end_a_flange": 0.75},
+ {"type": "radius_elbow", "name": "R9", "width": 12, "depth": 8, "fit_params": {"throat": 0, "angle": 90}},
+ {"type": "radius_elbow", "name": "R10", "width": 14, "depth": 10, "fit_params": {"throat": 6, "angle": 90}, "end_a": "pocket_2", "end_b": "pocket_2", "seam": "lg_pittsburgh"}
+]}

@@ -1,0 +1,83 @@
+{
+ "job": "SG-6",
+ "items": [
+  {
+   "name": "Z-01",
+   "blanks": [
+    {
+     "name": "Z-01 #1 BLANK",
+     "closed": true,
+     "outline": [
+      {
+       "t": "L",
+       "a": [
+        0,
+        0
+       ],
+       "b": [
+        10.0,
+        0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        10.0,
+        0
+       ],
+       "b": [
+        10.0,
+        10.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        10.0,
+        10.0
+       ],
+       "b": [
+        0,
+        10.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        0,
+        10.0
+       ],
+       "b": [
+        0,
+        0
+       ]
+      }
+     ],
+     "bend_lines": [],
+     "meta": {
+      "copy": 1
+     },
+     "item": {
+      "name": "Z-01",
+      "width": 10.0,
+      "depth": 0.0,
+      "length": 10.0,
+      "gauge": "24",
+      "gauge_table": "GALVANIZED",
+      "material": "galvanized",
+      "seam": "none",
+      "qty": 1,
+      "end_a": "raw",
+      "end_b": "raw",
+      "fitting": "Blank"
+     }
+    }
+   ],
+   "warnings": []
+  }
+ ],
+ "run": {
+  "error": "JobError",
+  "message": "Z-01: segmenting method 'zigzag' is not one of off, half, multi, auto, manual"
+ }
+}

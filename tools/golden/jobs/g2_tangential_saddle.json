@@ -1,0 +1,12 @@
+{"job": "G2-3", "dxf": true, "notes": true,
+ "items": [
+  {"type": "tangential_saddle", "name": "TS1", "fit_params": {"main_dia": 16, "dia": 8}},
+  {"type": "tangential_saddle", "name": "TS2", "length": 40, "fit_params": {"main_dia": 18, "dia": 6, "angle": 45, "side": "right", "position": 14}},
+  {"type": "tangential_saddle", "name": "TS3", "fit_params": {"main_dia": 20, "branch_shape": "rect", "branch_width": 8, "branch_depth": 6, "double": "yes"}},
+  {"type": "tangential_saddle", "name": "TS4", "fit_params": {"main_dia": 14, "dia": 5, "tangent": "no", "offset": 2, "around": 30, "branch_length": 14}},
+  {"type": "tangential_saddle", "name": "TS5", "fit_params": {"main_dia": 10, "dia": 12}},
+  {"type": "tangential_saddle", "name": "TS6", "fit_params": {"main_dia": 12, "dia": 5, "side": "up"}},
+  {"type": "tangential_saddle", "name": "TS7", "fit_params": {"main_dia": 12, "branch_shape": "oval", "dia": 5}},
+  {"type": "tangential_saddle", "name": "TS8", "fit_params": {"main_dia": 12, "branch_shape": "rect", "branch_depth": 4}},
+  {"type": "tangential_saddle", "name": "TS9", "qty": 2, "end_a": "s_and_drive", "fit_params": {"main_dia": 16, "dia": 6, "double": true, "girth_pieces": 2}}
+ ]}

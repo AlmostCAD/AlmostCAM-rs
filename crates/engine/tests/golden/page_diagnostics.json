@@ -1,0 +1,29 @@
+{
+ "job": "DG-1",
+ "items": [],
+ "page": {
+  "diagnostics": {
+   "options": "{\"version\": \"9.9\", \"specs\": [1, 2], \"dxf_layers\": {\"license\": \"inner kept\"}, \"edition_key\": \"z\"}",
+   "checks": [
+    "",
+    "diagnostics refuses to include license.json",
+    "",
+    "",
+    "diagnostics refuses to include keys/id.pem",
+    "diagnostics refuses to include x.key",
+    "diagnostics refuses to include notes.txt: it holds a key",
+    "diagnostics refuses to include notes2.txt: it holds a key",
+    "diagnostics refuses to include seed_phrase.txt",
+    "diagnostics refuses to include tokens.txt",
+    ""
+   ],
+   "logs": [
+    "{log}",
+    "{log}.1",
+    "{log}.2",
+    "{log}.007",
+    "{log}.10"
+   ]
+  }
+ }
+}

@@ -1,0 +1,2 @@
+{"job": "MB-1", "machine": "plasma-b", "stock": "sheet_10x10", "run": {"message": true},
+ "items": [{"type": "straight_rect", "name": "B-01", "width": 12, "depth": 8, "length": 24}]}

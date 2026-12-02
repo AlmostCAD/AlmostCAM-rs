@@ -1,0 +1,9 @@
+{"job": "G2-45", "dxf": true, "notes": true,
+ "items": [
+  {"type": "twin_roof_hood", "name": "TR1", "width": 24, "depth": 18, "length": 14, "fit_params": {"open_w": 12, "open_h": 8}},
+  {"type": "twin_roof_hood", "name": "TR2", "width": 30, "depth": 20, "length": 16, "fit_params": {"open_w": 10, "open_h": 6, "open_y": 8, "open_z": 5, "pitch_deg": 20, "overhang": 2}},
+  {"type": "twin_roof_hood", "name": "TR3", "width": 20, "depth": 16, "length": 12, "qty": 2, "end_a": "tdc", "fit_params": {"open_w": 8, "open_h": 6, "overhang": 0}},
+  {"type": "twin_roof_hood", "name": "TR4", "width": 20, "depth": 16, "length": 12, "fit_params": {"open_w": 15, "open_h": 6}},
+  {"type": "twin_roof_hood", "name": "TR5", "width": 20, "depth": 16, "length": 12, "fit_params": {"open_h": 6}},
+  {"type": "twin_roof_hood", "name": "TR6", "width": 20, "depth": 16, "length": 12, "fit_params": {"open_w": 8, "open_h": 6, "pitch_deg": 75}}
+ ]}

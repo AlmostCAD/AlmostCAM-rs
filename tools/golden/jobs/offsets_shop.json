@@ -1,0 +1,12 @@
+{"job": "T-501", "standards": {
+  "ends": {"s_and_drive": {"allow": 1.0, "design_inset": 0.5}},
+  "cam": {"broke_panels": {"corner_lap": 1.0, "landing": 3.0, "inset_len": 1.75, "notch_chamfer": 0.25, "notch_taper_deg": 6.0, "diag_splay_deg": 12.0},
+          "broke_cheek": {"cutback": 0.3, "leg_dx": 0.06, "tab_len": 1.0, "end_cutback": 1.75, "open_slant_dx": 0.04, "open_tab_dx": 0.09, "slant_pushout": 0.03},
+          "offset_pinwheel": {"bend_allow": 0.45, "tab_zone": 1.0}, "taper_deg": 12.0},
+  "seams": {"pittsburgh": {"allow_a": 1.2, "allow_b": 0.3}}},
+ "items": [
+ {"type": "transition_rect", "name": "Q1", "width": 20, "depth": 12, "length": 16, "offset_y": 3},
+ {"type": "transition_rect", "name": "Q2", "width": 30, "depth": 14, "length": 7.25, "offset_x": 2},
+ {"type": "ogee_offset", "name": "Q3", "width": 16, "depth": 10, "length": 24, "offset_y": 6},
+ {"type": "offset_pinwheel", "name": "Q4", "width": 20, "depth": 12, "length": 30, "fit_params": {"offset": 4}}
+]}

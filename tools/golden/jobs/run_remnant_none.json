@@ -1,0 +1,5 @@
+{"job": "T-976", "run": {}, "start_remnant": {"id": "REM-9", "w": 4, "len": 10, "material": "stainless"},
+ "items": [
+ {"type": "straight_rect", "name": "Z1", "width": 12, "depth": 8, "length": 24, "gauge": "22"},
+ {"type": "straight_rect", "name": "Z2", "width": 12, "depth": 8, "length": 24, "material": "stainless", "gauge": "20"}
+]}

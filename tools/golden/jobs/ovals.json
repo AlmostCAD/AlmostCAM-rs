@@ -1,0 +1,21 @@
+{"job": "T-1030", "items": [
+ {"type": "oval_straight", "name": "O1", "width": 24, "depth": 12, "length": 48},
+ {"type": "oval_straight", "name": "O2", "width": 10, "depth": 18, "length": 30, "seam": "lap_weld", "end_a": "s_and_drive", "qty": 2},
+ {"type": "oval_straight", "name": "O3", "width": 40, "depth": 14, "length": 50},
+ {"type": "oval_straight", "name": "O4", "width": 30, "depth": 12, "length": 40, "fit_params": {"girth_pieces": 4}},
+ {"type": "oval_straight", "name": "O5", "width": 12, "depth": 12, "length": 20},
+ {"type": "oval_elbow", "name": "O6", "width": 20, "depth": 10, "fit_params": {"angle": 90, "throat": 6}},
+ {"type": "oval_elbow", "name": "O7", "width": 10, "depth": 16, "fit_params": {"angle": 45, "pieces": 3, "lap": 0.5, "straight": 2}},
+ {"type": "oval_elbow", "name": "O8", "width": 18, "depth": 8, "fit_params": {"angle": 60, "radius": 20, "seam_at": "heel"}},
+ {"type": "oval_elbow", "name": "O9", "width": 16, "depth": 8, "fit_params": {"angle": 30, "seam_at": "throat"}},
+ {"type": "oval_elbow", "name": "O10", "width": 36, "depth": 14, "fit_params": {"angle": 90, "throat": 8}},
+ {"type": "oval_elbow", "name": "O11", "width": 20, "depth": 10, "fit_params": {"angle": 90, "radius": 2}},
+ {"type": "oval_elbow", "name": "O12", "width": 20, "depth": 10, "fit_params": {"angle": 90, "seam_at": "side"}},
+ {"type": "oval_cap", "name": "O13", "width": 24, "depth": 12},
+ {"type": "oval_cap", "name": "O14", "width": 12, "depth": 20, "fit_params": {"collar": 2}},
+ {"type": "oval_cap", "name": "O15", "width": 70, "depth": 30, "fit_params": {"collar": 2}},
+ {"type": "oval_elbow", "width": 12, "depth": 8, "gauge": "22", "fit_params": {"angle": 15, "pieces": 7, "throat": 2}},
+ {"type": "oval_elbow", "name": "O18", "width": 12, "depth": 30, "fit_params": {"angle": 15, "pieces": 7, "throat": 2}},
+ {"type": "oval_straight", "name": "O19", "width": 60, "depth": 20, "length": 50},
+ {"type": "oval_elbow", "name": "O17", "width": 14, "depth": 8, "fit_params": {"angle": 90, "pieces": 2}}
+]}

@@ -1,0 +1,6 @@
+{"job": "FL-3", "machine": "shop-f", "run": {},
+ "standards": {"machines": {"shop-f": {"extends": "plasma-b", "shear": {"mode": "never"}}},
+   "fillers": {"on": true, "parts": [{"name": "PLATE 6", "item": {"type": "blank", "width": 6, "length": 6}, "max": 0}], "step": 0.5, "max_per_sheet": 12}},
+ "items": [
+  {"type": "blank", "name": "H-01", "width": 40, "length": 50, "gauge": "24"}
+ ]}

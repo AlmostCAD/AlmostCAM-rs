@@ -1,0 +1,12 @@
+{"job": "T-1800", "items": [
+ {"type": "straight_rect", "name": "L1", "width": 20, "depth": 12, "length": 48, "piece": "SUPPLY", "pressure": "2in", "location": "FL2 / AHU-1", "liner": "1in", "special": "SEAL", "drawing": "M-201", "floor": 2, "system": "SA", "change_order": "CO-4", "user1": "A", "user2": 7, "phase": "P1", "tag": "T-9"},
+ {"type": "straight_round", "name": "L2", "diameter": 40, "length": 60, "piece": "RISER", "special": "WELD ALL"},
+ {"type": "round_collar", "name": "L3", "diameter": 44, "piece": "TOP", "special": "X", "location": "ROOF"},
+ {"type": "gore_elbow", "name": "L4", "diameter": 40, "fit_params": {"throat": 20, "angle": 90}, "pressure": "-1in", "piece": "EL"},
+ {"type": "radius_elbow", "name": "L5", "width": 16, "depth": 10, "fit_params": {"throat": 6, "vanes": true, "vane_count": 2}, "piece": "", "liner": "none", "drawing": "M-300"},
+ {"type": "oval_straight", "name": "L6", "width": 72, "depth": 20, "length": 40, "piece": "TRUNK", "special": "  ", "floor": "B1"},
+ {"type": "cone_reducer", "name": "L7", "length": 24, "fit_params": {"dia": 60, "dia2": 40}, "special": "ECC?"},
+ {"type": "round_tee", "name": "L8", "fit_params": {"dia": 30, "dia2": 40}, "piece": "BR", "system": "EA"},
+ {"type": "square_to_round", "name": "L9", "width": 20, "depth": 12, "length": 12, "fit_params": {"dia": 10}, "user1": "Q"},
+ {"type": "blank", "name": "L10", "width": 10, "length": 12, "piece": "PLATE", "pressure": 0}
+]}

@@ -1,0 +1,15 @@
+{"job": "FL-2", "run": {},
+ "fillers": {"on": true, "parts": [
+   {"name": "PLATE 4", "item": {"type": "blank", "width": 4, "length": 4}, "max": 3},
+   {"name": "TAB", "type": "blank", "width": 2, "length": 3, "max": 2}],
+  "pins": [
+   {"name": "FILLER PLATE 4 #2 BLANK", "sheet": 0, "x": 22, "y": 32, "rot": 0},
+   {"name": "FILLER TAB #1 BLANK", "sheet": 0, "x": 26, "y": 40, "rot": 90, "flip": true},
+   {"name": "FILLER GONE #1 BLANK", "sheet": 0, "x": 40, "y": 40},
+   {"name": "FILLER TAB #2 BLANK", "sheet": 5, "x": 1, "y": 1},
+   {"name": "FILLER PLATE 4 #3 BLANK", "sheet": 0, "x": 5, "y": 5},
+   {"name": "FILLER PLATE 4 #1 BLANK", "sheet": 0, "x": "here", "y": 1}]},
+ "items": [
+  {"type": "blank", "name": "G-01", "width": 30, "length": 30, "gauge": "24"},
+  {"type": "blank", "name": "G-02", "width": 20, "length": 20, "gauge": "24"}
+ ]}

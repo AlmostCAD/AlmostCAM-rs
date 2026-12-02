@@ -1,0 +1,5 @@
+{"job": "PX-1", "machine": "dxf-a", "run": {},
+ "items": [
+  {"type": "straight_rect", "name": "X-01", "width": 14, "depth": 10, "length": 30, "construction": "two_L", "gauge": "24"},
+  {"type": "blank", "name": "X-02", "width": 10, "length": 12, "gauge": "24", "cutouts": [{"shape": "circle", "x": 5, "y": 6, "dia": 2}]}
+ ]}

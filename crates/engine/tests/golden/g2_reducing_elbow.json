@@ -1,0 +1,4724 @@
+{
+ "job": "G2-40",
+ "items": [
+  {
+   "name": "RE1",
+   "blanks": [
+    {
+     "name": "RE1 #1 CHK-L",
+     "closed": true,
+     "outline": [
+      {
+       "t": "L",
+       "a": [
+        26.5,
+        0.5
+       ],
+       "b": [
+        26.5,
+        0.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        26.5,
+        0.0
+       ],
+       "b": [
+        6.5,
+        0.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        6.5,
+        0.0
+       ],
+       "b": [
+        6.5,
+        0.5
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        6.5,
+        0.5
+       ],
+       "b": [
+        6.2498310268921315,
+        0.5440813133716625
+       ]
+      },
+      {
+       "t": "A",
+       "c": [
+        0.4999999999999996,
+        0.5
+       ],
+       "r": 5.75,
+       "s": 0.43925181777737954,
+       "e": 89.56074818222262
+      },
+      {
+       "t": "L",
+       "a": [
+        0.5440813133716622,
+        6.2498310268921315
+       ],
+       "b": [
+        0.5,
+        6.5
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        0.5,
+        6.5
+       ],
+       "b": [
+        0.0,
+        6.5
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        0.0,
+        6.5
+       ],
+       "b": [
+        8.326672684688674e-16,
+        20.5
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        8.326672684688674e-16,
+        20.5
+       ],
+       "b": [
+        0.5000000000000009,
+        20.5
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        0.5000000000000009,
+        20.5
+       ],
+       "b": [
+        0.544081745177117,
+        20.75
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        0.544081745177117,
+        20.75
+       ],
+       "b": [
+        6.500000000000001,
+        20.75
+       ]
+      },
+      {
+       "t": "A",
+       "c": [
+        6.5,
+        0.5
+       ],
+       "r": 20.25,
+       "s": 90.0,
+       "e": 0.1247258248009843
+      },
+      {
+       "t": "L",
+       "a": [
+        26.749952019765665,
+        0.5440817103614324
+       ],
+       "b": [
+        26.5,
+        0.5
+       ]
+      }
+     ],
+     "bend_lines": [],
+     "meta": {
+      "drive_on": "depth",
+      "conn_side": "width",
+      "conn_role": "slip",
+      "copy": 1,
+      "throat_r": 6.0,
+      "heel_r": 20.0,
+      "sweep_deg": 90.0,
+      "seam_gender": "male"
+     },
+     "item": {
+      "name": "RE1",
+      "width": 20.0,
+      "depth": 12.0,
+      "length": 0.0,
+      "diameter": 0.0,
+      "gauge": "24",
+      "gauge_table": "GALVANIZED",
+      "material": "galvanized",
+      "qty": 1,
+      "seam": "grooved",
+      "fitting": "Reducing elbow"
+     },
+     "seam_kinds": [
+      "tab"
+     ]
+    },
+    {
+     "name": "RE1 #1 CHK-R",
+     "closed": true,
+     "outline": [
+      {
+       "t": "L",
+       "a": [
+        0.24995201976566506,
+        0.5
+       ],
+       "b": [
+        0.24995201976566506,
+        0.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        0.24995201976566506,
+        0.0
+       ],
+       "b": [
+        20.249952019765665,
+        0.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        20.249952019765665,
+        0.0
+       ],
+       "b": [
+        20.249952019765665,
+        0.5
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        20.249952019765665,
+        0.5
+       ],
+       "b": [
+        20.500120992873534,
+        0.5440813133716625
+       ]
+      },
+      {
+       "t": "A",
+       "c": [
+        26.249952019765665,
+        0.5
+       ],
+       "r": 5.75,
+       "s": 179.56074818222262,
+       "e": 90.43925181777738
+      },
+      {
+       "t": "L",
+       "a": [
+        26.205870706394002,
+        6.2498310268921315
+       ],
+       "b": [
+        26.249952019765665,
+        6.5
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        26.249952019765665,
+        6.5
+       ],
+       "b": [
+        26.749952019765665,
+        6.5
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        26.749952019765665,
+        6.5
+       ],
+       "b": [
+        26.749952019765665,
+        20.5
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        26.749952019765665,
+        20.5
+       ],
+       "b": [
+        26.249952019765665,
+        20.5
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        26.249952019765665,
+        20.5
+       ],
+       "b": [
+        26.20587027458855,
+        20.75
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        26.20587027458855,
+        20.75
+       ],
+       "b": [
+        20.249952019765665,
+        20.75
+       ]
+      },
+      {
+       "t": "A",
+       "c": [
+        20.249952019765665,
+        0.5
+       ],
+       "r": 20.25,
+       "s": 90.0,
+       "e": 179.87527417519902
+      },
+      {
+       "t": "L",
+       "a": [
+        0.0,
+        0.5440817103614324
+       ],
+       "b": [
+        0.24995201976566506,
+        0.5
+       ]
+      }
+     ],
+     "bend_lines": [],
+     "meta": {
+      "drive_on": "depth",
+      "conn_side": "width",
+      "conn_role": "slip",
+      "copy": 1,
+      "throat_r": 6.0,
+      "heel_r": 20.0,
+      "sweep_deg": 90.0,
+      "seam_gender": "male"
+     },
+     "item": {
+      "name": "RE1",
+      "width": 20.0,
+      "depth": 12.0,
+      "length": 0.0,
+      "diameter": 0.0,
+      "gauge": "24",
+      "gauge_table": "GALVANIZED",
+      "material": "galvanized",
+      "qty": 1,
+      "seam": "grooved",
+      "fitting": "Reducing elbow"
+     },
+     "seam_kinds": [
+      "tab"
+     ]
+    },
+    {
+     "name": "RE1 #1 HEEL",
+     "closed": true,
+     "outline": [
+      {
+       "t": "L",
+       "a": [
+        13.0,
+        0.0
+       ],
+       "b": [
+        13.0,
+        0.5
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        13.0,
+        0.5
+       ],
+       "b": [
+        14.0,
+        0.676326980708465
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        14.0,
+        0.676326980708465
+       ],
+       "b": [
+        14.0,
+        31.881005766406183
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        14.0,
+        31.881005766406183
+       ],
+       "b": [
+        13.0,
+        31.91592653589793
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        13.0,
+        31.91592653589793
+       ],
+       "b": [
+        14.0,
+        31.95084730538968
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        14.0,
+        31.95084730538968
+       ],
+       "b": [
+        14.0,
+        37.739599555189464
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        14.0,
+        37.739599555189464
+       ],
+       "b": [
+        13.0,
+        37.91592653589793
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        13.0,
+        37.91592653589793
+       ],
+       "b": [
+        13.0,
+        38.41592653589793
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        13.0,
+        38.41592653589793
+       ],
+       "b": [
+        1.0,
+        38.41592653589793
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        1.0,
+        38.41592653589793
+       ],
+       "b": [
+        1.0,
+        37.91592653589793
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        1.0,
+        37.91592653589793
+       ],
+       "b": [
+        0.0,
+        37.739599555189464
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        0.0,
+        37.739599555189464
+       ],
+       "b": [
+        0.0,
+        31.95084730538968
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        0.0,
+        31.95084730538968
+       ],
+       "b": [
+        1.0,
+        31.91592653589793
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        1.0,
+        31.91592653589793
+       ],
+       "b": [
+        0.0,
+        31.881005766406183
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        0.0,
+        31.881005766406183
+       ],
+       "b": [
+        0.0,
+        0.676326980708465
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        0.0,
+        0.676326980708465
+       ],
+       "b": [
+        1.0,
+        0.5
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        1.0,
+        0.5
+       ],
+       "b": [
+        1.0,
+        0.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        1.0,
+        0.0
+       ],
+       "b": [
+        13.0,
+        0.0
+       ]
+      }
+     ],
+     "bend_lines": [
+      [
+       0.0,
+       31.91592653589793,
+       14.0,
+       31.91592653589793
+      ]
+     ],
+     "meta": {
+      "drive_on": "depth",
+      "conn_side": "depth",
+      "conn_role": "drive",
+      "copy": 1,
+      "radius": 20.0,
+      "pocket": 1.0,
+      "seam_gender": "female"
+     },
+     "item": {
+      "name": "RE1",
+      "width": 20.0,
+      "depth": 12.0,
+      "length": 0.0,
+      "diameter": 0.0,
+      "gauge": "24",
+      "gauge_table": "GALVANIZED",
+      "material": "galvanized",
+      "qty": 1,
+      "seam": "grooved",
+      "fitting": "Reducing elbow"
+     },
+     "seam_kinds": [
+      "pocket"
+     ]
+    },
+    {
+     "name": "RE1 #1 THRT",
+     "closed": true,
+     "outline": [
+      {
+       "t": "L",
+       "a": [
+        13.0,
+        0.0
+       ],
+       "b": [
+        13.0,
+        0.5
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        13.0,
+        0.5
+       ],
+       "b": [
+        14.0,
+        0.676326980708465
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        14.0,
+        0.676326980708465
+       ],
+       "b": [
+        14.0,
+        9.748450980060914
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        14.0,
+        9.748450980060914
+       ],
+       "b": [
+        13.0,
+        9.92477796076938
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        13.0,
+        9.92477796076938
+       ],
+       "b": [
+        13.0,
+        10.42477796076938
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        13.0,
+        10.42477796076938
+       ],
+       "b": [
+        1.0,
+        10.42477796076938
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        1.0,
+        10.42477796076938
+       ],
+       "b": [
+        1.0,
+        9.92477796076938
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        1.0,
+        9.92477796076938
+       ],
+       "b": [
+        0.0,
+        9.748450980060914
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        0.0,
+        9.748450980060914
+       ],
+       "b": [
+        0.0,
+        0.676326980708465
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        0.0,
+        0.676326980708465
+       ],
+       "b": [
+        1.0,
+        0.5
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        1.0,
+        0.5
+       ],
+       "b": [
+        1.0,
+        0.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        1.0,
+        0.0
+       ],
+       "b": [
+        13.0,
+        0.0
+       ]
+      }
+     ],
+     "bend_lines": [],
+     "meta": {
+      "drive_on": "depth",
+      "conn_side": "depth",
+      "conn_role": "drive",
+      "copy": 1,
+      "pocket": 1.0,
+      "seam_gender": "female"
+     },
+     "item": {
+      "name": "RE1",
+      "width": 20.0,
+      "depth": 12.0,
+      "length": 0.0,
+      "diameter": 0.0,
+      "gauge": "24",
+      "gauge_table": "GALVANIZED",
+      "material": "galvanized",
+      "qty": 1,
+      "seam": "grooved",
+      "fitting": "Reducing elbow"
+     },
+     "seam_kinds": [
+      "pocket"
+     ]
+    }
+   ],
+   "warnings": [
+    "drop-cheek / transitional elbow: NO reference cut part exists \u2014 construction is the handbook's own p.72/Fig.38-39 development plus this engine's generic male-tab/relief-taper idiom (cam.taper_deg, hold=0), not a measured shop rule for THIS fitting's cheek. FIRST ARTICLE required before cutting production metal.",
+    "FIRST ARTICLE / VERIFY: no reducing elbow has been cut on this machine. The sizes are book geometry (checked here against the construction); the corner, connector-end and break-notch profiles are carried over from the measured square-elbow / bullhead family and have never been cut on this shape. Unproven: this is the drop_cheek_elbow construction under a new name - it has no cut part of its own. Cut ONE, fold it dry and measure every opening and break before a production run."
+   ],
+   "notes": [
+    "Reducing elbow 20 to 14 x 12 (radius): an alias of drop_cheek_elbow - the width changes through the turn, built by that fitting's own construction",
+    "Drop-cheek (transitional) elbow: end A 20, end B 14 (small side end B, large side end A), throat R 6, turn 90 deg, heel radius X = 20 (= throat R + small-side width, handbook p.72)",
+    "heel stretchout 37.4159 = straight 6.0000 (large-small width delta) + radius portion 31.4159 (X x turn angle); throat stretchout 9.4248 = Rt x turn angle",
+    "two MIRRORED cheeks (CHK-L / CHK-R), not identical copies \u2014 handbook Fig. 39 note ('flip the cheek pattern so that you have one left and one right pattern')",
+    "seamed construction (Pittsburgh lock): male 0.25\" tab on both cheek edges (throat arc + the compound heel edge, offset uniformly), female pocket on both wrapper pieces (shop rule, the duct construction standard 05 sec 4.2 \u2014 same convention as radius_elbow / square_elbow, applied here by inference)"
+   ],
+   "dxf": "0\r\nSECTION\r\n2\r\nHEADER\r\n9\r\n$ACADVER\r\n1\r\nAC1009\r\n9\r\n$INSUNITS\r\n70\r\n1\r\n9\r\n$MEASUREMENT\r\n70\r\n0\r\n9\r\n$EXTMIN\r\n10\r\n0.000000\r\n20\r\n0.000000\r\n30\r\n0.0\r\n9\r\n$EXTMAX\r\n10\r\n87.499904\r\n20\r\n38.415927\r\n30\r\n0.0\r\n0\r\nENDSEC\r\n0\r\nSECTION\r\n2\r\nTABLES\r\n0\r\nTABLE\r\n2\r\nLAYER\r\n70\r\n3\r\n0\r\nLAYER\r\n2\r\nCUT\r\n70\r\n0\r\n62\r\n7\r\n6\r\nCONTINUOUS\r\n0\r\nLAYER\r\n2\r\nBEND\r\n70\r\n0\r\n62\r\n3\r\n6\r\nCONTINUOUS\r\n0\r\nLAYER\r\n2\r\nTEXT\r\n70\r\n0\r\n62\r\n2\r\n6\r\nCONTINUOUS\r\n0\r\nENDTAB\r\n0\r\nENDSEC\r\n0\r\nSECTION\r\n2\r\nENTITIES\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n26.500000\r\n20\r\n0.500000\r\n30\r\n0.0\r\n11\r\n26.500000\r\n21\r\n0.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n26.500000\r\n20\r\n0.000000\r\n30\r\n0.0\r\n11\r\n6.500000\r\n21\r\n0.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n6.500000\r\n20\r\n0.000000\r\n30\r\n0.0\r\n11\r\n6.500000\r\n21\r\n0.500000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n6.500000\r\n20\r\n0.500000\r\n30\r\n0.0\r\n11\r\n6.249831\r\n21\r\n0.544081\r\n31\r\n0.0\r\n0\r\nARC\r\n8\r\nCUT\r\n10\r\n0.500000\r\n20\r\n0.500000\r\n30\r\n0.0\r\n40\r\n5.750000\r\n50\r\n0.439252\r\n51\r\n89.560748\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n0.544081\r\n20\r\n6.249831\r\n30\r\n0.0\r\n11\r\n0.500000\r\n21\r\n6.500000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n0.500000\r\n20\r\n6.500000\r\n30\r\n0.0\r\n11\r\n0.000000\r\n21\r\n6.500000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n0.000000\r\n20\r\n6.500000\r\n30\r\n0.0\r\n11\r\n0.000000\r\n21\r\n20.500000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n0.000000\r\n20\r\n20.500000\r\n30\r\n0.0\r\n11\r\n0.500000\r\n21\r\n20.500000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n0.500000\r\n20\r\n20.500000\r\n30\r\n0.0\r\n11\r\n0.544082\r\n21\r\n20.750000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n0.544082\r\n20\r\n20.750000\r\n30\r\n0.0\r\n11\r\n6.500000\r\n21\r\n20.750000\r\n31\r\n0.0\r\n0\r\nARC\r\n8\r\nCUT\r\n10\r\n6.500000\r\n20\r\n0.500000\r\n30\r\n0.0\r\n40\r\n20.250000\r\n50\r\n0.124726\r\n51\r\n90.000000\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n26.749952\r\n20\r\n0.544082\r\n30\r\n0.0\r\n11\r\n26.500000\r\n21\r\n0.500000\r\n31\r\n0.0\r\n0\r\nTEXT\r\n8\r\nTEXT\r\n10\r\n0.000000\r\n20\r\n-0.750000\r\n30\r\n0.0\r\n40\r\n0.250000\r\n1\r\nRE1 #1 CHK-L\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n28.999904\r\n20\r\n0.500000\r\n30\r\n0.0\r\n11\r\n28.999904\r\n21\r\n0.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n28.999904\r\n20\r\n0.000000\r\n30\r\n0.0\r\n11\r\n48.999904\r\n21\r\n0.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n48.999904\r\n20\r\n0.000000\r\n30\r\n0.0\r\n11\r\n48.999904\r\n21\r\n0.500000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n48.999904\r\n20\r\n0.500000\r\n30\r\n0.0\r\n11\r\n49.250073\r\n21\r\n0.544081\r\n31\r\n0.0\r\n0\r\nARC\r\n8\r\nCUT\r\n10\r\n54.999904\r\n20\r\n0.500000\r\n30\r\n0.0\r\n40\r\n5.750000\r\n50\r\n90.439252\r\n51\r\n179.560748\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n54.955823\r\n20\r\n6.249831\r\n30\r\n0.0\r\n11\r\n54.999904\r\n21\r\n6.500000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n54.999904\r\n20\r\n6.500000\r\n30\r\n0.0\r\n11\r\n55.499904\r\n21\r\n6.500000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n55.499904\r\n20\r\n6.500000\r\n30\r\n0.0\r\n11\r\n55.499904\r\n21\r\n20.500000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n55.499904\r\n20\r\n20.500000\r\n30\r\n0.0\r\n11\r\n54.999904\r\n21\r\n20.500000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n54.999904\r\n20\r\n20.500000\r\n30\r\n0.0\r\n11\r\n54.955822\r\n21\r\n20.750000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n54.955822\r\n20\r\n20.750000\r\n30\r\n0.0\r\n11\r\n48.999904\r\n21\r\n20.750000\r\n31\r\n0.0\r\n0\r\nARC\r\n8\r\nCUT\r\n10\r\n48.999904\r\n20\r\n0.500000\r\n30\r\n0.0\r\n40\r\n20.250000\r\n50\r\n90.000000\r\n51\r\n179.875274\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n28.749952\r\n20\r\n0.544082\r\n30\r\n0.0\r\n11\r\n28.999904\r\n21\r\n0.500000\r\n31\r\n0.0\r\n0\r\nTEXT\r\n8\r\nTEXT\r\n10\r\n28.749952\r\n20\r\n-0.750000\r\n30\r\n0.0\r\n40\r\n0.250000\r\n1\r\nRE1 #1 CHK-R\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n70.499904\r\n20\r\n0.000000\r\n30\r\n0.0\r\n11\r\n70.499904\r\n21\r\n0.500000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n70.499904\r\n20\r\n0.500000\r\n30\r\n0.0\r\n11\r\n71.499904\r\n21\r\n0.676327\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n71.499904\r\n20\r\n0.676327\r\n30\r\n0.0\r\n11\r\n71.499904\r\n21\r\n31.881006\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n71.499904\r\n20\r\n31.881006\r\n30\r\n0.0\r\n11\r\n70.499904\r\n21\r\n31.915927\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n70.499904\r\n20\r\n31.915927\r\n30\r\n0.0\r\n11\r\n71.499904\r\n21\r\n31.950847\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n71.499904\r\n20\r\n31.950847\r\n30\r\n0.0\r\n11\r\n71.499904\r\n21\r\n37.739600\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n71.499904\r\n20\r\n37.739600\r\n30\r\n0.0\r\n11\r\n70.499904\r\n21\r\n37.915927\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n70.499904\r\n20\r\n37.915927\r\n30\r\n0.0\r\n11\r\n70.499904\r\n21\r\n38.415927\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n70.499904\r\n20\r\n38.415927\r\n30\r\n0.0\r\n11\r\n58.499904\r\n21\r\n38.415927\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n58.499904\r\n20\r\n38.415927\r\n30\r\n0.0\r\n11\r\n58.499904\r\n21\r\n37.915927\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n58.499904\r\n20\r\n37.915927\r\n30\r\n0.0\r\n11\r\n57.499904\r\n21\r\n37.739600\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n57.499904\r\n20\r\n37.739600\r\n30\r\n0.0\r\n11\r\n57.499904\r\n21\r\n31.950847\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n57.499904\r\n20\r\n31.950847\r\n30\r\n0.0\r\n11\r\n58.499904\r\n21\r\n31.915927\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n58.499904\r\n20\r\n31.915927\r\n30\r\n0.0\r\n11\r\n57.499904\r\n21\r\n31.881006\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n57.499904\r\n20\r\n31.881006\r\n30\r\n0.0\r\n11\r\n57.499904\r\n21\r\n0.676327\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n57.499904\r\n20\r\n0.676327\r\n30\r\n0.0\r\n11\r\n58.499904\r\n21\r\n0.500000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n58.499904\r\n20\r\n0.500000\r\n30\r\n0.0\r\n11\r\n58.499904\r\n21\r\n0.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n58.499904\r\n20\r\n0.000000\r\n30\r\n0.0\r\n11\r\n70.499904\r\n21\r\n0.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nBEND\r\n10\r\n57.499904\r\n20\r\n31.915927\r\n30\r\n0.0\r\n11\r\n71.499904\r\n21\r\n31.915927\r\n31\r\n0.0\r\n0\r\nTEXT\r\n8\r\nTEXT\r\n10\r\n57.499904\r\n20\r\n-0.750000\r\n30\r\n0.0\r\n40\r\n0.250000\r\n1\r\nRE1 #1 HEEL\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n86.499904\r\n20\r\n0.000000\r\n30\r\n0.0\r\n11\r\n86.499904\r\n21\r\n0.500000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n86.499904\r\n20\r\n0.500000\r\n30\r\n0.0\r\n11\r\n87.499904\r\n21\r\n0.676327\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n87.499904\r\n20\r\n0.676327\r\n30\r\n0.0\r\n11\r\n87.499904\r\n21\r\n9.748451\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n87.499904\r\n20\r\n9.748451\r\n30\r\n0.0\r\n11\r\n86.499904\r\n21\r\n9.924778\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n86.499904\r\n20\r\n9.924778\r\n30\r\n0.0\r\n11\r\n86.499904\r\n21\r\n10.424778\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n86.499904\r\n20\r\n10.424778\r\n30\r\n0.0\r\n11\r\n74.499904\r\n21\r\n10.424778\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n74.499904\r\n20\r\n10.424778\r\n30\r\n0.0\r\n11\r\n74.499904\r\n21\r\n9.924778\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n74.499904\r\n20\r\n9.924778\r\n30\r\n0.0\r\n11\r\n73.499904\r\n21\r\n9.748451\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n73.499904\r\n20\r\n9.748451\r\n30\r\n0.0\r\n11\r\n73.499904\r\n21\r\n0.676327\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n73.499904\r\n20\r\n0.676327\r\n30\r\n0.0\r\n11\r\n74.499904\r\n21\r\n0.500000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n74.499904\r\n20\r\n0.500000\r\n30\r\n0.0\r\n11\r\n74.499904\r\n21\r\n0.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n74.499904\r\n20\r\n0.000000\r\n30\r\n0.0\r\n11\r\n86.499904\r\n21\r\n0.000000\r\n31\r\n0.0\r\n0\r\nTEXT\r\n8\r\nTEXT\r\n10\r\n73.499904\r\n20\r\n-0.750000\r\n30\r\n0.0\r\n40\r\n0.250000\r\n1\r\nRE1 #1 THRT\r\n0\r\nENDSEC\r\n0\r\nEOF\r\n"
+  },
+  {
+   "name": "RE2",
+   "blanks": [
+    {
+     "name": "RE2 #1 CHK-L",
+     "closed": true,
+     "outline": [
+      {
+       "t": "L",
+       "a": [
+        14.433012701892219,
+        0.5
+       ],
+       "b": [
+        14.433012701892219,
+        0.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        14.433012701892219,
+        0.0
+       ],
+       "b": [
+        2.4330127018922187,
+        0.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        2.4330127018922187,
+        0.0
+       ],
+       "b": [
+        2.4330127018922187,
+        0.5
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        2.4330127018922187,
+        0.5
+       ],
+       "b": [
+        2.182753611508018,
+        0.5440807299585472
+       ]
+      },
+      {
+       "t": "A",
+       "c": [
+        -1.5669872981077813,
+        0.5
+       ],
+       "r": 3.75,
+       "s": 0.6735194539253153,
+       "e": 59.326480546074684
+      },
+      {
+       "t": "L",
+       "a": [
+        0.3460581886615819,
+        3.7253305203577773
+       ],
+       "b": [
+        0.4330127018922192,
+        3.9641016151377544
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        0.4330127018922192,
+        3.9641016151377544
+       ],
+       "b": [
+        0.0,
+        4.214101615137754
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        0.0,
+        4.214101615137754
+       ],
+       "b": [
+        9.000000000000004,
+        19.80255888325765
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        9.000000000000004,
+        19.80255888325765
+       ],
+       "b": [
+        9.433012701892222,
+        19.55255888325765
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        9.433012701892222,
+        19.55255888325765
+       ],
+       "b": [
+        9.596158670866624,
+        19.746972608347644
+       ]
+      },
+      {
+       "t": "A",
+       "c": [
+        1.4330127018922196,
+        5.696152422706632
+       ],
+       "r": 16.25,
+       "s": 59.844572433709544,
+       "e": 0.0
+      },
+      {
+       "t": "L",
+       "a": [
+        17.683012701892217,
+        5.696152422706632
+       ],
+       "b": [
+        14.705053574480777,
+        0.5381759111665348
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        14.705053574480777,
+        0.5381759111665348
+       ],
+       "b": [
+        14.433012701892219,
+        0.5
+       ]
+      }
+     ],
+     "bend_lines": [],
+     "meta": {
+      "drive_on": "depth",
+      "conn_side": "width",
+      "conn_role": "slip",
+      "copy": 1,
+      "throat_r": 4.0,
+      "heel_r": 16.0,
+      "sweep_deg": 60.0,
+      "seam_gender": "male"
+     },
+     "item": {
+      "name": "RE2",
+      "width": 12.0,
+      "depth": 10.0,
+      "length": 0.0,
+      "diameter": 0.0,
+      "gauge": "24",
+      "gauge_table": "GALVANIZED",
+      "material": "galvanized",
+      "qty": 1,
+      "seam": "grooved",
+      "fitting": "Reducing elbow"
+     },
+     "seam_kinds": [
+      "tab"
+     ]
+    },
+    {
+     "name": "RE2 #1 CHK-R",
+     "closed": true,
+     "outline": [
+      {
+       "t": "L",
+       "a": [
+        3.2500000000000018,
+        0.5
+       ],
+       "b": [
+        3.2500000000000018,
+        0.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        3.2500000000000018,
+        0.0
+       ],
+       "b": [
+        15.250000000000002,
+        0.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        15.250000000000002,
+        0.0
+       ],
+       "b": [
+        15.250000000000002,
+        0.5
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        15.250000000000002,
+        0.5
+       ],
+       "b": [
+        15.500259090384203,
+        0.5440807299585472
+       ]
+      },
+      {
+       "t": "A",
+       "c": [
+        19.25,
+        0.5
+       ],
+       "r": 3.75,
+       "s": 179.3264805460747,
+       "e": 120.67351945392531
+      },
+      {
+       "t": "L",
+       "a": [
+        17.336954513230637,
+        3.7253305203577773
+       ],
+       "b": [
+        17.25,
+        3.9641016151377544
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        17.25,
+        3.9641016151377544
+       ],
+       "b": [
+        17.68301270189222,
+        4.214101615137754
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        17.68301270189222,
+        4.214101615137754
+       ],
+       "b": [
+        8.683012701892217,
+        19.80255888325765
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        8.683012701892217,
+        19.80255888325765
+       ],
+       "b": [
+        8.249999999999998,
+        19.55255888325765
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        8.249999999999998,
+        19.55255888325765
+       ],
+       "b": [
+        8.086854031025597,
+        19.746972608347644
+       ]
+      },
+      {
+       "t": "A",
+       "c": [
+        16.25,
+        5.696152422706632
+       ],
+       "r": 16.25,
+       "s": 120.15542756629046,
+       "e": 180.0
+      },
+      {
+       "t": "L",
+       "a": [
+        3.552713678800501e-15,
+        5.696152422706632
+       ],
+       "b": [
+        2.9779591274114434,
+        0.5381759111665348
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        2.9779591274114434,
+        0.5381759111665348
+       ],
+       "b": [
+        3.2500000000000018,
+        0.5
+       ]
+      }
+     ],
+     "bend_lines": [],
+     "meta": {
+      "drive_on": "depth",
+      "conn_side": "width",
+      "conn_role": "slip",
+      "copy": 1,
+      "throat_r": 4.0,
+      "heel_r": 16.0,
+      "sweep_deg": 60.0,
+      "seam_gender": "male"
+     },
+     "item": {
+      "name": "RE2",
+      "width": 12.0,
+      "depth": 10.0,
+      "length": 0.0,
+      "diameter": 0.0,
+      "gauge": "24",
+      "gauge_table": "GALVANIZED",
+      "material": "galvanized",
+      "qty": 1,
+      "seam": "grooved",
+      "fitting": "Reducing elbow"
+     },
+     "seam_kinds": [
+      "tab"
+     ]
+    },
+    {
+     "name": "RE2 #1 HEEL",
+     "closed": true,
+     "outline": [
+      {
+       "t": "L",
+       "a": [
+        11.0,
+        0.0
+       ],
+       "b": [
+        11.0,
+        0.5
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        11.0,
+        0.5
+       ],
+       "b": [
+        12.0,
+        0.676326980708465
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        12.0,
+        0.676326980708465
+       ],
+       "b": [
+        12.0,
+        6.465079230508252
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        12.0,
+        6.465079230508252
+       ],
+       "b": [
+        11.0,
+        6.5
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        11.0,
+        6.5
+       ],
+       "b": [
+        12.0,
+        6.534920769491748
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        12.0,
+        6.534920769491748
+       ],
+       "b": [
+        12.0,
+        23.0788338384371
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        12.0,
+        23.0788338384371
+       ],
+       "b": [
+        11.0,
+        23.255160819145562
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        11.0,
+        23.255160819145562
+       ],
+       "b": [
+        11.0,
+        23.755160819145562
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        11.0,
+        23.755160819145562
+       ],
+       "b": [
+        1.0,
+        23.755160819145562
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        1.0,
+        23.755160819145562
+       ],
+       "b": [
+        1.0,
+        23.255160819145562
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        1.0,
+        23.255160819145562
+       ],
+       "b": [
+        0.0,
+        23.0788338384371
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        0.0,
+        23.0788338384371
+       ],
+       "b": [
+        0.0,
+        6.534920769491748
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        0.0,
+        6.534920769491748
+       ],
+       "b": [
+        1.0,
+        6.5
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        1.0,
+        6.5
+       ],
+       "b": [
+        0.0,
+        6.465079230508252
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        0.0,
+        6.465079230508252
+       ],
+       "b": [
+        0.0,
+        0.676326980708465
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        0.0,
+        0.676326980708465
+       ],
+       "b": [
+        1.0,
+        0.5
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        1.0,
+        0.5
+       ],
+       "b": [
+        1.0,
+        0.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        1.0,
+        0.0
+       ],
+       "b": [
+        11.0,
+        0.0
+       ]
+      }
+     ],
+     "bend_lines": [
+      [
+       0.0,
+       6.5,
+       12.0,
+       6.5
+      ]
+     ],
+     "meta": {
+      "drive_on": "depth",
+      "conn_side": "depth",
+      "conn_role": "drive",
+      "copy": 1,
+      "radius": 16.0,
+      "pocket": 1.0,
+      "seam_gender": "female"
+     },
+     "item": {
+      "name": "RE2",
+      "width": 12.0,
+      "depth": 10.0,
+      "length": 0.0,
+      "diameter": 0.0,
+      "gauge": "24",
+      "gauge_table": "GALVANIZED",
+      "material": "galvanized",
+      "qty": 1,
+      "seam": "grooved",
+      "fitting": "Reducing elbow"
+     },
+     "seam_kinds": [
+      "pocket"
+     ]
+    },
+    {
+     "name": "RE2 #1 THRT",
+     "closed": true,
+     "outline": [
+      {
+       "t": "L",
+       "a": [
+        11.0,
+        0.0
+       ],
+       "b": [
+        11.0,
+        0.5
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        11.0,
+        0.5
+       ],
+       "b": [
+        12.0,
+        0.676326980708465
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        12.0,
+        0.676326980708465
+       ],
+       "b": [
+        12.0,
+        4.512463224077925
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        12.0,
+        4.512463224077925
+       ],
+       "b": [
+        11.0,
+        4.6887902047863905
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        11.0,
+        4.6887902047863905
+       ],
+       "b": [
+        11.0,
+        5.1887902047863905
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        11.0,
+        5.1887902047863905
+       ],
+       "b": [
+        1.0,
+        5.1887902047863905
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        1.0,
+        5.1887902047863905
+       ],
+       "b": [
+        1.0,
+        4.6887902047863905
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        1.0,
+        4.6887902047863905
+       ],
+       "b": [
+        0.0,
+        4.512463224077925
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        0.0,
+        4.512463224077925
+       ],
+       "b": [
+        0.0,
+        0.676326980708465
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        0.0,
+        0.676326980708465
+       ],
+       "b": [
+        1.0,
+        0.5
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        1.0,
+        0.5
+       ],
+       "b": [
+        1.0,
+        0.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        1.0,
+        0.0
+       ],
+       "b": [
+        11.0,
+        0.0
+       ]
+      }
+     ],
+     "bend_lines": [],
+     "meta": {
+      "drive_on": "depth",
+      "conn_side": "depth",
+      "conn_role": "drive",
+      "copy": 1,
+      "pocket": 1.0,
+      "seam_gender": "female"
+     },
+     "item": {
+      "name": "RE2",
+      "width": 12.0,
+      "depth": 10.0,
+      "length": 0.0,
+      "diameter": 0.0,
+      "gauge": "24",
+      "gauge_table": "GALVANIZED",
+      "material": "galvanized",
+      "qty": 1,
+      "seam": "grooved",
+      "fitting": "Reducing elbow"
+     },
+     "seam_kinds": [
+      "pocket"
+     ]
+    }
+   ],
+   "warnings": [
+    "drop-cheek / transitional elbow: NO reference cut part exists \u2014 construction is the handbook's own p.72/Fig.38-39 development plus this engine's generic male-tab/relief-taper idiom (cam.taper_deg, hold=0), not a measured shop rule for THIS fitting's cheek. FIRST ARTICLE required before cutting production metal.",
+    "FIRST ARTICLE / VERIFY: no reducing elbow has been cut on this machine. The sizes are book geometry (checked here against the construction); the corner, connector-end and break-notch profiles are carried over from the measured square-elbow / bullhead family and have never been cut on this shape. Unproven: this is the drop_cheek_elbow construction under a new name - it has no cut part of its own. Cut ONE, fold it dry and measure every opening and break before a production run."
+   ],
+   "notes": [
+    "Reducing elbow 12 to 18 x 10 (radius): an alias of drop_cheek_elbow - the width changes through the turn, built by that fitting's own construction",
+    "Drop-cheek (transitional) elbow: end A 12, end B 18 (small side end A, large side end B), throat R 4, turn 60 deg, heel radius X = 16 (= throat R + small-side width, handbook p.72)",
+    "heel stretchout 22.7552 = straight 6.0000 (large-small width delta) + radius portion 16.7552 (X x turn angle); throat stretchout 4.1888 = Rt x turn angle",
+    "two MIRRORED cheeks (CHK-L / CHK-R), not identical copies \u2014 handbook Fig. 39 note ('flip the cheek pattern so that you have one left and one right pattern')",
+    "seamed construction (Pittsburgh lock): male 0.25\" tab on both cheek edges (throat arc + the compound heel edge, offset uniformly), female pocket on both wrapper pieces (shop rule, the duct construction standard 05 sec 4.2 \u2014 same convention as radius_elbow / square_elbow, applied here by inference)"
+   ],
+   "dxf": "0\r\nSECTION\r\n2\r\nHEADER\r\n9\r\n$ACADVER\r\n1\r\nAC1009\r\n9\r\n$INSUNITS\r\n70\r\n1\r\n9\r\n$MEASUREMENT\r\n70\r\n0\r\n9\r\n$EXTMIN\r\n10\r\n0.000000\r\n20\r\n0.000000\r\n30\r\n0.0\r\n9\r\n$EXTMAX\r\n10\r\n65.366025\r\n20\r\n23.755161\r\n30\r\n0.0\r\n0\r\nENDSEC\r\n0\r\nSECTION\r\n2\r\nTABLES\r\n0\r\nTABLE\r\n2\r\nLAYER\r\n70\r\n3\r\n0\r\nLAYER\r\n2\r\nCUT\r\n70\r\n0\r\n62\r\n7\r\n6\r\nCONTINUOUS\r\n0\r\nLAYER\r\n2\r\nBEND\r\n70\r\n0\r\n62\r\n3\r\n6\r\nCONTINUOUS\r\n0\r\nLAYER\r\n2\r\nTEXT\r\n70\r\n0\r\n62\r\n2\r\n6\r\nCONTINUOUS\r\n0\r\nENDTAB\r\n0\r\nENDSEC\r\n0\r\nSECTION\r\n2\r\nENTITIES\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n14.433013\r\n20\r\n0.500000\r\n30\r\n0.0\r\n11\r\n14.433013\r\n21\r\n0.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n14.433013\r\n20\r\n0.000000\r\n30\r\n0.0\r\n11\r\n2.433013\r\n21\r\n0.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n2.433013\r\n20\r\n0.000000\r\n30\r\n0.0\r\n11\r\n2.433013\r\n21\r\n0.500000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n2.433013\r\n20\r\n0.500000\r\n30\r\n0.0\r\n11\r\n2.182754\r\n21\r\n0.544081\r\n31\r\n0.0\r\n0\r\nARC\r\n8\r\nCUT\r\n10\r\n-1.566987\r\n20\r\n0.500000\r\n30\r\n0.0\r\n40\r\n3.750000\r\n50\r\n0.673519\r\n51\r\n59.326481\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n0.346058\r\n20\r\n3.725331\r\n30\r\n0.0\r\n11\r\n0.433013\r\n21\r\n3.964102\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n0.433013\r\n20\r\n3.964102\r\n30\r\n0.0\r\n11\r\n0.000000\r\n21\r\n4.214102\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n0.000000\r\n20\r\n4.214102\r\n30\r\n0.0\r\n11\r\n9.000000\r\n21\r\n19.802559\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n9.000000\r\n20\r\n19.802559\r\n30\r\n0.0\r\n11\r\n9.433013\r\n21\r\n19.552559\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n9.433013\r\n20\r\n19.552559\r\n30\r\n0.0\r\n11\r\n9.596159\r\n21\r\n19.746973\r\n31\r\n0.0\r\n0\r\nARC\r\n8\r\nCUT\r\n10\r\n1.433013\r\n20\r\n5.696152\r\n30\r\n0.0\r\n40\r\n16.250000\r\n50\r\n0.000000\r\n51\r\n59.844572\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n17.683013\r\n20\r\n5.696152\r\n30\r\n0.0\r\n11\r\n14.705054\r\n21\r\n0.538176\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n14.705054\r\n20\r\n0.538176\r\n30\r\n0.0\r\n11\r\n14.433013\r\n21\r\n0.500000\r\n31\r\n0.0\r\n0\r\nTEXT\r\n8\r\nTEXT\r\n10\r\n0.000000\r\n20\r\n-0.750000\r\n30\r\n0.0\r\n40\r\n0.250000\r\n1\r\nRE2 #1 CHK-L\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n22.933013\r\n20\r\n0.500000\r\n30\r\n0.0\r\n11\r\n22.933013\r\n21\r\n0.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n22.933013\r\n20\r\n0.000000\r\n30\r\n0.0\r\n11\r\n34.933013\r\n21\r\n0.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n34.933013\r\n20\r\n0.000000\r\n30\r\n0.0\r\n11\r\n34.933013\r\n21\r\n0.500000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n34.933013\r\n20\r\n0.500000\r\n30\r\n0.0\r\n11\r\n35.183272\r\n21\r\n0.544081\r\n31\r\n0.0\r\n0\r\nARC\r\n8\r\nCUT\r\n10\r\n38.933013\r\n20\r\n0.500000\r\n30\r\n0.0\r\n40\r\n3.750000\r\n50\r\n120.673519\r\n51\r\n179.326481\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n37.019967\r\n20\r\n3.725331\r\n30\r\n0.0\r\n11\r\n36.933013\r\n21\r\n3.964102\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n36.933013\r\n20\r\n3.964102\r\n30\r\n0.0\r\n11\r\n37.366025\r\n21\r\n4.214102\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n37.366025\r\n20\r\n4.214102\r\n30\r\n0.0\r\n11\r\n28.366025\r\n21\r\n19.802559\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n28.366025\r\n20\r\n19.802559\r\n30\r\n0.0\r\n11\r\n27.933013\r\n21\r\n19.552559\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n27.933013\r\n20\r\n19.552559\r\n30\r\n0.0\r\n11\r\n27.769867\r\n21\r\n19.746973\r\n31\r\n0.0\r\n0\r\nARC\r\n8\r\nCUT\r\n10\r\n35.933013\r\n20\r\n5.696152\r\n30\r\n0.0\r\n40\r\n16.250000\r\n50\r\n120.155428\r\n51\r\n180.000000\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n19.683013\r\n20\r\n5.696152\r\n30\r\n0.0\r\n11\r\n22.660972\r\n21\r\n0.538176\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n22.660972\r\n20\r\n0.538176\r\n30\r\n0.0\r\n11\r\n22.933013\r\n21\r\n0.500000\r\n31\r\n0.0\r\n0\r\nTEXT\r\n8\r\nTEXT\r\n10\r\n19.683013\r\n20\r\n-0.750000\r\n30\r\n0.0\r\n40\r\n0.250000\r\n1\r\nRE2 #1 CHK-R\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n50.366025\r\n20\r\n0.000000\r\n30\r\n0.0\r\n11\r\n50.366025\r\n21\r\n0.500000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n50.366025\r\n20\r\n0.500000\r\n30\r\n0.0\r\n11\r\n51.366025\r\n21\r\n0.676327\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n51.366025\r\n20\r\n0.676327\r\n30\r\n0.0\r\n11\r\n51.366025\r\n21\r\n6.465079\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n51.366025\r\n20\r\n6.465079\r\n30\r\n0.0\r\n11\r\n50.366025\r\n21\r\n6.500000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n50.366025\r\n20\r\n6.500000\r\n30\r\n0.0\r\n11\r\n51.366025\r\n21\r\n6.534921\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n51.366025\r\n20\r\n6.534921\r\n30\r\n0.0\r\n11\r\n51.366025\r\n21\r\n23.078834\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n51.366025\r\n20\r\n23.078834\r\n30\r\n0.0\r\n11\r\n50.366025\r\n21\r\n23.255161\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n50.366025\r\n20\r\n23.255161\r\n30\r\n0.0\r\n11\r\n50.366025\r\n21\r\n23.755161\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n50.366025\r\n20\r\n23.755161\r\n30\r\n0.0\r\n11\r\n40.366025\r\n21\r\n23.755161\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n40.366025\r\n20\r\n23.755161\r\n30\r\n0.0\r\n11\r\n40.366025\r\n21\r\n23.255161\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n40.366025\r\n20\r\n23.255161\r\n30\r\n0.0\r\n11\r\n39.366025\r\n21\r\n23.078834\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n39.366025\r\n20\r\n23.078834\r\n30\r\n0.0\r\n11\r\n39.366025\r\n21\r\n6.534921\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n39.366025\r\n20\r\n6.534921\r\n30\r\n0.0\r\n11\r\n40.366025\r\n21\r\n6.500000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n40.366025\r\n20\r\n6.500000\r\n30\r\n0.0\r\n11\r\n39.366025\r\n21\r\n6.465079\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n39.366025\r\n20\r\n6.465079\r\n30\r\n0.0\r\n11\r\n39.366025\r\n21\r\n0.676327\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n39.366025\r\n20\r\n0.676327\r\n30\r\n0.0\r\n11\r\n40.366025\r\n21\r\n0.500000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n40.366025\r\n20\r\n0.500000\r\n30\r\n0.0\r\n11\r\n40.366025\r\n21\r\n0.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n40.366025\r\n20\r\n0.000000\r\n30\r\n0.0\r\n11\r\n50.366025\r\n21\r\n0.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nBEND\r\n10\r\n39.366025\r\n20\r\n6.500000\r\n30\r\n0.0\r\n11\r\n51.366025\r\n21\r\n6.500000\r\n31\r\n0.0\r\n0\r\nTEXT\r\n8\r\nTEXT\r\n10\r\n39.366025\r\n20\r\n-0.750000\r\n30\r\n0.0\r\n40\r\n0.250000\r\n1\r\nRE2 #1 HEEL\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n64.366025\r\n20\r\n0.000000\r\n30\r\n0.0\r\n11\r\n64.366025\r\n21\r\n0.500000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n64.366025\r\n20\r\n0.500000\r\n30\r\n0.0\r\n11\r\n65.366025\r\n21\r\n0.676327\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n65.366025\r\n20\r\n0.676327\r\n30\r\n0.0\r\n11\r\n65.366025\r\n21\r\n4.512463\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n65.366025\r\n20\r\n4.512463\r\n30\r\n0.0\r\n11\r\n64.366025\r\n21\r\n4.688790\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n64.366025\r\n20\r\n4.688790\r\n30\r\n0.0\r\n11\r\n64.366025\r\n21\r\n5.188790\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n64.366025\r\n20\r\n5.188790\r\n30\r\n0.0\r\n11\r\n54.366025\r\n21\r\n5.188790\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n54.366025\r\n20\r\n5.188790\r\n30\r\n0.0\r\n11\r\n54.366025\r\n21\r\n4.688790\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n54.366025\r\n20\r\n4.688790\r\n30\r\n0.0\r\n11\r\n53.366025\r\n21\r\n4.512463\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n53.366025\r\n20\r\n4.512463\r\n30\r\n0.0\r\n11\r\n53.366025\r\n21\r\n0.676327\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n53.366025\r\n20\r\n0.676327\r\n30\r\n0.0\r\n11\r\n54.366025\r\n21\r\n0.500000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n54.366025\r\n20\r\n0.500000\r\n30\r\n0.0\r\n11\r\n54.366025\r\n21\r\n0.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n54.366025\r\n20\r\n0.000000\r\n30\r\n0.0\r\n11\r\n64.366025\r\n21\r\n0.000000\r\n31\r\n0.0\r\n0\r\nTEXT\r\n8\r\nTEXT\r\n10\r\n53.366025\r\n20\r\n-0.750000\r\n30\r\n0.0\r\n40\r\n0.250000\r\n1\r\nRE2 #1 THRT\r\n0\r\nENDSEC\r\n0\r\nEOF\r\n"
+  },
+  {
+   "name": "RE3",
+   "blanks": [
+    {
+     "name": "RE3 #1 CHK-L",
+     "closed": true,
+     "outline": [
+      {
+       "t": "L",
+       "a": [
+        16.5,
+        1.0
+       ],
+       "b": [
+        15.5,
+        0.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        15.5,
+        0.0
+       ],
+       "b": [
+        1.5,
+        0.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        1.5,
+        0.0
+       ],
+       "b": [
+        0.5,
+        1.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        0.5,
+        1.0
+       ],
+       "b": [
+        0.0,
+        1.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        0.0,
+        1.0
+       ],
+       "b": [
+        6.106226635438361e-16,
+        11.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        6.106226635438361e-16,
+        11.0
+       ],
+       "b": [
+        0.5000000000000007,
+        11.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        0.5000000000000007,
+        11.0
+       ],
+       "b": [
+        6.500000000000001,
+        11.0
+       ]
+      },
+      {
+       "t": "A",
+       "c": [
+        6.5,
+        1.0
+       ],
+       "r": 10.0,
+       "s": 90.0,
+       "e": 0.0
+      }
+     ],
+     "bend_lines": [],
+     "meta": {
+      "drive_on": "depth",
+      "conn_side": "width",
+      "conn_role": "slip",
+      "copy": 1,
+      "throat_r": 0.0,
+      "heel_r": 10.0,
+      "sweep_deg": 90.0,
+      "seam_gender": ""
+     },
+     "item": {
+      "name": "RE3",
+      "width": 16.0,
+      "depth": 10.0,
+      "length": 0.0,
+      "diameter": 0.0,
+      "gauge": "24",
+      "gauge_table": "GALVANIZED",
+      "material": "galvanized",
+      "qty": 1,
+      "seam": "butt_weld",
+      "end_a": "flange_out",
+      "fitting": "Reducing elbow"
+     },
+     "seam_kinds": [
+      "plain"
+     ]
+    },
+    {
+     "name": "RE3 #1 CHK-R",
+     "closed": true,
+     "outline": [
+      {
+       "t": "L",
+       "a": [
+        0.0,
+        1.0
+       ],
+       "b": [
+        1.0,
+        0.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        1.0,
+        0.0
+       ],
+       "b": [
+        15.0,
+        0.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        15.0,
+        0.0
+       ],
+       "b": [
+        16.0,
+        1.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        16.0,
+        1.0
+       ],
+       "b": [
+        16.5,
+        1.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        16.5,
+        1.0
+       ],
+       "b": [
+        16.5,
+        11.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        16.5,
+        11.0
+       ],
+       "b": [
+        16.0,
+        11.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        16.0,
+        11.0
+       ],
+       "b": [
+        10.0,
+        11.0
+       ]
+      },
+      {
+       "t": "A",
+       "c": [
+        10.0,
+        1.0
+       ],
+       "r": 10.0,
+       "s": 90.0,
+       "e": 180.0
+      }
+     ],
+     "bend_lines": [],
+     "meta": {
+      "drive_on": "depth",
+      "conn_side": "width",
+      "conn_role": "slip",
+      "copy": 1,
+      "throat_r": 0.0,
+      "heel_r": 10.0,
+      "sweep_deg": 90.0,
+      "seam_gender": ""
+     },
+     "item": {
+      "name": "RE3",
+      "width": 16.0,
+      "depth": 10.0,
+      "length": 0.0,
+      "diameter": 0.0,
+      "gauge": "24",
+      "gauge_table": "GALVANIZED",
+      "material": "galvanized",
+      "qty": 1,
+      "seam": "butt_weld",
+      "end_a": "flange_out",
+      "fitting": "Reducing elbow"
+     },
+     "seam_kinds": [
+      "plain"
+     ]
+    },
+    {
+     "name": "RE3 #1 HEEL",
+     "closed": true,
+     "outline": [
+      {
+       "t": "L",
+       "a": [
+        1.0,
+        0.125
+       ],
+       "b": [
+        0.0,
+        0.15992076949174772
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        0.0,
+        0.15992076949174772
+       ],
+       "b": [
+        0.0,
+        9.125
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        0.0,
+        9.125
+       ],
+       "b": [
+        1.0,
+        10.125
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        1.0,
+        10.125
+       ],
+       "b": [
+        22.707963267948966,
+        10.125
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        22.707963267948966,
+        10.125
+       ],
+       "b": [
+        23.207963267948966,
+        10.125
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        23.207963267948966,
+        10.125
+       ],
+       "b": [
+        23.207963267948966,
+        0.14246038474587386
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        23.207963267948966,
+        0.14246038474587386
+       ],
+       "b": [
+        22.707963267948966,
+        0.125
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        22.707963267948966,
+        0.125
+       ],
+       "b": [
+        22.707963267948966,
+        0.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        22.707963267948966,
+        0.0
+       ],
+       "b": [
+        1.0,
+        0.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        1.0,
+        0.0
+       ],
+       "b": [
+        1.0,
+        0.125
+       ]
+      }
+     ],
+     "bend_lines": [
+      [
+       16.707963267948966,
+       0.0,
+       16.707963267948966,
+       10.125
+      ]
+     ],
+     "meta": {
+      "drive_on": "depth",
+      "conn_side": "depth",
+      "conn_role": "drive",
+      "copy": 1,
+      "radius": 10.0,
+      "pocket": 0.0,
+      "seam_gender": "lap"
+     },
+     "item": {
+      "name": "RE3",
+      "width": 16.0,
+      "depth": 10.0,
+      "length": 0.0,
+      "diameter": 0.0,
+      "gauge": "24",
+      "gauge_table": "GALVANIZED",
+      "material": "galvanized",
+      "qty": 1,
+      "seam": "butt_weld",
+      "end_a": "flange_out",
+      "fitting": "Reducing elbow"
+     },
+     "seam_kinds": [
+      "lap",
+      "plain"
+     ]
+    }
+   ],
+   "warnings": [
+    "drop-cheek / transitional elbow: NO reference cut part exists \u2014 construction is the handbook's own p.72/Fig.38-39 development plus this engine's generic male-tab/relief-taper idiom (cam.taper_deg, hold=0), not a measured shop rule for THIS fitting's cheek. FIRST ARTICLE required before cutting production metal.",
+    "end_a 'Raw flange, bent out' flange (1\"), weld/lap construction: cheek far corner and wrapper flush (non-lap) corner both cut the MEASURED 45-deg corner_clip_45 diagonal; the wrapper's lap-edge corner keeps its own existing measured lean unchanged. No square-throat/heel elbow with a raw flange has been checked against a cut part \u2014 VERIFY first article.",
+    "FIRST ARTICLE / VERIFY: no reducing elbow has been cut on this machine. The sizes are book geometry (checked here against the construction); the corner, connector-end and break-notch profiles are carried over from the measured square-elbow / bullhead family and have never been cut on this shape. Unproven: this is the drop_cheek_elbow construction under a new name - it has no cut part of its own. Cut ONE, fold it dry and measure every opening and break before a production run."
+   ],
+   "notes": [
+    "Reducing elbow 16 to 10 x 10 (radius): an alias of drop_cheek_elbow - the width changes through the turn, built by that fitting's own construction",
+    "Drop-cheek (transitional) elbow: end A 16, end B 10 (small side end B, large side end A), throat R 0, turn 90 deg, heel radius X = 10 (= throat R + small-side width, handbook p.72)",
+    "heel stretchout 21.7080 = straight 6.0000 (large-small width delta) + radius portion 15.7080 (X x turn angle); throat stretchout 0.0000 = Rt x turn angle",
+    "two MIRRORED cheeks (CHK-L / CHK-R), not identical copies \u2014 handbook Fig. 39 note ('flip the cheek pattern so that you have one left and one right pattern')",
+    "weld/lap construction (Butt weld): net cheek edges, square end extensions"
+   ],
+   "dxf": "0\r\nSECTION\r\n2\r\nHEADER\r\n9\r\n$ACADVER\r\n1\r\nAC1009\r\n9\r\n$INSUNITS\r\n70\r\n1\r\n9\r\n$MEASUREMENT\r\n70\r\n0\r\n9\r\n$EXTMIN\r\n10\r\n0.000000\r\n20\r\n0.000000\r\n30\r\n0.0\r\n9\r\n$EXTMAX\r\n10\r\n60.207963\r\n20\r\n11.000000\r\n30\r\n0.0\r\n0\r\nENDSEC\r\n0\r\nSECTION\r\n2\r\nTABLES\r\n0\r\nTABLE\r\n2\r\nLAYER\r\n70\r\n3\r\n0\r\nLAYER\r\n2\r\nCUT\r\n70\r\n0\r\n62\r\n7\r\n6\r\nCONTINUOUS\r\n0\r\nLAYER\r\n2\r\nBEND\r\n70\r\n0\r\n62\r\n3\r\n6\r\nCONTINUOUS\r\n0\r\nLAYER\r\n2\r\nTEXT\r\n70\r\n0\r\n62\r\n2\r\n6\r\nCONTINUOUS\r\n0\r\nENDTAB\r\n0\r\nENDSEC\r\n0\r\nSECTION\r\n2\r\nENTITIES\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n16.500000\r\n20\r\n1.000000\r\n30\r\n0.0\r\n11\r\n15.500000\r\n21\r\n0.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n15.500000\r\n20\r\n0.000000\r\n30\r\n0.0\r\n11\r\n1.500000\r\n21\r\n0.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n1.500000\r\n20\r\n0.000000\r\n30\r\n0.0\r\n11\r\n0.500000\r\n21\r\n1.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n0.500000\r\n20\r\n1.000000\r\n30\r\n0.0\r\n11\r\n0.000000\r\n21\r\n1.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n0.000000\r\n20\r\n1.000000\r\n30\r\n0.0\r\n11\r\n0.000000\r\n21\r\n11.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n0.000000\r\n20\r\n11.000000\r\n30\r\n0.0\r\n11\r\n0.500000\r\n21\r\n11.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n0.500000\r\n20\r\n11.000000\r\n30\r\n0.0\r\n11\r\n6.500000\r\n21\r\n11.000000\r\n31\r\n0.0\r\n0\r\nARC\r\n8\r\nCUT\r\n10\r\n6.500000\r\n20\r\n1.000000\r\n30\r\n0.0\r\n40\r\n10.000000\r\n50\r\n0.000000\r\n51\r\n90.000000\r\n0\r\nTEXT\r\n8\r\nTEXT\r\n10\r\n0.000000\r\n20\r\n-0.750000\r\n30\r\n0.0\r\n40\r\n0.250000\r\n1\r\nRE3 #1 CHK-L\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n18.500000\r\n20\r\n1.000000\r\n30\r\n0.0\r\n11\r\n19.500000\r\n21\r\n0.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n19.500000\r\n20\r\n0.000000\r\n30\r\n0.0\r\n11\r\n33.500000\r\n21\r\n0.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n33.500000\r\n20\r\n0.000000\r\n30\r\n0.0\r\n11\r\n34.500000\r\n21\r\n1.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n34.500000\r\n20\r\n1.000000\r\n30\r\n0.0\r\n11\r\n35.000000\r\n21\r\n1.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n35.000000\r\n20\r\n1.000000\r\n30\r\n0.0\r\n11\r\n35.000000\r\n21\r\n11.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n35.000000\r\n20\r\n11.000000\r\n30\r\n0.0\r\n11\r\n34.500000\r\n21\r\n11.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n34.500000\r\n20\r\n11.000000\r\n30\r\n0.0\r\n11\r\n28.500000\r\n21\r\n11.000000\r\n31\r\n0.0\r\n0\r\nARC\r\n8\r\nCUT\r\n10\r\n28.500000\r\n20\r\n1.000000\r\n30\r\n0.0\r\n40\r\n10.000000\r\n50\r\n90.000000\r\n51\r\n180.000000\r\n0\r\nTEXT\r\n8\r\nTEXT\r\n10\r\n18.500000\r\n20\r\n-0.750000\r\n30\r\n0.0\r\n40\r\n0.250000\r\n1\r\nRE3 #1 CHK-R\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n38.000000\r\n20\r\n0.125000\r\n30\r\n0.0\r\n11\r\n37.000000\r\n21\r\n0.159921\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n37.000000\r\n20\r\n0.159921\r\n30\r\n0.0\r\n11\r\n37.000000\r\n21\r\n9.125000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n37.000000\r\n20\r\n9.125000\r\n30\r\n0.0\r\n11\r\n38.000000\r\n21\r\n10.125000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n38.000000\r\n20\r\n10.125000\r\n30\r\n0.0\r\n11\r\n59.707963\r\n21\r\n10.125000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n59.707963\r\n20\r\n10.125000\r\n30\r\n0.0\r\n11\r\n60.207963\r\n21\r\n10.125000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n60.207963\r\n20\r\n10.125000\r\n30\r\n0.0\r\n11\r\n60.207963\r\n21\r\n0.142460\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n60.207963\r\n20\r\n0.142460\r\n30\r\n0.0\r\n11\r\n59.707963\r\n21\r\n0.125000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n59.707963\r\n20\r\n0.125000\r\n30\r\n0.0\r\n11\r\n59.707963\r\n21\r\n0.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n59.707963\r\n20\r\n0.000000\r\n30\r\n0.0\r\n11\r\n38.000000\r\n21\r\n0.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n38.000000\r\n20\r\n0.000000\r\n30\r\n0.0\r\n11\r\n38.000000\r\n21\r\n0.125000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nBEND\r\n10\r\n53.707963\r\n20\r\n0.000000\r\n30\r\n0.0\r\n11\r\n53.707963\r\n21\r\n10.125000\r\n31\r\n0.0\r\n0\r\nTEXT\r\n8\r\nTEXT\r\n10\r\n37.000000\r\n20\r\n-0.750000\r\n30\r\n0.0\r\n40\r\n0.250000\r\n1\r\nRE3 #1 HEEL\r\n0\r\nENDSEC\r\n0\r\nEOF\r\n"
+  },
+  {
+   "name": "RE4",
+   "blanks": [
+    {
+     "name": "RE4 #1 CHK-L",
+     "closed": true,
+     "outline": [
+      {
+       "t": "L",
+       "a": [
+        0.25,
+        0.5
+       ],
+       "b": [
+        0.25,
+        0.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        0.25,
+        0.0
+       ],
+       "b": [
+        20.25,
+        0.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        20.25,
+        0.0
+       ],
+       "b": [
+        20.25,
+        0.5
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        20.25,
+        0.5
+       ],
+       "b": [
+        20.5,
+        0.5440817451771163
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        20.5,
+        0.5440817451771163
+       ],
+       "b": [
+        20.5,
+        6.202061601851447
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        20.5,
+        6.202061601851447
+       ],
+       "b": [
+        20.25,
+        6.5
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        20.25,
+        6.5
+       ],
+       "b": [
+        20.547938398148553,
+        6.25
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        20.547938398148553,
+        6.25
+       ],
+       "b": [
+        28.205918254822883,
+        6.25
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        28.205918254822883,
+        6.25
+       ],
+       "b": [
+        28.25,
+        6.5
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        28.25,
+        6.5
+       ],
+       "b": [
+        28.75,
+        6.5
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        28.75,
+        6.5
+       ],
+       "b": [
+        28.75,
+        20.5
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        28.75,
+        20.5
+       ],
+       "b": [
+        28.25,
+        20.5
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        28.25,
+        20.5
+       ],
+       "b": [
+        28.205918254822883,
+        20.75
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        28.205918254822883,
+        20.75
+       ],
+       "b": [
+        0.29408174517711627,
+        20.75
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        0.29408174517711627,
+        20.75
+       ],
+       "b": [
+        0.25,
+        20.5
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        0.25,
+        20.5
+       ],
+       "b": [
+        0.0,
+        20.455918254822883
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        0.0,
+        20.455918254822883
+       ],
+       "b": [
+        0.0,
+        0.5440817451771163
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        0.0,
+        0.5440817451771163
+       ],
+       "b": [
+        0.25,
+        0.5
+       ]
+      }
+     ],
+     "bend_lines": [],
+     "meta": {
+      "drive_on": "depth",
+      "conn_side": "width",
+      "conn_role": "slip",
+      "copy": 1,
+      "seam_gender": "male"
+     },
+     "item": {
+      "name": "RE4",
+      "width": 20.0,
+      "depth": 12.0,
+      "length": 0.0,
+      "diameter": 0.0,
+      "gauge": "24",
+      "gauge_table": "GALVANIZED",
+      "material": "galvanized",
+      "qty": 2,
+      "seam": "grooved",
+      "fitting": "Reducing elbow"
+     },
+     "seam_kinds": [
+      "tab"
+     ]
+    },
+    {
+     "name": "RE4 #1 CHK-R",
+     "closed": true,
+     "outline": [
+      {
+       "t": "L",
+       "a": [
+        28.5,
+        0.5
+       ],
+       "b": [
+        28.5,
+        0.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        28.5,
+        0.0
+       ],
+       "b": [
+        8.5,
+        0.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        8.5,
+        0.0
+       ],
+       "b": [
+        8.5,
+        0.5
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        8.5,
+        0.5
+       ],
+       "b": [
+        8.25,
+        0.5440817451771163
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        8.25,
+        0.5440817451771163
+       ],
+       "b": [
+        8.25,
+        6.202061601851447
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        8.25,
+        6.202061601851447
+       ],
+       "b": [
+        8.5,
+        6.5
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        8.5,
+        6.5
+       ],
+       "b": [
+        8.202061601851447,
+        6.25
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        8.202061601851447,
+        6.25
+       ],
+       "b": [
+        0.5440817451771167,
+        6.25
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        0.5440817451771167,
+        6.25
+       ],
+       "b": [
+        0.5,
+        6.5
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        0.5,
+        6.5
+       ],
+       "b": [
+        0.0,
+        6.5
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        0.0,
+        6.5
+       ],
+       "b": [
+        0.0,
+        20.5
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        0.0,
+        20.5
+       ],
+       "b": [
+        0.5,
+        20.5
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        0.5,
+        20.5
+       ],
+       "b": [
+        0.5440817451771167,
+        20.75
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        0.5440817451771167,
+        20.75
+       ],
+       "b": [
+        28.455918254822883,
+        20.75
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        28.455918254822883,
+        20.75
+       ],
+       "b": [
+        28.5,
+        20.5
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        28.5,
+        20.5
+       ],
+       "b": [
+        28.75,
+        20.455918254822883
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        28.75,
+        20.455918254822883
+       ],
+       "b": [
+        28.75,
+        0.5440817451771163
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        28.75,
+        0.5440817451771163
+       ],
+       "b": [
+        28.5,
+        0.5
+       ]
+      }
+     ],
+     "bend_lines": [],
+     "meta": {
+      "drive_on": "depth",
+      "conn_side": "width",
+      "conn_role": "slip",
+      "copy": 1,
+      "seam_gender": "male"
+     },
+     "item": {
+      "name": "RE4",
+      "width": 20.0,
+      "depth": 12.0,
+      "length": 0.0,
+      "diameter": 0.0,
+      "gauge": "24",
+      "gauge_table": "GALVANIZED",
+      "material": "galvanized",
+      "qty": 2,
+      "seam": "grooved",
+      "fitting": "Reducing elbow"
+     },
+     "seam_kinds": [
+      "tab"
+     ]
+    },
+    {
+     "name": "RE4 #1 THRT",
+     "closed": true,
+     "outline": [
+      {
+       "t": "L",
+       "a": [
+        13.0,
+        0.0
+       ],
+       "b": [
+        13.0,
+        0.5
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        13.0,
+        0.5
+       ],
+       "b": [
+        14.0,
+        0.676326980708465
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        14.0,
+        0.676326980708465
+       ],
+       "b": [
+        14.0,
+        6.465079230508252
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        14.0,
+        6.465079230508252
+       ],
+       "b": [
+        13.0,
+        6.5
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        13.0,
+        6.5
+       ],
+       "b": [
+        14.0,
+        6.534920769491748
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        14.0,
+        6.534920769491748
+       ],
+       "b": [
+        14.0,
+        14.323673019291535
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        14.0,
+        14.323673019291535
+       ],
+       "b": [
+        13.0,
+        14.5
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        13.0,
+        14.5
+       ],
+       "b": [
+        13.0,
+        15.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        13.0,
+        15.0
+       ],
+       "b": [
+        1.0,
+        15.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        1.0,
+        15.0
+       ],
+       "b": [
+        1.0,
+        14.5
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        1.0,
+        14.5
+       ],
+       "b": [
+        0.0,
+        14.323673019291535
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        0.0,
+        14.323673019291535
+       ],
+       "b": [
+        0.0,
+        6.534920769491748
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        0.0,
+        6.534920769491748
+       ],
+       "b": [
+        1.0,
+        6.5
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        1.0,
+        6.5
+       ],
+       "b": [
+        0.0,
+        6.465079230508252
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        0.0,
+        6.465079230508252
+       ],
+       "b": [
+        0.0,
+        0.676326980708465
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        0.0,
+        0.676326980708465
+       ],
+       "b": [
+        1.0,
+        0.5
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        1.0,
+        0.5
+       ],
+       "b": [
+        1.0,
+        0.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        1.0,
+        0.0
+       ],
+       "b": [
+        13.0,
+        0.0
+       ]
+      }
+     ],
+     "bend_lines": [
+      [
+       0.0,
+       6.5,
+       14.0,
+       6.5
+      ]
+     ],
+     "meta": {
+      "drive_on": "depth",
+      "conn_side": "depth",
+      "conn_role": "drive",
+      "copy": 1,
+      "pocket": 1.0,
+      "seam_gender": "female"
+     },
+     "item": {
+      "name": "RE4",
+      "width": 20.0,
+      "depth": 12.0,
+      "length": 0.0,
+      "diameter": 0.0,
+      "gauge": "24",
+      "gauge_table": "GALVANIZED",
+      "material": "galvanized",
+      "qty": 2,
+      "seam": "grooved",
+      "fitting": "Reducing elbow"
+     },
+     "seam_kinds": [
+      "pocket"
+     ]
+    },
+    {
+     "name": "RE4 #1 HEEL",
+     "closed": true,
+     "outline": [
+      {
+       "t": "L",
+       "a": [
+        13.0,
+        0.0
+       ],
+       "b": [
+        13.0,
+        0.5
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        13.0,
+        0.5
+       ],
+       "b": [
+        14.0,
+        0.676326980708465
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        14.0,
+        0.676326980708465
+       ],
+       "b": [
+        14.0,
+        20.465079230508252
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        14.0,
+        20.465079230508252
+       ],
+       "b": [
+        13.0,
+        20.5
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        13.0,
+        20.5
+       ],
+       "b": [
+        14.0,
+        20.534920769491748
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        14.0,
+        20.534920769491748
+       ],
+       "b": [
+        14.0,
+        48.32367301929153
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        14.0,
+        48.32367301929153
+       ],
+       "b": [
+        13.0,
+        48.5
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        13.0,
+        48.5
+       ],
+       "b": [
+        13.0,
+        49.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        13.0,
+        49.0
+       ],
+       "b": [
+        1.0,
+        49.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        1.0,
+        49.0
+       ],
+       "b": [
+        1.0,
+        48.5
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        1.0,
+        48.5
+       ],
+       "b": [
+        0.0,
+        48.32367301929153
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        0.0,
+        48.32367301929153
+       ],
+       "b": [
+        0.0,
+        20.534920769491748
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        0.0,
+        20.534920769491748
+       ],
+       "b": [
+        1.0,
+        20.5
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        1.0,
+        20.5
+       ],
+       "b": [
+        0.0,
+        20.465079230508252
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        0.0,
+        20.465079230508252
+       ],
+       "b": [
+        0.0,
+        0.676326980708465
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        0.0,
+        0.676326980708465
+       ],
+       "b": [
+        1.0,
+        0.5
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        1.0,
+        0.5
+       ],
+       "b": [
+        1.0,
+        0.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        1.0,
+        0.0
+       ],
+       "b": [
+        13.0,
+        0.0
+       ]
+      }
+     ],
+     "bend_lines": [
+      [
+       0.0,
+       20.5,
+       14.0,
+       20.5
+      ]
+     ],
+     "meta": {
+      "drive_on": "depth",
+      "conn_side": "depth",
+      "conn_role": "drive",
+      "copy": 1,
+      "pocket": 1.0,
+      "seam_gender": "female"
+     },
+     "item": {
+      "name": "RE4",
+      "width": 20.0,
+      "depth": 12.0,
+      "length": 0.0,
+      "diameter": 0.0,
+      "gauge": "24",
+      "gauge_table": "GALVANIZED",
+      "material": "galvanized",
+      "qty": 2,
+      "seam": "grooved",
+      "fitting": "Reducing elbow"
+     },
+     "seam_kinds": [
+      "pocket"
+     ]
+    },
+    {
+     "name": "RE4 #2 CHK-L",
+     "closed": true,
+     "outline": [
+      {
+       "t": "L",
+       "a": [
+        0.25,
+        0.5
+       ],
+       "b": [
+        0.25,
+        0.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        0.25,
+        0.0
+       ],
+       "b": [
+        20.25,
+        0.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        20.25,
+        0.0
+       ],
+       "b": [
+        20.25,
+        0.5
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        20.25,
+        0.5
+       ],
+       "b": [
+        20.5,
+        0.5440817451771163
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        20.5,
+        0.5440817451771163
+       ],
+       "b": [
+        20.5,
+        6.202061601851447
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        20.5,
+        6.202061601851447
+       ],
+       "b": [
+        20.25,
+        6.5
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        20.25,
+        6.5
+       ],
+       "b": [
+        20.547938398148553,
+        6.25
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        20.547938398148553,
+        6.25
+       ],
+       "b": [
+        28.205918254822883,
+        6.25
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        28.205918254822883,
+        6.25
+       ],
+       "b": [
+        28.25,
+        6.5
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        28.25,
+        6.5
+       ],
+       "b": [
+        28.75,
+        6.5
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        28.75,
+        6.5
+       ],
+       "b": [
+        28.75,
+        20.5
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        28.75,
+        20.5
+       ],
+       "b": [
+        28.25,
+        20.5
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        28.25,
+        20.5
+       ],
+       "b": [
+        28.205918254822883,
+        20.75
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        28.205918254822883,
+        20.75
+       ],
+       "b": [
+        0.29408174517711627,
+        20.75
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        0.29408174517711627,
+        20.75
+       ],
+       "b": [
+        0.25,
+        20.5
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        0.25,
+        20.5
+       ],
+       "b": [
+        0.0,
+        20.455918254822883
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        0.0,
+        20.455918254822883
+       ],
+       "b": [
+        0.0,
+        0.5440817451771163
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        0.0,
+        0.5440817451771163
+       ],
+       "b": [
+        0.25,
+        0.5
+       ]
+      }
+     ],
+     "bend_lines": [],
+     "meta": {
+      "drive_on": "depth",
+      "conn_side": "width",
+      "conn_role": "slip",
+      "copy": 2,
+      "seam_gender": "male"
+     },
+     "item": {
+      "name": "RE4",
+      "width": 20.0,
+      "depth": 12.0,
+      "length": 0.0,
+      "diameter": 0.0,
+      "gauge": "24",
+      "gauge_table": "GALVANIZED",
+      "material": "galvanized",
+      "qty": 2,
+      "seam": "grooved",
+      "fitting": "Reducing elbow"
+     },
+     "seam_kinds": [
+      "tab"
+     ]
+    },
+    {
+     "name": "RE4 #2 CHK-R",
+     "closed": true,
+     "outline": [
+      {
+       "t": "L",
+       "a": [
+        28.5,
+        0.5
+       ],
+       "b": [
+        28.5,
+        0.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        28.5,
+        0.0
+       ],
+       "b": [
+        8.5,
+        0.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        8.5,
+        0.0
+       ],
+       "b": [
+        8.5,
+        0.5
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        8.5,
+        0.5
+       ],
+       "b": [
+        8.25,
+        0.5440817451771163
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        8.25,
+        0.5440817451771163
+       ],
+       "b": [
+        8.25,
+        6.202061601851447
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        8.25,
+        6.202061601851447
+       ],
+       "b": [
+        8.5,
+        6.5
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        8.5,
+        6.5
+       ],
+       "b": [
+        8.202061601851447,
+        6.25
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        8.202061601851447,
+        6.25
+       ],
+       "b": [
+        0.5440817451771167,
+        6.25
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        0.5440817451771167,
+        6.25
+       ],
+       "b": [
+        0.5,
+        6.5
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        0.5,
+        6.5
+       ],
+       "b": [
+        0.0,
+        6.5
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        0.0,
+        6.5
+       ],
+       "b": [
+        0.0,
+        20.5
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        0.0,
+        20.5
+       ],
+       "b": [
+        0.5,
+        20.5
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        0.5,
+        20.5
+       ],
+       "b": [
+        0.5440817451771167,
+        20.75
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        0.5440817451771167,
+        20.75
+       ],
+       "b": [
+        28.455918254822883,
+        20.75
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        28.455918254822883,
+        20.75
+       ],
+       "b": [
+        28.5,
+        20.5
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        28.5,
+        20.5
+       ],
+       "b": [
+        28.75,
+        20.455918254822883
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        28.75,
+        20.455918254822883
+       ],
+       "b": [
+        28.75,
+        0.5440817451771163
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        28.75,
+        0.5440817451771163
+       ],
+       "b": [
+        28.5,
+        0.5
+       ]
+      }
+     ],
+     "bend_lines": [],
+     "meta": {
+      "drive_on": "depth",
+      "conn_side": "width",
+      "conn_role": "slip",
+      "copy": 2,
+      "seam_gender": "male"
+     },
+     "item": {
+      "name": "RE4",
+      "width": 20.0,
+      "depth": 12.0,
+      "length": 0.0,
+      "diameter": 0.0,
+      "gauge": "24",
+      "gauge_table": "GALVANIZED",
+      "material": "galvanized",
+      "qty": 2,
+      "seam": "grooved",
+      "fitting": "Reducing elbow"
+     },
+     "seam_kinds": [
+      "tab"
+     ]
+    },
+    {
+     "name": "RE4 #2 THRT",
+     "closed": true,
+     "outline": [
+      {
+       "t": "L",
+       "a": [
+        13.0,
+        0.0
+       ],
+       "b": [
+        13.0,
+        0.5
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        13.0,
+        0.5
+       ],
+       "b": [
+        14.0,
+        0.676326980708465
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        14.0,
+        0.676326980708465
+       ],
+       "b": [
+        14.0,
+        6.465079230508252
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        14.0,
+        6.465079230508252
+       ],
+       "b": [
+        13.0,
+        6.5
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        13.0,
+        6.5
+       ],
+       "b": [
+        14.0,
+        6.534920769491748
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        14.0,
+        6.534920769491748
+       ],
+       "b": [
+        14.0,
+        14.323673019291535
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        14.0,
+        14.323673019291535
+       ],
+       "b": [
+        13.0,
+        14.5
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        13.0,
+        14.5
+       ],
+       "b": [
+        13.0,
+        15.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        13.0,
+        15.0
+       ],
+       "b": [
+        1.0,
+        15.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        1.0,
+        15.0
+       ],
+       "b": [
+        1.0,
+        14.5
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        1.0,
+        14.5
+       ],
+       "b": [
+        0.0,
+        14.323673019291535
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        0.0,
+        14.323673019291535
+       ],
+       "b": [
+        0.0,
+        6.534920769491748
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        0.0,
+        6.534920769491748
+       ],
+       "b": [
+        1.0,
+        6.5
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        1.0,
+        6.5
+       ],
+       "b": [
+        0.0,
+        6.465079230508252
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        0.0,
+        6.465079230508252
+       ],
+       "b": [
+        0.0,
+        0.676326980708465
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        0.0,
+        0.676326980708465
+       ],
+       "b": [
+        1.0,
+        0.5
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        1.0,
+        0.5
+       ],
+       "b": [
+        1.0,
+        0.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        1.0,
+        0.0
+       ],
+       "b": [
+        13.0,
+        0.0
+       ]
+      }
+     ],
+     "bend_lines": [
+      [
+       0.0,
+       6.5,
+       14.0,
+       6.5
+      ]
+     ],
+     "meta": {
+      "drive_on": "depth",
+      "conn_side": "depth",
+      "conn_role": "drive",
+      "copy": 2,
+      "pocket": 1.0,
+      "seam_gender": "female"
+     },
+     "item": {
+      "name": "RE4",
+      "width": 20.0,
+      "depth": 12.0,
+      "length": 0.0,
+      "diameter": 0.0,
+      "gauge": "24",
+      "gauge_table": "GALVANIZED",
+      "material": "galvanized",
+      "qty": 2,
+      "seam": "grooved",
+      "fitting": "Reducing elbow"
+     },
+     "seam_kinds": [
+      "pocket"
+     ]
+    },
+    {
+     "name": "RE4 #2 HEEL",
+     "closed": true,
+     "outline": [
+      {
+       "t": "L",
+       "a": [
+        13.0,
+        0.0
+       ],
+       "b": [
+        13.0,
+        0.5
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        13.0,
+        0.5
+       ],
+       "b": [
+        14.0,
+        0.676326980708465
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        14.0,
+        0.676326980708465
+       ],
+       "b": [
+        14.0,
+        20.465079230508252
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        14.0,
+        20.465079230508252
+       ],
+       "b": [
+        13.0,
+        20.5
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        13.0,
+        20.5
+       ],
+       "b": [
+        14.0,
+        20.534920769491748
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        14.0,
+        20.534920769491748
+       ],
+       "b": [
+        14.0,
+        48.32367301929153
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        14.0,
+        48.32367301929153
+       ],
+       "b": [
+        13.0,
+        48.5
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        13.0,
+        48.5
+       ],
+       "b": [
+        13.0,
+        49.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        13.0,
+        49.0
+       ],
+       "b": [
+        1.0,
+        49.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        1.0,
+        49.0
+       ],
+       "b": [
+        1.0,
+        48.5
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        1.0,
+        48.5
+       ],
+       "b": [
+        0.0,
+        48.32367301929153
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        0.0,
+        48.32367301929153
+       ],
+       "b": [
+        0.0,
+        20.534920769491748
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        0.0,
+        20.534920769491748
+       ],
+       "b": [
+        1.0,
+        20.5
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        1.0,
+        20.5
+       ],
+       "b": [
+        0.0,
+        20.465079230508252
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        0.0,
+        20.465079230508252
+       ],
+       "b": [
+        0.0,
+        0.676326980708465
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        0.0,
+        0.676326980708465
+       ],
+       "b": [
+        1.0,
+        0.5
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        1.0,
+        0.5
+       ],
+       "b": [
+        1.0,
+        0.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        1.0,
+        0.0
+       ],
+       "b": [
+        13.0,
+        0.0
+       ]
+      }
+     ],
+     "bend_lines": [
+      [
+       0.0,
+       20.5,
+       14.0,
+       20.5
+      ]
+     ],
+     "meta": {
+      "drive_on": "depth",
+      "conn_side": "depth",
+      "conn_role": "drive",
+      "copy": 2,
+      "pocket": 1.0,
+      "seam_gender": "female"
+     },
+     "item": {
+      "name": "RE4",
+      "width": 20.0,
+      "depth": 12.0,
+      "length": 0.0,
+      "diameter": 0.0,
+      "gauge": "24",
+      "gauge_table": "GALVANIZED",
+      "material": "galvanized",
+      "qty": 2,
+      "seam": "grooved",
+      "fitting": "Reducing elbow"
+     },
+     "seam_kinds": [
+      "pocket"
+     ]
+    }
+   ],
+   "warnings": [
+    "square throat & heel elbow: cheek + wrap SIZES are checked against real cut parts; the corner rule / break-notch PROFILES are still carried over from the measured radius-elbow family \u2014 FIRST ARTICLE on the first cut of a new size, verify the corners",
+    "FIRST ARTICLE / VERIFY: no reducing elbow has been cut on this machine. The sizes are book geometry (checked here against the construction); the corner, connector-end and break-notch profiles are carried over from the measured square-elbow / bullhead family and have never been cut on this shape. Unproven: this is the elbow_sq_throat_heel construction under a new name - it has no cut part of its own. Cut ONE, fold it dry and measure every opening and break before a production run."
+   ],
+   "notes": [
+    "Reducing elbow 20 to 14 x 12 (square): an alias of elbow_sq_throat_heel - the width changes through the turn, built by that fitting's own construction",
+    "Square throat & heel elbow (Fig 36): lower 20, throat 6 x 8, upper 14, depth 12, turn 90 deg",
+    "heel piece 48 (AF 20 + FE 28), bend at F; throat piece 14 (BC 6 + CD 8), bend at C",
+    "mirrored cheeks: one left, one right (p.67 note \u2014 unequal throat legs/openings)",
+    "seamed (Pittsburgh lock): male tab on the cheek A-F-E and B-C-D runs, female pocket on the heel/throat pieces (the duct construction standard 05 sec 4.2 / shop rule)",
+    "corners cut so the tab cuts run in and meet AT the net corner \u2014 inside corner C clears the overlap square fully; outside corner F unchanged (tapers already met at the corner)",
+    "heel/throat pieces V-notched at each break mark on both pocket edges (apex on the break line, depth = pocket, near-parallel pocket-class splay)"
+   ],
+   "dxf": "0\r\nSECTION\r\n2\r\nHEADER\r\n9\r\n$ACADVER\r\n1\r\nAC1009\r\n9\r\n$INSUNITS\r\n70\r\n1\r\n9\r\n$MEASUREMENT\r\n70\r\n0\r\n9\r\n$EXTMIN\r\n10\r\n0.000000\r\n20\r\n0.000000\r\n30\r\n0.0\r\n9\r\n$EXTMAX\r\n10\r\n185.000000\r\n20\r\n49.000000\r\n30\r\n0.0\r\n0\r\nENDSEC\r\n0\r\nSECTION\r\n2\r\nTABLES\r\n0\r\nTABLE\r\n2\r\nLAYER\r\n70\r\n3\r\n0\r\nLAYER\r\n2\r\nCUT\r\n70\r\n0\r\n62\r\n7\r\n6\r\nCONTINUOUS\r\n0\r\nLAYER\r\n2\r\nBEND\r\n70\r\n0\r\n62\r\n3\r\n6\r\nCONTINUOUS\r\n0\r\nLAYER\r\n2\r\nTEXT\r\n70\r\n0\r\n62\r\n2\r\n6\r\nCONTINUOUS\r\n0\r\nENDTAB\r\n0\r\nENDSEC\r\n0\r\nSECTION\r\n2\r\nENTITIES\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n0.250000\r\n20\r\n0.500000\r\n30\r\n0.0\r\n11\r\n0.250000\r\n21\r\n0.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n0.250000\r\n20\r\n0.000000\r\n30\r\n0.0\r\n11\r\n20.250000\r\n21\r\n0.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n20.250000\r\n20\r\n0.000000\r\n30\r\n0.0\r\n11\r\n20.250000\r\n21\r\n0.500000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n20.250000\r\n20\r\n0.500000\r\n30\r\n0.0\r\n11\r\n20.500000\r\n21\r\n0.544082\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n20.500000\r\n20\r\n0.544082\r\n30\r\n0.0\r\n11\r\n20.500000\r\n21\r\n6.202062\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n20.500000\r\n20\r\n6.202062\r\n30\r\n0.0\r\n11\r\n20.250000\r\n21\r\n6.500000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n20.250000\r\n20\r\n6.500000\r\n30\r\n0.0\r\n11\r\n20.547938\r\n21\r\n6.250000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n20.547938\r\n20\r\n6.250000\r\n30\r\n0.0\r\n11\r\n28.205918\r\n21\r\n6.250000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n28.205918\r\n20\r\n6.250000\r\n30\r\n0.0\r\n11\r\n28.250000\r\n21\r\n6.500000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n28.250000\r\n20\r\n6.500000\r\n30\r\n0.0\r\n11\r\n28.750000\r\n21\r\n6.500000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n28.750000\r\n20\r\n6.500000\r\n30\r\n0.0\r\n11\r\n28.750000\r\n21\r\n20.500000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n28.750000\r\n20\r\n20.500000\r\n30\r\n0.0\r\n11\r\n28.250000\r\n21\r\n20.500000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n28.250000\r\n20\r\n20.500000\r\n30\r\n0.0\r\n11\r\n28.205918\r\n21\r\n20.750000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n28.205918\r\n20\r\n20.750000\r\n30\r\n0.0\r\n11\r\n0.294082\r\n21\r\n20.750000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n0.294082\r\n20\r\n20.750000\r\n30\r\n0.0\r\n11\r\n0.250000\r\n21\r\n20.500000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n0.250000\r\n20\r\n20.500000\r\n30\r\n0.0\r\n11\r\n0.000000\r\n21\r\n20.455918\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n0.000000\r\n20\r\n20.455918\r\n30\r\n0.0\r\n11\r\n0.000000\r\n21\r\n0.544082\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n0.000000\r\n20\r\n0.544082\r\n30\r\n0.0\r\n11\r\n0.250000\r\n21\r\n0.500000\r\n31\r\n0.0\r\n0\r\nTEXT\r\n8\r\nTEXT\r\n10\r\n0.000000\r\n20\r\n-0.750000\r\n30\r\n0.0\r\n40\r\n0.250000\r\n1\r\nRE4 #1 CHK-L\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n59.250000\r\n20\r\n0.500000\r\n30\r\n0.0\r\n11\r\n59.250000\r\n21\r\n0.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n59.250000\r\n20\r\n0.000000\r\n30\r\n0.0\r\n11\r\n39.250000\r\n21\r\n0.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n39.250000\r\n20\r\n0.000000\r\n30\r\n0.0\r\n11\r\n39.250000\r\n21\r\n0.500000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n39.250000\r\n20\r\n0.500000\r\n30\r\n0.0\r\n11\r\n39.000000\r\n21\r\n0.544082\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n39.000000\r\n20\r\n0.544082\r\n30\r\n0.0\r\n11\r\n39.000000\r\n21\r\n6.202062\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n39.000000\r\n20\r\n6.202062\r\n30\r\n0.0\r\n11\r\n39.250000\r\n21\r\n6.500000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n39.250000\r\n20\r\n6.500000\r\n30\r\n0.0\r\n11\r\n38.952062\r\n21\r\n6.250000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n38.952062\r\n20\r\n6.250000\r\n30\r\n0.0\r\n11\r\n31.294082\r\n21\r\n6.250000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n31.294082\r\n20\r\n6.250000\r\n30\r\n0.0\r\n11\r\n31.250000\r\n21\r\n6.500000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n31.250000\r\n20\r\n6.500000\r\n30\r\n0.0\r\n11\r\n30.750000\r\n21\r\n6.500000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n30.750000\r\n20\r\n6.500000\r\n30\r\n0.0\r\n11\r\n30.750000\r\n21\r\n20.500000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n30.750000\r\n20\r\n20.500000\r\n30\r\n0.0\r\n11\r\n31.250000\r\n21\r\n20.500000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n31.250000\r\n20\r\n20.500000\r\n30\r\n0.0\r\n11\r\n31.294082\r\n21\r\n20.750000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n31.294082\r\n20\r\n20.750000\r\n30\r\n0.0\r\n11\r\n59.205918\r\n21\r\n20.750000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n59.205918\r\n20\r\n20.750000\r\n30\r\n0.0\r\n11\r\n59.250000\r\n21\r\n20.500000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n59.250000\r\n20\r\n20.500000\r\n30\r\n0.0\r\n11\r\n59.500000\r\n21\r\n20.455918\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n59.500000\r\n20\r\n20.455918\r\n30\r\n0.0\r\n11\r\n59.500000\r\n21\r\n0.544082\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n59.500000\r\n20\r\n0.544082\r\n30\r\n0.0\r\n11\r\n59.250000\r\n21\r\n0.500000\r\n31\r\n0.0\r\n0\r\nTEXT\r\n8\r\nTEXT\r\n10\r\n30.750000\r\n20\r\n-0.750000\r\n30\r\n0.0\r\n40\r\n0.250000\r\n1\r\nRE4 #1 CHK-R\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n74.500000\r\n20\r\n0.000000\r\n30\r\n0.0\r\n11\r\n74.500000\r\n21\r\n0.500000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n74.500000\r\n20\r\n0.500000\r\n30\r\n0.0\r\n11\r\n75.500000\r\n21\r\n0.676327\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n75.500000\r\n20\r\n0.676327\r\n30\r\n0.0\r\n11\r\n75.500000\r\n21\r\n6.465079\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n75.500000\r\n20\r\n6.465079\r\n30\r\n0.0\r\n11\r\n74.500000\r\n21\r\n6.500000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n74.500000\r\n20\r\n6.500000\r\n30\r\n0.0\r\n11\r\n75.500000\r\n21\r\n6.534921\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n75.500000\r\n20\r\n6.534921\r\n30\r\n0.0\r\n11\r\n75.500000\r\n21\r\n14.323673\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n75.500000\r\n20\r\n14.323673\r\n30\r\n0.0\r\n11\r\n74.500000\r\n21\r\n14.500000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n74.500000\r\n20\r\n14.500000\r\n30\r\n0.0\r\n11\r\n74.500000\r\n21\r\n15.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n74.500000\r\n20\r\n15.000000\r\n30\r\n0.0\r\n11\r\n62.500000\r\n21\r\n15.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n62.500000\r\n20\r\n15.000000\r\n30\r\n0.0\r\n11\r\n62.500000\r\n21\r\n14.500000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n62.500000\r\n20\r\n14.500000\r\n30\r\n0.0\r\n11\r\n61.500000\r\n21\r\n14.323673\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n61.500000\r\n20\r\n14.323673\r\n30\r\n0.0\r\n11\r\n61.500000\r\n21\r\n6.534921\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n61.500000\r\n20\r\n6.534921\r\n30\r\n0.0\r\n11\r\n62.500000\r\n21\r\n6.500000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n62.500000\r\n20\r\n6.500000\r\n30\r\n0.0\r\n11\r\n61.500000\r\n21\r\n6.465079\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n61.500000\r\n20\r\n6.465079\r\n30\r\n0.0\r\n11\r\n61.500000\r\n21\r\n0.676327\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n61.500000\r\n20\r\n0.676327\r\n30\r\n0.0\r\n11\r\n62.500000\r\n21\r\n0.500000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n62.500000\r\n20\r\n0.500000\r\n30\r\n0.0\r\n11\r\n62.500000\r\n21\r\n0.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n62.500000\r\n20\r\n0.000000\r\n30\r\n0.0\r\n11\r\n74.500000\r\n21\r\n0.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nBEND\r\n10\r\n61.500000\r\n20\r\n6.500000\r\n30\r\n0.0\r\n11\r\n75.500000\r\n21\r\n6.500000\r\n31\r\n0.0\r\n0\r\nTEXT\r\n8\r\nTEXT\r\n10\r\n61.500000\r\n20\r\n-0.750000\r\n30\r\n0.0\r\n40\r\n0.250000\r\n1\r\nRE4 #1 THRT\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n90.500000\r\n20\r\n0.000000\r\n30\r\n0.0\r\n11\r\n90.500000\r\n21\r\n0.500000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n90.500000\r\n20\r\n0.500000\r\n30\r\n0.0\r\n11\r\n91.500000\r\n21\r\n0.676327\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n91.500000\r\n20\r\n0.676327\r\n30\r\n0.0\r\n11\r\n91.500000\r\n21\r\n20.465079\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n91.500000\r\n20\r\n20.465079\r\n30\r\n0.0\r\n11\r\n90.500000\r\n21\r\n20.500000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n90.500000\r\n20\r\n20.500000\r\n30\r\n0.0\r\n11\r\n91.500000\r\n21\r\n20.534921\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n91.500000\r\n20\r\n20.534921\r\n30\r\n0.0\r\n11\r\n91.500000\r\n21\r\n48.323673\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n91.500000\r\n20\r\n48.323673\r\n30\r\n0.0\r\n11\r\n90.500000\r\n21\r\n48.500000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n90.500000\r\n20\r\n48.500000\r\n30\r\n0.0\r\n11\r\n90.500000\r\n21\r\n49.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n90.500000\r\n20\r\n49.000000\r\n30\r\n0.0\r\n11\r\n78.500000\r\n21\r\n49.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n78.500000\r\n20\r\n49.000000\r\n30\r\n0.0\r\n11\r\n78.500000\r\n21\r\n48.500000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n78.500000\r\n20\r\n48.500000\r\n30\r\n0.0\r\n11\r\n77.500000\r\n21\r\n48.323673\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n77.500000\r\n20\r\n48.323673\r\n30\r\n0.0\r\n11\r\n77.500000\r\n21\r\n20.534921\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n77.500000\r\n20\r\n20.534921\r\n30\r\n0.0\r\n11\r\n78.500000\r\n21\r\n20.500000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n78.500000\r\n20\r\n20.500000\r\n30\r\n0.0\r\n11\r\n77.500000\r\n21\r\n20.465079\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n77.500000\r\n20\r\n20.465079\r\n30\r\n0.0\r\n11\r\n77.500000\r\n21\r\n0.676327\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n77.500000\r\n20\r\n0.676327\r\n30\r\n0.0\r\n11\r\n78.500000\r\n21\r\n0.500000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n78.500000\r\n20\r\n0.500000\r\n30\r\n0.0\r\n11\r\n78.500000\r\n21\r\n0.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n78.500000\r\n20\r\n0.000000\r\n30\r\n0.0\r\n11\r\n90.500000\r\n21\r\n0.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nBEND\r\n10\r\n77.500000\r\n20\r\n20.500000\r\n30\r\n0.0\r\n11\r\n91.500000\r\n21\r\n20.500000\r\n31\r\n0.0\r\n0\r\nTEXT\r\n8\r\nTEXT\r\n10\r\n77.500000\r\n20\r\n-0.750000\r\n30\r\n0.0\r\n40\r\n0.250000\r\n1\r\nRE4 #1 HEEL\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n93.750000\r\n20\r\n0.500000\r\n30\r\n0.0\r\n11\r\n93.750000\r\n21\r\n0.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n93.750000\r\n20\r\n0.000000\r\n30\r\n0.0\r\n11\r\n113.750000\r\n21\r\n0.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n113.750000\r\n20\r\n0.000000\r\n30\r\n0.0\r\n11\r\n113.750000\r\n21\r\n0.500000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n113.750000\r\n20\r\n0.500000\r\n30\r\n0.0\r\n11\r\n114.000000\r\n21\r\n0.544082\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n114.000000\r\n20\r\n0.544082\r\n30\r\n0.0\r\n11\r\n114.000000\r\n21\r\n6.202062\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n114.000000\r\n20\r\n6.202062\r\n30\r\n0.0\r\n11\r\n113.750000\r\n21\r\n6.500000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n113.750000\r\n20\r\n6.500000\r\n30\r\n0.0\r\n11\r\n114.047938\r\n21\r\n6.250000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n114.047938\r\n20\r\n6.250000\r\n30\r\n0.0\r\n11\r\n121.705918\r\n21\r\n6.250000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n121.705918\r\n20\r\n6.250000\r\n30\r\n0.0\r\n11\r\n121.750000\r\n21\r\n6.500000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n121.750000\r\n20\r\n6.500000\r\n30\r\n0.0\r\n11\r\n122.250000\r\n21\r\n6.500000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n122.250000\r\n20\r\n6.500000\r\n30\r\n0.0\r\n11\r\n122.250000\r\n21\r\n20.500000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n122.250000\r\n20\r\n20.500000\r\n30\r\n0.0\r\n11\r\n121.750000\r\n21\r\n20.500000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n121.750000\r\n20\r\n20.500000\r\n30\r\n0.0\r\n11\r\n121.705918\r\n21\r\n20.750000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n121.705918\r\n20\r\n20.750000\r\n30\r\n0.0\r\n11\r\n93.794082\r\n21\r\n20.750000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n93.794082\r\n20\r\n20.750000\r\n30\r\n0.0\r\n11\r\n93.750000\r\n21\r\n20.500000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n93.750000\r\n20\r\n20.500000\r\n30\r\n0.0\r\n11\r\n93.500000\r\n21\r\n20.455918\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n93.500000\r\n20\r\n20.455918\r\n30\r\n0.0\r\n11\r\n93.500000\r\n21\r\n0.544082\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n93.500000\r\n20\r\n0.544082\r\n30\r\n0.0\r\n11\r\n93.750000\r\n21\r\n0.500000\r\n31\r\n0.0\r\n0\r\nTEXT\r\n8\r\nTEXT\r\n10\r\n93.500000\r\n20\r\n-0.750000\r\n30\r\n0.0\r\n40\r\n0.250000\r\n1\r\nRE4 #2 CHK-L\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n152.750000\r\n20\r\n0.500000\r\n30\r\n0.0\r\n11\r\n152.750000\r\n21\r\n0.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n152.750000\r\n20\r\n0.000000\r\n30\r\n0.0\r\n11\r\n132.750000\r\n21\r\n0.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n132.750000\r\n20\r\n0.000000\r\n30\r\n0.0\r\n11\r\n132.750000\r\n21\r\n0.500000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n132.750000\r\n20\r\n0.500000\r\n30\r\n0.0\r\n11\r\n132.500000\r\n21\r\n0.544082\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n132.500000\r\n20\r\n0.544082\r\n30\r\n0.0\r\n11\r\n132.500000\r\n21\r\n6.202062\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n132.500000\r\n20\r\n6.202062\r\n30\r\n0.0\r\n11\r\n132.750000\r\n21\r\n6.500000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n132.750000\r\n20\r\n6.500000\r\n30\r\n0.0\r\n11\r\n132.452062\r\n21\r\n6.250000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n132.452062\r\n20\r\n6.250000\r\n30\r\n0.0\r\n11\r\n124.794082\r\n21\r\n6.250000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n124.794082\r\n20\r\n6.250000\r\n30\r\n0.0\r\n11\r\n124.750000\r\n21\r\n6.500000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n124.750000\r\n20\r\n6.500000\r\n30\r\n0.0\r\n11\r\n124.250000\r\n21\r\n6.500000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n124.250000\r\n20\r\n6.500000\r\n30\r\n0.0\r\n11\r\n124.250000\r\n21\r\n20.500000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n124.250000\r\n20\r\n20.500000\r\n30\r\n0.0\r\n11\r\n124.750000\r\n21\r\n20.500000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n124.750000\r\n20\r\n20.500000\r\n30\r\n0.0\r\n11\r\n124.794082\r\n21\r\n20.750000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n124.794082\r\n20\r\n20.750000\r\n30\r\n0.0\r\n11\r\n152.705918\r\n21\r\n20.750000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n152.705918\r\n20\r\n20.750000\r\n30\r\n0.0\r\n11\r\n152.750000\r\n21\r\n20.500000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n152.750000\r\n20\r\n20.500000\r\n30\r\n0.0\r\n11\r\n153.000000\r\n21\r\n20.455918\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n153.000000\r\n20\r\n20.455918\r\n30\r\n0.0\r\n11\r\n153.000000\r\n21\r\n0.544082\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n153.000000\r\n20\r\n0.544082\r\n30\r\n0.0\r\n11\r\n152.750000\r\n21\r\n0.500000\r\n31\r\n0.0\r\n0\r\nTEXT\r\n8\r\nTEXT\r\n10\r\n124.250000\r\n20\r\n-0.750000\r\n30\r\n0.0\r\n40\r\n0.250000\r\n1\r\nRE4 #2 CHK-R\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n168.000000\r\n20\r\n0.000000\r\n30\r\n0.0\r\n11\r\n168.000000\r\n21\r\n0.500000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n168.000000\r\n20\r\n0.500000\r\n30\r\n0.0\r\n11\r\n169.000000\r\n21\r\n0.676327\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n169.000000\r\n20\r\n0.676327\r\n30\r\n0.0\r\n11\r\n169.000000\r\n21\r\n6.465079\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n169.000000\r\n20\r\n6.465079\r\n30\r\n0.0\r\n11\r\n168.000000\r\n21\r\n6.500000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n168.000000\r\n20\r\n6.500000\r\n30\r\n0.0\r\n11\r\n169.000000\r\n21\r\n6.534921\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n169.000000\r\n20\r\n6.534921\r\n30\r\n0.0\r\n11\r\n169.000000\r\n21\r\n14.323673\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n169.000000\r\n20\r\n14.323673\r\n30\r\n0.0\r\n11\r\n168.000000\r\n21\r\n14.500000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n168.000000\r\n20\r\n14.500000\r\n30\r\n0.0\r\n11\r\n168.000000\r\n21\r\n15.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n168.000000\r\n20\r\n15.000000\r\n30\r\n0.0\r\n11\r\n156.000000\r\n21\r\n15.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n156.000000\r\n20\r\n15.000000\r\n30\r\n0.0\r\n11\r\n156.000000\r\n21\r\n14.500000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n156.000000\r\n20\r\n14.500000\r\n30\r\n0.0\r\n11\r\n155.000000\r\n21\r\n14.323673\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n155.000000\r\n20\r\n14.323673\r\n30\r\n0.0\r\n11\r\n155.000000\r\n21\r\n6.534921\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n155.000000\r\n20\r\n6.534921\r\n30\r\n0.0\r\n11\r\n156.000000\r\n21\r\n6.500000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n156.000000\r\n20\r\n6.500000\r\n30\r\n0.0\r\n11\r\n155.000000\r\n21\r\n6.465079\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n155.000000\r\n20\r\n6.465079\r\n30\r\n0.0\r\n11\r\n155.000000\r\n21\r\n0.676327\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n155.000000\r\n20\r\n0.676327\r\n30\r\n0.0\r\n11\r\n156.000000\r\n21\r\n0.500000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n156.000000\r\n20\r\n0.500000\r\n30\r\n0.0\r\n11\r\n156.000000\r\n21\r\n0.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n156.000000\r\n20\r\n0.000000\r\n30\r\n0.0\r\n11\r\n168.000000\r\n21\r\n0.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nBEND\r\n10\r\n155.000000\r\n20\r\n6.500000\r\n30\r\n0.0\r\n11\r\n169.000000\r\n21\r\n6.500000\r\n31\r\n0.0\r\n0\r\nTEXT\r\n8\r\nTEXT\r\n10\r\n155.000000\r\n20\r\n-0.750000\r\n30\r\n0.0\r\n40\r\n0.250000\r\n1\r\nRE4 #2 THRT\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n184.000000\r\n20\r\n0.000000\r\n30\r\n0.0\r\n11\r\n184.000000\r\n21\r\n0.500000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n184.000000\r\n20\r\n0.500000\r\n30\r\n0.0\r\n11\r\n185.000000\r\n21\r\n0.676327\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n185.000000\r\n20\r\n0.676327\r\n30\r\n0.0\r\n11\r\n185.000000\r\n21\r\n20.465079\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n185.000000\r\n20\r\n20.465079\r\n30\r\n0.0\r\n11\r\n184.000000\r\n21\r\n20.500000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n184.000000\r\n20\r\n20.500000\r\n30\r\n0.0\r\n11\r\n185.000000\r\n21\r\n20.534921\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n185.000000\r\n20\r\n20.534921\r\n30\r\n0.0\r\n11\r\n185.000000\r\n21\r\n48.323673\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n185.000000\r\n20\r\n48.323673\r\n30\r\n0.0\r\n11\r\n184.000000\r\n21\r\n48.500000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n184.000000\r\n20\r\n48.500000\r\n30\r\n0.0\r\n11\r\n184.000000\r\n21\r\n49.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n184.000000\r\n20\r\n49.000000\r\n30\r\n0.0\r\n11\r\n172.000000\r\n21\r\n49.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n172.000000\r\n20\r\n49.000000\r\n30\r\n0.0\r\n11\r\n172.000000\r\n21\r\n48.500000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n172.000000\r\n20\r\n48.500000\r\n30\r\n0.0\r\n11\r\n171.000000\r\n21\r\n48.323673\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n171.000000\r\n20\r\n48.323673\r\n30\r\n0.0\r\n11\r\n171.000000\r\n21\r\n20.534921\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n171.000000\r\n20\r\n20.534921\r\n30\r\n0.0\r\n11\r\n172.000000\r\n21\r\n20.500000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n172.000000\r\n20\r\n20.500000\r\n30\r\n0.0\r\n11\r\n171.000000\r\n21\r\n20.465079\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n171.000000\r\n20\r\n20.465079\r\n30\r\n0.0\r\n11\r\n171.000000\r\n21\r\n0.676327\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n171.000000\r\n20\r\n0.676327\r\n30\r\n0.0\r\n11\r\n172.000000\r\n21\r\n0.500000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n172.000000\r\n20\r\n0.500000\r\n30\r\n0.0\r\n11\r\n172.000000\r\n21\r\n0.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n172.000000\r\n20\r\n0.000000\r\n30\r\n0.0\r\n11\r\n184.000000\r\n21\r\n0.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nBEND\r\n10\r\n171.000000\r\n20\r\n20.500000\r\n30\r\n0.0\r\n11\r\n185.000000\r\n21\r\n20.500000\r\n31\r\n0.0\r\n0\r\nTEXT\r\n8\r\nTEXT\r\n10\r\n171.000000\r\n20\r\n-0.750000\r\n30\r\n0.0\r\n40\r\n0.250000\r\n1\r\nRE4 #2 HEEL\r\n0\r\nENDSEC\r\n0\r\nEOF\r\n"
+  },
+  {
+   "name": "RE5",
+   "blanks": [
+    {
+     "name": "RE5 #1 CHK-L",
+     "closed": true,
+     "outline": [
+      {
+       "t": "L",
+       "a": [
+        0.25,
+        0.0
+       ],
+       "b": [
+        18.25,
+        0.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        18.25,
+        0.0
+       ],
+       "b": [
+        18.25,
+        2.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        18.25,
+        2.0
+       ],
+       "b": [
+        18.5,
+        2.0440817451771163
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        18.5,
+        2.0440817451771163
+       ],
+       "b": [
+        18.5,
+        6.744858237362063
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        18.5,
+        6.744858237362063
+       ],
+       "b": [
+        18.25,
+        6.875
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        18.25,
+        6.875
+       ],
+       "b": [
+        18.518800818173492,
+        6.790247427580218
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        18.518800818173492,
+        6.790247427580218
+       ],
+       "b": [
+        21.9311401002881,
+        10.202586709694826
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        21.9311401002881,
+        10.202586709694826
+       ],
+       "b": [
+        21.785533905932738,
+        10.410533905932738
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        21.785533905932738,
+        10.410533905932738
+       ],
+       "b": [
+        13.300252531694166,
+        18.895815280171306
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        13.300252531694166,
+        18.895815280171306
+       ],
+       "b": [
+        13.092305335456254,
+        19.04142147452667
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        13.092305335456254,
+        19.04142147452667
+       ],
+       "b": [
+        0.10439380564463938,
+        6.05350994471505
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        0.10439380564463938,
+        6.05350994471505
+       ],
+       "b": [
+        0.25,
+        5.845562748477137
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        0.25,
+        5.845562748477137
+       ],
+       "b": [
+        0.0,
+        5.801481003300021
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        0.0,
+        5.801481003300021
+       ],
+       "b": [
+        0.0,
+        2.0440817451771163
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        0.0,
+        2.0440817451771163
+       ],
+       "b": [
+        0.25,
+        2.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        0.25,
+        2.0
+       ],
+       "b": [
+        0.25,
+        0.0
+       ]
+      }
+     ],
+     "bend_lines": [],
+     "meta": {
+      "drive_on": "depth",
+      "conn_side": "width",
+      "conn_role": "slip",
+      "copy": 1,
+      "seam_gender": "male"
+     },
+     "item": {
+      "name": "RE5",
+      "width": 18.0,
+      "depth": 10.0,
+      "length": 0.0,
+      "diameter": 0.0,
+      "gauge": "24",
+      "gauge_table": "GALVANIZED",
+      "material": "galvanized",
+      "qty": 1,
+      "seam": "grooved",
+      "end_a": "tdc",
+      "end_b": "raw",
+      "fitting": "Reducing elbow"
+     },
+     "seam_kinds": [
+      "tab"
+     ]
+    },
+    {
+     "name": "RE5 #1 CHK-R",
+     "closed": true,
+     "outline": [
+      {
+       "t": "L",
+       "a": [
+        21.6811401002881,
+        0.0
+       ],
+       "b": [
+        3.6811401002881006,
+        0.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        3.6811401002881006,
+        0.0
+       ],
+       "b": [
+        3.6811401002881006,
+        2.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        3.6811401002881006,
+        2.0
+       ],
+       "b": [
+        3.4311401002881006,
+        2.0440817451771163
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        3.4311401002881006,
+        2.0440817451771163
+       ],
+       "b": [
+        3.4311401002881006,
+        6.744858237362063
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        3.4311401002881006,
+        6.744858237362063
+       ],
+       "b": [
+        3.6811401002881006,
+        6.875
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        3.6811401002881006,
+        6.875
+       ],
+       "b": [
+        3.4123392821146084,
+        6.790247427580218
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        3.4123392821146084,
+        6.790247427580218
+       ],
+       "b": [
+        0.0,
+        10.202586709694826
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        0.0,
+        10.202586709694826
+       ],
+       "b": [
+        0.14560619435536282,
+        10.410533905932738
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        0.14560619435536282,
+        10.410533905932738
+       ],
+       "b": [
+        8.630887568593934,
+        18.895815280171306
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        8.630887568593934,
+        18.895815280171306
+       ],
+       "b": [
+        8.838834764831846,
+        19.04142147452667
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        8.838834764831846,
+        19.04142147452667
+       ],
+       "b": [
+        21.82674629464346,
+        6.05350994471505
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        21.82674629464346,
+        6.05350994471505
+       ],
+       "b": [
+        21.6811401002881,
+        5.845562748477137
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        21.6811401002881,
+        5.845562748477137
+       ],
+       "b": [
+        21.9311401002881,
+        5.801481003300021
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        21.9311401002881,
+        5.801481003300021
+       ],
+       "b": [
+        21.9311401002881,
+        2.0440817451771163
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        21.9311401002881,
+        2.0440817451771163
+       ],
+       "b": [
+        21.6811401002881,
+        2.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        21.6811401002881,
+        2.0
+       ],
+       "b": [
+        21.6811401002881,
+        0.0
+       ]
+      }
+     ],
+     "bend_lines": [],
+     "meta": {
+      "drive_on": "depth",
+      "conn_side": "width",
+      "conn_role": "slip",
+      "copy": 1,
+      "seam_gender": "male"
+     },
+     "item": {
+      "name": "RE5",
+      "width": 18.0,
+      "depth": 10.0,
+      "length": 0.0,
+      "diameter": 0.0,
+      "gauge": "24",
+      "gauge_table": "GALVANIZED",
+      "material": "galvanized",
+      "qty": 1,
+      "seam": "grooved",
+      "end_a": "tdc",
+      "end_b": "raw",
+      "fitting": "Reducing elbow"
+     },
+     "seam_kinds": [
+      "tab"
+     ]
+    },
+    {
+     "name": "RE5 #1 THRT",
+     "closed": true,
+     "outline": [
+      {
+       "t": "L",
+       "a": [
+        11.0,
+        0.0
+       ],
+       "b": [
+        11.0,
+        2.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        11.0,
+        2.0
+       ],
+       "b": [
+        12.0,
+        2.176326980708465
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        12.0,
+        2.176326980708465
+       ],
+       "b": [
+        12.0,
+        6.840079230508252
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        12.0,
+        6.840079230508252
+       ],
+       "b": [
+        11.0,
+        6.875
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        11.0,
+        6.875
+       ],
+       "b": [
+        12.0,
+        6.909920769491748
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        12.0,
+        6.909920769491748
+       ],
+       "b": [
+        12.0,
+        11.698673019291535
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        12.0,
+        11.698673019291535
+       ],
+       "b": [
+        11.0,
+        11.875
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        11.0,
+        11.875
+       ],
+       "b": [
+        1.0,
+        11.875
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        1.0,
+        11.875
+       ],
+       "b": [
+        0.0,
+        11.698673019291535
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        0.0,
+        11.698673019291535
+       ],
+       "b": [
+        0.0,
+        6.909920769491748
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        0.0,
+        6.909920769491748
+       ],
+       "b": [
+        1.0,
+        6.875
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        1.0,
+        6.875
+       ],
+       "b": [
+        0.0,
+        6.840079230508252
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        0.0,
+        6.840079230508252
+       ],
+       "b": [
+        0.0,
+        2.176326980708465
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        0.0,
+        2.176326980708465
+       ],
+       "b": [
+        1.0,
+        2.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        1.0,
+        2.0
+       ],
+       "b": [
+        1.0,
+        0.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        1.0,
+        0.0
+       ],
+       "b": [
+        11.0,
+        0.0
+       ]
+      }
+     ],
+     "bend_lines": [
+      [
+       0.0,
+       6.875,
+       12.0,
+       6.875
+      ]
+     ],
+     "meta": {
+      "drive_on": "depth",
+      "conn_side": "depth",
+      "conn_role": "drive",
+      "copy": 1,
+      "pocket": 1.0,
+      "seam_gender": "female"
+     },
+     "item": {
+      "name": "RE5",
+      "width": 18.0,
+      "depth": 10.0,
+      "length": 0.0,
+      "diameter": 0.0,
+      "gauge": "24",
+      "gauge_table": "GALVANIZED",
+      "material": "galvanized",
+      "qty": 1,
+      "seam": "grooved",
+      "end_a": "tdc",
+      "end_b": "raw",
+      "fitting": "Reducing elbow"
+     },
+     "seam_kinds": [
+      "pocket"
+     ]
+    },
+    {
+     "name": "RE5 #1 HEEL",
+     "closed": true,
+     "outline": [
+      {
+       "t": "L",
+       "a": [
+        11.0,
+        0.0
+       ],
+       "b": [
+        11.0,
+        2.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        11.0,
+        2.0
+       ],
+       "b": [
+        12.0,
+        2.176326980708465
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        12.0,
+        2.176326980708465
+       ],
+       "b": [
+        12.0,
+        5.810641978985389
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        12.0,
+        5.810641978985389
+       ],
+       "b": [
+        11.0,
+        5.845562748477137
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        11.0,
+        5.845562748477137
+       ],
+       "b": [
+        12.0,
+        5.8804835179688855
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        12.0,
+        5.8804835179688855
+       ],
+       "b": [
+        12.0,
+        24.125079890484383
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        12.0,
+        24.125079890484383
+       ],
+       "b": [
+        11.0,
+        24.301406871192846
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        11.0,
+        24.301406871192846
+       ],
+       "b": [
+        1.0,
+        24.301406871192846
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        1.0,
+        24.301406871192846
+       ],
+       "b": [
+        0.0,
+        24.125079890484383
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        0.0,
+        24.125079890484383
+       ],
+       "b": [
+        0.0,
+        5.8804835179688855
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        0.0,
+        5.8804835179688855
+       ],
+       "b": [
+        1.0,
+        5.845562748477137
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        1.0,
+        5.845562748477137
+       ],
+       "b": [
+        0.0,
+        5.810641978985389
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        0.0,
+        5.810641978985389
+       ],
+       "b": [
+        0.0,
+        2.176326980708465
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        0.0,
+        2.176326980708465
+       ],
+       "b": [
+        1.0,
+        2.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        1.0,
+        2.0
+       ],
+       "b": [
+        1.0,
+        0.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        1.0,
+        0.0
+       ],
+       "b": [
+        11.0,
+        0.0
+       ]
+      }
+     ],
+     "bend_lines": [
+      [
+       0.0,
+       5.845562748477137,
+       12.0,
+       5.845562748477137
+      ]
+     ],
+     "meta": {
+      "drive_on": "depth",
+      "conn_side": "depth",
+      "conn_role": "drive",
+      "copy": 1,
+      "pocket": 1.0,
+      "seam_gender": "female"
+     },
+     "item": {
+      "name": "RE5",
+      "width": 18.0,
+      "depth": 10.0,
+      "length": 0.0,
+      "diameter": 0.0,
+      "gauge": "24",
+      "gauge_table": "GALVANIZED",
+      "material": "galvanized",
+      "qty": 1,
+      "seam": "grooved",
+      "end_a": "tdc",
+      "end_b": "raw",
+      "fitting": "Reducing elbow"
+     },
+     "seam_kinds": [
+      "pocket"
+     ]
+    }
+   ],
+   "warnings": [
+    "square throat & heel elbow: cheek + wrap SIZES are checked against real cut parts; the corner rule / break-notch PROFILES are still carried over from the measured radius-elbow family \u2014 FIRST ARTICLE on the first cut of a new size, verify the corners",
+    "45 deg square throat & heel elbow: the 90 deg construction turned to 45 deg (heel leg = throat leg + W tan(angle/2), inside-corner V arm = tab / tan(notch/2 - taper/2)); the 45 deg turn is checked against real cut 45s (all four pieces within 0.0024)",
+    "FIRST ARTICLE / VERIFY: no reducing elbow has been cut on this machine. The sizes are book geometry (checked here against the construction); the corner, connector-end and break-notch profiles are carried over from the measured square-elbow / bullhead family and have never been cut on this shape. Unproven: this is the elbow_sq_throat_heel construction under a new name - it has no cut part of its own. Cut ONE, fold it dry and measure every opening and break before a production run."
+   ],
+   "notes": [
+    "Reducing elbow 18 to 12 x 10 (square): an alias of elbow_sq_throat_heel - the width changes through the turn, built by that fitting's own construction",
+    "Square throat & heel elbow (Fig 36): lower 18, throat 5 x 5, upper 12, depth 10, turn 45 deg",
+    "heel piece 22.4264 (AF 3.97056 + FE 18.4558), bend at F; throat piece 10 (BC 5 + CD 5), bend at C",
+    "mirrored cheeks: one left, one right (p.67 note \u2014 unequal throat legs/openings)",
+    "seamed (Pittsburgh lock): male tab on the cheek A-F-E and B-C-D runs, female pocket on the heel/throat pieces (the duct construction standard 05 sec 4.2 / shop rule)",
+    "corners cut so the tab cuts run in and meet AT the net corner \u2014 inside corner C clears the overlap square fully; outside corner F unchanged (tapers already met at the corner)",
+    "heel/throat pieces V-notched at each break mark on both pocket edges (apex on the break line, depth = pocket, near-parallel pocket-class splay)"
+   ],
+   "dxf": "0\r\nSECTION\r\n2\r\nHEADER\r\n9\r\n$ACADVER\r\n1\r\nAC1009\r\n9\r\n$INSUNITS\r\n70\r\n1\r\n9\r\n$MEASUREMENT\r\n70\r\n0\r\n9\r\n$EXTMIN\r\n10\r\n0.000000\r\n20\r\n0.000000\r\n30\r\n0.0\r\n9\r\n$EXTMAX\r\n10\r\n73.862280\r\n20\r\n24.301407\r\n30\r\n0.0\r\n0\r\nENDSEC\r\n0\r\nSECTION\r\n2\r\nTABLES\r\n0\r\nTABLE\r\n2\r\nLAYER\r\n70\r\n3\r\n0\r\nLAYER\r\n2\r\nCUT\r\n70\r\n0\r\n62\r\n7\r\n6\r\nCONTINUOUS\r\n0\r\nLAYER\r\n2\r\nBEND\r\n70\r\n0\r\n62\r\n3\r\n6\r\nCONTINUOUS\r\n0\r\nLAYER\r\n2\r\nTEXT\r\n70\r\n0\r\n62\r\n2\r\n6\r\nCONTINUOUS\r\n0\r\nENDTAB\r\n0\r\nENDSEC\r\n0\r\nSECTION\r\n2\r\nENTITIES\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n0.250000\r\n20\r\n0.000000\r\n30\r\n0.0\r\n11\r\n18.250000\r\n21\r\n0.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n18.250000\r\n20\r\n0.000000\r\n30\r\n0.0\r\n11\r\n18.250000\r\n21\r\n2.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n18.250000\r\n20\r\n2.000000\r\n30\r\n0.0\r\n11\r\n18.500000\r\n21\r\n2.044082\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n18.500000\r\n20\r\n2.044082\r\n30\r\n0.0\r\n11\r\n18.500000\r\n21\r\n6.744858\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n18.500000\r\n20\r\n6.744858\r\n30\r\n0.0\r\n11\r\n18.250000\r\n21\r\n6.875000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n18.250000\r\n20\r\n6.875000\r\n30\r\n0.0\r\n11\r\n18.518801\r\n21\r\n6.790247\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n18.518801\r\n20\r\n6.790247\r\n30\r\n0.0\r\n11\r\n21.931140\r\n21\r\n10.202587\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n21.931140\r\n20\r\n10.202587\r\n30\r\n0.0\r\n11\r\n21.785534\r\n21\r\n10.410534\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n21.785534\r\n20\r\n10.410534\r\n30\r\n0.0\r\n11\r\n13.300253\r\n21\r\n18.895815\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n13.300253\r\n20\r\n18.895815\r\n30\r\n0.0\r\n11\r\n13.092305\r\n21\r\n19.041421\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n13.092305\r\n20\r\n19.041421\r\n30\r\n0.0\r\n11\r\n0.104394\r\n21\r\n6.053510\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n0.104394\r\n20\r\n6.053510\r\n30\r\n0.0\r\n11\r\n0.250000\r\n21\r\n5.845563\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n0.250000\r\n20\r\n5.845563\r\n30\r\n0.0\r\n11\r\n0.000000\r\n21\r\n5.801481\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n0.000000\r\n20\r\n5.801481\r\n30\r\n0.0\r\n11\r\n0.000000\r\n21\r\n2.044082\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n0.000000\r\n20\r\n2.044082\r\n30\r\n0.0\r\n11\r\n0.250000\r\n21\r\n2.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n0.250000\r\n20\r\n2.000000\r\n30\r\n0.0\r\n11\r\n0.250000\r\n21\r\n0.000000\r\n31\r\n0.0\r\n0\r\nTEXT\r\n8\r\nTEXT\r\n10\r\n0.000000\r\n20\r\n-0.750000\r\n30\r\n0.0\r\n40\r\n0.250000\r\n1\r\nRE5 #1 CHK-L\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n45.612280\r\n20\r\n0.000000\r\n30\r\n0.0\r\n11\r\n27.612280\r\n21\r\n0.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n27.612280\r\n20\r\n0.000000\r\n30\r\n0.0\r\n11\r\n27.612280\r\n21\r\n2.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n27.612280\r\n20\r\n2.000000\r\n30\r\n0.0\r\n11\r\n27.362280\r\n21\r\n2.044082\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n27.362280\r\n20\r\n2.044082\r\n30\r\n0.0\r\n11\r\n27.362280\r\n21\r\n6.744858\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n27.362280\r\n20\r\n6.744858\r\n30\r\n0.0\r\n11\r\n27.612280\r\n21\r\n6.875000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n27.612280\r\n20\r\n6.875000\r\n30\r\n0.0\r\n11\r\n27.343479\r\n21\r\n6.790247\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n27.343479\r\n20\r\n6.790247\r\n30\r\n0.0\r\n11\r\n23.931140\r\n21\r\n10.202587\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n23.931140\r\n20\r\n10.202587\r\n30\r\n0.0\r\n11\r\n24.076746\r\n21\r\n10.410534\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n24.076746\r\n20\r\n10.410534\r\n30\r\n0.0\r\n11\r\n32.562028\r\n21\r\n18.895815\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n32.562028\r\n20\r\n18.895815\r\n30\r\n0.0\r\n11\r\n32.769975\r\n21\r\n19.041421\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n32.769975\r\n20\r\n19.041421\r\n30\r\n0.0\r\n11\r\n45.757886\r\n21\r\n6.053510\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n45.757886\r\n20\r\n6.053510\r\n30\r\n0.0\r\n11\r\n45.612280\r\n21\r\n5.845563\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n45.612280\r\n20\r\n5.845563\r\n30\r\n0.0\r\n11\r\n45.862280\r\n21\r\n5.801481\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n45.862280\r\n20\r\n5.801481\r\n30\r\n0.0\r\n11\r\n45.862280\r\n21\r\n2.044082\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n45.862280\r\n20\r\n2.044082\r\n30\r\n0.0\r\n11\r\n45.612280\r\n21\r\n2.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n45.612280\r\n20\r\n2.000000\r\n30\r\n0.0\r\n11\r\n45.612280\r\n21\r\n0.000000\r\n31\r\n0.0\r\n0\r\nTEXT\r\n8\r\nTEXT\r\n10\r\n23.931140\r\n20\r\n-0.750000\r\n30\r\n0.0\r\n40\r\n0.250000\r\n1\r\nRE5 #1 CHK-R\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n58.862280\r\n20\r\n0.000000\r\n30\r\n0.0\r\n11\r\n58.862280\r\n21\r\n2.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n58.862280\r\n20\r\n2.000000\r\n30\r\n0.0\r\n11\r\n59.862280\r\n21\r\n2.176327\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n59.862280\r\n20\r\n2.176327\r\n30\r\n0.0\r\n11\r\n59.862280\r\n21\r\n6.840079\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n59.862280\r\n20\r\n6.840079\r\n30\r\n0.0\r\n11\r\n58.862280\r\n21\r\n6.875000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n58.862280\r\n20\r\n6.875000\r\n30\r\n0.0\r\n11\r\n59.862280\r\n21\r\n6.909921\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n59.862280\r\n20\r\n6.909921\r\n30\r\n0.0\r\n11\r\n59.862280\r\n21\r\n11.698673\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n59.862280\r\n20\r\n11.698673\r\n30\r\n0.0\r\n11\r\n58.862280\r\n21\r\n11.875000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n58.862280\r\n20\r\n11.875000\r\n30\r\n0.0\r\n11\r\n48.862280\r\n21\r\n11.875000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n48.862280\r\n20\r\n11.875000\r\n30\r\n0.0\r\n11\r\n47.862280\r\n21\r\n11.698673\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n47.862280\r\n20\r\n11.698673\r\n30\r\n0.0\r\n11\r\n47.862280\r\n21\r\n6.909921\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n47.862280\r\n20\r\n6.909921\r\n30\r\n0.0\r\n11\r\n48.862280\r\n21\r\n6.875000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n48.862280\r\n20\r\n6.875000\r\n30\r\n0.0\r\n11\r\n47.862280\r\n21\r\n6.840079\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n47.862280\r\n20\r\n6.840079\r\n30\r\n0.0\r\n11\r\n47.862280\r\n21\r\n2.176327\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n47.862280\r\n20\r\n2.176327\r\n30\r\n0.0\r\n11\r\n48.862280\r\n21\r\n2.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n48.862280\r\n20\r\n2.000000\r\n30\r\n0.0\r\n11\r\n48.862280\r\n21\r\n0.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n48.862280\r\n20\r\n0.000000\r\n30\r\n0.0\r\n11\r\n58.862280\r\n21\r\n0.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nBEND\r\n10\r\n47.862280\r\n20\r\n6.875000\r\n30\r\n0.0\r\n11\r\n59.862280\r\n21\r\n6.875000\r\n31\r\n0.0\r\n0\r\nTEXT\r\n8\r\nTEXT\r\n10\r\n47.862280\r\n20\r\n-0.750000\r\n30\r\n0.0\r\n40\r\n0.250000\r\n1\r\nRE5 #1 THRT\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n72.862280\r\n20\r\n0.000000\r\n30\r\n0.0\r\n11\r\n72.862280\r\n21\r\n2.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n72.862280\r\n20\r\n2.000000\r\n30\r\n0.0\r\n11\r\n73.862280\r\n21\r\n2.176327\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n73.862280\r\n20\r\n2.176327\r\n30\r\n0.0\r\n11\r\n73.862280\r\n21\r\n5.810642\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n73.862280\r\n20\r\n5.810642\r\n30\r\n0.0\r\n11\r\n72.862280\r\n21\r\n5.845563\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n72.862280\r\n20\r\n5.845563\r\n30\r\n0.0\r\n11\r\n73.862280\r\n21\r\n5.880484\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n73.862280\r\n20\r\n5.880484\r\n30\r\n0.0\r\n11\r\n73.862280\r\n21\r\n24.125080\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n73.862280\r\n20\r\n24.125080\r\n30\r\n0.0\r\n11\r\n72.862280\r\n21\r\n24.301407\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n72.862280\r\n20\r\n24.301407\r\n30\r\n0.0\r\n11\r\n62.862280\r\n21\r\n24.301407\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n62.862280\r\n20\r\n24.301407\r\n30\r\n0.0\r\n11\r\n61.862280\r\n21\r\n24.125080\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n61.862280\r\n20\r\n24.125080\r\n30\r\n0.0\r\n11\r\n61.862280\r\n21\r\n5.880484\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n61.862280\r\n20\r\n5.880484\r\n30\r\n0.0\r\n11\r\n62.862280\r\n21\r\n5.845563\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n62.862280\r\n20\r\n5.845563\r\n30\r\n0.0\r\n11\r\n61.862280\r\n21\r\n5.810642\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n61.862280\r\n20\r\n5.810642\r\n30\r\n0.0\r\n11\r\n61.862280\r\n21\r\n2.176327\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n61.862280\r\n20\r\n2.176327\r\n30\r\n0.0\r\n11\r\n62.862280\r\n21\r\n2.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n62.862280\r\n20\r\n2.000000\r\n30\r\n0.0\r\n11\r\n62.862280\r\n21\r\n0.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n62.862280\r\n20\r\n0.000000\r\n30\r\n0.0\r\n11\r\n72.862280\r\n21\r\n0.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nBEND\r\n10\r\n61.862280\r\n20\r\n5.845563\r\n30\r\n0.0\r\n11\r\n73.862280\r\n21\r\n5.845563\r\n31\r\n0.0\r\n0\r\nTEXT\r\n8\r\nTEXT\r\n10\r\n61.862280\r\n20\r\n-0.750000\r\n30\r\n0.0\r\n40\r\n0.250000\r\n1\r\nRE5 #1 HEEL\r\n0\r\nENDSEC\r\n0\r\nEOF\r\n"
+  },
+  {
+   "name": "RE6",
+   "error": "JobError",
+   "message": "RE6: construction 'mitre' is not one the shop cuts - choose radius or square"
+  },
+  {
+   "name": "RE7",
+   "error": "JobError",
+   "message": "RE7: no width at side B was given - type the width at side B (in inches) on the fitting"
+  },
+  {
+   "name": "RE8",
+   "error": "JobError",
+   "message": "RE8: reducing elbow: throat radius 0.1 too small for the 0.25\" seam tab - lengthen the legs, change the radius or the widths"
+  },
+  {
+   "name": "RE9",
+   "error": "JobError",
+   "message": "RE9: no throat leg B was given - type the throat leg B (in inches) on the fitting"
+  },
+  {
+   "name": "RE10",
+   "error": "JobError",
+   "message": "RE10: turn angle 185 is over the 179 maximum - type 179 or less"
+  },
+  {
+   "name": "RE11",
+   "error": "JobError",
+   "message": "RE11: reducing elbow: at 20 deg a 30\" opening A cannot turn into a 6\" opening B - the two heel walls would meet behind opening A (the heel leg on that side works out to -63-7/8\"); with these throat legs opening B must be between 27-15/16\" and 32-1/4\" at this angle - turn the elbow further, lengthen the throat legs or bring the two widths closer - lengthen the legs, change the radius or the widths"
+  },
+  {
+   "name": "RE12",
+   "error": "JobError",
+   "message": "RE12: reducing elbow: heel straight run 0\" too short for the 0.25\" seam tab (needs > 0.044\") - lengthen the legs, change the radius or the widths"
+  }
+ ]
+}

@@ -1,0 +1,17 @@
+{"job": "DC-1", "dxf": true, "notes": true,
+ "items": [
+  {"type": "drop_cheek_elbow", "name": "DC1", "width_a": 12, "width_b": 18, "depth": 10, "fit_params": {"throat": 6}},
+  {"type": "drop_cheek_elbow", "name": "DC2", "width_a": 20, "width_b": 14, "depth": 8, "seam": "lap_weld", "fit_params": {"throat": 0, "angle": 45}},
+  {"type": "drop_cheek_elbow", "name": "DC3", "width_a": "12-1/2", "width_b": 18, "depth": 10, "qty": 2, "end_a": "tdc", "end_b": "s_and_drive", "fit_params": {"throat": 4, "angle": 60}},
+  {"type": "drop_cheek_elbow", "name": "DC4", "width_a": 16, "width_b": 24, "depth": 12, "seam": "pittsburgh", "end_a": "flange_out", "end_b": "flange_out", "fit_params": {"throat": 8, "angle": 90}},
+  {"type": "drop_cheek_elbow", "name": "DC5", "width_a": 12, "width_b": 12.2, "depth": 10, "fit_params": {"throat": 6}},
+  {"type": "drop_cheek_elbow", "width_a": 10, "width_b": 16, "depth": 8, "seam": "lap_weld", "end_a": "flange_out", "fit_params": {"throat": 3, "angle": 30}},
+  {"type": "drop_cheek_elbow", "name": "DC7", "width_a": 12, "depth": 10, "fit_params": {"throat": 6}},
+  {"type": "drop_cheek_elbow", "name": "DC8", "width_a": "abc", "width_b": 18, "depth": 10, "fit_params": {"throat": 6}},
+  {"type": "drop_cheek_elbow", "name": "DC9", "width_a": 12, "width_b": 18, "depth": 10, "fit_params": {"throat": 6, "angle": 180}},
+  {"type": "drop_cheek_elbow", "name": "DC10", "width_a": 12, "width_b": 18, "depth": 10, "fit_params": {"throat": 0.2}},
+  {"type": "drop_cheek_elbow", "name": "DC11", "width_a": 12, "width_b": 18, "depth": 10, "fit_params": {"throat": -1}},
+  {"type": "drop_cheek_elbow", "name": "DC12", "width_a": 0, "width_b": 18, "depth": 10, "fit_params": {"throat": 1}},
+  {"type": "drop_cheek_elbow", "name": "DC13", "width_a": 12, "width_b": 18, "depth": 10, "fit_params": {"throat": "x"}},
+  {"type": "drop_cheek_elbow", "name": "DC14", "width_a": 12, "width_b": 18, "depth": 10, "fit_params": {"throat": 6, "angle": 3}}
+ ]}

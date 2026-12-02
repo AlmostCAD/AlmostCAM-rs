@@ -1,0 +1,3 @@
+{"job": "T-994", "post": "laser", "run": {}, "items": [
+ {"type": "straight_rect", "name": "B1", "width": 20, "depth": 12, "length": 48}
+]}

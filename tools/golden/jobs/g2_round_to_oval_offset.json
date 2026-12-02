@@ -1,0 +1,12 @@
+{"job": "G2-23", "dxf": true, "notes": true,
+ "items": [
+  {"type": "round_to_oval_offset", "name": "RV1", "width": 20, "depth": 10, "length": 16, "fit_params": {"dia": 10, "offset_x": 3}},
+  {"type": "round_to_oval_offset", "name": "RV2", "width": 24, "depth": 12, "end_a": "s_slip", "end_b": "raw", "offset_y": 2, "fit_params": {"dia": 8, "length": 18, "offset_x": -4}},
+  {"type": "round_to_oval_offset", "name": "RV3", "width": 16, "depth": 8, "length": 12, "qty": 2, "fit_params": {"dia": 8}},
+  {"type": "round_to_oval_offset", "name": "RV4", "width": 40, "depth": 8, "length": 2, "fit_params": {"dia": 30, "offset_x": 10}},
+  {"type": "round_to_oval_offset", "name": "RV5", "width": 20, "depth": 10, "fit_params": {"dia": 10}},
+  {"type": "round_to_oval_offset", "name": "RV6", "width": 20, "depth": 10, "length": 16, "fit_params": {"dia": 10, "offset_x": "left"}}
+,
+  {"type": "round_to_oval_offset", "name": "RV7", "width": 48, "depth": 24, "length": 3, "fit_params": {"dia": 4}},
+  {"type": "round_to_oval_offset", "name": "RV8", "width": 30, "depth": 20, "length": 2, "fit_params": {"dia": 4, "offset_x": 8}}
+ ]}

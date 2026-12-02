@@ -1,0 +1,23 @@
+{"job": "G2-30", "dxf": true, "notes": true,
+ "standards": {"ends": {"s_and_drive": {"allow": 1.125}, "tdc": {"design_inset": 1.0}}},
+ "items": [
+  {"type": "rect_y_branch", "name": "Y1", "width": 24, "depth": 12, "fit_params": {"trunk_straight": 6, "angle": 30, "leg_length": 30, "width_left": 10, "width_right": 10}},
+  {"type": "rect_y_branch", "name": "Y2", "width": 20, "depth": 10, "fit_params": {"construction": "radius", "throat_radius": 4, "heel_radius": 2, "angle_left": 25, "angle_right": 40, "width_left": 10, "width_right": 12, "leg_length": 16, "trunk_straight": 5}},
+  {"type": "rect_y_branch", "name": "Y3", "width": 18, "depth": 8, "seam": "butt_weld", "fit_params": {"trunk_straight": 4, "angle": 35, "leg_length": 12}},
+  {"type": "rect_y_branch", "name": "Y4", "width": 22, "depth": 12, "end_a": "tdc", "end_b": "flange_out", "end_b_flange": 1.5, "fit_params": {"end_c": "raw", "trunk_straight": 8, "angle_left": 30, "angle_right": 45, "leg_length_left": 15, "leg_length_right": 18}},
+  {"type": "rect_y_branch", "name": "Y5", "width": 16, "depth": 10, "qty": 2, "seam": "lap_weld", "fit_params": {"trunk_straight": "4-1/2", "angle": 40, "leg_length": "12 1/2"}},
+  {"type": "rect_y_branch", "name": "Y6", "width": 24, "depth": 12, "fit_params": {"trunk_straight": 6, "angle": 85, "leg_length": 14}},
+  {"type": "rect_y_branch", "name": "Y7", "width": 24, "depth": 12, "fit_params": {"trunk_straight": 6, "angle": 10, "leg_length": 3}},
+  {"type": "rect_y_branch", "name": "Y8", "width": 24, "depth": 12, "fit_params": {"construction": "curved", "trunk_straight": 6, "angle": 30, "leg_length": 14}},
+  {"type": "rect_y_branch", "name": "Y9", "width": 24, "depth": 12, "fit_params": {"angle": 30, "leg_length": 14}},
+  {"type": "rect_y_branch", "name": "Y10", "width": 24, "depth": 12, "end_b": "nope", "fit_params": {"trunk_straight": 6, "angle": 30, "leg_length": 14}},
+  {"type": "rect_y_branch", "name": "Y11", "width": 24, "depth": 12, "fit_params": {"construction": "radius", "trunk_straight": 6, "angle": 30, "leg_length": 14}},
+  {"type": "rect_y_branch", "name": "Y12", "width": 24, "depth": 12, "seam": "nope", "fit_params": {"trunk_straight": 6, "angle": 30, "leg_length": 14}},
+  {"type": "rect_y_branch", "name": "Y13", "width": 24, "depth": 12, "fit_params": {"trunk_straight": 6, "angle": 30, "leg_length": 14, "width_left": "wide"}},
+  {"type": "rect_y_branch", "name": "Y14", "width": 24, "depth": 12, "end_a": "tdc", "fit_params": {"trunk_straight": 0.75, "angle": 30, "leg_length": 14}},
+  {"type": "rect_y_branch", "name": "Y15", "width": 24, "depth": 12, "fit_params": {"construction": "radius", "throat_radius": 30, "trunk_straight": 6, "angle": 30, "leg_length": 14}},
+  {"type": "rect_y_branch", "name": "Y16", "width": 24, "depth": 12, "fit_params": {"trunk_straight": 6, "angle": 30, "leg_length": 14, "width_left": -2}},
+  {"type": "rect_y_branch", "name": "Y17", "width": 30, "depth": 10, "fit_params": {"trunk_straight": 3, "angle": 60, "leg_length": 10, "width_left": 6, "width_right": 6}}
+,
+  {"type": "rect_y_branch", "name": "Y18", "width": 26, "depth": 14, "end_a": "tdc", "fit_params": {"construction": "radius", "throat_radius": 6, "angle_left": 20, "angle_right": 35, "width_left": 12, "width_right": 12, "leg_length": 28, "trunk_straight": 10}}
+ ]}

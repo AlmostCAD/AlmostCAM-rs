@@ -1,0 +1,11 @@
+{"job": "T-901", "standards": {
+  "ends": {"s_and_drive": {"allow": 1.125, "design_inset": 0.625,
+            "corner_relief": {"cutback": 0.3447, "diag_h": 0.4875, "diag_deg": 30.0, "wall_h": 1.125, "taper_deg": 15.0}},
+           "flange_out": {"strip_end_taper_deg": 5.0}},
+  "elbow": {"tab_return_deg": 15.0},
+  "seams": {"lg_pittsburgh": {"allow_a": 1.25, "allow_b": 0.3125, "notch_chamfer_45": 0.313, "notch_splay_deg": 5.0}}},
+ "items": [
+ {"type": "boot_rect", "name": "W1", "width": 16, "depth": 10, "depth2": 6, "length": 12},
+ {"type": "boot_rect", "name": "W2", "width": 10, "depth": 10, "depth2": 6, "length": 14, "fit_params": {"straight": 6}, "end_a": "flange_out", "seam": "lg_pittsburgh"},
+ {"type": "boot_rect", "name": "W3", "width": 14, "depth": 8, "length": 10, "offset_x": 2}
+]}

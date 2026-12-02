@@ -1,0 +1,10 @@
+{"job": "G2-44", "dxf": true, "notes": true,
+ "items": [
+  {"type": "cowl_rect", "name": "CW1", "width": 16, "depth": 12},
+  {"type": "cowl_rect", "name": "CW2", "width": 14, "depth": 10, "fit_params": {"cowl_type": 2, "throat": 4, "straight": 10}},
+  {"type": "cowl_rect", "name": "CW3", "width": 12, "depth": 10, "end_a": "tdc", "end_b": "raw", "fit_params": {"cowl_type": 2, "throat": 6, "joint_end": "tdc", "straight": 8}},
+  {"type": "cowl_rect", "name": "CW4", "width": 12, "depth": 10, "qty": 2, "seam": "butt_weld", "fit_params": {"straight": 6}},
+  {"type": "cowl_rect", "name": "CW5", "width": 12, "depth": 10, "fit_params": {"throat": 3}},
+  {"type": "cowl_rect", "name": "CW6", "width": 12, "depth": 10, "fit_params": {"cowl_type": 2}},
+  {"type": "cowl_rect", "name": "CW7", "width": 12, "depth": 10, "fit_params": {"cowl_type": 3}}
+ ]}

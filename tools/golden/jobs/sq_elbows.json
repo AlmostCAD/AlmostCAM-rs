@@ -1,0 +1,21 @@
+{"job": "T-600", "dxf": true, "items": [
+ {"type": "elbow_sq_throat_heel", "name": "Q1", "width": 16, "depth": 10, "fit_params": {"throat_vertical": 6, "throat_horizontal": 6}},
+ {"type": "elbow_sq_throat_heel", "name": "Q2", "width": 20, "depth": 12, "fit_params": {"throat_vertical": 4, "throat_horizontal": 8, "upper_width": 14}, "qty": 2},
+ {"type": "elbow_sq_throat_heel", "name": "Q3", "width": 16, "depth": 10, "fit_params": {"throat_vertical": 6, "throat_horizontal": 6, "angle_deg": 45}},
+ {"type": "elbow_sq_throat_heel", "name": "Q4", "width": 18, "depth": 14, "fit_params": {"throat_vertical": 5, "throat_horizontal": 5}, "seam": "butt_weld", "end_a": "tdc", "end_b": "tdf"},
+ {"type": "elbow_sq_throat_heel", "name": "Q5", "width": 16, "depth": 10, "fit_params": {"throat_vertical": 6, "throat_horizontal": 6}, "end_a": "flange_out", "end_b": "flange_in", "end_a_flange": 0.75},
+ {"type": "elbow_sq_throat_heel", "name": "Q6", "width": 14, "depth": 8, "fit_params": {"throat_vertical": 5, "throat_horizontal": 7}, "end_a": "pocket_2", "end_b": "tdf", "seam": "lg_pittsburgh"},
+ {"type": "elbow_sq_throat_heel", "name": "Q7", "width": 16, "depth": 10, "fit_params": {"throat_vertical": 0, "throat_horizontal": 0}},
+ {"type": "elbow_sq_throat_heel", "name": "Q8", "width": 40, "depth": 10, "fit_params": {"throat_vertical": 3, "throat_horizontal": 3, "upper_width": 6, "angle_deg": 30}},
+ {"type": "elbow_sq_throat_heel", "name": "Q9", "width": 16, "depth": 10, "fit_params": {"throat_vertical": 6, "throat_horizontal": 4, "angle_deg": 60}, "seam": "butt_weld", "end_a": "flange_out", "end_b": "raw"},
+ {"type": "elbow_sq_throat_heel", "name": "Q10", "width": 12, "depth": 12, "fit_params": {"throat_vertical": 3, "throat_horizontal": 3, "upper_width": 20, "angle_deg": 45}},
+ {"type": "radius_elbow", "name": "R1", "width": 12, "depth": 10, "fit_params": {"throat": 0, "heel_radius": 18, "throat_leg": 2}},
+ {"type": "radius_elbow", "name": "R2", "width": 12, "depth": 10, "fit_params": {"throat": 0, "heel_radius": 12, "throat_leg": 4}, "qty": 2},
+ {"type": "radius_elbow", "name": "R3", "width": 14, "depth": 10, "fit_params": {"throat": 0, "heel_radius": 20, "throat_leg": 1}, "seam": "butt_weld"},
+ {"type": "radius_elbow", "name": "R4", "width": 6, "depth": 10, "fit_params": {"throat": 0, "heel_radius": 60}},
+ {"type": "radius_elbow", "name": "R5", "width": 14, "depth": 10, "fit_params": {"throat": 0, "heel_radius": 20, "throat_leg": 2}, "seam": "butt_weld", "end_a": "flange_out", "end_b": "flange_in"},
+ {"type": "radius_elbow", "name": "R6", "width": 16, "depth": 12, "fit_params": {"throat": 0, "heel_radius": 22, "throat_leg": 3}, "end_a": "tdc", "end_b": "tdf"},
+ {"type": "radius_elbow", "name": "R7", "width": 16, "depth": 12, "fit_params": {"throat": 0, "heel_radius": 22, "throat_leg": -3}},
+ {"type": "radius_elbow", "name": "R8", "width": 16, "depth": 12, "fit_params": {"throat": 0, "heel_radius": 10, "throat_leg": 2}},
+ {"type": "radius_elbow", "name": "R9", "width": 16, "depth": 12, "fit_params": {"throat": 0, "heel_radius": 22, "throat_leg": 3, "angle": 60}}
+]}

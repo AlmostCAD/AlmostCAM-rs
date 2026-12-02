@@ -1,0 +1,11 @@
+{"job": "G2-20", "dxf": true, "notes": true,
+ "items": [
+  {"type": "offset_reducing_bend", "name": "OB1", "fit_params": {"dia_a": 12, "dia_b": 8}},
+  {"type": "offset_reducing_bend", "name": "OB2", "end_a": "raw", "end_b": "s_slip", "fit_params": {"dia_a": 10, "dia_b": 14, "flush": "heel", "radius": 32, "angle": 60, "pieces": 4}},
+  {"type": "offset_reducing_bend", "name": "OB3", "qty": 2, "end_a": "raw", "end_b": "raw", "fit_params": {"dia_a": 12, "dia_b": 9, "flush": "throat", "radius": 10, "angle": 45, "lap": 0.25}},
+  {"type": "offset_reducing_bend", "name": "OB4", "end_a": "raw", "end_b": "raw", "fit_params": {"dia_a": 10, "dia_b": 8, "pieces": 2, "angle": 90}},
+  {"type": "offset_reducing_bend", "name": "OB5", "fit_params": {"dia_a": 12, "dia_b": 8, "flush": "side"}},
+  {"type": "offset_reducing_bend", "name": "OB6", "fit_params": {"dia_a": 12, "dia_b": 8, "flush": "heel", "radius": 10}},
+  {"type": "offset_reducing_bend", "name": "OB7", "fit_params": {"dia_a": 24, "dia_b": 6, "radius": 2, "pieces": 6}},
+  {"type": "offset_reducing_bend", "name": "OB8", "fit_params": {"dia_a": 12, "dia_b": 8, "radius": -3}}
+ ]}

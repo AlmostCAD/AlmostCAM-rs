@@ -1,0 +1,202 @@
+{
+ "job": "T-620",
+ "dxf": true,
+ "standards": {
+  "ends": {
+   "s_and_drive": {
+    "corner_designer": {
+     "female": {
+      "cut_depth": 0.9,
+      "seam": [
+       {
+        "angle": 12,
+        "pct": 60
+       },
+       {
+        "angle": 0,
+        "pct": 40
+       }
+      ],
+      "lines": [
+       {
+        "angle": 20,
+        "length": 0.3
+       },
+       {
+        "angle": -10,
+        "length": 0.2
+       }
+      ]
+     },
+     "male": {
+      "cut_depth": 0.6,
+      "seam": [
+       {
+        "angle": 30,
+        "pct": 100
+       }
+      ],
+      "lines": [
+       {
+        "angle": 15,
+        "length": 0.25
+       },
+       {
+        "angle": 0,
+        "length": 0
+       }
+      ]
+     },
+     "plain": {
+      "cut_depth": 0.5,
+      "lines": [
+       {
+        "angle": 40,
+        "length": 0.2
+       },
+       {
+        "angle": -5,
+        "length": 0.15
+       }
+      ]
+     }
+    }
+   },
+   "hem_half": {
+    "corner_designer": {
+     "plain": {
+      "cut_depth": 0.3,
+      "lines": [
+       {
+        "angle": 30,
+        "length": 0.15
+       }
+      ]
+     }
+    }
+   },
+   "pocket_2": {
+    "corner_designer": {
+     "female": {
+      "cut_depth": 2.1,
+      "seam": [
+       {
+        "angle": 8,
+        "pct": 100
+       }
+      ],
+      "lines": [
+       {
+        "angle": 0,
+        "length": 0.8
+       },
+       {
+        "angle": 50,
+        "length": 4
+       }
+      ]
+     },
+     "male": {
+      "cut_depth": 1.5,
+      "lines": [
+       {
+        "angle": 10,
+        "length": 1.0
+       }
+      ]
+     }
+    }
+   }
+  }
+ },
+ "items": [
+  {
+   "type": "tee_rect",
+   "name": "B1",
+   "width": 16,
+   "depth": 10,
+   "length": 24,
+   "fit_params": {
+    "branch_width": 10,
+    "branch_depth": 8,
+    "branch_length": 6,
+    "branch_face": "depth2",
+    "construction": "bullhead"
+   }
+  },
+  {
+   "type": "tee_rect",
+   "name": "B2",
+   "width": 16,
+   "depth": 10,
+   "length": 24,
+   "seam": "butt_weld",
+   "end_a": "hem_half",
+   "fit_params": {
+    "branch_width": 10,
+    "branch_depth": 8,
+    "branch_length": 6,
+    "branch_face": "depth2",
+    "construction": "bullhead"
+   }
+  },
+  {
+   "type": "tee_rect",
+   "name": "B3",
+   "width": 20,
+   "depth": 12,
+   "length": 30,
+   "end_a": "pocket_2",
+   "end_b": "s_and_drive",
+   "fit_params": {
+    "branch_width": 12,
+    "branch_depth": 10,
+    "branch_length": 8,
+    "branch_face": "depth2",
+    "construction": "bullhead"
+   }
+  },
+  {
+   "type": "cross_rect",
+   "name": "B4",
+   "width": 24,
+   "depth": 14,
+   "length": 30,
+   "fit_params": {
+    "branch_width": 10,
+    "branch_depth": 8,
+    "branch_length": 8,
+    "branch2_width": 12
+   }
+  },
+  {
+   "type": "cross_rect",
+   "name": "B5",
+   "width": 16,
+   "depth": 12,
+   "length": 36,
+   "end_a": "pocket_2",
+   "fit_params": {
+    "branch_width": 16,
+    "branch_depth": 10,
+    "branch_length": 10,
+    "branch2_offset": -2
+   }
+  },
+  {
+   "type": "cross_rect",
+   "name": "B6",
+   "width": 16,
+   "depth": 12,
+   "length": 36,
+   "seam": "butt_weld",
+   "end_b": "raw",
+   "fit_params": {
+    "branch_width": 16,
+    "branch_depth": 10,
+    "branch_length": 10,
+    "branch2_end": "hem_half"
+   }
+  }
+ ]
+}

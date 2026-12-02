@@ -1,0 +1,13 @@
+{"job": "G2-34", "dxf": true, "notes": true,
+ "standards": {"ends": {"s_and_drive": {"allow": 1.125}, "tdc": {"design_inset": 1.0}}},
+ "items": [
+  {"type": "sq_elbow_angled_back", "name": "SA1", "width": 16, "depth": 12, "fit_params": {"throat_vertical": 6, "throat_horizontal": 6, "chamfer": 6}},
+  {"type": "sq_elbow_angled_back", "name": "SA2", "width": 20, "depth": 10, "fit_params": {"throat_vertical": 4, "throat_horizontal": 8, "upper_width": 14, "chamfer": 5, "chamfer_angle_deg": 30}},
+  {"type": "sq_elbow_angled_back", "name": "SA3", "width": 16, "depth": 10, "end_a": "tdc", "end_b": "flange_out", "fit_params": {"throat_vertical": 5, "throat_horizontal": 5, "chamfer": 4, "chamfer_b": 7, "angle_deg": 60}},
+  {"type": "sq_elbow_angled_back", "name": "SA4", "width": 16, "depth": 10, "seam": "butt_weld", "qty": 2, "fit_params": {"throat_vertical": 5, "throat_horizontal": 5, "chamfer": 8}},
+  {"type": "sq_elbow_angled_back", "name": "SA5", "width": 16, "depth": 10, "fit_params": {"throat_vertical": 5, "throat_horizontal": 5, "chamfer": 30}},
+  {"type": "sq_elbow_angled_back", "name": "SA6", "width": 16, "depth": 10, "fit_params": {"throat_vertical": 5, "throat_horizontal": 5}},
+  {"type": "sq_elbow_angled_back", "name": "SA7", "width": 16, "depth": 10, "fit_params": {"throat_vertical": 5, "throat_horizontal": 5, "chamfer": 4, "angle_deg": 10}},
+  {"type": "sq_elbow_angled_back", "name": "SA8", "width": 16, "depth": 10, "fit_params": {"throat_vertical": 5, "throat_horizontal": 5, "chamfer": 4, "chamfer_angle_deg": 90}},
+  {"type": "sq_elbow_angled_back", "name": "SA9", "width": 30, "depth": 10, "fit_params": {"throat_vertical": 1, "throat_horizontal": 1, "upper_width": 6, "chamfer": 2, "angle_deg": 20}}
+ ]}

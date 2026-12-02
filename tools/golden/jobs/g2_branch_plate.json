@@ -1,0 +1,8 @@
+{"job": "G2-10", "dxf": true, "notes": true,
+ "items": [
+  {"type": "branch_plate", "name": "BP1", "fit_params": {"dia": 14, "hole_dia": 6}},
+  {"type": "branch_plate", "name": "BP2", "width": 20, "depth": 12, "fit_params": {"plate_shape": "square", "hole_dia": 5, "hole_x": -4, "collar": "no"}},
+  {"type": "branch_plate", "name": "BP3", "qty": 2, "fit_params": {"plate_shape": "rect", "plate_w": 16, "plate_d": 10, "hole_dia": 6, "hole_y": 1.5, "collar_height": 3, "edge_margin": 0.5}},
+  {"type": "branch_plate", "name": "BP4", "fit_params": {"plate_shape": "oval", "dia": 10, "hole_dia": 4}},
+  {"type": "branch_plate", "name": "BP5", "width": 10, "depth": 8, "fit_params": {"plate_shape": "rect", "hole_dia": 6, "hole_x": 1}}
+ ]}

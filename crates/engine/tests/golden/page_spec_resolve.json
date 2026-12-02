@@ -1,0 +1,68 @@
+{
+ "job": "SR-1",
+ "items": [],
+ "page": {
+  "spec_resolve": [
+   {
+    "name": "P-01",
+    "status": 200,
+    "answer": "{\"item\": {\"type\": \"straight_rect\", \"name\": \"P-01\", \"width\": 20, \"depth\": 10, \"length\": 48, \"pressure\": \"2\\\" wg\", \"gauge\": \"24\", \"seam\": \"pittsburgh\", \"end_a\": \"tdc\", \"end_b\": \"tdc\", \"construction\": \"one_piece\", \"spec\": \"mk_2\"}, \"auto\": {\"spec\": {\"key\": \"mk_2\", \"label\": \"Made-up +2\", \"source\": \"pressure\", \"why\": \"the item's pressure class +2 in. w.g.\", \"pressure\": \"+2\\\" wg\", \"verify\": false}, \"fields\": {\"gauge\": {\"value\": \"24\", \"source\": \"spec\", \"why\": \"spec Made-up +2: Side A 20 x 10 is the heaviest - rect row up to 24\\\" = 24 ga\"}, \"seam\": {\"value\": \"pittsburgh\", \"source\": \"spec\", \"why\": \"spec Made-up +2: the spec's seam\"}, \"end_a\": {\"value\": \"tdc\", \"source\": \"spec\", \"why\": \"spec Made-up +2: Side A 20 x 10: rect row up to 24\\\"\"}, \"end_b\": {\"value\": \"tdc\", \"source\": \"spec\", \"why\": \"spec Made-up +2: Side B 20 x 10: rect row up to 24\\\"\"}, \"construction\": {\"value\": \"one_piece\", \"source\": \"spec\", \"why\": \"spec Made-up +2: perimeter 60\\\" unlined - style row up to 64\\\" = 1-piece wrap\"}}, \"reinforcing\": [{\"end\": \"A\", \"side\": \"width\", \"dim\": 20.0, \"row_max\": 24.0, \"shape\": \"rect\", \"joint\": {\"class\": \"B\", \"angle\": \"\", \"rods\": 0, \"rod_class\": \"\"}, \"inter\": {\"class\": \"C\", \"angle\": \"made-up C angle\", \"rods\": 0, \"spacing\": 30.0, \"sets\": 1, \"at\": [24.0]}}], \"reinforcing_words\": [\"Side A width 20\\\": joint class B; 1 intermediate set class C angle made-up C angle every 30\\\"\"], \"warnings\": []}, \"summary\": {\"gauge\": \"24 - spec Made-up +2: Side A 20 x 10 is the heaviest - rect row up to 24\\\" = 24 ga\", \"seam\": \"pittsburgh - spec Made-up +2: the spec's seam\", \"end_a\": \"tdc - spec Made-up +2: Side A 20 x 10: rect row up to 24\\\"\", \"end_b\": \"tdc - spec Made-up +2: Side B 20 x 10: rect row up to 24\\\"\", \"construction\": \"one_piece - spec Made-up +2: perimeter 60\\\" unlined - style row up to 64\\\" = 1-piece wrap\"}}"
+   },
+   {
+    "name": "P-02",
+    "status": 200,
+    "answer": "{\"item\": {\"type\": \"straight_rect\", \"name\": \"P-02\", \"width\": 30, \"depth\": 14, \"length\": 60, \"spec\": \"mk_2\", \"gauge\": \"22\", \"seam\": \"pittsburgh\", \"end_a\": \"tdf\", \"end_b\": \"tdf\", \"construction\": \"two_L\", \"liner\": \"1in liner\"}, \"auto\": {\"spec\": {\"key\": \"mk_2\", \"label\": \"Made-up +2\", \"source\": \"item\", \"why\": \"picked on the item\", \"pressure\": \"+2\\\" wg\", \"verify\": false}, \"fields\": {\"gauge\": {\"value\": \"22\", \"source\": \"spec\", \"why\": \"spec Made-up +2: Side A 30 x 14 is the heaviest - rect row up to 36\\\" = 22 ga\"}, \"seam\": {\"value\": \"pittsburgh\", \"source\": \"spec\", \"why\": \"spec Made-up +2: the spec's seam\"}, \"end_a\": {\"value\": \"tdf\", \"source\": \"spec\", \"why\": \"spec Made-up +2: Side A 30 x 14: rect row up to 36\\\"\"}, \"end_b\": {\"value\": \"tdf\", \"source\": \"spec\", \"why\": \"spec Made-up +2: Side B 30 x 14: rect row up to 36\\\"\"}, \"construction\": {\"value\": \"two_L\", \"source\": \"spec\", \"why\": \"spec Made-up +2: perimeter 88\\\" lined - style row up to 120\\\" = U + flat panel (the U + flat panel straight is not built yet - cut as L)\"}}, \"reinforcing\": [{\"end\": \"A\", \"side\": \"width\", \"dim\": 30.0, \"row_max\": 36.0, \"shape\": \"rect\", \"joint\": {\"class\": \"D\", \"angle\": \"made-up angle D\", \"rods\": 0, \"rod_class\": \"\"}, \"inter\": {\"class\": \"E\", \"angle\": \"made-up E angle\", \"rods\": 0, \"spacing\": 24.0, \"sets\": 2, \"at\": [20.0, 40.0]}}], \"reinforcing_words\": [\"Side A width 30\\\": joint class D + angle made-up angle D; 2 intermediate sets class E angle made-up E angle every 24\\\"\"], \"warnings\": []}, \"summary\": {\"gauge\": \"22 - spec Made-up +2: Side A 30 x 14 is the heaviest - rect row up to 36\\\" = 22 ga\", \"seam\": \"pittsburgh - spec Made-up +2: the spec's seam\", \"end_a\": \"tdf - spec Made-up +2: Side A 30 x 14: rect row up to 36\\\"\", \"end_b\": \"tdf - spec Made-up +2: Side B 30 x 14: rect row up to 36\\\"\", \"construction\": \"two_L - spec Made-up +2: perimeter 88\\\" lined - style row up to 120\\\" = U + flat panel (the U + flat panel straight is not built yet - cut as L)\"}}"
+   },
+   {
+    "name": "P-03",
+    "status": 200,
+    "answer": "{\"item\": {\"type\": \"straight_rect\", \"name\": \"P-03\", \"width\": 40, \"depth\": 20, \"length\": 60, \"spec\": \"mk_2\", \"gauge\": \"18\", \"seam\": \"pittsburgh\", \"end_a\": \"tdc\", \"end_b\": \"tdf\"}, \"auto\": {\"spec\": {\"key\": \"mk_2\", \"label\": \"Made-up +2\", \"source\": \"item\", \"why\": \"picked on the item\", \"pressure\": \"+2\\\" wg\", \"verify\": false}, \"fields\": {\"end_b\": {\"value\": \"tdf\", \"source\": \"spec\", \"why\": \"spec Made-up +2: Side B 40 x 20: rect row up to 48\\\"\"}}, \"reinforcing\": [{\"end\": \"A\", \"side\": \"width\", \"dim\": 40.0, \"row_max\": 48.0, \"shape\": \"rect\", \"joint\": {\"class\": \"F\", \"angle\": \"\", \"rods\": 0, \"rod_class\": \"\"}}], \"reinforcing_words\": [\"Side A width 40\\\": joint class F\"], \"warnings\": [\"seam Pittsburgh lock is rated to 22 ga and this item is 18 ga - VERIFY it forms, or pick another\", \"Side A connector TDC flange (1-7/8 roll-formed) is rated to 20 ga and this item is 18 ga - VERIFY it forms, or pick another\"]}, \"summary\": {\"end_b\": \"tdf - spec Made-up +2: Side B 40 x 20: rect row up to 48\\\"\"}}"
+   },
+   {
+    "name": "Q-01",
+    "status": 200,
+    "answer": "{\"item\": {\"type\": \"straight_rect\", \"name\": \"Q-01\", \"width\": 18, \"depth\": 14, \"length\": 100, \"spec\": \"mk_neg\", \"gauge\": \"24\"}, \"auto\": {\"spec\": {\"key\": \"mk_neg\", \"label\": \"Made-up -2\", \"source\": \"item\", \"why\": \"picked on the item\", \"pressure\": \"-2 in. w.g.\", \"verify\": true}, \"fields\": {\"gauge\": {\"value\": \"24\", \"source\": \"spec\", \"why\": \"spec Made-up -2: Side A 18 x 14 is the heaviest - rect row up to 20\\\" = 24 ga\"}}, \"reinforcing\": [{\"end\": \"A\", \"side\": \"width\", \"dim\": 18.0, \"row_max\": 20.0, \"shape\": \"rect\", \"joint\": {\"class\": \"C\", \"angle\": \"\", \"rods\": 1, \"rod_class\": \"B\"}, \"inter\": {\"class\": \"D\", \"angle\": \"\", \"rods\": 1, \"spacing\": 36.0, \"sets\": 2, \"at\": [33.3333, 66.6667]}}, {\"end\": \"A\", \"side\": \"depth\", \"dim\": 14.0, \"row_max\": 20.0, \"shape\": \"rect\", \"joint\": {\"class\": \"C\", \"angle\": \"\", \"rods\": 1, \"rod_class\": \"B\"}, \"inter\": {\"class\": \"D\", \"angle\": \"\", \"rods\": 1, \"spacing\": 36.0, \"sets\": 2, \"at\": [33.3333, 66.6667]}}], \"reinforcing_words\": [\"Side A width 18\\\": joint class C, 1 tie rod (class B with rods); 2 intermediate sets class D + 1 rod every 36\\\"\", \"Side A depth 14\\\": joint class C, 1 tie rod (class B with rods); 2 intermediate sets class D + 1 rod every 36\\\"\"], \"warnings\": [\"spec Made-up -2 is a VERIFY starter - check its rows against your own construction standard before cutting production\"]}, \"summary\": {\"gauge\": \"24 - spec Made-up -2: Side A 18 x 14 is the heaviest - rect row up to 20\\\" = 24 ga\"}}"
+   },
+   {
+    "name": "Q-02",
+    "status": 200,
+    "answer": "{\"item\": {\"type\": \"straight_rect\", \"name\": \"Q-02\", \"width\": 38, \"depth\": 30, \"length\": 100, \"spec\": \"mk_neg\", \"gauge\": \"22\", \"end_a\": \"tdf\"}, \"auto\": {\"spec\": {\"key\": \"mk_neg\", \"label\": \"Made-up -2\", \"source\": \"item\", \"why\": \"picked on the item\", \"pressure\": \"-2 in. w.g.\", \"verify\": true}, \"fields\": {\"gauge\": {\"value\": \"22\", \"source\": \"spec\", \"why\": \"spec Made-up -2: Side A 38 x 30 is the heaviest - rect row up to 40\\\" = 22 ga\"}, \"end_a\": {\"value\": \"tdf\", \"source\": \"spec\", \"why\": \"spec Made-up -2: Side A 38 x 30: rect row up to 40\\\"\"}}, \"reinforcing\": [{\"end\": \"A\", \"side\": \"width\", \"dim\": 38.0, \"row_max\": 40.0, \"shape\": \"rect\", \"joint\": {\"class\": \"E\", \"angle\": \"\", \"rods\": 2, \"rod_class\": \"\"}, \"inter\": {\"class\": \"F\", \"angle\": \"\", \"rods\": 1, \"spacing\": 48.0, \"sets\": 2, \"at\": [33.3333, 66.6667]}}, {\"end\": \"A\", \"side\": \"depth\", \"dim\": 30.0, \"row_max\": 40.0, \"shape\": \"rect\", \"joint\": {\"class\": \"E\", \"angle\": \"\", \"rods\": 1, \"rod_class\": \"\"}, \"inter\": {\"class\": \"F\", \"angle\": \"\", \"rods\": 1, \"spacing\": 48.0, \"sets\": 2, \"at\": [33.3333, 66.6667]}}], \"reinforcing_words\": [\"Side A width 38\\\": joint class E, 2 tie rods; 2 intermediate sets class F + 1 rod every 48\\\"\", \"Side A depth 30\\\": joint class E, 1 tie rod; 2 intermediate sets class F + 1 rod every 48\\\"\"], \"warnings\": [\"spec Made-up -2 is a VERIFY starter - check its rows against your own construction standard before cutting production\"]}, \"summary\": {\"gauge\": \"22 - spec Made-up -2: Side A 38 x 30 is the heaviest - rect row up to 40\\\" = 22 ga\", \"end_a\": \"tdf - spec Made-up -2: Side A 38 x 30: rect row up to 40\\\"\"}}"
+   },
+   {
+    "name": "Q-03",
+    "status": 200,
+    "answer": "{\"item\": {\"type\": \"straight_rect\", \"name\": \"Q-03\", \"width\": 38, \"depth\": 30, \"length\": 100, \"spec\": \"mk_neg\", \"gauge\": \"16\"}, \"auto\": {\"spec\": {\"key\": \"mk_neg\", \"label\": \"Made-up -2\", \"source\": \"item\", \"why\": \"picked on the item\", \"pressure\": \"-2 in. w.g.\", \"verify\": true}, \"fields\": {}, \"reinforcing\": [{\"end\": \"A\", \"side\": \"width\", \"dim\": 38.0, \"row_max\": 40.0, \"shape\": \"rect\", \"joint\": {\"class\": \"E\", \"angle\": \"\", \"rods\": 2, \"rod_class\": \"\"}, \"inter\": {\"class\": \"F\", \"angle\": \"\", \"rods\": 1, \"spacing\": 48.0, \"sets\": 2, \"at\": [33.3333, 66.6667]}}, {\"end\": \"A\", \"side\": \"depth\", \"dim\": 30.0, \"row_max\": 40.0, \"shape\": \"rect\", \"joint\": {\"class\": \"E\", \"angle\": \"\", \"rods\": 1, \"rod_class\": \"\"}, \"inter\": {\"class\": \"F\", \"angle\": \"\", \"rods\": 1, \"spacing\": 48.0, \"sets\": 2, \"at\": [33.3333, 66.6667]}}], \"reinforcing_words\": [\"Side A width 38\\\": joint class E, 2 tie rods; 2 intermediate sets class F + 1 rod every 48\\\"\", \"Side A depth 30\\\": joint class E, 1 tie rod; 2 intermediate sets class F + 1 rod every 48\\\"\"], \"warnings\": [\"spec Made-up -2 is a VERIFY starter - check its rows against your own construction standard before cutting production\"]}, \"summary\": {}}"
+   },
+   {
+    "name": "P-01",
+    "status": 200,
+    "answer": "{\"item\": {\"type\": \"straight_rect\", \"name\": \"P-01\", \"width\": 20, \"depth\": 10, \"length\": 48, \"pressure\": \"2\\\" wg\", \"gauge\": \"24\", \"seam\": \"pittsburgh\", \"end_a\": \"tdc\", \"end_b\": \"tdc\", \"construction\": \"one_piece\", \"spec\": \"mk_2\"}, \"auto\": {\"spec\": {\"key\": \"mk_2\", \"label\": \"Made-up +2\", \"source\": \"pressure\", \"why\": \"the item's pressure class +2 in. w.g.\", \"pressure\": \"+2\\\" wg\", \"verify\": false}, \"fields\": {\"gauge\": {\"value\": \"24\", \"source\": \"spec\", \"why\": \"spec Made-up +2: Side A 20 x 10 is the heaviest - rect row up to 24\\\" = 24 ga\"}, \"seam\": {\"value\": \"pittsburgh\", \"source\": \"spec\", \"why\": \"spec Made-up +2: the spec's seam\"}, \"end_a\": {\"value\": \"tdc\", \"source\": \"spec\", \"why\": \"spec Made-up +2: Side A 20 x 10: rect row up to 24\\\"\"}, \"end_b\": {\"value\": \"tdc\", \"source\": \"spec\", \"why\": \"spec Made-up +2: Side B 20 x 10: rect row up to 24\\\"\"}, \"construction\": {\"value\": \"one_piece\", \"source\": \"spec\", \"why\": \"spec Made-up +2: perimeter 60\\\" unlined - style row up to 64\\\" = 1-piece wrap\"}}, \"reinforcing\": [{\"end\": \"A\", \"side\": \"width\", \"dim\": 20.0, \"row_max\": 24.0, \"shape\": \"rect\", \"joint\": {\"class\": \"B\", \"angle\": \"\", \"rods\": 0, \"rod_class\": \"\"}, \"inter\": {\"class\": \"C\", \"angle\": \"made-up C angle\", \"rods\": 0, \"spacing\": 30.0, \"sets\": 1, \"at\": [24.0]}}], \"reinforcing_words\": [\"Side A width 20\\\": joint class B; 1 intermediate set class C angle made-up C angle every 30\\\"\"], \"warnings\": []}, \"summary\": {\"gauge\": \"24 - spec Made-up +2: Side A 20 x 10 is the heaviest - rect row up to 24\\\" = 24 ga\", \"seam\": \"pittsburgh - spec Made-up +2: the spec's seam\", \"end_a\": \"tdc - spec Made-up +2: Side A 20 x 10: rect row up to 24\\\"\", \"end_b\": \"tdc - spec Made-up +2: Side B 20 x 10: rect row up to 24\\\"\", \"construction\": \"one_piece - spec Made-up +2: perimeter 60\\\" unlined - style row up to 64\\\" = 1-piece wrap\"}}"
+   },
+   {
+    "name": "R-9",
+    "status": 200,
+    "answer": "{\"item\": {\"name\": \"R-9\", \"type\": \"straight_rect\", \"width\": 20, \"depth\": 10, \"length\": 48}, \"auto\": null, \"summary\": {}}"
+   },
+   {
+    "name": "",
+    "status": 400,
+    "answer": "{\"error\": \"/api/spec_resolve needs {item: {...}}\", \"kind\": \"job\"}"
+   },
+   {
+    "name": "",
+    "status": 400,
+    "answer": "{\"error\": \"/api/spec_resolve needs a set of named values, not a list\", \"kind\": \"job\"}"
+   },
+   {
+    "name": "",
+    "status": 400,
+    "answer": "{\"error\": \"/api/spec_resolve needs {item: {...}}\", \"kind\": \"job\"}"
+   },
+   {
+    "name": "R-10",
+    "status": 400,
+    "answer": "{\"error\": \"R-10: spec 'nope' is not in the shop standards (the specs are: mk_2, mk_2_ss, mk_deep, mk_neg)\", \"kind\": \"job\"}"
+   }
+  ]
+ }
+}

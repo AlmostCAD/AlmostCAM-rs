@@ -1,0 +1,18 @@
+{
+ "job": "T-771",
+ "items": [],
+ "qr": [
+  "1001-00001",
+  "HELLO WORLD 12345 ABCDEF",
+  "0123456789012345678901234567890123",
+  "{\"job\":\"T-770\",\"pc\":\"A-01-1\",\"item\":\"A-01\",\"dims\":\"20 x 12 x 48\",\"ga\":\"24\",\"ci\":\"S & D\",\"co\":\"S & D\",\"drv\":\"12\",\"loc\":\"2 / SA-1\",\"prog\":\"T-770-001.cnc\",\"seq\":\"00001\",\"sg\":\"female+male\",\"sm\":\"PITTS\",\"dwg\":\"M-201\",\"chg\":\"CO-3\"}",
+  "caf\u00e9 r\u00e9sum\u00e9 lap seam 3/4",
+  "duct \u2192 coil",
+  "abcdefghijklmnopq",
+  "xxxxxxxxxxxxxxxxx",
+  "yyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyy",
+  "zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz",
+  "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+  "99999999999999999999999999999999999999999"
+ ]
+}

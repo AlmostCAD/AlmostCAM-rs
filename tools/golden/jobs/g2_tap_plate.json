@@ -1,0 +1,9 @@
+{"job": "G2-48", "dxf": true, "notes": true,
+ "items": [
+  {"type": "tap_plate", "name": "TP1", "width": 16, "length": 12, "fit_params": {"hole_dia": 8}},
+  {"type": "tap_plate", "name": "TP2", "width": 20, "length": 14, "fit_params": {"hole_w": 10, "hole_h": 6, "hole_x": 8, "collar_length": 3}},
+  {"type": "tap_plate", "name": "TP3", "width": 14, "length": 14, "end_a": "s_and_drive", "qty": 2, "fit_params": {"hole_dia": 6, "collar": "no"}},
+  {"type": "tap_plate", "name": "TP4", "width": 14, "length": 14, "fit_params": {"hole_dia": 6, "hole_y": 1}},
+  {"type": "tap_plate", "name": "TP5", "width": 14, "fit_params": {"hole_dia": 6}},
+  {"type": "tap_plate", "name": "TP6", "width": 14, "length": 14, "fit_params": {"hole_shape": "rect", "hole_h": 4}}
+ ]}

@@ -1,0 +1,42 @@
+{
+ "job": "PG-LICENSE",
+ "items": [],
+ "page": {
+  "license": {
+   "keys": [
+    "status",
+    "enforced",
+    "licensee",
+    "tier",
+    "seats",
+    "expires",
+    "days_left",
+    "machine_match",
+    "grace_days_left",
+    "reason",
+    "path",
+    "machine",
+    "card_title",
+    "help",
+    "help_short",
+    "turn_on"
+   ],
+   "values": {
+    "status": "unrestricted",
+    "enforced": false,
+    "licensee": "",
+    "tier": "",
+    "seats": 0,
+    "expires": "",
+    "days_left": null,
+    "machine_match": null,
+    "grace_days_left": null,
+    "reason": "licensing is off in this build - every feature and every cut program is available",
+    "path": "",
+    "machine": "",
+    "card_title": "LICENSE \u2014 OFF IN THIS BUILD",
+    "help_short": "licensing is off in this build"
+   }
+  }
+ }
+}

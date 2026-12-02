@@ -1,0 +1,6 @@
+/target
+*.dxf
+*.nc
+__pycache__/
+/dump-windows.log
+/trace/

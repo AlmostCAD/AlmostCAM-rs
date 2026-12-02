@@ -1,0 +1,10 @@
+{"job": "G2-15", "dxf": true, "notes": true,
+ "items": [
+  {"type": "oval_to_round_breeches", "name": "OR1", "width": 24, "depth": 10, "fit_params": {"dia_left": 10, "angle_left": 30}},
+  {"type": "oval_to_round_breeches", "name": "OR2", "width": 30, "depth": 12, "length": 20, "end_a": "s_and_drive", "fit_params": {"dia_left": 12, "dia_right": 9, "angle_left": 25, "angle_right": 40}},
+  {"type": "oval_to_round_breeches", "name": "OR3", "width": 24, "depth": 10, "qty": 2, "fit_params": {"dia_left": 9, "angle_left": 35, "construction": "T3"}},
+  {"type": "oval_to_round_breeches", "name": "OR4", "width": 24, "depth": 10, "fit_params": {"width_left": 12, "angle_left": 30}},
+  {"type": "oval_to_round_breeches", "name": "OR5", "width": 24, "depth": 10, "fit_params": {"dia_left": 10}},
+  {"type": "oval_to_round_breeches", "name": "OR6", "width": 24, "depth": 10, "fit_params": {"dia_left": 10, "angle_left": 30, "dia_right": 0}},
+  {"type": "oval_to_round_breeches", "name": "OR7", "width": 24, "depth": 10, "length": 5, "fit_params": {"dia_left": 10, "angle_left": 30}}
+ ]}

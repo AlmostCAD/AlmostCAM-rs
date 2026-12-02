@@ -1,0 +1,14 @@
+{"job": "G2-49", "dxf": true, "notes": true,
+ "standards": {"ends": {"s_and_drive": {"design_inset": 0.625}}},
+ "items": [
+  {"type": "damper_sleeve_rect", "name": "DS1", "width": 20, "depth": 12, "length": 16, "fit_params": {"blades": 2, "shaft_dia": 0.5}},
+  {"type": "damper_sleeve_rect", "name": "DS2", "width": 24, "depth": 18, "length": 20, "end_a": "tdc", "end_b": "raw", "fit_params": {"blades": 3, "action": "opposed", "shaft_dia": 0.375, "shaft_x": 8}},
+  {"type": "damper_sleeve_rect", "name": "DS3", "width": 20, "depth": 12, "depth2": 16, "length": 18, "fit_params": {"blades": 2, "shaft_dia": 0.5}},
+  {"type": "damper_sleeve_rect", "name": "DS4", "width": 16, "depth": 10, "depth2": 8, "length": 14, "qty": 2, "fit_params": {"blades": 1, "shaft_dia": 0.5, "shaft_x": 6}},
+  {"type": "damper_sleeve_rect", "name": "DS5", "width": 16, "depth": 10, "length": 14, "fit_params": {"blades": 2.5, "shaft_dia": 0.5}},
+  {"type": "damper_sleeve_rect", "name": "DS6", "width": 16, "depth": 10, "length": 14, "fit_params": {"blades": 2, "action": "twist", "shaft_dia": 0.5}},
+  {"type": "damper_sleeve_rect", "name": "DS7", "width": 16, "depth": 10, "length": 14, "fit_params": {"blades": 2}},
+  {"type": "damper_sleeve_rect", "name": "DS8", "width": 16, "depth": 10, "width2": 14, "length": 14, "fit_params": {"blades": 2, "shaft_dia": 0.5}},
+  {"type": "damper_sleeve_rect", "name": "DS9", "width": 16, "depth": 30, "length": 14, "fit_params": {"blades": 1, "shaft_dia": 0.5}},
+  {"type": "damper_sleeve_rect", "name": "DS10", "width": 16, "depth": 4, "length": 14, "fit_params": {"blades": 3, "shaft_dia": 0.5}}
+ ]}

@@ -1,0 +1,12 @@
+{"job": "T-510", "dxf": true, "items": [
+ {"type": "straight_rect", "name": "J1", "width": 70, "depth": 20, "length": 48, "split": true},
+ {"type": "straight_rect", "name": "J2", "width": 70, "depth": 64, "length": 30, "fit_params": {"split": "yes"}},
+ {"type": "straight_rect", "name": "J3", "width": 20, "depth": 12, "length": 48, "split": 1},
+ {"type": "straight_rect", "name": "J4", "width": 130, "depth": 20, "length": 36, "split": "True"},
+ {"type": "straight_rect", "name": "J5", "width": 40, "depth": 20, "length": 48, "construction": "four_panel", "split": true},
+ {"type": "straight_rect", "name": "J6", "width": 70, "depth": 20, "length": 40, "seam": "button_punch", "seam_hand": "reversed", "qty": 2, "split": true},
+ {"type": "straight_rect", "name": "J7", "width": 70, "depth": 20, "length": 59, "split": true},
+ {"type": "straight_rect", "name": "J8", "width": 70, "depth": 30, "length": 40, "end_a": "tdc", "end_b": "tdf", "split": true},
+ {"type": "straight_rect", "name": "J9", "width": 70, "depth": 20, "length": 48, "split": "no"},
+ {"type": "straight_rect", "name": "J10", "width": 59, "depth": 20, "length": 48, "split": true}
+]}

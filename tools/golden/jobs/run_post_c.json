@@ -1,0 +1,17 @@
+{"job": "PC-1", "machine": "shop-c", "run": {},
+ "standards": {"machines": {"shop-c": {"extends": "plasma-b", "label": "Shop C (mm, moves)",
+   "units": "mm", "decimals": 2, "positioning": "incremental", "arc_centers": "absolute", "eol": "\r\n",
+   "line_numbers": {"on": false}, "full_circle": "one_block",
+   "codes": {"header": ["G90", "G21"], "circle_cw": "G02 I{i} J{j}", "circle_ccw": "G03 I{i} J{j}", "dwell": null},
+   "feeds": {"default": 155.5},
+   "shear": {"mode": "always"},
+   "cut": {"order": "part", "lead_in": {"type": "arc", "length": 0.25, "radius": 0.1, "angle_deg": 90},
+           "lead_out": {"type": "line", "length": 0.1}, "lead_placement": {"start": "as_drawn", "clearance": 0},
+           "segment_speed": []},
+   "kerf": {"mode": "software", "width": 0.05}}}},
+ "items": [
+  {"type": "straight_rect", "name": "C-01", "width": 14, "depth": 10, "length": 30, "construction": "two_L", "gauge": "24"},
+  {"type": "radius_elbow", "name": "C-02", "width": 12, "depth": 8, "gauge": "24", "fit_params": {"throat": 4, "angle": 45}},
+  {"type": "blank", "name": "C-03", "width": 16, "length": 20, "gauge": "24", "cutouts": [
+    {"shape": "circle", "x": 5, "y": 6, "dia": 3}, {"shape": "rect", "x": 12, "y": 8, "w": 4, "h": 3}]}
+ ]}

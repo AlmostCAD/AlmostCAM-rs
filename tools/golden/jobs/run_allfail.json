@@ -1,0 +1,4 @@
+{"job": "T-973", "run": {"skip_failed": true}, "items": [
+ {"type": "straight_rect", "name": "F1", "width": 12, "depth": 8, "length": 0.5},
+ {"type": "cone", "name": "F2"}
+]}

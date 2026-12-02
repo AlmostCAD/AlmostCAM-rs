@@ -1,0 +1,11 @@
+{"job": "CA-1", "dxf": true, "notes": true,
+ "items": [
+  {"type": "curb_adapter", "name": "CA1", "width": 40, "depth": 32, "gauge": "18", "fit_params": {"w2": 22, "d2": 18}},
+  {"type": "curb_adapter", "name": "CA2", "width": 36, "depth": 36, "gauge": "16", "fit_params": {"w2": 30, "d2": 24, "rise": 0.75, "band_outer": 2.5, "band_inner": 1.5, "direction": "UP"}},
+  {"type": "curb_adapter", "width": 28, "depth": 20, "qty": 2, "fit_params": {"w2": 20, "d2": 14, "direction": "down"}},
+  {"type": "curb_adapter", "name": "CA4", "width": 28, "depth": 20, "fit_params": {"w2": 30, "d2": 14}},
+  {"type": "curb_adapter", "name": "CA5", "width": 28, "depth": 20, "fit_params": {"w2": 20}},
+  {"type": "curb_adapter", "name": "CA6", "width": 28, "depth": 20, "fit_params": {"w2": 20, "d2": 14, "rise": -1}},
+  {"type": "curb_adapter", "name": "CA7", "width": 28, "depth": 20, "fit_params": {"w2": 20, "d2": 14, "direction": "sideways"}},
+  {"type": "curb_adapter", "name": "CA8", "width": 28, "depth": 20, "fit_params": {"w2": 20, "d2": 14, "band_outer": -2}}
+ ]}

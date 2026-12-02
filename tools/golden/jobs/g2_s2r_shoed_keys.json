@@ -1,0 +1,5 @@
+{"job": "G2-76", "dxf": true, "notes": true,
+ "standards": {"round_branch": {"shoe_lead": 0}},
+ "items": [
+  {"type": "s2r_shoed", "name": "SK1", "width": 20, "depth": 12, "length": 14, "end_a": "s_and_drive", "fit_params": {"dia": 10}}
+ ]}

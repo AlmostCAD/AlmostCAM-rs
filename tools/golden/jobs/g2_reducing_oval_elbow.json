@@ -1,0 +1,12 @@
+{"job": "G2-22", "dxf": true, "notes": true,
+ "items": [
+  {"type": "reducing_oval_elbow", "name": "RO1", "width": 20, "depth": 10, "width2": 16, "depth2": 8},
+  {"type": "reducing_oval_elbow", "name": "RO2", "width": 8, "depth": 16, "end_a": "raw", "end_b": "s_slip", "fit_params": {"width2": 6, "depth2": 12, "angle": 60, "pieces": 4, "radius": 14, "lap": 0.25}},
+  {"type": "reducing_oval_elbow", "name": "RO3", "width": 24, "depth": 12, "width2": 18, "depth2": 12, "qty": 2, "end_a": "raw", "end_b": "raw", "fit_params": {"angle": 45, "throat": 8}},
+  {"type": "reducing_oval_elbow", "name": "RO4", "width": 18, "depth": 10, "width2": 12, "depth2": 10, "end_a": "raw", "end_b": "raw", "fit_params": {"pieces": 2, "radius": 20}},
+  {"type": "reducing_oval_elbow", "name": "RO5", "width": 12, "depth": 12, "width2": 10, "depth2": 8},
+  {"type": "reducing_oval_elbow", "name": "RO6", "width": 20, "depth": 10, "width2": 8, "depth2": 16},
+  {"type": "reducing_oval_elbow", "name": "RO7", "width": 20, "depth": 10, "width2": 20, "depth2": 10},
+  {"type": "reducing_oval_elbow", "name": "RO8", "width": 20, "depth": 10, "width2": 16, "depth2": 8, "fit_params": {"radius": 9}},
+  {"type": "reducing_oval_elbow", "name": "RO9", "width": 20, "depth": 10, "depth2": 8}
+ ]}

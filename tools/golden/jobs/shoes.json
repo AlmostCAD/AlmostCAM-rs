@@ -1,0 +1,14 @@
+{"job": "T-1400", "items": [
+ {"type": "shoe_tap", "name": "H1", "fit_params": {"dia": 8, "trunk_dia": 20, "straight_extra": 4}},
+ {"type": "shoe_tap", "name": "H2", "fit_params": {"dia": 6, "trunk_dia": 14, "straight_extra": 3, "shoe_lead": 2, "shoe_height": 3, "collar_lap": 0.75}, "seam": "button_punch", "end_a": "crimp", "qty": 2},
+ {"type": "shoe_tap", "name": "H3", "fit_params": {"dia": 10, "style": "boot"}},
+ {"type": "shoe_tap", "name": "H4", "fit_params": {"dia": 8, "trunk_dia": 18, "style": "tilted", "angle_deg": 30, "straight_extra": 5}},
+ {"type": "shoe_tap", "name": "H5", "fit_params": {"dia": 8, "trunk_dia": 18, "style": "tilted", "angle_deg": 30}},
+ {"type": "shoe_tap", "name": "H6", "fit_params": {"dia": 12, "trunk_dia": 12}},
+ {"type": "shoe_tap", "name": "H7", "fit_params": {"dia": 14, "trunk_dia": 10}},
+ {"type": "shoe_tap", "name": "H8", "fit_params": {"dia": 30, "trunk_dia": 40, "straight_extra": 6}},
+ {"type": "shoe_tap", "name": "H9", "fit_params": {"dia": 70, "angle_deg": 20, "straight_extra": 4}},
+ {"type": "shoe_tap", "name": "H10", "fit_params": {"dia": 8, "angle_deg": 30, "straight_extra": 3}},
+ {"type": "shoe_tap", "name": "H11", "fit_params": {"dia": 9, "trunk_dia": 16, "style": "side"}},
+ {"type": "shoe_tap", "fit_params": {"dia": 5, "trunk_dia": 12, "straight_extra": 2, "attach": 0.5}}
+]}

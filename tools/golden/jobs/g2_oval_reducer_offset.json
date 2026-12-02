@@ -1,0 +1,8 @@
+{"job": "G2-24", "dxf": true, "notes": true,
+ "items": [
+  {"type": "oval_reducer_offset", "name": "OR1", "width": 24, "depth": 12, "width2": 18, "depth2": 10, "length": 16, "fit_params": {"offset_x": 3}},
+  {"type": "oval_reducer_offset", "name": "OR2", "width": 30, "depth": 10, "end_a": "s_slip", "end_b": "raw", "offset_y": -1, "fit_params": {"width2": 14, "depth2": 14, "length": 20}},
+  {"type": "oval_reducer_offset", "name": "OR3", "width": 20, "depth": 8, "width2": 16, "depth2": 8, "length": 10, "qty": 2},
+  {"type": "oval_reducer_offset", "name": "OR4", "width": 60, "depth": 12, "width2": 8, "depth2": 6, "length": 3},
+  {"type": "oval_reducer_offset", "name": "OR5", "width": 24, "depth": 12, "width2": 18, "length": 16}
+ ]}

@@ -1,0 +1,7 @@
+{"job": "T-952", "gauge": "24", "nest": true, "standards": {"cam": {"coil_edge_margin": 0.0}}, "items": [
+ {"type": "straight_rect", "name": "C1", "width": 16, "depth": 10, "length": 59, "qty": 2},
+ {"type": "straight_rect", "name": "C2", "width": 30, "depth": 20, "length": 30},
+ {"type": "straight_rect", "name": "C4", "width": 14, "depth": 10, "length": 56.25, "end_a": "tdc", "end_b": "tdc", "construction": "two_L"},
+ {"type": "straight_rect", "name": "C5", "width": 12, "depth": 8, "length": 58, "end_a": "pocket_2", "end_b": "raw", "construction": "one_piece"},
+ {"type": "radius_elbow", "name": "C3", "width": 10, "depth": 8, "fit_params": {"throat": 6, "angle": 90}}
+]}

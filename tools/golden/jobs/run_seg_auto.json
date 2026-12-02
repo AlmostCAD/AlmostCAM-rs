@@ -1,0 +1,8 @@
+{"job": "SG-3", "run": {"skip_failed": true},
+ "standards": {"segmenting": {"method": "auto", "seam": "seg_pittsburgh"}},
+ "items": [
+  {"type": "blank", "name": "A-01", "width": 40, "length": 150, "gauge": "24"},
+  {"type": "blank", "name": "A-02", "width": 70, "length": 200, "gauge": "24"},
+  {"type": "blank", "name": "A-03", "width": 40, "length": 150, "gauge": "24", "fit_params": {"segmenting": "off"}},
+  {"type": "straight_rect", "name": "A-04", "width": 10, "depth": 6, "length": 24, "gauge": "24", "route": "coil_line", "end_a": "raw", "end_b": "raw", "construction": "one_piece"}
+ ]}

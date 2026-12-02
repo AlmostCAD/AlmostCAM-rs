@@ -1,0 +1,764 @@
+{
+ "about": "Neutral starting standards for AlmostCAM: conservative placeholder numbers, every one to be checked (verify) against a first article before production. A shop's own standards file, with the same keys, is loaded instead when present.",
+ "gauge_tables": {
+  "_default": "galvanized",
+  "galvanized": {
+   "30": 0.0157,
+   "28": 0.0187,
+   "26": 0.0217,
+   "24": 0.0276,
+   "22": 0.0336,
+   "20": 0.0396,
+   "18": 0.0516,
+   "16": 0.0635
+  },
+  "steel_uncoated": {
+   "26": 0.0179,
+   "24": 0.0239,
+   "22": 0.0299,
+   "20": 0.0359,
+   "18": 0.0478,
+   "16": 0.0598,
+   "14": 0.0747
+  },
+  "stainless": {
+   "16": 0.0625,
+   "18": 0.05,
+   "20": 0.0375,
+   "22": 0.0312,
+   "24": 0.025,
+   "26": 0.0187,
+   "28": 0.0156
+  },
+  "black_iron": {
+   "8": 0.164,
+   "10": 0.135,
+   "12": 0.105,
+   "14": 0.075,
+   "16": 0.06,
+   "18": 0.048,
+   "20": 0.036,
+   "22": 0.03,
+   "24": 0.024,
+   "26": 0.018,
+   "28": 0.015
+  },
+  "aluminum": {
+   "12": 0.0808,
+   "14": 0.0641,
+   "16": 0.0508,
+   "18": 0.0403,
+   "20": 0.032,
+   "22": 0.0253,
+   "24": 0.0201
+  }
+ },
+ "materials": {
+  "_note": "Per-material gauge tables: thickness in inches and lb_sqft weight are standard sheet values and drive the weight rollup; feed in ipm is a placeholder - set your own per material and gauge (galvanized cuts at cam.feeds_by_gauge).",
+  "galvanized": {
+   "label": "Galvanized",
+   "gauges": {
+    "8": {
+     "thickness": 0.168,
+     "lb_sqft": 6.875,
+     "feed": null
+    },
+    "10": {
+     "thickness": 0.138,
+     "lb_sqft": 5.871,
+     "feed": null
+    },
+    "12": {
+     "thickness": 0.108,
+     "lb_sqft": 4.531,
+     "feed": null
+    },
+    "14": {
+     "thickness": 0.079,
+     "lb_sqft": 3.281,
+     "feed": 80
+    },
+    "16": {
+     "thickness": 0.064,
+     "lb_sqft": 2.656,
+     "feed": 100
+    },
+    "18": {
+     "thickness": 0.052,
+     "lb_sqft": 2.156,
+     "feed": 150
+    },
+    "20": {
+     "thickness": 0.04,
+     "lb_sqft": 1.656,
+     "feed": 175
+    },
+    "22": {
+     "thickness": 0.034,
+     "lb_sqft": 1.406,
+     "feed": 200
+    },
+    "24": {
+     "thickness": 0.028,
+     "lb_sqft": 1.156,
+     "feed": 250
+    },
+    "26": {
+     "thickness": 0.022,
+     "lb_sqft": 0.906,
+     "feed": 300
+    },
+    "28": {
+     "thickness": 0.019,
+     "lb_sqft": 0.781,
+     "feed": null
+    }
+   }
+  },
+  "stainless": {
+   "label": "Stainless",
+   "gauges": {
+    "16": {
+     "thickness": 0.06,
+     "lb_sqft": 2.52,
+     "feed": null
+    },
+    "18": {
+     "thickness": 0.048,
+     "lb_sqft": 2.016,
+     "feed": 150
+    },
+    "20": {
+     "thickness": 0.036,
+     "lb_sqft": 1.512,
+     "feed": 175
+    },
+    "22": {
+     "thickness": 0.03,
+     "lb_sqft": 1.26,
+     "feed": 200
+    },
+    "24": {
+     "thickness": 0.024,
+     "lb_sqft": 1.008,
+     "feed": 250
+    },
+    "26": {
+     "thickness": 0.019,
+     "lb_sqft": 0.788,
+     "feed": 300
+    },
+    "28": {
+     "thickness": 0.016,
+     "lb_sqft": 0.656,
+     "feed": null
+    }
+   }
+  },
+  "black_iron": {
+   "label": "Black Iron",
+   "gauges": {
+    "8": {
+     "thickness": 0.164,
+     "lb_sqft": 6.875,
+     "feed": 40
+    },
+    "10": {
+     "thickness": 0.135,
+     "lb_sqft": 5.625,
+     "feed": 50
+    },
+    "12": {
+     "thickness": 0.105,
+     "lb_sqft": 4.375,
+     "feed": 60
+    },
+    "14": {
+     "thickness": 0.075,
+     "lb_sqft": 3.125,
+     "feed": 80
+    },
+    "16": {
+     "thickness": 0.06,
+     "lb_sqft": 2.5,
+     "feed": 100
+    },
+    "18": {
+     "thickness": 0.048,
+     "lb_sqft": 2.0,
+     "feed": 150
+    },
+    "20": {
+     "thickness": 0.036,
+     "lb_sqft": 1.5,
+     "feed": 175
+    },
+    "22": {
+     "thickness": 0.03,
+     "lb_sqft": 1.25,
+     "feed": 200
+    },
+    "24": {
+     "thickness": 0.024,
+     "lb_sqft": 1.0,
+     "feed": 250
+    },
+    "26": {
+     "thickness": 0.018,
+     "lb_sqft": 0.75,
+     "feed": 300
+    },
+    "28": {
+     "thickness": 0.015,
+     "lb_sqft": 0.625,
+     "feed": 300
+    }
+   }
+  },
+  "aluminum": {
+   "label": "Aluminum",
+   "gauges": {
+    "12": {
+     "thickness": 0.09,
+     "lb_sqft": 1.287,
+     "feed": null
+    },
+    "14": {
+     "thickness": 0.08,
+     "lb_sqft": 1.139,
+     "feed": null
+    },
+    "16": {
+     "thickness": 0.063,
+     "lb_sqft": 0.898,
+     "feed": 100
+    },
+    "18": {
+     "thickness": 0.05,
+     "lb_sqft": 0.713,
+     "feed": null
+    },
+    "20": {
+     "thickness": 0.04,
+     "lb_sqft": 0.57,
+     "feed": 175
+    },
+    "22": {
+     "thickness": 0.032,
+     "lb_sqft": 0.456,
+     "feed": 200
+    },
+    "24": {
+     "thickness": 0.025,
+     "lb_sqft": 0.356,
+     "feed": 250
+    }
+   }
+  }
+ },
+ "sq2r": {
+  "_note": "Square-to-round collar strip - generic placeholder values, verify against your shop before cutting. collar_markers true adds a second witness-marker inset (collar_lap_margin_b); false cuts a plain collar.",
+  "collar_height": 2.501,
+  "collar_lap": 0.5,
+  "collar_lap_margin_a": 0.125,
+  "collar_lap_margin_b": 0.03125,
+  "collar_lap_lean_deg": 2.0,
+  "collar_markers": false,
+  "verify": true,
+  "chords_per_inch": 4.0,
+  "chords_min": 40,
+  "chords_max": 64,
+  "brake_apex_overshoot": 0.0,
+  "split_chord_extra": 0.0,
+  "min_chord": 0.0,
+  "_u_half": "NEUTRAL: the U half is the exact fan triangulation with chords per half = clamp(round(chords_per_inch x max(W, D, dia)), chords_min, chords_max) of true chords at the collar dia; brake_apex_overshoot / split_chord_extra / min_chord are shop-software quirks (0 = the clean development) - VERIFY against your shop's own cut files."
+ },
+ "bend": {
+  "inside_radius_mode": "equal_thickness",
+  "inside_radius_fixed": 0.0625,
+  "k_factor_brake": 0.42,
+  "k_factor_roll": 0.5
+ },
+ "geometry": {
+  "arc_constant": 1.5707963267948966
+ },
+ "seams": {
+  "pittsburgh": {
+   "label": "Pittsburgh lock",
+   "allow_a": 1.0,
+   "allow_b": 0.25,
+   "forms_corner": true,
+   "taper_deg": 10.0,
+   "verify": true
+  },
+  "button_punch": {
+   "label": "Button punch snaplock",
+   "allow_a": 1.0,
+   "allow_b": 1.0,
+   "forms_corner": true,
+   "taper_deg": 10.0,
+   "verify": true
+  },
+  "grooved": {
+   "label": "Grooved seam (round longitudinal)",
+   "allow_a": 0.375,
+   "allow_b": 0.375,
+   "forms_corner": false,
+   "taper_deg": 10.0,
+   "verify": true
+  },
+  "butt_weld": {
+   "label": "Butt weld",
+   "allow_a": 0.0,
+   "allow_b": 0.0,
+   "forms_corner": true,
+   "taper_deg": 0.0,
+   "verify": false
+  },
+  "open": {
+   "label": "No seam (open blank)",
+   "allow_a": 0.0,
+   "allow_b": 0.0,
+   "forms_corner": false,
+   "taper_deg": 0.0,
+   "verify": false
+  },
+  "lg_pittsburgh": {
+   "label": "Large Pittsburgh",
+   "allow_a": 1.375,
+   "allow_b": 0.375,
+   "forms_corner": true,
+   "taper_deg": 10.0,
+   "verify": true
+  },
+  "lap_weld": {
+   "label": "Lap seam (spot welded)",
+   "allow_a": 1.0,
+   "allow_b": 0.0,
+   "forms_corner": true,
+   "taper_deg": 10.0,
+   "verify": true
+  },
+  "sq2r_half_lap": {
+   "label": "1/2\" Lap (sq-to-round)",
+   "allow_a": 0.5,
+   "allow_b": 0.0,
+   "forms_corner": false,
+   "taper_deg": 10.0,
+   "verify": true
+  },
+  "standing_seam": {
+   "label": "Standing seam 1in",
+   "allow_a": 1.0,
+   "allow_b": 1.0,
+   "height": 1.0,
+   "forms_corner": false,
+   "joins": "face",
+   "verify": true
+  }
+ },
+ "ends": {
+  "s_and_drive": {
+   "label": "Slip & Drive",
+   "allow": 0.5,
+   "notch_splay_deg": 15.0,
+   "notch_chamfer_45": 0.0,
+   "end_cutback": 0.0,
+   "verify": true,
+   "corner_relief": {
+    "cutback": 0.3,
+    "diag_h": 0.5,
+    "diag_deg": 30.0,
+    "wall_h": 1.125,
+    "taper_deg": 15.0
+   },
+   "free_end_relief": {
+    "lead": 0.5,
+    "lead_deg": 20.0,
+    "diag_deg": 30.0,
+    "jog": 0.0,
+    "verify": true
+   }
+  },
+  "tdf": {
+   "label": "TDF flange (1-1/4 roll-formed)",
+   "allow": 1.25,
+   "notch_splay_deg": 5.0,
+   "notch_chamfer_45": 0.313,
+   "end_cutback": 2.0,
+   "verify": true,
+   "seam_setback": 2.0
+  },
+  "pocket_2": {
+   "label": "2 inch standing/pocket edge",
+   "allow": 2.0,
+   "notch_splay_deg": 2.0,
+   "notch_chamfer_45": 0.0,
+   "end_cutback": 0.0,
+   "verify": true
+  },
+  "edge_3_4": {
+   "label": "3/4 folded edge",
+   "allow": 0.75,
+   "notch_splay_deg": 2.0,
+   "notch_chamfer_45": 0.0,
+   "end_cutback": 0.0,
+   "verify": true
+  },
+  "raw": {
+   "label": "Raw edge",
+   "allow": 0.0,
+   "nick": true,
+   "verify": true
+  },
+  "drive": {
+   "label": "Drive cleat edge (5/8 fold)",
+   "allow": 0.5,
+   "notch_splay_deg": 15.0,
+   "notch_chamfer_45": 0.0,
+   "end_cutback": 0.0,
+   "verify": true,
+   "corner_relief": {
+    "cutback": 0.3,
+    "diag_h": 0.5,
+    "diag_deg": 30.0,
+    "wall_h": 1.125,
+    "taper_deg": 15.0
+   },
+   "hidden": true
+  },
+  "s_slip": {
+   "label": "S / slip edge (no added metal)",
+   "allow": 0.0,
+   "nick": true,
+   "verify": true,
+   "hidden": true
+  },
+  "tdc": {
+   "label": "TDC flange (1-7/8 roll-formed)",
+   "allow": 1.875,
+   "notch_splay_deg": 5.0,
+   "notch_chamfer_45": 0.313,
+   "end_cutback": 2.0,
+   "seam_setback": 2.0,
+   "verify": true
+  },
+  "crimp": {
+   "label": "Crimped end",
+   "allow": 0.0,
+   "verify": true,
+   "hidden": true
+  },
+  "flange_angle": {
+   "label": "Bolted angle flange",
+   "allow": 0.0,
+   "verify": false,
+   "hidden": true
+  },
+  "bar_slip": {
+   "label": "Bar slip (5/8 fold)",
+   "allow": 0.625,
+   "notch_splay_deg": 15.0,
+   "notch_chamfer_45": 0.0,
+   "end_cutback": 0.0,
+   "verify": true
+  },
+  "pocket_lock": {
+   "label": "Pocket lock (1 inch)",
+   "allow": 1.0,
+   "notch_splay_deg": 2.0,
+   "notch_chamfer_45": 0.0,
+   "end_cutback": 0.0,
+   "verify": true
+  },
+  "hammer_lock": {
+   "label": "Hammer lock (2 inch)",
+   "allow": 2.0,
+   "notch_splay_deg": 2.0,
+   "notch_chamfer_45": 0.0,
+   "end_cutback": 0.0,
+   "verify": true
+  },
+  "clinch_lock": {
+   "label": "Clinch lock (2-1/4)",
+   "allow": 2.25,
+   "notch_splay_deg": 2.0,
+   "notch_chamfer_45": 0.0,
+   "end_cutback": 0.0,
+   "verify": true
+  },
+  "hem_half": {
+   "label": "1/2 inch hem",
+   "allow": 0.5,
+   "notch_splay_deg": 10.0,
+   "notch_chamfer_45": 0.0,
+   "end_cutback": 0.0,
+   "verify": true
+  },
+  "flange_relief": {
+   "label": "1-1/4 flange, relief corners (broken wrapper)",
+   "allow": 1.25,
+   "notch_splay_deg": 5.0,
+   "notch_chamfer_45": 0.3125,
+   "end_cutback": 0.0,
+   "corner_relief3": {
+    "half_splay_deg": 15.0,
+    "plateau_len": 0.5625,
+    "plateau_lean_deg": 2.0,
+    "diag_len": 0.65,
+    "diag_deg": 30.0
+   },
+   "verify": true,
+   "hidden": true
+  },
+  "lap_weld": {
+   "label": "1 in lap edge (spot welded)",
+   "allow": 1.0,
+   "notch_splay_deg": 0.0,
+   "notch_chamfer_45": 0.0,
+   "end_cutback": 0.0,
+   "nick": false,
+   "verify": true,
+   "lap_free_corner": {
+    "leg": 0.3178,
+    "landing": 0.1815,
+    "taper_deg": 5.0,
+    "verify": true
+   }
+  },
+  "flange_out": {
+   "label": "Raw flange, bent out",
+   "allow": 1.0,
+   "depth_choices": [
+    0.5,
+    0.75,
+    1.0,
+    1.5,
+    2.0
+   ],
+   "notch_splay_deg": 2.0,
+   "notch_chamfer_45": 0.0,
+   "end_cutback": 0.0,
+   "corner_clip_45": true,
+   "verify": true,
+   "strip_end_taper_deg": 10.0,
+   "corner_clip_45_max_depth": 1.0
+  },
+  "flange_in": {
+   "label": "Raw flange, bent in",
+   "allow": 1.0,
+   "depth_choices": [
+    0.5,
+    0.75,
+    1.0,
+    1.5,
+    2.0
+   ],
+   "notch_splay_deg": 2.0,
+   "notch_chamfer_45": 0.0,
+   "end_cutback": 0.0,
+   "corner_clip_45": true,
+   "verify": true
+  }
+ },
+ "elbow": {
+  "wrapper_lap": 0.125,
+  "wrapper_end_relief_deg": 2.0,
+  "verify": true,
+  "seam_tab_net_overhang": 0.05,
+  "cheek_end_relief": {
+   "wall_len": 0.5625,
+   "wall_lean_deg": 2.0,
+   "diag_len": 0.65,
+   "diag_deg": 30.0,
+   "verify": true,
+   "hinge_len": 0.3238,
+   "hinge_deg": 116.8,
+   "panel_edge_inset": 0.313
+  }
+ },
+ "cam": {
+  "coil_width": 60.0,
+  "sheet_margin": 0.125,
+  "coil_edge_margin": 0.125,
+  "part_gap": 0.25,
+  "separation_gap": 0.125,
+  "max_nest_x": 118.0,
+  "allow_rotation": 1,
+  "park_x": 120.0,
+  "park_y": 0.0,
+  "taper_deg": 10.0,
+  "witness_nick_depth": 0.064,
+  "notch_tip_half_width": 0.0,
+  "outer_direction": "cw",
+  "hole_direction": "ccw",
+  "coordinate_decimals": 3,
+  "overkill": true,
+  "overkill_tol": 0.0005,
+  "feeds_by_gauge": {
+   "26": 300,
+   "24": 250,
+   "22": 200,
+   "20": 175,
+   "18": 150,
+   "16": 100
+  },
+  "default_feed": 225,
+  "dxf_flatten_tol": 0.002,
+  "dxf_join_tol": 0.005,
+  "kerf": 0.055,
+  "coil_edge_tol": 0.05,
+  "wrap_fold_notch": {
+   "cutback": 2.0,
+   "depth": 0.3125,
+   "mouth": 1.25,
+   "verify": true
+  },
+  "broke_panels": {
+   "corner_lap": 1.25,
+   "landing": 3.25,
+   "inset_len": 2.0,
+   "notch_chamfer": 0.313,
+   "notch_taper_deg": 5.0,
+   "diag_splay_deg": 10.0,
+   "measured": false,
+   "verify": true
+  },
+  "broke_cheek": {
+   "cutback": 0.313,
+   "leg_dx": 0.055,
+   "tab_len": 1.14,
+   "end_cutback": 2.0,
+   "open_slant_dx": 0.036,
+   "open_tab_dx": 0.092,
+   "measured": false,
+   "verify": true,
+   "slant_pushout": 0.0242
+  },
+  "broke_pinwheel": {
+   "landing": 3.25,
+   "inset_len": 2.5,
+   "verify": true
+  },
+  "offset_pinwheel": {
+   "bend_allow": 0.4,
+   "tab_zone": 1.125,
+   "verify": true
+  },
+  "notch": {
+   "coil_edge_pittsburgh_corner": {
+    "wall_len": 0.5,
+    "wall_deg": 0.0,
+    "diag_len": 0.625,
+    "diag_deg": 30.0,
+    "taper_deg": 15.0,
+    "verify": true
+   }
+  },
+  "nest_true_shape": 1,
+  "nest_angle_step_deg": 15.0
+ },
+ "dxf": {
+  "layer_cut": "CUT",
+  "layer_bend": "BEND",
+  "layer_text": "TEXT",
+  "decimals": 6,
+  "layers": {
+   "cut_outer": "OUTER_PROFILES",
+   "cut_inner": "INTERIOR_PROFILES",
+   "bend_up": "BEND_UP",
+   "bend_down": "BEND_DOWN",
+   "etch": "ETCH",
+   "text": "TEXT"
+  },
+  "mark_pieces": false,
+  "mark_height": 0.5
+ },
+ "taps": {
+  "rect": {
+   "_note": "Standalone rectangular tap collar - every number here is a placeholder. VERIFY a first article.",
+   "tab_width": 0.75,
+   "tab_gap": 0.5,
+   "tab_length": 0.375,
+   "corner_margin": 0.75,
+   "verify": true
+  }
+ },
+ "round_branch": {
+  "_note": "Round and flat-oval branches (tee, lateral, cross, oval tee / tap) and the shoe tap on a round main. attach_allow = the flange the branch keeps past its saddle line, swedged out onto the main; branch_straight = the branch's run past the highest point of its saddle when its length is 0 (auto); main_margin = the main's run past the hole each way when its length is 0 (auto); shoe_lead / shoe_height = a boot shoe's footprint runs shoe_lead farther upstream than its collar over a rise of shoe_height from the main's crown to the collar; collar_lap = the shoe-to-collar joint, a plain lap on each piece. Placeholders - confirm on the first article.",
+  "attach_allow": 0.625,
+  "branch_straight": 2.0,
+  "main_margin": 2.0,
+  "shoe_lead": 3.0,
+  "shoe_height": 4.0,
+  "collar_lap": 1.0,
+  "verify": true
+ },
+ "curb": {
+  "_note": "Curb: four mitred welded walls - base flange out, wall up, top flange in, return up. Defaults are typical trade numbers; flange_allowance is what is added per bent band (0 = flats at nominal). PLACEHOLDERS - measure on your shop's first article.",
+  "wall": 12.0,
+  "base_flange": 3.0,
+  "top_flange": 2.0,
+  "return": 1.0,
+  "corner": "miter",
+  "hem": 0.5,
+  "end_flange": 1.125,
+  "end_flange_relief": 0.125,
+  "end_flange_tip_cutback": 0.25,
+  "end_flange_on": "depth",
+  "_end_flange_note": "corner end_flange: a bottom hem, no base flange, an end flange `end_flange` deep on the depth walls, folded `end_flange` + `end_flange_tip_cutback` from the outline end, `end_flange_relief` bend relief at the hem corner and top clip. PLACEHOLDERS - measure on your shop's first article.",
+  "flange_allowance": 0.0,
+  "verify": true
+ },
+ "curb_adapter": {
+  "_note": "Curb adapter: four mitred welded sides stepping a large opening down to a small one, a leg bent at each fold line (Z section: outer leg down, inner leg up). flange_allowance is the bend allowance added to each bent leg; shelf_allowance is what is added to the shelf run; bend_policy 'copy' = flats carry no bend deduction. PLACEHOLDERS - measure on your shop's first article.",
+  "band_depth": 2.0,
+  "flange_allowance": 0.0,
+  "flange_allowance_gauge": "",
+  "shelf_allowance": 0.0,
+  "bend_policy": "copy",
+  "direction": "z",
+  "verify": true
+ },
+ "frame": {
+  "_note": "Wire-mesh screen frame: band width folded on all four sides, outer corners mitered by the band width so the folds meet. VERIFY before cutting.",
+  "band_width": 2.0,
+  "_band_width_verify": true,
+  "corner_miter_deg": 45.0,
+  "_corner_miter_deg_verify": true
+ },
+ "damper": {
+  "_note": "Damper blade clearance: the blade is cut this much under the duct size it turns in. Generic placeholder - verify against your shop before cutting.",
+  "blade_clearance": 0.125,
+  "verify": true
+ },
+ "boot": {
+  "scoop_wing": 1.25,
+  "scoop_register": 2.25,
+  "scoop_lap_taper_deg": 5.0,
+  "scoop_register_splay_deg": 15.0,
+  "scoop_verify": true,
+  "scoop_measured": false,
+  "verify": true
+ },
+ "fillers": {
+  "_note": "FILLER PARTS. Small standard parts nested into the scrap of each sheet after the main nest - never lengthening a sheet. on: the shop default for a new job. parts: the shop's standing filler list (each an item the engine can build, plus max = most copies per job, 0 = as many as fit). step: the search grid in inches.",
+  "on": false,
+  "parts": [],
+  "step": 0.5,
+  "max_per_sheet": 40,
+  "verify": true
+ },
+ "segmenting": {
+  "_note": "OVERSIZE PIECES. A piece the table cannot place is cut straight across into segments joined by a segmenting seam (male allowance on one piece, female on the other, notched square the notch depth in from each end). method: off (refuse an oversize piece) | half (cut in half across the longer side) | multi (full segments from the corner, both ways) | auto (half, else multi); a job or an item may choose its own. size: optional per-gauge segment size [across, along] in inches when it must be smaller than the stock. Placeholders - first article before production.",
+  "method": "off",
+  "seam": "seg_lap",
+  "seams": {
+   "seg_lap": {"label": "SEG LAP", "male": 0.5, "female": 0.5, "notch": 0.5, "_note": "a plain lapped segmenting seam, riveted or spot welded"},
+   "seg_pittsburgh": {"label": "SEG PITTS", "male": 0.3125, "female": 1.0, "notch": 0.5, "_note": "a Pittsburgh-style segmenting seam: tab on one piece, pocket on the other"}
+  },
+  "max_cuts": 10,
+  "size": {},
+  "verify": true
+ }
+}

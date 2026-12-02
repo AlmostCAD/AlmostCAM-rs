@@ -1,0 +1,9 @@
+{"job": "G2-9", "dxf": true, "notes": true,
+ "items": [
+  {"type": "saddle_access_panel", "name": "AP1", "fit_params": {"main_dia": 20, "opening_w": 12, "opening_d": 8}},
+  {"type": "saddle_access_panel", "name": "AP2", "length": 60, "end_a": "s_and_drive", "fit_params": {"main_dia": 24, "opening_w": 10, "opening_d": 8, "sides": 2, "count": 2, "pitch": 24, "lap": 1.5}},
+  {"type": "saddle_access_panel", "name": "AP3", "qty": 2, "fit_params": {"main_dia": 18, "opening_w": 8, "opening_d": 6, "around": 90, "position": 10}},
+  {"type": "saddle_access_panel", "name": "AP4", "fit_params": {"main_dia": 12, "opening_w": 8, "opening_d": 12}},
+  {"type": "saddle_access_panel", "name": "AP5", "fit_params": {"main_dia": 12, "opening_w": 8, "opening_d": 10, "lap": 3}},
+  {"type": "saddle_access_panel", "name": "AP6", "fit_params": {"main_dia": 12, "opening_d": 4}}
+ ]}

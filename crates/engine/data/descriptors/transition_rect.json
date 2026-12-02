@@ -1,0 +1,209 @@
+{
+ "schema_version": 1,
+ "id": "transition_rect",
+ "family": "transition",
+ "engine": {
+  "supported_type": "transition_rect"
+ },
+ "inputs": [
+  {
+   "key": "width",
+   "letter": "A",
+   "label": "Width, end A",
+   "units": "in",
+   "required": true
+  },
+  {
+   "key": "depth",
+   "letter": "B",
+   "label": "Depth, end A",
+   "units": "in",
+   "required": true
+  },
+  {
+   "key": "width2",
+   "letter": "C",
+   "label": "Width, end B",
+   "units": "in",
+   "required": false,
+   "default": 0
+  },
+  {
+   "key": "depth2",
+   "letter": "D",
+   "label": "Depth, end B",
+   "units": "in",
+   "required": false,
+   "default": 0
+  },
+  {
+   "key": "offset_x",
+   "letter": "X",
+   "label": "Offset, width axis",
+   "units": "in",
+   "required": false,
+   "default": 0
+  },
+  {
+   "key": "offset_y",
+   "letter": "Y",
+   "label": "Offset, depth axis",
+   "units": "in",
+   "required": false,
+   "default": 0
+  },
+  {
+   "key": "length",
+   "letter": "L",
+   "label": "Length",
+   "units": "in",
+   "required": true
+  }
+ ],
+ "constraints": [
+  {
+   "expr": "width > 0 and depth > 0 and length > 0",
+   "level": "error",
+   "message": "Width, depth and length must all be positive."
+  },
+  {
+   "expr": "(width2 == 0 or width2 > 0) and (depth2 == 0 or depth2 > 0)",
+   "level": "error",
+   "message": "End-B dimensions cannot be negative. Leave blank for 'same as end A'."
+  },
+  {
+   "expr": "length >= 1.0",
+   "level": "warn",
+   "message": "Very short transition — the end allowances and seam setbacks may not fit on the slant height. The engine will reject it outright if they do not."
+  },
+  {
+   "expr": "abs(width - max(width2, width)) + abs(depth - max(depth2, depth)) < 1e9",
+   "level": "warn",
+   "message": "VERIFY: steep tapers can bowtie — the strip-aware taper clamp is not implemented. Eyeball the first article."
+  }
+ ],
+ "connectors": {
+  "end_a": {
+   "key": "end_a",
+   "default": "s_and_drive",
+   "allowed": [
+    "s_and_drive",
+    "tdf",
+    "tdc",
+    "raw"
+   ]
+  },
+  "end_b": {
+   "key": "end_b",
+   "default": "s_and_drive",
+   "allowed": [
+    "s_and_drive",
+    "tdf",
+    "tdc",
+    "raw"
+   ]
+  }
+ },
+ "constructions": [
+  {
+   "id": "panels_cheeks",
+   "label": "Panels + cheeks — 2 broke panels, 2 flat cheeks (offset)",
+   "pieces": 4,
+   "piece_names": [
+    "PANEL-TOP",
+    "PANEL-BTM",
+    "CHEEK-LFT",
+    "CHEEK-RGT"
+   ],
+   "piece_shapes": [
+    "flat",
+    "flat",
+    "flat",
+    "flat"
+   ],
+   "bends_per_piece": [
+    2,
+    2,
+    0,
+    0
+   ],
+   "seam": "none",
+   "seam_count": 0,
+   "applies_when": "(width2 == 0 or width2 == width) and (depth2 == 0 or depth2 == depth) and ((offset_x != 0) != (offset_y != 0)) and length > 6.5",
+   "applies_when_message": "Panels + cheeks is the single-axis OFFSET construction: end sizes equal, exactly one offset axis, and length over twice the 3.25\" brake landing.",
+   "default": false
+  },
+  {
+   "id": "four_piece",
+   "label": "4 piece — four flat panels, corner seams",
+   "pieces": 4,
+   "piece_names": [
+    "BTM",
+    "RGT",
+    "TOP",
+    "LFT"
+   ],
+   "piece_shapes": [
+    "flat",
+    "flat",
+    "flat",
+    "flat"
+   ],
+   "bends_per_piece": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "seam": "pittsburgh",
+   "seam_count": 4,
+   "default": true
+  },
+  {
+   "id": "four_panel_pitts",
+   "label": "4 panel — four flat panels, Big Pitts tab pair + pocket pair, band corner chains",
+   "pieces": 4,
+   "piece_names": [
+    "BTM",
+    "RGT",
+    "TOP",
+    "LFT"
+   ],
+   "piece_shapes": [
+    "flat",
+    "flat",
+    "flat",
+    "flat"
+   ],
+   "bends_per_piece": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "seam": "pittsburgh",
+   "seam_count": 4,
+   "default": false
+  },
+  {
+   "id": "wrap_breaks",
+   "label": "Wrap w/ breaks — 2 combined-panel wraps, notched at the break",
+   "pieces": 2,
+   "piece_names": [
+    "WRAP-BTM-RGT",
+    "WRAP-TOP-LFT"
+   ],
+   "piece_shapes": [
+    "flat",
+    "flat"
+   ],
+   "bends_per_piece": [
+    1,
+    1
+   ],
+   "seam": "pittsburgh",
+   "seam_count": 2,
+   "default": false
+  }
+ ]
+}

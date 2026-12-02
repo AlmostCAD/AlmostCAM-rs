@@ -1,0 +1,870 @@
+{
+ "job": "PS-1",
+ "items": [],
+ "page": {
+  "standards_save": [
+   {
+    "name": "S-01 unchanged"
+   },
+   {
+    "name": "S-02 a gap, a shop connector, a deleted shop connector, the company",
+    "set": [
+     [
+      [
+       "cam",
+       "part_gap"
+      ],
+      0.3125
+     ],
+     [
+      [
+       "ends",
+       "shop_end"
+      ],
+      {
+       "label": "Shop end",
+       "allow": 0.75,
+       "user": true,
+       "accessories": [
+        {
+         "name": "corner",
+         "per": "count",
+         "qty": 4
+        }
+       ],
+       "corner_designer": {
+        "female": {
+         "cut_depth": 0.5,
+         "seam": [
+          {
+           "angle": 10,
+           "pct": 50
+          }
+         ],
+         "lines": [
+          {
+           "angle": 0,
+           "length": 0
+          }
+         ]
+        }
+       },
+       "next": "tdc"
+      }
+     ],
+     [
+      [
+       "company"
+      ],
+      {
+       "name": "Test Shop",
+       "phone": "x"
+      }
+     ],
+     [
+      [
+       "specs"
+      ],
+      {
+       "lt": {
+        "label": "Low test",
+        "pressure": "2\" wg",
+        "material": "galvanized",
+        "seam": "pittsburgh",
+        "rect": [
+         {
+          "max": 30,
+          "gauge": "24",
+          "joint": "s_and_drive"
+         }
+        ],
+        "styles": [
+         {
+          "max_perimeter": 100,
+          "unlined": "two_L"
+         }
+        ]
+       },
+       "_default": "lt"
+      }
+     ]
+    ],
+    "current_set": [
+     [
+      [
+       "ends",
+       "old_shop_end"
+      ],
+      {
+       "label": "Old end",
+       "allow": 0.5,
+       "user": true
+      }
+     ],
+     [
+      [
+       "company"
+      ],
+      {
+       "phone": 5
+      }
+     ]
+    ]
+   },
+   {
+    "name": "S-03 a list",
+    "body": [
+     1,
+     2
+    ]
+   },
+   {
+    "name": "S-04 text",
+    "body": "standards"
+   },
+   {
+    "name": "S-05 a size typed as text",
+    "set": [
+     [
+      [
+       "cam",
+       "part_gap"
+      ],
+      "abc"
+     ]
+    ]
+   },
+   {
+    "name": "S-06 a long text",
+    "set": [
+     [
+      [
+       "ends",
+       "s_and_drive",
+       "allow"
+      ],
+      "five eighths of an inch, roughly"
+     ]
+    ]
+   },
+   {
+    "name": "S-07 a cleared field",
+    "set": [
+     [
+      [
+       "seams",
+       "pittsburgh",
+       "allow_a"
+      ],
+      null
+     ]
+    ]
+   },
+   {
+    "name": "S-08 a list for an angle",
+    "set": [
+     [
+      [
+       "cam",
+       "taper_deg"
+      ],
+      [
+       10
+      ]
+     ]
+    ]
+   },
+   {
+    "name": "S-09 a set for a rate",
+    "set": [
+     [
+      [
+       "cam",
+       "kerf"
+      ],
+      {
+       "a": 1
+      }
+     ]
+    ]
+   },
+   {
+    "name": "S-10 true for a size",
+    "set": [
+     [
+      [
+       "cam",
+       "sheet_margin"
+      ],
+      true
+     ]
+    ]
+   },
+   {
+    "name": "S-11 a negative allowance",
+    "set": [
+     [
+      [
+       "ends",
+       "tdc",
+       "allow"
+      ],
+      -0.5
+     ]
+    ]
+   },
+   {
+    "name": "S-12 a feed of 0",
+    "set": [
+     [
+      [
+       "cam",
+       "feeds_by_gauge",
+       "24"
+      ],
+      0
+     ]
+    ]
+   },
+   {
+    "name": "S-13 a default feed below 0",
+    "set": [
+     [
+      [
+       "cam",
+       "default_feed"
+      ],
+      -5
+     ]
+    ]
+   },
+   {
+    "name": "S-14 a feed already 0",
+    "set": [
+     [
+      [
+       "cam",
+       "feeds_by_gauge",
+       "24"
+      ],
+      0
+     ]
+    ],
+    "current_set": [
+     [
+      [
+       "cam",
+       "feeds_by_gauge",
+       "24"
+      ],
+      0
+     ]
+    ]
+   },
+   {
+    "name": "S-15 a section missing",
+    "drop": [
+     [
+      "bend"
+     ],
+     [
+      "dxf"
+     ]
+    ]
+   },
+   {
+    "name": "S-16 a section not a set",
+    "set": [
+     [
+      [
+       "cam"
+      ],
+      [
+       1
+      ]
+     ]
+    ],
+    "current_set": [
+     [
+      [
+       "cam"
+      ],
+      []
+     ]
+    ]
+   },
+   {
+    "name": "S-17 a built-in connector deleted",
+    "drop": [
+     [
+      "ends",
+      "tdc"
+     ]
+    ]
+   },
+   {
+    "name": "S-18 a built-in seam deleted",
+    "drop": [
+     [
+      "seams",
+      "grooved"
+     ]
+    ]
+   },
+   {
+    "name": "S-19 a corner design not a set",
+    "set": [
+     [
+      [
+       "ends",
+       "tdc",
+       "corner_designer"
+      ],
+      [
+       1
+      ]
+     ]
+    ]
+   },
+   {
+    "name": "S-20 a corner kind",
+    "set": [
+     [
+      [
+       "ends",
+       "tdc",
+       "corner_designer"
+      ],
+      {
+       "middle": {}
+      }
+     ]
+    ]
+   },
+   {
+    "name": "S-21 too many seam lines",
+    "set": [
+     [
+      [
+       "ends",
+       "tdc",
+       "corner_designer"
+      ],
+      {
+       "male": {
+        "cut_depth": 0,
+        "seam": [
+         {
+          "angle": 0,
+          "pct": 30
+         },
+         {
+          "angle": 0,
+          "pct": 30
+         },
+         {
+          "angle": 0,
+          "pct": 30
+         },
+         {
+          "angle": 0,
+          "pct": 30
+         },
+         {
+          "angle": 0,
+          "pct": 30
+         }
+        ]
+       }
+      }
+     ]
+    ]
+   },
+   {
+    "name": "S-22 a seam line angle",
+    "set": [
+     [
+      [
+       "ends",
+       "tdc",
+       "corner_designer"
+      ],
+      {
+       "plain": {
+        "seam": [
+         {
+          "angle": 95,
+          "pct": 10
+         }
+        ],
+        "lines": [
+         {
+          "angle": 190
+         }
+        ],
+        "cut_depth": 0
+       }
+      }
+     ]
+    ]
+   },
+   {
+    "name": "S-23 lines not a list",
+    "set": [
+     [
+      [
+       "ends",
+       "tdc",
+       "corner_designer"
+      ],
+      {
+       "female": {
+        "lines": "down",
+        "cut_depth": 0.25
+       }
+      }
+     ]
+    ]
+   },
+   {
+    "name": "S-24 an accessory with no name",
+    "set": [
+     [
+      [
+       "ends",
+       "tdc",
+       "accessories"
+      ],
+      [
+       {
+        "name": "bolt"
+       },
+       {
+        "qty": 2
+       }
+      ]
+     ]
+    ]
+   },
+   {
+    "name": "S-25 an accessory per yard",
+    "set": [
+     [
+      [
+       "ends",
+       "tdc",
+       "accessories"
+      ],
+      [
+       {
+        "name": "gasket",
+        "per": "yard"
+       }
+      ]
+     ]
+    ]
+   },
+   {
+    "name": "S-26 a next connector",
+    "set": [
+     [
+      [
+       "ends",
+       "tdf",
+       "next"
+      ],
+      "tdx"
+     ]
+    ]
+   },
+   {
+    "name": "S-27 a next seam",
+    "set": [
+     [
+      [
+       "seams",
+       "pittsburgh",
+       "next"
+      ],
+      "big pitts"
+     ]
+    ]
+   },
+   {
+    "name": "S-28 specs not a set",
+    "set": [
+     [
+      [
+       "specs"
+      ],
+      [
+       "a"
+      ]
+     ]
+    ]
+   },
+   {
+    "name": "S-29 a pressure",
+    "set": [
+     [
+      [
+       "specs"
+      ],
+      {
+       "a": {
+        "label": "Low test",
+        "pressure": "high",
+        "material": "galvanized",
+        "seam": "pittsburgh",
+        "rect": [
+         {
+          "max": 30,
+          "gauge": "24",
+          "joint": "s_and_drive"
+         }
+        ],
+        "styles": [
+         {
+          "max_perimeter": 100,
+          "unlined": "two_L"
+         }
+        ]
+       }
+      }
+     ]
+    ]
+   },
+   {
+    "name": "S-30 a spec seam",
+    "set": [
+     [
+      [
+       "specs"
+      ],
+      {
+       "a": {
+        "label": "Low test",
+        "pressure": "2\" wg",
+        "material": "galvanized",
+        "seam": "zip",
+        "rect": [
+         {
+          "max": 30,
+          "gauge": "24",
+          "joint": "s_and_drive"
+         }
+        ],
+        "styles": [
+         {
+          "max_perimeter": 100,
+          "unlined": "two_L"
+         }
+        ]
+       }
+      }
+     ]
+    ]
+   },
+   {
+    "name": "S-31 a row without a size",
+    "set": [
+     [
+      [
+       "specs"
+      ],
+      {
+       "a": {
+        "label": "Low test",
+        "pressure": "2\" wg",
+        "material": "galvanized",
+        "seam": "pittsburgh",
+        "rect": [
+         {
+          "max": 30,
+          "gauge": "24",
+          "joint": "s_and_drive"
+         }
+        ],
+        "styles": [
+         {
+          "max_perimeter": 100,
+          "unlined": "two_L"
+         }
+        ],
+        "round": [
+         {
+          "gauge": "24"
+         }
+        ]
+       }
+      }
+     ]
+    ]
+   },
+   {
+    "name": "S-32 a row joint",
+    "set": [
+     [
+      [
+       "specs"
+      ],
+      {
+       "a": {
+        "label": "Low test",
+        "pressure": "2\" wg",
+        "material": "galvanized",
+        "seam": "pittsburgh",
+        "rect": [
+         {
+          "max": 24.0,
+          "joint": "zip_joint"
+         }
+        ],
+        "styles": [
+         {
+          "max_perimeter": 100,
+          "unlined": "two_L"
+         }
+        ]
+       }
+      }
+     ]
+    ]
+   },
+   {
+    "name": "S-33 a style row",
+    "set": [
+     [
+      [
+       "specs"
+      ],
+      {
+       "a": {
+        "label": "Low test",
+        "pressure": "2\" wg",
+        "material": "galvanized",
+        "seam": "pittsburgh",
+        "rect": [
+         {
+          "max": 30,
+          "gauge": "24",
+          "joint": "s_and_drive"
+         }
+        ],
+        "styles": [
+         {
+          "max_perimeter": "",
+          "lined": "U"
+         }
+        ]
+       }
+      }
+     ]
+    ]
+   },
+   {
+    "name": "S-34 a style",
+    "set": [
+     [
+      [
+       "specs"
+      ],
+      {
+       "a": {
+        "label": "Low test",
+        "pressure": "2\" wg",
+        "material": "galvanized",
+        "seam": "pittsburgh",
+        "rect": [
+         {
+          "max": 30,
+          "gauge": "24",
+          "joint": "s_and_drive"
+         }
+        ],
+        "styles": [
+         {
+          "max_perimeter": 90,
+          "lined": "U-wrap"
+         }
+        ]
+       }
+      }
+     ]
+    ]
+   },
+   {
+    "name": "S-35 the default spec",
+    "set": [
+     [
+      [
+       "specs"
+      ],
+      {
+       "a": {
+        "label": "Low test",
+        "pressure": "2\" wg",
+        "material": "galvanized",
+        "seam": "pittsburgh",
+        "rect": [
+         {
+          "max": 30,
+          "gauge": "24",
+          "joint": "s_and_drive"
+         }
+        ],
+        "styles": [
+         {
+          "max_perimeter": 100,
+          "unlined": "two_L"
+         }
+        ]
+       },
+       "_default": "b"
+      }
+     ]
+    ]
+   },
+   {
+    "name": "S-36 a coil too narrow to cut",
+    "set": [
+     [
+      [
+       "cam",
+       "coil_width"
+      ],
+      8
+     ]
+    ]
+   },
+   {
+    "name": "S-37 a spec pressure below 0 and a design angle below 0",
+    "set": [
+     [
+      [
+       "specs"
+      ],
+      {
+       "neg": {
+        "label": "Low test",
+        "pressure": -1,
+        "material": "galvanized",
+        "seam": "pittsburgh",
+        "rect": [
+         {
+          "max": 30,
+          "gauge": "24",
+          "joint": "s_and_drive"
+         }
+        ],
+        "styles": [
+         {
+          "max_perimeter": 100,
+          "unlined": "two_L"
+         }
+        ]
+       }
+      }
+     ],
+     [
+      [
+       "ends",
+       "tdc",
+       "corner_designer"
+      ],
+      {
+       "male": {
+        "seam": [
+         {
+          "angle": -20,
+          "pct": 40
+         }
+        ],
+        "lines": [
+         {
+          "angle": -30,
+          "length": 0.5
+         }
+        ],
+        "cut_depth": 0
+       }
+      }
+     ]
+    ]
+   },
+   {
+    "name": "S-38 a negative cut depth",
+    "set": [
+     [
+      [
+       "ends",
+       "tdc",
+       "corner_designer"
+      ],
+      {
+       "male": {
+        "cut_depth": -1
+       }
+      }
+     ]
+    ]
+   },
+   {
+    "name": "S-39 a seam line total over 100",
+    "set": [
+     [
+      [
+       "ends",
+       "tdc",
+       "corner_designer"
+      ],
+      {
+       "female": {
+        "cut_depth": 0,
+        "seam": [
+         {
+          "angle": 5,
+          "pct": 60
+         },
+         {
+          "angle": 5,
+          "pct": 45.5
+         }
+        ],
+        "lines": [
+         {
+          "angle": 0,
+          "length": -0.0
+         }
+        ]
+       }
+      }
+     ]
+    ]
+   },
+   {
+    "name": "S-40 a line length below 0 by a word",
+    "set": [
+     [
+      [
+       "ends",
+       "tdc",
+       "corner_designer"
+      ],
+      {
+       "male": {
+        "cut_depth": "0",
+        "lines": [
+         {
+          "angle": "5",
+          "length": "-1"
+         }
+        ]
+       }
+      }
+     ]
+    ]
+   }
+  ]
+ }
+}

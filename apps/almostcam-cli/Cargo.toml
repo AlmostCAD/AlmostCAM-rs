@@ -1,0 +1,26 @@
+[package]
+name = "almostcam-cli"
+description = "AlmostCAM from the command line: read a job, cut its flat patterns, write a DXF per item"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+rust-version.workspace = true
+publish.workspace = true
+
+[[bin]]
+name = "almostcam"
+path = "src/main.rs"
+
+[lints]
+workspace = true
+
+[dependencies]
+almostcam-engine = { workspace = true }
+almostcam-dxf = { workspace = true }
+almostcam-post = { workspace = true }
+almostcam-labels = { path = "../../crates/labels" }
+almostcam-server = { path = "../../crates/server" }
+serde_json = { workspace = true }
+
+[dev-dependencies]
+almostcam-golden = { workspace = true }

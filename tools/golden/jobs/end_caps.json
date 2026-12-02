@@ -1,0 +1,10 @@
+{"job": "T-560", "dxf": true, "items": [
+ {"type": "end_cap", "name": "C1", "width": 20, "depth": 12},
+ {"type": "end_cap", "name": "C2", "width": 24, "depth": 14, "qty": 2, "fit_params": {"fold": "flange_out", "fold_depth": 1.5}},
+ {"type": "end_cap", "name": "C3", "width": 16, "depth": 10, "end_a": "flange_in", "end_a_flange": "3/4"},
+ {"type": "end_cap", "name": "C4", "width": 30, "depth": 18, "fit_params": {"fold": "tdc"}, "cutouts": [{"shape": "circle", "x": 15, "y": 9, "dia": 10}]},
+ {"type": "end_cap", "name": "C5", "width": 2, "depth": 12},
+ {"type": "end_cap", "name": "C6", "width": 20, "depth": 12, "fit_params": {"fold": "raw"}},
+ {"type": "end_cap", "name": "C7", "width": 20, "depth": 12, "cutouts": [{"shape": "rect", "x": 1, "y": 6, "w": 4, "h": 2}]},
+ {"type": "end_cap", "name": "C8", "width": 20, "depth": 12, "fit_params": {"fold": "flange_out", "fold_depth": -1}}
+]}

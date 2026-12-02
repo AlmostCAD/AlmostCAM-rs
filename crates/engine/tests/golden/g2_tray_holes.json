@@ -1,0 +1,1643 @@
+{
+ "job": "G2-53",
+ "items": [
+  {
+   "name": "TH1",
+   "blanks": [
+    {
+     "name": "TH1 #1 TRAY",
+     "closed": true,
+     "outline": [
+      {
+       "t": "L",
+       "a": [
+        3.5,
+        0
+       ],
+       "b": [
+        27.5,
+        0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        27.5,
+        0
+       ],
+       "b": [
+        27.5,
+        3.5
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        27.5,
+        3.5
+       ],
+       "b": [
+        31.0,
+        3.5
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        31.0,
+        3.5
+       ],
+       "b": [
+        31.0,
+        19.5
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        31.0,
+        19.5
+       ],
+       "b": [
+        27.5,
+        19.5
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        27.5,
+        19.5
+       ],
+       "b": [
+        27.5,
+        23.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        27.5,
+        23.0
+       ],
+       "b": [
+        3.5,
+        23.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        3.5,
+        23.0
+       ],
+       "b": [
+        3.5,
+        19.5
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        3.5,
+        19.5
+       ],
+       "b": [
+        0,
+        19.5
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        0,
+        19.5
+       ],
+       "b": [
+        0,
+        3.5
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        0,
+        3.5
+       ],
+       "b": [
+        3.5,
+        3.5
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        3.5,
+        3.5
+       ],
+       "b": [
+        3.5,
+        0
+       ]
+      }
+     ],
+     "bend_lines": [
+      [
+       3.5,
+       3.5,
+       27.5,
+       3.5
+      ],
+      [
+       27.5,
+       3.5,
+       27.5,
+       19.5
+      ],
+      [
+       27.5,
+       19.5,
+       3.5,
+       19.5
+      ],
+      [
+       3.5,
+       19.5,
+       3.5,
+       3.5
+      ],
+      [
+       3.5,
+       0.5,
+       27.5,
+       0.5
+      ],
+      [
+       30.5,
+       3.5,
+       30.5,
+       19.5
+      ],
+      [
+       3.5,
+       22.5,
+       27.5,
+       22.5
+      ],
+      [
+       0.5,
+       3.5,
+       0.5,
+       19.5
+      ]
+     ],
+     "meta": {
+      "girth": 31.0,
+      "height": 3.0,
+      "drive_on": "depth",
+      "conn_side": "both",
+      "conn_role": "both",
+      "copy": 1
+     },
+     "item": {
+      "name": "TH1",
+      "width": 24.0,
+      "depth": 16.0,
+      "length": 3.0,
+      "diameter": 0.0,
+      "gauge": "24",
+      "gauge_table": "GALVANIZED",
+      "material": "galvanized",
+      "qty": 1,
+      "seam": "grooved",
+      "fitting": "Perforated tray"
+     },
+     "holes": [
+      [
+       {
+        "t": "A",
+        "c": [
+         7.5,
+         7.5
+        ],
+        "r": 0.5,
+        "s": 0.0,
+        "e": 360.0
+       }
+      ],
+      [
+       {
+        "t": "A",
+        "c": [
+         11.5,
+         7.5
+        ],
+        "r": 0.5,
+        "s": 0.0,
+        "e": 360.0
+       }
+      ],
+      [
+       {
+        "t": "A",
+        "c": [
+         15.5,
+         7.5
+        ],
+        "r": 0.5,
+        "s": 0.0,
+        "e": 360.0
+       }
+      ],
+      [
+       {
+        "t": "A",
+        "c": [
+         19.5,
+         7.5
+        ],
+        "r": 0.5,
+        "s": 0.0,
+        "e": 360.0
+       }
+      ],
+      [
+       {
+        "t": "A",
+        "c": [
+         23.5,
+         7.5
+        ],
+        "r": 0.5,
+        "s": 0.0,
+        "e": 360.0
+       }
+      ],
+      [
+       {
+        "t": "A",
+        "c": [
+         7.5,
+         11.5
+        ],
+        "r": 0.5,
+        "s": 0.0,
+        "e": 360.0
+       }
+      ],
+      [
+       {
+        "t": "A",
+        "c": [
+         11.5,
+         11.5
+        ],
+        "r": 0.5,
+        "s": 0.0,
+        "e": 360.0
+       }
+      ],
+      [
+       {
+        "t": "A",
+        "c": [
+         15.5,
+         11.5
+        ],
+        "r": 0.5,
+        "s": 0.0,
+        "e": 360.0
+       }
+      ],
+      [
+       {
+        "t": "A",
+        "c": [
+         19.5,
+         11.5
+        ],
+        "r": 0.5,
+        "s": 0.0,
+        "e": 360.0
+       }
+      ],
+      [
+       {
+        "t": "A",
+        "c": [
+         23.5,
+         11.5
+        ],
+        "r": 0.5,
+        "s": 0.0,
+        "e": 360.0
+       }
+      ],
+      [
+       {
+        "t": "A",
+        "c": [
+         7.5,
+         15.5
+        ],
+        "r": 0.5,
+        "s": 0.0,
+        "e": 360.0
+       }
+      ],
+      [
+       {
+        "t": "A",
+        "c": [
+         11.5,
+         15.5
+        ],
+        "r": 0.5,
+        "s": 0.0,
+        "e": 360.0
+       }
+      ],
+      [
+       {
+        "t": "A",
+        "c": [
+         15.5,
+         15.5
+        ],
+        "r": 0.5,
+        "s": 0.0,
+        "e": 360.0
+       }
+      ],
+      [
+       {
+        "t": "A",
+        "c": [
+         19.5,
+         15.5
+        ],
+        "r": 0.5,
+        "s": 0.0,
+        "e": 360.0
+       }
+      ],
+      [
+       {
+        "t": "A",
+        "c": [
+         23.5,
+         15.5
+        ],
+        "r": 0.5,
+        "s": 0.0,
+        "e": 360.0
+       }
+      ]
+     ]
+    }
+   ],
+   "warnings": [
+    "FIRST ARTICLE / VERIFY: no production file cuts this fitting; its edges, corners and allowances come from the standards file and the constructions already proven on production files, the shape itself is book geometry - cut one and check it before production.",
+    "VERIFY: the corners are cut open (the pan corner notch) for welding or riveting - no corner tab is cut; the hole pattern is centred on the floor"
+   ],
+   "notes": [
+    "Tray 24 x 16 x 3: 3 x 5 holes 1 dia at 4 x 4, centred on the floor, 0.5\" hem on the top edge"
+   ],
+   "dxf": "0\r\nSECTION\r\n2\r\nHEADER\r\n9\r\n$ACADVER\r\n1\r\nAC1009\r\n9\r\n$INSUNITS\r\n70\r\n1\r\n9\r\n$MEASUREMENT\r\n70\r\n0\r\n9\r\n$EXTMIN\r\n10\r\n0.000000\r\n20\r\n0.000000\r\n30\r\n0.0\r\n9\r\n$EXTMAX\r\n10\r\n31.000000\r\n20\r\n23.000000\r\n30\r\n0.0\r\n0\r\nENDSEC\r\n0\r\nSECTION\r\n2\r\nTABLES\r\n0\r\nTABLE\r\n2\r\nLAYER\r\n70\r\n3\r\n0\r\nLAYER\r\n2\r\nCUT\r\n70\r\n0\r\n62\r\n7\r\n6\r\nCONTINUOUS\r\n0\r\nLAYER\r\n2\r\nBEND\r\n70\r\n0\r\n62\r\n3\r\n6\r\nCONTINUOUS\r\n0\r\nLAYER\r\n2\r\nTEXT\r\n70\r\n0\r\n62\r\n2\r\n6\r\nCONTINUOUS\r\n0\r\nENDTAB\r\n0\r\nENDSEC\r\n0\r\nSECTION\r\n2\r\nENTITIES\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n3.500000\r\n20\r\n0.000000\r\n30\r\n0.0\r\n11\r\n27.500000\r\n21\r\n0.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n27.500000\r\n20\r\n0.000000\r\n30\r\n0.0\r\n11\r\n27.500000\r\n21\r\n3.500000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n27.500000\r\n20\r\n3.500000\r\n30\r\n0.0\r\n11\r\n31.000000\r\n21\r\n3.500000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n31.000000\r\n20\r\n3.500000\r\n30\r\n0.0\r\n11\r\n31.000000\r\n21\r\n19.500000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n31.000000\r\n20\r\n19.500000\r\n30\r\n0.0\r\n11\r\n27.500000\r\n21\r\n19.500000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n27.500000\r\n20\r\n19.500000\r\n30\r\n0.0\r\n11\r\n27.500000\r\n21\r\n23.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n27.500000\r\n20\r\n23.000000\r\n30\r\n0.0\r\n11\r\n3.500000\r\n21\r\n23.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n3.500000\r\n20\r\n23.000000\r\n30\r\n0.0\r\n11\r\n3.500000\r\n21\r\n19.500000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n3.500000\r\n20\r\n19.500000\r\n30\r\n0.0\r\n11\r\n0.000000\r\n21\r\n19.500000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n0.000000\r\n20\r\n19.500000\r\n30\r\n0.0\r\n11\r\n0.000000\r\n21\r\n3.500000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n0.000000\r\n20\r\n3.500000\r\n30\r\n0.0\r\n11\r\n3.500000\r\n21\r\n3.500000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n3.500000\r\n20\r\n3.500000\r\n30\r\n0.0\r\n11\r\n3.500000\r\n21\r\n0.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nBEND\r\n10\r\n3.500000\r\n20\r\n3.500000\r\n30\r\n0.0\r\n11\r\n27.500000\r\n21\r\n3.500000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nBEND\r\n10\r\n27.500000\r\n20\r\n3.500000\r\n30\r\n0.0\r\n11\r\n27.500000\r\n21\r\n19.500000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nBEND\r\n10\r\n27.500000\r\n20\r\n19.500000\r\n30\r\n0.0\r\n11\r\n3.500000\r\n21\r\n19.500000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nBEND\r\n10\r\n3.500000\r\n20\r\n19.500000\r\n30\r\n0.0\r\n11\r\n3.500000\r\n21\r\n3.500000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nBEND\r\n10\r\n3.500000\r\n20\r\n0.500000\r\n30\r\n0.0\r\n11\r\n27.500000\r\n21\r\n0.500000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nBEND\r\n10\r\n30.500000\r\n20\r\n3.500000\r\n30\r\n0.0\r\n11\r\n30.500000\r\n21\r\n19.500000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nBEND\r\n10\r\n3.500000\r\n20\r\n22.500000\r\n30\r\n0.0\r\n11\r\n27.500000\r\n21\r\n22.500000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nBEND\r\n10\r\n0.500000\r\n20\r\n3.500000\r\n30\r\n0.0\r\n11\r\n0.500000\r\n21\r\n19.500000\r\n31\r\n0.0\r\n0\r\nTEXT\r\n8\r\nTEXT\r\n10\r\n0.000000\r\n20\r\n-0.750000\r\n30\r\n0.0\r\n40\r\n0.250000\r\n1\r\nTH1 #1 TRAY\r\n0\r\nENDSEC\r\n0\r\nEOF\r\n"
+  },
+  {
+   "name": "TH2",
+   "blanks": [
+    {
+     "name": "TH2 #1 TRAY",
+     "closed": true,
+     "outline": [
+      {
+       "t": "L",
+       "a": [
+        4.0,
+        0
+       ],
+       "b": [
+        34.0,
+        0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        34.0,
+        0
+       ],
+       "b": [
+        34.0,
+        4.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        34.0,
+        4.0
+       ],
+       "b": [
+        38.0,
+        4.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        38.0,
+        4.0
+       ],
+       "b": [
+        38.0,
+        24.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        38.0,
+        24.0
+       ],
+       "b": [
+        34.0,
+        24.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        34.0,
+        24.0
+       ],
+       "b": [
+        34.0,
+        28.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        34.0,
+        28.0
+       ],
+       "b": [
+        4.0,
+        28.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        4.0,
+        28.0
+       ],
+       "b": [
+        4.0,
+        24.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        4.0,
+        24.0
+       ],
+       "b": [
+        0,
+        24.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        0,
+        24.0
+       ],
+       "b": [
+        0,
+        4.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        0,
+        4.0
+       ],
+       "b": [
+        4.0,
+        4.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        4.0,
+        4.0
+       ],
+       "b": [
+        4.0,
+        0
+       ]
+      }
+     ],
+     "bend_lines": [
+      [
+       4.0,
+       4.0,
+       34.0,
+       4.0
+      ],
+      [
+       34.0,
+       4.0,
+       34.0,
+       24.0
+      ],
+      [
+       34.0,
+       24.0,
+       4.0,
+       24.0
+      ],
+      [
+       4.0,
+       24.0,
+       4.0,
+       4.0
+      ]
+     ],
+     "meta": {
+      "girth": 38.0,
+      "height": 4.0,
+      "drive_on": "depth",
+      "conn_side": "both",
+      "conn_role": "both",
+      "copy": 1
+     },
+     "item": {
+      "name": "TH2",
+      "width": 30.0,
+      "depth": 20.0,
+      "length": 4.0,
+      "diameter": 0.0,
+      "gauge": "24",
+      "gauge_table": "GALVANIZED",
+      "material": "galvanized",
+      "qty": 1,
+      "seam": "grooved",
+      "fitting": "Perforated tray"
+     },
+     "holes": [
+      [
+       {
+        "t": "A",
+        "c": [
+         7.75,
+         8.0
+        ],
+        "r": 0.75,
+        "s": 0.0,
+        "e": 360.0
+       }
+      ],
+      [
+       {
+        "t": "A",
+        "c": [
+         12.25,
+         8.0
+        ],
+        "r": 0.75,
+        "s": 0.0,
+        "e": 360.0
+       }
+      ],
+      [
+       {
+        "t": "A",
+        "c": [
+         16.75,
+         8.0
+        ],
+        "r": 0.75,
+        "s": 0.0,
+        "e": 360.0
+       }
+      ],
+      [
+       {
+        "t": "A",
+        "c": [
+         21.25,
+         8.0
+        ],
+        "r": 0.75,
+        "s": 0.0,
+        "e": 360.0
+       }
+      ],
+      [
+       {
+        "t": "A",
+        "c": [
+         25.75,
+         8.0
+        ],
+        "r": 0.75,
+        "s": 0.0,
+        "e": 360.0
+       }
+      ],
+      [
+       {
+        "t": "A",
+        "c": [
+         30.25,
+         8.0
+        ],
+        "r": 0.75,
+        "s": 0.0,
+        "e": 360.0
+       }
+      ],
+      [
+       {
+        "t": "A",
+        "c": [
+         7.75,
+         12.0
+        ],
+        "r": 0.75,
+        "s": 0.0,
+        "e": 360.0
+       }
+      ],
+      [
+       {
+        "t": "A",
+        "c": [
+         12.25,
+         12.0
+        ],
+        "r": 0.75,
+        "s": 0.0,
+        "e": 360.0
+       }
+      ],
+      [
+       {
+        "t": "A",
+        "c": [
+         16.75,
+         12.0
+        ],
+        "r": 0.75,
+        "s": 0.0,
+        "e": 360.0
+       }
+      ],
+      [
+       {
+        "t": "A",
+        "c": [
+         21.25,
+         12.0
+        ],
+        "r": 0.75,
+        "s": 0.0,
+        "e": 360.0
+       }
+      ],
+      [
+       {
+        "t": "A",
+        "c": [
+         25.75,
+         12.0
+        ],
+        "r": 0.75,
+        "s": 0.0,
+        "e": 360.0
+       }
+      ],
+      [
+       {
+        "t": "A",
+        "c": [
+         30.25,
+         12.0
+        ],
+        "r": 0.75,
+        "s": 0.0,
+        "e": 360.0
+       }
+      ],
+      [
+       {
+        "t": "A",
+        "c": [
+         7.75,
+         16.0
+        ],
+        "r": 0.75,
+        "s": 0.0,
+        "e": 360.0
+       }
+      ],
+      [
+       {
+        "t": "A",
+        "c": [
+         12.25,
+         16.0
+        ],
+        "r": 0.75,
+        "s": 0.0,
+        "e": 360.0
+       }
+      ],
+      [
+       {
+        "t": "A",
+        "c": [
+         16.75,
+         16.0
+        ],
+        "r": 0.75,
+        "s": 0.0,
+        "e": 360.0
+       }
+      ],
+      [
+       {
+        "t": "A",
+        "c": [
+         21.25,
+         16.0
+        ],
+        "r": 0.75,
+        "s": 0.0,
+        "e": 360.0
+       }
+      ],
+      [
+       {
+        "t": "A",
+        "c": [
+         25.75,
+         16.0
+        ],
+        "r": 0.75,
+        "s": 0.0,
+        "e": 360.0
+       }
+      ],
+      [
+       {
+        "t": "A",
+        "c": [
+         30.25,
+         16.0
+        ],
+        "r": 0.75,
+        "s": 0.0,
+        "e": 360.0
+       }
+      ],
+      [
+       {
+        "t": "A",
+        "c": [
+         7.75,
+         20.0
+        ],
+        "r": 0.75,
+        "s": 0.0,
+        "e": 360.0
+       }
+      ],
+      [
+       {
+        "t": "A",
+        "c": [
+         12.25,
+         20.0
+        ],
+        "r": 0.75,
+        "s": 0.0,
+        "e": 360.0
+       }
+      ],
+      [
+       {
+        "t": "A",
+        "c": [
+         16.75,
+         20.0
+        ],
+        "r": 0.75,
+        "s": 0.0,
+        "e": 360.0
+       }
+      ],
+      [
+       {
+        "t": "A",
+        "c": [
+         21.25,
+         20.0
+        ],
+        "r": 0.75,
+        "s": 0.0,
+        "e": 360.0
+       }
+      ],
+      [
+       {
+        "t": "A",
+        "c": [
+         25.75,
+         20.0
+        ],
+        "r": 0.75,
+        "s": 0.0,
+        "e": 360.0
+       }
+      ],
+      [
+       {
+        "t": "A",
+        "c": [
+         30.25,
+         20.0
+        ],
+        "r": 0.75,
+        "s": 0.0,
+        "e": 360.0
+       }
+      ]
+     ]
+    }
+   ],
+   "warnings": [
+    "FIRST ARTICLE / VERIFY: no production file cuts this fitting; its edges, corners and allowances come from the standards file and the constructions already proven on production files, the shape itself is book geometry - cut one and check it before production.",
+    "VERIFY: the corners are cut open (the pan corner notch) for welding or riveting - no corner tab is cut; the hole pattern is centred on the floor"
+   ],
+   "notes": [
+    "Tray 30 x 20 x 4: 4 x 6 holes 1.5 dia at 4.5 x 4, centred on the floor, 0\" hem on the top edge"
+   ],
+   "dxf": "0\r\nSECTION\r\n2\r\nHEADER\r\n9\r\n$ACADVER\r\n1\r\nAC1009\r\n9\r\n$INSUNITS\r\n70\r\n1\r\n9\r\n$MEASUREMENT\r\n70\r\n0\r\n9\r\n$EXTMIN\r\n10\r\n0.000000\r\n20\r\n0.000000\r\n30\r\n0.0\r\n9\r\n$EXTMAX\r\n10\r\n38.000000\r\n20\r\n28.000000\r\n30\r\n0.0\r\n0\r\nENDSEC\r\n0\r\nSECTION\r\n2\r\nTABLES\r\n0\r\nTABLE\r\n2\r\nLAYER\r\n70\r\n3\r\n0\r\nLAYER\r\n2\r\nCUT\r\n70\r\n0\r\n62\r\n7\r\n6\r\nCONTINUOUS\r\n0\r\nLAYER\r\n2\r\nBEND\r\n70\r\n0\r\n62\r\n3\r\n6\r\nCONTINUOUS\r\n0\r\nLAYER\r\n2\r\nTEXT\r\n70\r\n0\r\n62\r\n2\r\n6\r\nCONTINUOUS\r\n0\r\nENDTAB\r\n0\r\nENDSEC\r\n0\r\nSECTION\r\n2\r\nENTITIES\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n4.000000\r\n20\r\n0.000000\r\n30\r\n0.0\r\n11\r\n34.000000\r\n21\r\n0.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n34.000000\r\n20\r\n0.000000\r\n30\r\n0.0\r\n11\r\n34.000000\r\n21\r\n4.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n34.000000\r\n20\r\n4.000000\r\n30\r\n0.0\r\n11\r\n38.000000\r\n21\r\n4.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n38.000000\r\n20\r\n4.000000\r\n30\r\n0.0\r\n11\r\n38.000000\r\n21\r\n24.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n38.000000\r\n20\r\n24.000000\r\n30\r\n0.0\r\n11\r\n34.000000\r\n21\r\n24.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n34.000000\r\n20\r\n24.000000\r\n30\r\n0.0\r\n11\r\n34.000000\r\n21\r\n28.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n34.000000\r\n20\r\n28.000000\r\n30\r\n0.0\r\n11\r\n4.000000\r\n21\r\n28.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n4.000000\r\n20\r\n28.000000\r\n30\r\n0.0\r\n11\r\n4.000000\r\n21\r\n24.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n4.000000\r\n20\r\n24.000000\r\n30\r\n0.0\r\n11\r\n0.000000\r\n21\r\n24.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n0.000000\r\n20\r\n24.000000\r\n30\r\n0.0\r\n11\r\n0.000000\r\n21\r\n4.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n0.000000\r\n20\r\n4.000000\r\n30\r\n0.0\r\n11\r\n4.000000\r\n21\r\n4.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n4.000000\r\n20\r\n4.000000\r\n30\r\n0.0\r\n11\r\n4.000000\r\n21\r\n0.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nBEND\r\n10\r\n4.000000\r\n20\r\n4.000000\r\n30\r\n0.0\r\n11\r\n34.000000\r\n21\r\n4.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nBEND\r\n10\r\n34.000000\r\n20\r\n4.000000\r\n30\r\n0.0\r\n11\r\n34.000000\r\n21\r\n24.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nBEND\r\n10\r\n34.000000\r\n20\r\n24.000000\r\n30\r\n0.0\r\n11\r\n4.000000\r\n21\r\n24.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nBEND\r\n10\r\n4.000000\r\n20\r\n24.000000\r\n30\r\n0.0\r\n11\r\n4.000000\r\n21\r\n4.000000\r\n31\r\n0.0\r\n0\r\nTEXT\r\n8\r\nTEXT\r\n10\r\n0.000000\r\n20\r\n-0.750000\r\n30\r\n0.0\r\n40\r\n0.250000\r\n1\r\nTH2 #1 TRAY\r\n0\r\nENDSEC\r\n0\r\nEOF\r\n"
+  },
+  {
+   "name": "TH3",
+   "blanks": [
+    {
+     "name": "TH3 #1 TRAY",
+     "closed": true,
+     "outline": [
+      {
+       "t": "L",
+       "a": [
+        3.0,
+        0
+       ],
+       "b": [
+        15.0,
+        0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        15.0,
+        0
+       ],
+       "b": [
+        15.0,
+        3.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        15.0,
+        3.0
+       ],
+       "b": [
+        18.0,
+        3.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        18.0,
+        3.0
+       ],
+       "b": [
+        18.0,
+        15.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        18.0,
+        15.0
+       ],
+       "b": [
+        15.0,
+        15.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        15.0,
+        15.0
+       ],
+       "b": [
+        15.0,
+        18.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        15.0,
+        18.0
+       ],
+       "b": [
+        3.0,
+        18.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        3.0,
+        18.0
+       ],
+       "b": [
+        3.0,
+        15.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        3.0,
+        15.0
+       ],
+       "b": [
+        0,
+        15.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        0,
+        15.0
+       ],
+       "b": [
+        0,
+        3.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        0,
+        3.0
+       ],
+       "b": [
+        3.0,
+        3.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        3.0,
+        3.0
+       ],
+       "b": [
+        3.0,
+        0
+       ]
+      }
+     ],
+     "bend_lines": [
+      [
+       3.0,
+       3.0,
+       15.0,
+       3.0
+      ],
+      [
+       15.0,
+       3.0,
+       15.0,
+       15.0
+      ],
+      [
+       15.0,
+       15.0,
+       3.0,
+       15.0
+      ],
+      [
+       3.0,
+       15.0,
+       3.0,
+       3.0
+      ],
+      [
+       3.0,
+       1.0,
+       15.0,
+       1.0
+      ],
+      [
+       17.0,
+       3.0,
+       17.0,
+       15.0
+      ],
+      [
+       3.0,
+       17.0,
+       15.0,
+       17.0
+      ],
+      [
+       1.0,
+       3.0,
+       1.0,
+       15.0
+      ]
+     ],
+     "meta": {
+      "girth": 18.0,
+      "height": 2.0,
+      "drive_on": "depth",
+      "conn_side": "both",
+      "conn_role": "both",
+      "copy": 1
+     },
+     "item": {
+      "name": "TH3",
+      "width": 12.0,
+      "depth": 12.0,
+      "length": 2.0,
+      "diameter": 0.0,
+      "gauge": "24",
+      "gauge_table": "GALVANIZED",
+      "material": "galvanized",
+      "qty": 2,
+      "seam": "grooved",
+      "fitting": "Perforated tray"
+     },
+     "holes": [
+      [
+       {
+        "t": "A",
+        "c": [
+         9.0,
+         9.0
+        ],
+        "r": 1.0,
+        "s": 0.0,
+        "e": 360.0
+       }
+      ]
+     ]
+    },
+    {
+     "name": "TH3 #2 TRAY",
+     "closed": true,
+     "outline": [
+      {
+       "t": "L",
+       "a": [
+        3.0,
+        0
+       ],
+       "b": [
+        15.0,
+        0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        15.0,
+        0
+       ],
+       "b": [
+        15.0,
+        3.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        15.0,
+        3.0
+       ],
+       "b": [
+        18.0,
+        3.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        18.0,
+        3.0
+       ],
+       "b": [
+        18.0,
+        15.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        18.0,
+        15.0
+       ],
+       "b": [
+        15.0,
+        15.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        15.0,
+        15.0
+       ],
+       "b": [
+        15.0,
+        18.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        15.0,
+        18.0
+       ],
+       "b": [
+        3.0,
+        18.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        3.0,
+        18.0
+       ],
+       "b": [
+        3.0,
+        15.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        3.0,
+        15.0
+       ],
+       "b": [
+        0,
+        15.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        0,
+        15.0
+       ],
+       "b": [
+        0,
+        3.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        0,
+        3.0
+       ],
+       "b": [
+        3.0,
+        3.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        3.0,
+        3.0
+       ],
+       "b": [
+        3.0,
+        0
+       ]
+      }
+     ],
+     "bend_lines": [
+      [
+       3.0,
+       3.0,
+       15.0,
+       3.0
+      ],
+      [
+       15.0,
+       3.0,
+       15.0,
+       15.0
+      ],
+      [
+       15.0,
+       15.0,
+       3.0,
+       15.0
+      ],
+      [
+       3.0,
+       15.0,
+       3.0,
+       3.0
+      ],
+      [
+       3.0,
+       1.0,
+       15.0,
+       1.0
+      ],
+      [
+       17.0,
+       3.0,
+       17.0,
+       15.0
+      ],
+      [
+       3.0,
+       17.0,
+       15.0,
+       17.0
+      ],
+      [
+       1.0,
+       3.0,
+       1.0,
+       15.0
+      ]
+     ],
+     "meta": {
+      "girth": 18.0,
+      "height": 2.0,
+      "drive_on": "depth",
+      "conn_side": "both",
+      "conn_role": "both",
+      "copy": 2
+     },
+     "item": {
+      "name": "TH3",
+      "width": 12.0,
+      "depth": 12.0,
+      "length": 2.0,
+      "diameter": 0.0,
+      "gauge": "24",
+      "gauge_table": "GALVANIZED",
+      "material": "galvanized",
+      "qty": 2,
+      "seam": "grooved",
+      "fitting": "Perforated tray"
+     },
+     "holes": [
+      [
+       {
+        "t": "A",
+        "c": [
+         9.0,
+         9.0
+        ],
+        "r": 1.0,
+        "s": 0.0,
+        "e": 360.0
+       }
+      ]
+     ]
+    }
+   ],
+   "warnings": [
+    "FIRST ARTICLE / VERIFY: no production file cuts this fitting; its edges, corners and allowances come from the standards file and the constructions already proven on production files, the shape itself is book geometry - cut one and check it before production.",
+    "VERIFY: the corners are cut open (the pan corner notch) for welding or riveting - no corner tab is cut; the hole pattern is centred on the floor"
+   ],
+   "notes": [
+    "Tray 12 x 12 x 2: 1 x 1 holes 2 dia at 3 x 3, centred on the floor, 1\" hem on the top edge"
+   ],
+   "dxf": "0\r\nSECTION\r\n2\r\nHEADER\r\n9\r\n$ACADVER\r\n1\r\nAC1009\r\n9\r\n$INSUNITS\r\n70\r\n1\r\n9\r\n$MEASUREMENT\r\n70\r\n0\r\n9\r\n$EXTMIN\r\n10\r\n0.000000\r\n20\r\n0.000000\r\n30\r\n0.0\r\n9\r\n$EXTMAX\r\n10\r\n38.000000\r\n20\r\n18.000000\r\n30\r\n0.0\r\n0\r\nENDSEC\r\n0\r\nSECTION\r\n2\r\nTABLES\r\n0\r\nTABLE\r\n2\r\nLAYER\r\n70\r\n3\r\n0\r\nLAYER\r\n2\r\nCUT\r\n70\r\n0\r\n62\r\n7\r\n6\r\nCONTINUOUS\r\n0\r\nLAYER\r\n2\r\nBEND\r\n70\r\n0\r\n62\r\n3\r\n6\r\nCONTINUOUS\r\n0\r\nLAYER\r\n2\r\nTEXT\r\n70\r\n0\r\n62\r\n2\r\n6\r\nCONTINUOUS\r\n0\r\nENDTAB\r\n0\r\nENDSEC\r\n0\r\nSECTION\r\n2\r\nENTITIES\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n3.000000\r\n20\r\n0.000000\r\n30\r\n0.0\r\n11\r\n15.000000\r\n21\r\n0.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n15.000000\r\n20\r\n0.000000\r\n30\r\n0.0\r\n11\r\n15.000000\r\n21\r\n3.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n15.000000\r\n20\r\n3.000000\r\n30\r\n0.0\r\n11\r\n18.000000\r\n21\r\n3.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n18.000000\r\n20\r\n3.000000\r\n30\r\n0.0\r\n11\r\n18.000000\r\n21\r\n15.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n18.000000\r\n20\r\n15.000000\r\n30\r\n0.0\r\n11\r\n15.000000\r\n21\r\n15.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n15.000000\r\n20\r\n15.000000\r\n30\r\n0.0\r\n11\r\n15.000000\r\n21\r\n18.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n15.000000\r\n20\r\n18.000000\r\n30\r\n0.0\r\n11\r\n3.000000\r\n21\r\n18.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n3.000000\r\n20\r\n18.000000\r\n30\r\n0.0\r\n11\r\n3.000000\r\n21\r\n15.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n3.000000\r\n20\r\n15.000000\r\n30\r\n0.0\r\n11\r\n0.000000\r\n21\r\n15.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n0.000000\r\n20\r\n15.000000\r\n30\r\n0.0\r\n11\r\n0.000000\r\n21\r\n3.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n0.000000\r\n20\r\n3.000000\r\n30\r\n0.0\r\n11\r\n3.000000\r\n21\r\n3.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n3.000000\r\n20\r\n3.000000\r\n30\r\n0.0\r\n11\r\n3.000000\r\n21\r\n0.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nBEND\r\n10\r\n3.000000\r\n20\r\n3.000000\r\n30\r\n0.0\r\n11\r\n15.000000\r\n21\r\n3.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nBEND\r\n10\r\n15.000000\r\n20\r\n3.000000\r\n30\r\n0.0\r\n11\r\n15.000000\r\n21\r\n15.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nBEND\r\n10\r\n15.000000\r\n20\r\n15.000000\r\n30\r\n0.0\r\n11\r\n3.000000\r\n21\r\n15.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nBEND\r\n10\r\n3.000000\r\n20\r\n15.000000\r\n30\r\n0.0\r\n11\r\n3.000000\r\n21\r\n3.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nBEND\r\n10\r\n3.000000\r\n20\r\n1.000000\r\n30\r\n0.0\r\n11\r\n15.000000\r\n21\r\n1.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nBEND\r\n10\r\n17.000000\r\n20\r\n3.000000\r\n30\r\n0.0\r\n11\r\n17.000000\r\n21\r\n15.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nBEND\r\n10\r\n3.000000\r\n20\r\n17.000000\r\n30\r\n0.0\r\n11\r\n15.000000\r\n21\r\n17.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nBEND\r\n10\r\n1.000000\r\n20\r\n3.000000\r\n30\r\n0.0\r\n11\r\n1.000000\r\n21\r\n15.000000\r\n31\r\n0.0\r\n0\r\nTEXT\r\n8\r\nTEXT\r\n10\r\n0.000000\r\n20\r\n-0.750000\r\n30\r\n0.0\r\n40\r\n0.250000\r\n1\r\nTH3 #1 TRAY\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n23.000000\r\n20\r\n0.000000\r\n30\r\n0.0\r\n11\r\n35.000000\r\n21\r\n0.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n35.000000\r\n20\r\n0.000000\r\n30\r\n0.0\r\n11\r\n35.000000\r\n21\r\n3.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n35.000000\r\n20\r\n3.000000\r\n30\r\n0.0\r\n11\r\n38.000000\r\n21\r\n3.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n38.000000\r\n20\r\n3.000000\r\n30\r\n0.0\r\n11\r\n38.000000\r\n21\r\n15.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n38.000000\r\n20\r\n15.000000\r\n30\r\n0.0\r\n11\r\n35.000000\r\n21\r\n15.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n35.000000\r\n20\r\n15.000000\r\n30\r\n0.0\r\n11\r\n35.000000\r\n21\r\n18.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n35.000000\r\n20\r\n18.000000\r\n30\r\n0.0\r\n11\r\n23.000000\r\n21\r\n18.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n23.000000\r\n20\r\n18.000000\r\n30\r\n0.0\r\n11\r\n23.000000\r\n21\r\n15.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n23.000000\r\n20\r\n15.000000\r\n30\r\n0.0\r\n11\r\n20.000000\r\n21\r\n15.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n20.000000\r\n20\r\n15.000000\r\n30\r\n0.0\r\n11\r\n20.000000\r\n21\r\n3.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n20.000000\r\n20\r\n3.000000\r\n30\r\n0.0\r\n11\r\n23.000000\r\n21\r\n3.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n23.000000\r\n20\r\n3.000000\r\n30\r\n0.0\r\n11\r\n23.000000\r\n21\r\n0.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nBEND\r\n10\r\n23.000000\r\n20\r\n3.000000\r\n30\r\n0.0\r\n11\r\n35.000000\r\n21\r\n3.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nBEND\r\n10\r\n35.000000\r\n20\r\n3.000000\r\n30\r\n0.0\r\n11\r\n35.000000\r\n21\r\n15.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nBEND\r\n10\r\n35.000000\r\n20\r\n15.000000\r\n30\r\n0.0\r\n11\r\n23.000000\r\n21\r\n15.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nBEND\r\n10\r\n23.000000\r\n20\r\n15.000000\r\n30\r\n0.0\r\n11\r\n23.000000\r\n21\r\n3.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nBEND\r\n10\r\n23.000000\r\n20\r\n1.000000\r\n30\r\n0.0\r\n11\r\n35.000000\r\n21\r\n1.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nBEND\r\n10\r\n37.000000\r\n20\r\n3.000000\r\n30\r\n0.0\r\n11\r\n37.000000\r\n21\r\n15.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nBEND\r\n10\r\n23.000000\r\n20\r\n17.000000\r\n30\r\n0.0\r\n11\r\n35.000000\r\n21\r\n17.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nBEND\r\n10\r\n21.000000\r\n20\r\n3.000000\r\n30\r\n0.0\r\n11\r\n21.000000\r\n21\r\n15.000000\r\n31\r\n0.0\r\n0\r\nTEXT\r\n8\r\nTEXT\r\n10\r\n20.000000\r\n20\r\n-0.750000\r\n30\r\n0.0\r\n40\r\n0.250000\r\n1\r\nTH3 #2 TRAY\r\n0\r\nENDSEC\r\n0\r\nEOF\r\n"
+  },
+  {
+   "name": "TH4",
+   "error": "JobError",
+   "message": "TH4: pitch_x 2-1/2\" leaves less than 1\" of metal between 2\" holes - open the pitch or make the holes smaller"
+  },
+  {
+   "name": "TH5",
+   "error": "JobError",
+   "message": "TH5: 4 x 4 holes of 2\" at 4\" x 4\" cover 14\" x 14\" - more than the 10\" x 10\" of floor that leaves 1\" of metal at the folds; use fewer, make the pitch tighter, or make the tray bigger"
+  },
+  {
+   "name": "TH6",
+   "error": "JobError",
+   "message": "TH6: rows is required - type it in inches"
+  },
+  {
+   "name": "TH7",
+   "blanks": [
+    {
+     "name": "TH7 #1 TRAY",
+     "closed": true,
+     "outline": [
+      {
+       "t": "L",
+       "a": [
+        2.75,
+        0
+       ],
+       "b": [
+        14.75,
+        0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        14.75,
+        0
+       ],
+       "b": [
+        14.75,
+        2.75
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        14.75,
+        2.75
+       ],
+       "b": [
+        17.5,
+        2.75
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        17.5,
+        2.75
+       ],
+       "b": [
+        17.5,
+        14.75
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        17.5,
+        14.75
+       ],
+       "b": [
+        14.75,
+        14.75
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        14.75,
+        14.75
+       ],
+       "b": [
+        14.75,
+        17.5
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        14.75,
+        17.5
+       ],
+       "b": [
+        2.75,
+        17.5
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        2.75,
+        17.5
+       ],
+       "b": [
+        2.75,
+        14.75
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        2.75,
+        14.75
+       ],
+       "b": [
+        0,
+        14.75
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        0,
+        14.75
+       ],
+       "b": [
+        0,
+        2.75
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        0,
+        2.75
+       ],
+       "b": [
+        2.75,
+        2.75
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        2.75,
+        2.75
+       ],
+       "b": [
+        2.75,
+        0
+       ]
+      }
+     ],
+     "bend_lines": [
+      [
+       2.75,
+       2.75,
+       14.75,
+       2.75
+      ],
+      [
+       14.75,
+       2.75,
+       14.75,
+       14.75
+      ],
+      [
+       14.75,
+       14.75,
+       2.75,
+       14.75
+      ],
+      [
+       2.75,
+       14.75,
+       2.75,
+       2.75
+      ],
+      [
+       2.75,
+       0.75,
+       14.75,
+       0.75
+      ],
+      [
+       16.75,
+       2.75,
+       16.75,
+       14.75
+      ],
+      [
+       2.75,
+       16.75,
+       14.75,
+       16.75
+      ],
+      [
+       0.75,
+       2.75,
+       0.75,
+       14.75
+      ]
+     ],
+     "meta": {
+      "girth": 17.5,
+      "height": 2.0,
+      "drive_on": "depth",
+      "conn_side": "both",
+      "conn_role": "both",
+      "copy": 1
+     },
+     "item": {
+      "name": "TH7",
+      "width": 12.0,
+      "depth": 12.0,
+      "length": 2.0,
+      "diameter": 0.0,
+      "gauge": "24",
+      "gauge_table": "GALVANIZED",
+      "material": "galvanized",
+      "qty": 1,
+      "seam": "grooved",
+      "fitting": "Perforated tray"
+     },
+     "holes": [
+      [
+       {
+        "t": "A",
+        "c": [
+         6.75,
+         6.75
+        ],
+        "r": 1.0,
+        "s": 0.0,
+        "e": 360.0
+       }
+      ],
+      [
+       {
+        "t": "A",
+        "c": [
+         10.75,
+         6.75
+        ],
+        "r": 1.0,
+        "s": 0.0,
+        "e": 360.0
+       }
+      ],
+      [
+       {
+        "t": "A",
+        "c": [
+         6.75,
+         10.75
+        ],
+        "r": 1.0,
+        "s": 0.0,
+        "e": 360.0
+       }
+      ],
+      [
+       {
+        "t": "A",
+        "c": [
+         10.75,
+         10.75
+        ],
+        "r": 1.0,
+        "s": 0.0,
+        "e": 360.0
+       }
+      ]
+     ]
+    }
+   ],
+   "warnings": [
+    "FIRST ARTICLE / VERIFY: no production file cuts this fitting; its edges, corners and allowances come from the standards file and the constructions already proven on production files, the shape itself is book geometry - cut one and check it before production.",
+    "VERIFY: the corners are cut open (the pan corner notch) for welding or riveting - no corner tab is cut; the hole pattern is centred on the floor"
+   ],
+   "notes": [
+    "Tray 12 x 12 x 2: 2 x 2 holes 2 dia at 4 x 4, centred on the floor, 0.75\" hem on the top edge"
+   ],
+   "dxf": "0\r\nSECTION\r\n2\r\nHEADER\r\n9\r\n$ACADVER\r\n1\r\nAC1009\r\n9\r\n$INSUNITS\r\n70\r\n1\r\n9\r\n$MEASUREMENT\r\n70\r\n0\r\n9\r\n$EXTMIN\r\n10\r\n0.000000\r\n20\r\n0.000000\r\n30\r\n0.0\r\n9\r\n$EXTMAX\r\n10\r\n17.500000\r\n20\r\n17.500000\r\n30\r\n0.0\r\n0\r\nENDSEC\r\n0\r\nSECTION\r\n2\r\nTABLES\r\n0\r\nTABLE\r\n2\r\nLAYER\r\n70\r\n3\r\n0\r\nLAYER\r\n2\r\nCUT\r\n70\r\n0\r\n62\r\n7\r\n6\r\nCONTINUOUS\r\n0\r\nLAYER\r\n2\r\nBEND\r\n70\r\n0\r\n62\r\n3\r\n6\r\nCONTINUOUS\r\n0\r\nLAYER\r\n2\r\nTEXT\r\n70\r\n0\r\n62\r\n2\r\n6\r\nCONTINUOUS\r\n0\r\nENDTAB\r\n0\r\nENDSEC\r\n0\r\nSECTION\r\n2\r\nENTITIES\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n2.750000\r\n20\r\n0.000000\r\n30\r\n0.0\r\n11\r\n14.750000\r\n21\r\n0.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n14.750000\r\n20\r\n0.000000\r\n30\r\n0.0\r\n11\r\n14.750000\r\n21\r\n2.750000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n14.750000\r\n20\r\n2.750000\r\n30\r\n0.0\r\n11\r\n17.500000\r\n21\r\n2.750000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n17.500000\r\n20\r\n2.750000\r\n30\r\n0.0\r\n11\r\n17.500000\r\n21\r\n14.750000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n17.500000\r\n20\r\n14.750000\r\n30\r\n0.0\r\n11\r\n14.750000\r\n21\r\n14.750000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n14.750000\r\n20\r\n14.750000\r\n30\r\n0.0\r\n11\r\n14.750000\r\n21\r\n17.500000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n14.750000\r\n20\r\n17.500000\r\n30\r\n0.0\r\n11\r\n2.750000\r\n21\r\n17.500000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n2.750000\r\n20\r\n17.500000\r\n30\r\n0.0\r\n11\r\n2.750000\r\n21\r\n14.750000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n2.750000\r\n20\r\n14.750000\r\n30\r\n0.0\r\n11\r\n0.000000\r\n21\r\n14.750000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n0.000000\r\n20\r\n14.750000\r\n30\r\n0.0\r\n11\r\n0.000000\r\n21\r\n2.750000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n0.000000\r\n20\r\n2.750000\r\n30\r\n0.0\r\n11\r\n2.750000\r\n21\r\n2.750000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n2.750000\r\n20\r\n2.750000\r\n30\r\n0.0\r\n11\r\n2.750000\r\n21\r\n0.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nBEND\r\n10\r\n2.750000\r\n20\r\n2.750000\r\n30\r\n0.0\r\n11\r\n14.750000\r\n21\r\n2.750000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nBEND\r\n10\r\n14.750000\r\n20\r\n2.750000\r\n30\r\n0.0\r\n11\r\n14.750000\r\n21\r\n14.750000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nBEND\r\n10\r\n14.750000\r\n20\r\n14.750000\r\n30\r\n0.0\r\n11\r\n2.750000\r\n21\r\n14.750000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nBEND\r\n10\r\n2.750000\r\n20\r\n14.750000\r\n30\r\n0.0\r\n11\r\n2.750000\r\n21\r\n2.750000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nBEND\r\n10\r\n2.750000\r\n20\r\n0.750000\r\n30\r\n0.0\r\n11\r\n14.750000\r\n21\r\n0.750000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nBEND\r\n10\r\n16.750000\r\n20\r\n2.750000\r\n30\r\n0.0\r\n11\r\n16.750000\r\n21\r\n14.750000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nBEND\r\n10\r\n2.750000\r\n20\r\n16.750000\r\n30\r\n0.0\r\n11\r\n14.750000\r\n21\r\n16.750000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nBEND\r\n10\r\n0.750000\r\n20\r\n2.750000\r\n30\r\n0.0\r\n11\r\n0.750000\r\n21\r\n14.750000\r\n31\r\n0.0\r\n0\r\nTEXT\r\n8\r\nTEXT\r\n10\r\n0.000000\r\n20\r\n-0.750000\r\n30\r\n0.0\r\n40\r\n0.250000\r\n1\r\nTH7 #1 TRAY\r\n0\r\nENDSEC\r\n0\r\nEOF\r\n"
+  }
+ ]
+}

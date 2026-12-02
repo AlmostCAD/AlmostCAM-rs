@@ -1,0 +1,11 @@
+[package]
+name = "almostcam-golden"
+description = "Where a golden test's file is: the platform's own when it has one"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+rust-version.workspace = true
+publish.workspace = true
+
+[lints]
+workspace = true

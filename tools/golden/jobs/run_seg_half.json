@@ -1,0 +1,8 @@
+{"job": "SG-1", "segmenting": "half", "run": {"skip_failed": true},
+ "items": [
+  {"type": "blank", "name": "S-01", "width": 30, "length": 130, "gauge": "24"},
+  {"type": "blank", "name": "S-02", "width": 28, "length": 140, "gauge": "24", "cutouts": [{"shape": "circle", "x": 70, "y": 14, "dia": 6}, {"shape": "rect", "x": 20, "y": 10, "w": 4, "h": 3}]},
+  {"type": "radius_elbow", "name": "S-03", "width": 54, "depth": 10, "gauge": "24", "fit_params": {"throat": 27, "angle": 90}},
+  {"type": "straight_rect", "name": "S-04", "width": 20, "depth": 12, "length": 48, "construction": "two_L", "gauge": "24"},
+  {"type": "blank", "name": "S-05", "width": 70, "length": 300, "gauge": "24"}
+ ]}

@@ -1,0 +1,6 @@
+{"job": "PX-2", "machine": "dxf-a", "port_standards": true,
+ "write_job": {"skip_failed": true, "date": "11/30/2026", "generated": "2026-11-30T17:05:09+00:00"},
+ "items": [
+  {"type": "straight_rect", "name": "X-01", "width": 14, "depth": 10, "length": 30, "construction": "two_L", "gauge": "24"},
+  {"type": "blank", "name": "X-02", "width": 10, "length": 12, "gauge": "24", "cutouts": [{"shape": "circle", "x": 5, "y": 6, "dia": 2}]}
+ ]}

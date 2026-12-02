@@ -1,0 +1,21 @@
+{"job": "T-800", "dxf": true, "items": [
+ {"type": "rect_tap", "name": "A1", "fit_params": {"tap_width": 12, "tap_depth": 8, "insertion_depth": 2}},
+ {"type": "rect_tap", "name": "A2", "fit_params": {"tap_width": 2, "tap_depth": 1.5, "insertion_depth": 1}, "qty": 2},
+ {"type": "rect_tap", "name": "A3", "fit_params": {"tap_width": 12, "tap_depth": 8}},
+ {"type": "rect_tap", "name": "A4", "fit_params": {"tap_width": 7.3, "tap_depth": 3.1, "insertion_depth": 1.5}},
+ {"type": "shoe_tap", "name": "B1", "fit_params": {"dia": 8, "angle_deg": 45, "straight_extra": 3}},
+ {"type": "shoe_tap", "name": "B2", "fit_params": {"dia": 6, "angle_deg": 0, "straight_extra": 2}, "qty": 2},
+ {"type": "shoe_tap", "name": "B3", "fit_params": {"dia": 6, "angle_deg": 90, "straight_extra": 2}},
+ {"type": "tee_rect", "name": "T1", "width": 20, "depth": 12, "length": 24, "fit_params": {"branch_width": 10, "branch_depth": 8, "branch_length": 10}},
+ {"type": "tee_rect", "name": "T2", "width": 20, "depth": 12, "length": 24, "end_a": "tdc", "fit_params": {"branch_width": 8, "branch_depth": 6, "branch_length": 8, "branch_face": "depth1", "branch_offset": 3, "branch_end": "flange_out", "branch_flange": 0.75}},
+ {"type": "tee_rect", "name": "T3", "width": 20, "depth": 12, "length": 24, "fit_params": {"branch_width": 22, "branch_depth": 8, "branch_length": 10}},
+ {"type": "tee_rect", "name": "T4", "width": 20, "depth": 12, "length": 30, "fit_params": {"branch_width": 20, "branch_depth": 10, "branch_length": 12}},
+ {"type": "tee_rect", "name": "T5", "width": 20, "depth": 12, "length": 30, "fit_params": {"branch_width": 20, "branch_depth": 10, "branch_length": 12, "branch_offset": 3}, "end_a": "tdc", "end_b": "tdf"},
+ {"type": "tee_rect", "name": "T6", "width": 16, "depth": 10, "length": 24, "seam": "butt_weld", "fit_params": {"branch_width": 10, "branch_depth": 8, "branch_length": 6, "branch_face": "depth2", "construction": "bullhead"}},
+ {"type": "tee_rect", "name": "T7", "width": 20, "depth": 12, "length": 30, "fit_params": {"branch_width": 20, "branch_depth": 10, "branch_length": 12, "construction": "tap"}},
+ {"type": "tee_rect", "name": "T8", "width": 18, "depth": 12, "length": 30, "fit_params": {"branch_width": 18, "branch_depth": 10, "branch_length": 12, "branch_end": "flange_out", "branch_flange": 0.75}, "qty": 2},
+ {"type": "cross_rect", "name": "C1", "width": 24, "depth": 14, "length": 30, "fit_params": {"branch_width": 10, "branch_depth": 8, "branch_length": 8, "branch2_width": 12}},
+ {"type": "cross_rect", "name": "C2", "width": 16, "depth": 12, "length": 36, "fit_params": {"branch_width": 16, "branch_depth": 10, "branch_length": 10, "branch2_depth": 8, "branch2_offset": 2}},
+ {"type": "cross_rect", "name": "C3", "width": 16, "depth": 12, "length": 36, "fit_params": {"branch_width": 16, "branch_depth": 10, "branch_length": 10, "branch2_width": 10}},
+ {"type": "cross_rect", "name": "C4", "width": 16, "depth": 12, "length": 36, "seam": "butt_weld", "end_b": "raw", "fit_params": {"branch_width": 16, "branch_depth": 10, "branch_length": 10, "branch2_end": "hem_half"}}
+]}

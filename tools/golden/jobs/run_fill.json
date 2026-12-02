@@ -1,0 +1,11 @@
+{"job": "FL-1", "run": {},
+ "fillers": {"on": true, "parts": [
+   {"name": "PLATE 4", "item": {"type": "blank", "width": 4, "length": 4}, "max": 0},
+   {"name": "TAB", "type": "blank", "width": 2, "length": 3, "max": 5},
+   {"name": "BAD", "item": {"type": "no_such_fitting"}},
+   {"item": {"type": "round_collar", "name": "COLLAR 6", "diameter": 6}, "max": 2}]},
+ "items": [
+  {"type": "blank", "name": "F-01", "width": 30, "length": 40, "gauge": "24", "cutouts": [{"shape": "circle", "x": 15, "y": 20, "dia": 12}]},
+  {"type": "straight_rect", "name": "F-02", "width": 20, "depth": 12, "length": 48, "construction": "two_L", "gauge": "24"},
+  {"type": "straight_rect", "name": "F-03", "width": 10, "depth": 6, "length": 24, "gauge": "22"}
+ ]}

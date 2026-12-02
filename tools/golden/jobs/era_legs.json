@@ -1,0 +1,7 @@
+{"job": "T-1900", "standards": {"elbow": {"cheek_leg_relief": {"arm_a": 5.5, "arm_b": 6.5, "hinge_lean_deg": 15}}},
+ "items": [
+ {"type": "radius_elbow", "name": "G1", "width": 16, "depth": 10, "fit_params": {"throat": 6, "angle": 90}},
+ {"type": "radius_elbow", "name": "G2", "width": 20, "depth": 12, "fit_params": {"throat": 8, "angle": 45}, "end_a": "tdc"},
+ {"type": "radius_elbow", "name": "G3", "width": 12, "depth": 8, "fit_params": {"angle": 90}},
+ {"type": "radius_elbow", "name": "G4", "width": 12, "depth": 8, "fit_params": {"throat": 6}, "seam": "butt_weld"}
+]}

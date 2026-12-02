@@ -1,0 +1,5 @@
+{"job": "MR-2", "machine": "plasma-b", "run": {"programs": false},
+ "start_remnant": {"id": "R-8", "w": 6, "len": 10, "gauge": "24"},
+ "items": [
+  {"type": "straight_rect", "name": "N-01", "width": 12, "depth": 8, "length": 24, "construction": "two_L", "gauge": "24"}
+ ]}

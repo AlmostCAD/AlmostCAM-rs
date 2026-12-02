@@ -1,0 +1,3 @@
+{"job": "SG-8", "segmenting": "manual", "run": {"message": true},
+ "items": [{"type": "blank", "name": "H-03", "width": 30, "length": 150, "gauge": "24", "fit_params": {"segment_cuts": {"BLANK": [{"axis": "x", "at": 20}]}}},
+           {"type": "blank", "name": "H-02", "width": 30, "length": 150, "gauge": "24"}]}

@@ -1,0 +1,6 @@
+{"job": "MR-1", "machine": "plasma-b", "stock": "sheet_48x144", "run": {"programs": false},
+ "start_remnant": {"id": "R-7", "w": 30, "len": 50, "gauge": "24", "material": "galvanized"},
+ "items": [
+  {"type": "straight_rect", "name": "R-01", "width": 12, "depth": 8, "length": 24, "construction": "two_L", "gauge": "24", "qty": 2},
+  {"type": "straight_rect", "name": "R-02", "width": 20, "depth": 14, "length": 48, "construction": "two_L", "gauge": "24"}
+ ]}

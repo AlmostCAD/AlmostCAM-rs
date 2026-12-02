@@ -1,0 +1,248 @@
+{
+ "job": "T-632",
+ "dxf": true,
+ "standards": {
+  "ends": {
+   "s_and_drive": {
+    "corner_designer": {
+     "female": {
+      "cut_depth": 0.9,
+      "seam": [
+       {
+        "angle": 12,
+        "pct": 60
+       },
+       {
+        "angle": 0,
+        "pct": 40
+       }
+      ],
+      "lines": [
+       {
+        "angle": 20,
+        "length": 0.3
+       },
+       {
+        "angle": -10,
+        "length": 0.2
+       }
+      ]
+     },
+     "male": {
+      "cut_depth": 0.6,
+      "seam": [
+       {
+        "angle": 30,
+        "pct": 100
+       }
+      ],
+      "lines": [
+       {
+        "angle": 15,
+        "length": 0.25
+       },
+       {
+        "angle": 0,
+        "length": 0
+       }
+      ]
+     },
+     "plain": {
+      "cut_depth": 0.5,
+      "lines": [
+       {
+        "angle": 40,
+        "length": 0.2
+       },
+       {
+        "angle": -5,
+        "length": 0.15
+       }
+      ]
+     }
+    }
+   },
+   "hem_half": {
+    "corner_designer": {
+     "plain": {
+      "cut_depth": 0.3,
+      "lines": [
+       {
+        "angle": 30,
+        "length": 0.15
+       }
+      ]
+     },
+     "male": {
+      "cut_depth": 0.25,
+      "lines": [
+       {
+        "angle": -20,
+        "length": 0.2
+       },
+       {
+        "angle": 10,
+        "length": 0
+       }
+      ]
+     }
+    }
+   },
+   "pocket_2": {
+    "corner_designer": {
+     "female": {
+      "cut_depth": 2.1,
+      "seam": [
+       {
+        "angle": 8,
+        "pct": 100
+       }
+      ],
+      "lines": [
+       {
+        "angle": 0,
+        "length": 0.8
+       },
+       {
+        "angle": 50,
+        "length": 4
+       }
+      ]
+     },
+     "male": {
+      "cut_depth": 1.5,
+      "lines": [
+       {
+        "angle": 10,
+        "length": 1.0
+       }
+      ]
+     }
+    }
+   },
+   "tdc": {
+    "corner_designer": {
+     "plain": {
+      "cut_depth": 0.3,
+      "lines": [
+       {
+        "angle": 30,
+        "length": 0.15
+       }
+      ]
+     },
+     "male": {
+      "cut_depth": 1.0,
+      "lines": [
+       {
+        "angle": 25,
+        "length": 0.5
+       }
+      ]
+     },
+     "female": {
+      "cut_depth": 1.2,
+      "lines": [
+       {
+        "angle": 5,
+        "length": 0.6
+       }
+      ]
+     }
+    }
+   },
+   "raw": {
+    "corner_designer": {
+     "plain": {
+      "cut_depth": 0.5,
+      "lines": [
+       {
+        "angle": 40,
+        "length": 0.2
+       }
+      ]
+     }
+    }
+   }
+  }
+ },
+ "items": [
+  {
+   "type": "transition_rect",
+   "name": "F1",
+   "width": 20,
+   "depth": 12,
+   "width2": 14,
+   "depth2": 10,
+   "length": 14
+  },
+  {
+   "type": "transition_rect",
+   "name": "F2",
+   "width": 24,
+   "depth": 12,
+   "width2": 16,
+   "depth2": 10,
+   "length": 18,
+   "offset_x": 2,
+   "offset_y": -1,
+   "piece_construction": "four_piece"
+  },
+  {
+   "type": "transition_rect",
+   "name": "F3",
+   "width": 30,
+   "depth": 14,
+   "width2": 20,
+   "depth2": 14,
+   "length": 16,
+   "end_a": "tdc",
+   "end_b": "pocket_2"
+  },
+  {
+   "type": "transition_rect",
+   "name": "F4",
+   "width": 16,
+   "depth": 12,
+   "width2": 12,
+   "depth2": 8,
+   "length": 12,
+   "end_a": "hem_half",
+   "end_b": "edge_3_4"
+  },
+  {
+   "type": "transition_rect",
+   "name": "F5",
+   "width": 16,
+   "depth": 12,
+   "width2": 12,
+   "depth2": 8,
+   "length": 12,
+   "seam": "butt_weld",
+   "end_a": "raw",
+   "end_b": "s_and_drive"
+  },
+  {
+   "type": "transition_rect",
+   "name": "F6",
+   "width": 20,
+   "depth": 12,
+   "length": 5,
+   "offset_y": 3,
+   "end_a": "flange_out",
+   "end_b": "tdc"
+  },
+  {
+   "type": "transition_rect",
+   "name": "F7",
+   "width": 18,
+   "depth": 10,
+   "width2": 12,
+   "depth2": 10,
+   "length": 12,
+   "seam": "button_punch",
+   "end_a": "s_and_drive",
+   "end_b": "flange_in"
+  }
+ ]
+}

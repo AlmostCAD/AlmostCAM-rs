@@ -1,0 +1,14 @@
+{"job": "T-801", "standards": {
+  "ends": {"s_and_drive": {"allow": 1.125, "design_inset": 0.625,
+            "corner_relief": {"cutback": 0.3447, "diag_h": 0.4875, "diag_deg": 30.0, "wall_h": 1.125, "taper_deg": 15.0}},
+           "pocket_2": {"seam_setback_pocket": 2.5, "seam_setback_tab": 2.125}},
+  "elbow": {"tab_return_deg": 15.0},
+  "taps": {"rect": {"tab_width": 1.0, "tab_gap": 0.75, "tab_length": 0.5, "corner_margin": 0.5}},
+  "seams": {"pittsburgh": {"allow_a": 1.25, "allow_b": 0.3125, "notch_chamfer_45": 0.313, "notch_splay_deg": 5.0}}},
+ "items": [
+ {"type": "rect_tap", "name": "V1", "fit_params": {"tap_width": 12, "tap_depth": 8, "insertion_depth": 2}},
+ {"type": "tee_rect", "name": "V2", "width": 20, "depth": 12, "length": 24, "fit_params": {"branch_width": 10, "branch_depth": 8, "branch_length": 10}},
+ {"type": "tee_rect", "name": "V3", "width": 20, "depth": 12, "length": 30, "fit_params": {"branch_width": 20, "branch_depth": 10, "branch_length": 12}},
+ {"type": "cross_rect", "name": "V4", "width": 16, "depth": 12, "length": 36, "end_a": "pocket_2", "fit_params": {"branch_width": 16, "branch_depth": 10, "branch_length": 10, "branch2_offset": -2}},
+ {"type": "tee_rect", "name": "V5", "width": 20, "depth": 12, "length": 30, "fit_params": {"branch_width": 20, "branch_depth": 10, "branch_length": 0.5}}
+]}

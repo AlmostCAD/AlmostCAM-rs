@@ -1,0 +1,14 @@
+{"job": "T-1000", "items": [
+ {"type": "straight_round", "name": "R1", "diameter": 12, "length": 48},
+ {"type": "straight_round", "name": "R2", "dia": 8, "length": 36, "gauge": "22", "seam": "lap_weld", "qty": 2},
+ {"type": "straight_round", "name": "R3", "diameter": "14-1/2", "length": 24, "end_a": "s_and_drive", "end_b": "raw"},
+ {"type": "straight_round", "name": "R4", "diameter": 30, "length": 48},
+ {"type": "straight_round", "name": "R5", "diameter": 40, "length": 60},
+ {"type": "straight_round", "name": "R6", "diameter": 30, "length": 40, "fit_params": {"girth_pieces": 3}},
+ {"type": "straight_round", "name": "R7", "diameter": 40, "length": 60, "girth_pieces": 1},
+ {"type": "straight_round", "name": "R8", "diameter": 20, "length": 120},
+ {"type": "straight_round", "name": "R9", "diameter": 0, "length": 24},
+ {"type": "straight_round", "name": "R10", "diameter": 70, "length": 50},
+ {"type": "straight_round", "name": "R11", "diameter": 10, "length": 30, "material": "stainless", "gauge": "20"},
+ {"type": "straight_round", "diameter": 6, "length": 20, "seam": "pittsburgh"}
+]}

@@ -1,0 +1,1057 @@
+{
+ "job": "CA-2",
+ "items": [
+  {
+   "name": "CS1",
+   "blanks": [
+    {
+     "name": "CS1 #1 W-SIDE1",
+     "closed": true,
+     "outline": [
+      {
+       "t": "L",
+       "a": [
+        0.0,
+        7.0
+       ],
+       "b": [
+        2.01,
+        7.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        2.01,
+        7.0
+       ],
+       "b": [
+        7.054937810560444,
+        0.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        7.054937810560444,
+        0.0
+       ],
+       "b": [
+        9.064937810560444,
+        0.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        9.064937810560444,
+        0.0
+       ],
+       "b": [
+        9.064937810560444,
+        40.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        9.064937810560444,
+        40.0
+       ],
+       "b": [
+        7.054937810560444,
+        40.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        7.054937810560444,
+        40.0
+       ],
+       "b": [
+        2.01,
+        33.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        2.01,
+        33.0
+       ],
+       "b": [
+        0.0,
+        33.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        0.0,
+        33.0
+       ],
+       "b": [
+        0.0,
+        7.0
+       ]
+      }
+     ],
+     "bend_lines": [
+      [
+       2.01,
+       7.0,
+       2.01,
+       33.0
+      ],
+      [
+       7.054937810560444,
+       0.0,
+       7.054937810560444,
+       40.0
+      ]
+     ],
+     "meta": {
+      "drive_on": "depth",
+      "conn_side": "both",
+      "conn_role": "both",
+      "copy": 1
+     },
+     "item": {
+      "name": "CS1",
+      "width": 40.0,
+      "depth": 30.0,
+      "length": 0.0,
+      "gauge": "18",
+      "gauge_table": "GALVANIZED",
+      "material": "galvanized",
+      "seam": "butt_weld",
+      "qty": 1,
+      "end_a": "raw",
+      "end_b": "raw",
+      "fitting": "Curb adapter"
+     }
+    },
+    {
+     "name": "CS1 #1 W-SIDE2",
+     "closed": true,
+     "outline": [
+      {
+       "t": "L",
+       "a": [
+        0.0,
+        7.0
+       ],
+       "b": [
+        2.01,
+        7.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        2.01,
+        7.0
+       ],
+       "b": [
+        7.054937810560444,
+        0.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        7.054937810560444,
+        0.0
+       ],
+       "b": [
+        9.064937810560444,
+        0.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        9.064937810560444,
+        0.0
+       ],
+       "b": [
+        9.064937810560444,
+        40.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        9.064937810560444,
+        40.0
+       ],
+       "b": [
+        7.054937810560444,
+        40.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        7.054937810560444,
+        40.0
+       ],
+       "b": [
+        2.01,
+        33.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        2.01,
+        33.0
+       ],
+       "b": [
+        0.0,
+        33.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        0.0,
+        33.0
+       ],
+       "b": [
+        0.0,
+        7.0
+       ]
+      }
+     ],
+     "bend_lines": [
+      [
+       2.01,
+       7.0,
+       2.01,
+       33.0
+      ],
+      [
+       7.054937810560444,
+       0.0,
+       7.054937810560444,
+       40.0
+      ]
+     ],
+     "meta": {
+      "drive_on": "depth",
+      "conn_side": "both",
+      "conn_role": "both",
+      "copy": 1
+     },
+     "item": {
+      "name": "CS1",
+      "width": 40.0,
+      "depth": 30.0,
+      "length": 0.0,
+      "gauge": "18",
+      "gauge_table": "GALVANIZED",
+      "material": "galvanized",
+      "seam": "butt_weld",
+      "qty": 1,
+      "end_a": "raw",
+      "end_b": "raw",
+      "fitting": "Curb adapter"
+     }
+    },
+    {
+     "name": "CS1 #1 D-SIDE1",
+     "closed": true,
+     "outline": [
+      {
+       "t": "L",
+       "a": [
+        0.0,
+        5.0
+       ],
+       "b": [
+        2.01,
+        5.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        2.01,
+        5.0
+       ],
+       "b": [
+        9.0478344238091,
+        0.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        9.0478344238091,
+        0.0
+       ],
+       "b": [
+        11.0578344238091,
+        0.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        11.0578344238091,
+        0.0
+       ],
+       "b": [
+        11.0578344238091,
+        30.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        11.0578344238091,
+        30.0
+       ],
+       "b": [
+        9.0478344238091,
+        30.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        9.0478344238091,
+        30.0
+       ],
+       "b": [
+        2.01,
+        25.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        2.01,
+        25.0
+       ],
+       "b": [
+        0.0,
+        25.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        0.0,
+        25.0
+       ],
+       "b": [
+        0.0,
+        5.0
+       ]
+      }
+     ],
+     "bend_lines": [
+      [
+       2.01,
+       5.0,
+       2.01,
+       25.0
+      ],
+      [
+       9.0478344238091,
+       0.0,
+       9.0478344238091,
+       30.0
+      ]
+     ],
+     "meta": {
+      "drive_on": "depth",
+      "conn_side": "both",
+      "conn_role": "both",
+      "copy": 1
+     },
+     "item": {
+      "name": "CS1",
+      "width": 40.0,
+      "depth": 30.0,
+      "length": 0.0,
+      "gauge": "18",
+      "gauge_table": "GALVANIZED",
+      "material": "galvanized",
+      "seam": "butt_weld",
+      "qty": 1,
+      "end_a": "raw",
+      "end_b": "raw",
+      "fitting": "Curb adapter"
+     }
+    },
+    {
+     "name": "CS1 #1 D-SIDE2",
+     "closed": true,
+     "outline": [
+      {
+       "t": "L",
+       "a": [
+        0.0,
+        5.0
+       ],
+       "b": [
+        2.01,
+        5.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        2.01,
+        5.0
+       ],
+       "b": [
+        9.0478344238091,
+        0.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        9.0478344238091,
+        0.0
+       ],
+       "b": [
+        11.0578344238091,
+        0.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        11.0578344238091,
+        0.0
+       ],
+       "b": [
+        11.0578344238091,
+        30.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        11.0578344238091,
+        30.0
+       ],
+       "b": [
+        9.0478344238091,
+        30.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        9.0478344238091,
+        30.0
+       ],
+       "b": [
+        2.01,
+        25.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        2.01,
+        25.0
+       ],
+       "b": [
+        0.0,
+        25.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        0.0,
+        25.0
+       ],
+       "b": [
+        0.0,
+        5.0
+       ]
+      }
+     ],
+     "bend_lines": [
+      [
+       2.01,
+       5.0,
+       2.01,
+       25.0
+      ],
+      [
+       9.0478344238091,
+       0.0,
+       9.0478344238091,
+       30.0
+      ]
+     ],
+     "meta": {
+      "drive_on": "depth",
+      "conn_side": "both",
+      "conn_role": "both",
+      "copy": 1
+     },
+     "item": {
+      "name": "CS1",
+      "width": 40.0,
+      "depth": 30.0,
+      "length": 0.0,
+      "gauge": "18",
+      "gauge_table": "GALVANIZED",
+      "material": "galvanized",
+      "seam": "butt_weld",
+      "qty": 1,
+      "end_a": "raw",
+      "end_b": "raw",
+      "fitting": "Curb adapter"
+     }
+    }
+   ],
+   "warnings": [
+    "FIRST ARTICLE: curb_adapter is new geometry - checked against real cut parts (46.5 -> 23.5, 53.5 -> 46.625, 29 -> 23.5 at 14 ga); verify the first cut on any other size or gauge before production.",
+    "curb_adapter.flange_allowance 0.01 was measured at 14 ga only; this item is 18 ga - the bend allowance for another thickness has not been measured (VERIFY)"
+   ],
+   "notes": [
+    "Curb adapter 40 x 30 -> 26 x 20: four mitred sides, welded at the corners; legs 2 (outer) / 2 (inner) bent 90 deg at the fold lines - section Z: outer leg DOWN (skirt over the curb), inner leg UP (collar)",
+    "Flat = copy of the shop's practice (no bend deduction): band 2 + 0.01 | shelf 7.038 | band 2 + 0.01 on the D sides; the fold lines carry the finished openings (inner 26/20, outer 40/30) so the mitre is a rise of 7/5 along the length over the shelf's flat run",
+    "Shelf RISES 0.5 toward the collar (inner fold line 0.5 above the outer; slope 5.71 deg on the W sides, 4.09 on the D sides). Legs plumb: skirt bend 95.71 / 94.09 deg, collar bend 84.29 / 85.91 deg (interior)"
+   ],
+   "dxf": "0\r\nSECTION\r\n2\r\nHEADER\r\n9\r\n$ACADVER\r\n1\r\nAC1009\r\n9\r\n$INSUNITS\r\n70\r\n1\r\n9\r\n$MEASUREMENT\r\n70\r\n0\r\n9\r\n$EXTMIN\r\n10\r\n0.000000\r\n20\r\n0.000000\r\n30\r\n0.0\r\n9\r\n$EXTMAX\r\n10\r\n46.245544\r\n20\r\n40.000000\r\n30\r\n0.0\r\n0\r\nENDSEC\r\n0\r\nSECTION\r\n2\r\nTABLES\r\n0\r\nTABLE\r\n2\r\nLAYER\r\n70\r\n3\r\n0\r\nLAYER\r\n2\r\nCUT\r\n70\r\n0\r\n62\r\n7\r\n6\r\nCONTINUOUS\r\n0\r\nLAYER\r\n2\r\nBEND\r\n70\r\n0\r\n62\r\n3\r\n6\r\nCONTINUOUS\r\n0\r\nLAYER\r\n2\r\nTEXT\r\n70\r\n0\r\n62\r\n2\r\n6\r\nCONTINUOUS\r\n0\r\nENDTAB\r\n0\r\nENDSEC\r\n0\r\nSECTION\r\n2\r\nENTITIES\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n0.000000\r\n20\r\n7.000000\r\n30\r\n0.0\r\n11\r\n2.010000\r\n21\r\n7.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n2.010000\r\n20\r\n7.000000\r\n30\r\n0.0\r\n11\r\n7.054938\r\n21\r\n0.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n7.054938\r\n20\r\n0.000000\r\n30\r\n0.0\r\n11\r\n9.064938\r\n21\r\n0.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n9.064938\r\n20\r\n0.000000\r\n30\r\n0.0\r\n11\r\n9.064938\r\n21\r\n40.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n9.064938\r\n20\r\n40.000000\r\n30\r\n0.0\r\n11\r\n7.054938\r\n21\r\n40.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n7.054938\r\n20\r\n40.000000\r\n30\r\n0.0\r\n11\r\n2.010000\r\n21\r\n33.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n2.010000\r\n20\r\n33.000000\r\n30\r\n0.0\r\n11\r\n0.000000\r\n21\r\n33.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n0.000000\r\n20\r\n33.000000\r\n30\r\n0.0\r\n11\r\n0.000000\r\n21\r\n7.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nBEND\r\n10\r\n2.010000\r\n20\r\n7.000000\r\n30\r\n0.0\r\n11\r\n2.010000\r\n21\r\n33.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nBEND\r\n10\r\n7.054938\r\n20\r\n0.000000\r\n30\r\n0.0\r\n11\r\n7.054938\r\n21\r\n40.000000\r\n31\r\n0.0\r\n0\r\nTEXT\r\n8\r\nTEXT\r\n10\r\n0.000000\r\n20\r\n-0.750000\r\n30\r\n0.0\r\n40\r\n0.250000\r\n1\r\nCS1 #1 W-SIDE1\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n11.064938\r\n20\r\n7.000000\r\n30\r\n0.0\r\n11\r\n13.074938\r\n21\r\n7.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n13.074938\r\n20\r\n7.000000\r\n30\r\n0.0\r\n11\r\n18.119876\r\n21\r\n0.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n18.119876\r\n20\r\n0.000000\r\n30\r\n0.0\r\n11\r\n20.129876\r\n21\r\n0.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n20.129876\r\n20\r\n0.000000\r\n30\r\n0.0\r\n11\r\n20.129876\r\n21\r\n40.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n20.129876\r\n20\r\n40.000000\r\n30\r\n0.0\r\n11\r\n18.119876\r\n21\r\n40.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n18.119876\r\n20\r\n40.000000\r\n30\r\n0.0\r\n11\r\n13.074938\r\n21\r\n33.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n13.074938\r\n20\r\n33.000000\r\n30\r\n0.0\r\n11\r\n11.064938\r\n21\r\n33.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n11.064938\r\n20\r\n33.000000\r\n30\r\n0.0\r\n11\r\n11.064938\r\n21\r\n7.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nBEND\r\n10\r\n13.074938\r\n20\r\n7.000000\r\n30\r\n0.0\r\n11\r\n13.074938\r\n21\r\n33.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nBEND\r\n10\r\n18.119876\r\n20\r\n0.000000\r\n30\r\n0.0\r\n11\r\n18.119876\r\n21\r\n40.000000\r\n31\r\n0.0\r\n0\r\nTEXT\r\n8\r\nTEXT\r\n10\r\n11.064938\r\n20\r\n-0.750000\r\n30\r\n0.0\r\n40\r\n0.250000\r\n1\r\nCS1 #1 W-SIDE2\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n22.129876\r\n20\r\n5.000000\r\n30\r\n0.0\r\n11\r\n24.139876\r\n21\r\n5.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n24.139876\r\n20\r\n5.000000\r\n30\r\n0.0\r\n11\r\n31.177710\r\n21\r\n0.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n31.177710\r\n20\r\n0.000000\r\n30\r\n0.0\r\n11\r\n33.187710\r\n21\r\n0.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n33.187710\r\n20\r\n0.000000\r\n30\r\n0.0\r\n11\r\n33.187710\r\n21\r\n30.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n33.187710\r\n20\r\n30.000000\r\n30\r\n0.0\r\n11\r\n31.177710\r\n21\r\n30.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n31.177710\r\n20\r\n30.000000\r\n30\r\n0.0\r\n11\r\n24.139876\r\n21\r\n25.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n24.139876\r\n20\r\n25.000000\r\n30\r\n0.0\r\n11\r\n22.129876\r\n21\r\n25.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n22.129876\r\n20\r\n25.000000\r\n30\r\n0.0\r\n11\r\n22.129876\r\n21\r\n5.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nBEND\r\n10\r\n24.139876\r\n20\r\n5.000000\r\n30\r\n0.0\r\n11\r\n24.139876\r\n21\r\n25.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nBEND\r\n10\r\n31.177710\r\n20\r\n0.000000\r\n30\r\n0.0\r\n11\r\n31.177710\r\n21\r\n30.000000\r\n31\r\n0.0\r\n0\r\nTEXT\r\n8\r\nTEXT\r\n10\r\n22.129876\r\n20\r\n-0.750000\r\n30\r\n0.0\r\n40\r\n0.250000\r\n1\r\nCS1 #1 D-SIDE1\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n35.187710\r\n20\r\n5.000000\r\n30\r\n0.0\r\n11\r\n37.197710\r\n21\r\n5.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n37.197710\r\n20\r\n5.000000\r\n30\r\n0.0\r\n11\r\n44.235544\r\n21\r\n0.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n44.235544\r\n20\r\n0.000000\r\n30\r\n0.0\r\n11\r\n46.245544\r\n21\r\n0.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n46.245544\r\n20\r\n0.000000\r\n30\r\n0.0\r\n11\r\n46.245544\r\n21\r\n30.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n46.245544\r\n20\r\n30.000000\r\n30\r\n0.0\r\n11\r\n44.235544\r\n21\r\n30.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n44.235544\r\n20\r\n30.000000\r\n30\r\n0.0\r\n11\r\n37.197710\r\n21\r\n25.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n37.197710\r\n20\r\n25.000000\r\n30\r\n0.0\r\n11\r\n35.187710\r\n21\r\n25.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n35.187710\r\n20\r\n25.000000\r\n30\r\n0.0\r\n11\r\n35.187710\r\n21\r\n5.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nBEND\r\n10\r\n37.197710\r\n20\r\n5.000000\r\n30\r\n0.0\r\n11\r\n37.197710\r\n21\r\n25.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nBEND\r\n10\r\n44.235544\r\n20\r\n0.000000\r\n30\r\n0.0\r\n11\r\n44.235544\r\n21\r\n30.000000\r\n31\r\n0.0\r\n0\r\nTEXT\r\n8\r\nTEXT\r\n10\r\n35.187710\r\n20\r\n-0.750000\r\n30\r\n0.0\r\n40\r\n0.250000\r\n1\r\nCS1 #1 D-SIDE2\r\n0\r\nENDSEC\r\n0\r\nEOF\r\n"
+  },
+  {
+   "name": "CS2",
+   "blanks": [
+    {
+     "name": "CS2 #1 W-SIDE1",
+     "closed": true,
+     "outline": [
+      {
+       "t": "L",
+       "a": [
+        0.0,
+        7.0
+       ],
+       "b": [
+        2.01,
+        7.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        2.01,
+        7.0
+       ],
+       "b": [
+        7.029999999999999,
+        0.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        7.029999999999999,
+        0.0
+       ],
+       "b": [
+        9.04,
+        0.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        9.04,
+        0.0
+       ],
+       "b": [
+        9.04,
+        40.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        9.04,
+        40.0
+       ],
+       "b": [
+        7.029999999999999,
+        40.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        7.029999999999999,
+        40.0
+       ],
+       "b": [
+        2.01,
+        33.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        2.01,
+        33.0
+       ],
+       "b": [
+        0.0,
+        33.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        0.0,
+        33.0
+       ],
+       "b": [
+        0.0,
+        7.0
+       ]
+      }
+     ],
+     "bend_lines": [
+      [
+       2.01,
+       7.0,
+       2.01,
+       33.0
+      ],
+      [
+       7.029999999999999,
+       0.0,
+       7.029999999999999,
+       40.0
+      ]
+     ],
+     "meta": {
+      "drive_on": "depth",
+      "conn_side": "both",
+      "conn_role": "both",
+      "copy": 1
+     },
+     "item": {
+      "name": "CS2",
+      "width": 40.0,
+      "depth": 30.0,
+      "length": 0.0,
+      "gauge": "14",
+      "gauge_table": "GALVANIZED",
+      "material": "galvanized",
+      "seam": "butt_weld",
+      "qty": 1,
+      "end_a": "raw",
+      "end_b": "raw",
+      "fitting": "Curb adapter"
+     }
+    },
+    {
+     "name": "CS2 #1 W-SIDE2",
+     "closed": true,
+     "outline": [
+      {
+       "t": "L",
+       "a": [
+        0.0,
+        7.0
+       ],
+       "b": [
+        2.01,
+        7.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        2.01,
+        7.0
+       ],
+       "b": [
+        7.029999999999999,
+        0.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        7.029999999999999,
+        0.0
+       ],
+       "b": [
+        9.04,
+        0.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        9.04,
+        0.0
+       ],
+       "b": [
+        9.04,
+        40.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        9.04,
+        40.0
+       ],
+       "b": [
+        7.029999999999999,
+        40.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        7.029999999999999,
+        40.0
+       ],
+       "b": [
+        2.01,
+        33.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        2.01,
+        33.0
+       ],
+       "b": [
+        0.0,
+        33.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        0.0,
+        33.0
+       ],
+       "b": [
+        0.0,
+        7.0
+       ]
+      }
+     ],
+     "bend_lines": [
+      [
+       2.01,
+       7.0,
+       2.01,
+       33.0
+      ],
+      [
+       7.029999999999999,
+       0.0,
+       7.029999999999999,
+       40.0
+      ]
+     ],
+     "meta": {
+      "drive_on": "depth",
+      "conn_side": "both",
+      "conn_role": "both",
+      "copy": 1
+     },
+     "item": {
+      "name": "CS2",
+      "width": 40.0,
+      "depth": 30.0,
+      "length": 0.0,
+      "gauge": "14",
+      "gauge_table": "GALVANIZED",
+      "material": "galvanized",
+      "seam": "butt_weld",
+      "qty": 1,
+      "end_a": "raw",
+      "end_b": "raw",
+      "fitting": "Curb adapter"
+     }
+    },
+    {
+     "name": "CS2 #1 D-SIDE1",
+     "closed": true,
+     "outline": [
+      {
+       "t": "L",
+       "a": [
+        0.0,
+        5.0
+       ],
+       "b": [
+        2.01,
+        5.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        2.01,
+        5.0
+       ],
+       "b": [
+        9.03,
+        0.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        9.03,
+        0.0
+       ],
+       "b": [
+        11.04,
+        0.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        11.04,
+        0.0
+       ],
+       "b": [
+        11.04,
+        30.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        11.04,
+        30.0
+       ],
+       "b": [
+        9.03,
+        30.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        9.03,
+        30.0
+       ],
+       "b": [
+        2.01,
+        25.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        2.01,
+        25.0
+       ],
+       "b": [
+        0.0,
+        25.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        0.0,
+        25.0
+       ],
+       "b": [
+        0.0,
+        5.0
+       ]
+      }
+     ],
+     "bend_lines": [
+      [
+       2.01,
+       5.0,
+       2.01,
+       25.0
+      ],
+      [
+       9.03,
+       0.0,
+       9.03,
+       30.0
+      ]
+     ],
+     "meta": {
+      "drive_on": "depth",
+      "conn_side": "both",
+      "conn_role": "both",
+      "copy": 1
+     },
+     "item": {
+      "name": "CS2",
+      "width": 40.0,
+      "depth": 30.0,
+      "length": 0.0,
+      "gauge": "14",
+      "gauge_table": "GALVANIZED",
+      "material": "galvanized",
+      "seam": "butt_weld",
+      "qty": 1,
+      "end_a": "raw",
+      "end_b": "raw",
+      "fitting": "Curb adapter"
+     }
+    },
+    {
+     "name": "CS2 #1 D-SIDE2",
+     "closed": true,
+     "outline": [
+      {
+       "t": "L",
+       "a": [
+        0.0,
+        5.0
+       ],
+       "b": [
+        2.01,
+        5.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        2.01,
+        5.0
+       ],
+       "b": [
+        9.03,
+        0.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        9.03,
+        0.0
+       ],
+       "b": [
+        11.04,
+        0.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        11.04,
+        0.0
+       ],
+       "b": [
+        11.04,
+        30.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        11.04,
+        30.0
+       ],
+       "b": [
+        9.03,
+        30.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        9.03,
+        30.0
+       ],
+       "b": [
+        2.01,
+        25.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        2.01,
+        25.0
+       ],
+       "b": [
+        0.0,
+        25.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        0.0,
+        25.0
+       ],
+       "b": [
+        0.0,
+        5.0
+       ]
+      }
+     ],
+     "bend_lines": [
+      [
+       2.01,
+       5.0,
+       2.01,
+       25.0
+      ],
+      [
+       9.03,
+       0.0,
+       9.03,
+       30.0
+      ]
+     ],
+     "meta": {
+      "drive_on": "depth",
+      "conn_side": "both",
+      "conn_role": "both",
+      "copy": 1
+     },
+     "item": {
+      "name": "CS2",
+      "width": 40.0,
+      "depth": 30.0,
+      "length": 0.0,
+      "gauge": "14",
+      "gauge_table": "GALVANIZED",
+      "material": "galvanized",
+      "seam": "butt_weld",
+      "qty": 1,
+      "end_a": "raw",
+      "end_b": "raw",
+      "fitting": "Curb adapter"
+     }
+    }
+   ],
+   "warnings": [
+    "FIRST ARTICLE: curb_adapter is new geometry - checked against real cut parts (46.5 -> 23.5, 53.5 -> 46.625, 29 -> 23.5 at 14 ga); verify the first cut on any other size or gauge before production."
+   ],
+   "notes": [
+    "Curb adapter 40 x 30 -> 26 x 20: four mitred sides, welded at the corners; legs 2 (outer) / 2 (inner) bent 90 deg at the fold lines - section Z: outer leg DOWN (skirt over the curb), inner leg UP (collar)",
+    "Flat = copy of the shop's practice (no bend deduction): band 2 + 0.01 | shelf 7.020 | band 2 + 0.01 on the D sides; the fold lines carry the finished openings (inner 26/20, outer 40/30) so the mitre is a rise of 7/5 along the length over the shelf's flat run"
+   ],
+   "dxf": "0\r\nSECTION\r\n2\r\nHEADER\r\n9\r\n$ACADVER\r\n1\r\nAC1009\r\n9\r\n$INSUNITS\r\n70\r\n1\r\n9\r\n$MEASUREMENT\r\n70\r\n0\r\n9\r\n$EXTMIN\r\n10\r\n0.000000\r\n20\r\n0.000000\r\n30\r\n0.0\r\n9\r\n$EXTMAX\r\n10\r\n46.160000\r\n20\r\n40.000000\r\n30\r\n0.0\r\n0\r\nENDSEC\r\n0\r\nSECTION\r\n2\r\nTABLES\r\n0\r\nTABLE\r\n2\r\nLAYER\r\n70\r\n3\r\n0\r\nLAYER\r\n2\r\nCUT\r\n70\r\n0\r\n62\r\n7\r\n6\r\nCONTINUOUS\r\n0\r\nLAYER\r\n2\r\nBEND\r\n70\r\n0\r\n62\r\n3\r\n6\r\nCONTINUOUS\r\n0\r\nLAYER\r\n2\r\nTEXT\r\n70\r\n0\r\n62\r\n2\r\n6\r\nCONTINUOUS\r\n0\r\nENDTAB\r\n0\r\nENDSEC\r\n0\r\nSECTION\r\n2\r\nENTITIES\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n0.000000\r\n20\r\n7.000000\r\n30\r\n0.0\r\n11\r\n2.010000\r\n21\r\n7.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n2.010000\r\n20\r\n7.000000\r\n30\r\n0.0\r\n11\r\n7.030000\r\n21\r\n0.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n7.030000\r\n20\r\n0.000000\r\n30\r\n0.0\r\n11\r\n9.040000\r\n21\r\n0.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n9.040000\r\n20\r\n0.000000\r\n30\r\n0.0\r\n11\r\n9.040000\r\n21\r\n40.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n9.040000\r\n20\r\n40.000000\r\n30\r\n0.0\r\n11\r\n7.030000\r\n21\r\n40.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n7.030000\r\n20\r\n40.000000\r\n30\r\n0.0\r\n11\r\n2.010000\r\n21\r\n33.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n2.010000\r\n20\r\n33.000000\r\n30\r\n0.0\r\n11\r\n0.000000\r\n21\r\n33.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n0.000000\r\n20\r\n33.000000\r\n30\r\n0.0\r\n11\r\n0.000000\r\n21\r\n7.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nBEND\r\n10\r\n2.010000\r\n20\r\n7.000000\r\n30\r\n0.0\r\n11\r\n2.010000\r\n21\r\n33.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nBEND\r\n10\r\n7.030000\r\n20\r\n0.000000\r\n30\r\n0.0\r\n11\r\n7.030000\r\n21\r\n40.000000\r\n31\r\n0.0\r\n0\r\nTEXT\r\n8\r\nTEXT\r\n10\r\n0.000000\r\n20\r\n-0.750000\r\n30\r\n0.0\r\n40\r\n0.250000\r\n1\r\nCS2 #1 W-SIDE1\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n11.040000\r\n20\r\n7.000000\r\n30\r\n0.0\r\n11\r\n13.050000\r\n21\r\n7.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n13.050000\r\n20\r\n7.000000\r\n30\r\n0.0\r\n11\r\n18.070000\r\n21\r\n0.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n18.070000\r\n20\r\n0.000000\r\n30\r\n0.0\r\n11\r\n20.080000\r\n21\r\n0.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n20.080000\r\n20\r\n0.000000\r\n30\r\n0.0\r\n11\r\n20.080000\r\n21\r\n40.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n20.080000\r\n20\r\n40.000000\r\n30\r\n0.0\r\n11\r\n18.070000\r\n21\r\n40.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n18.070000\r\n20\r\n40.000000\r\n30\r\n0.0\r\n11\r\n13.050000\r\n21\r\n33.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n13.050000\r\n20\r\n33.000000\r\n30\r\n0.0\r\n11\r\n11.040000\r\n21\r\n33.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n11.040000\r\n20\r\n33.000000\r\n30\r\n0.0\r\n11\r\n11.040000\r\n21\r\n7.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nBEND\r\n10\r\n13.050000\r\n20\r\n7.000000\r\n30\r\n0.0\r\n11\r\n13.050000\r\n21\r\n33.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nBEND\r\n10\r\n18.070000\r\n20\r\n0.000000\r\n30\r\n0.0\r\n11\r\n18.070000\r\n21\r\n40.000000\r\n31\r\n0.0\r\n0\r\nTEXT\r\n8\r\nTEXT\r\n10\r\n11.040000\r\n20\r\n-0.750000\r\n30\r\n0.0\r\n40\r\n0.250000\r\n1\r\nCS2 #1 W-SIDE2\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n22.080000\r\n20\r\n5.000000\r\n30\r\n0.0\r\n11\r\n24.090000\r\n21\r\n5.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n24.090000\r\n20\r\n5.000000\r\n30\r\n0.0\r\n11\r\n31.110000\r\n21\r\n0.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n31.110000\r\n20\r\n0.000000\r\n30\r\n0.0\r\n11\r\n33.120000\r\n21\r\n0.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n33.120000\r\n20\r\n0.000000\r\n30\r\n0.0\r\n11\r\n33.120000\r\n21\r\n30.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n33.120000\r\n20\r\n30.000000\r\n30\r\n0.0\r\n11\r\n31.110000\r\n21\r\n30.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n31.110000\r\n20\r\n30.000000\r\n30\r\n0.0\r\n11\r\n24.090000\r\n21\r\n25.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n24.090000\r\n20\r\n25.000000\r\n30\r\n0.0\r\n11\r\n22.080000\r\n21\r\n25.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n22.080000\r\n20\r\n25.000000\r\n30\r\n0.0\r\n11\r\n22.080000\r\n21\r\n5.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nBEND\r\n10\r\n24.090000\r\n20\r\n5.000000\r\n30\r\n0.0\r\n11\r\n24.090000\r\n21\r\n25.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nBEND\r\n10\r\n31.110000\r\n20\r\n0.000000\r\n30\r\n0.0\r\n11\r\n31.110000\r\n21\r\n30.000000\r\n31\r\n0.0\r\n0\r\nTEXT\r\n8\r\nTEXT\r\n10\r\n22.080000\r\n20\r\n-0.750000\r\n30\r\n0.0\r\n40\r\n0.250000\r\n1\r\nCS2 #1 D-SIDE1\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n35.120000\r\n20\r\n5.000000\r\n30\r\n0.0\r\n11\r\n37.130000\r\n21\r\n5.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n37.130000\r\n20\r\n5.000000\r\n30\r\n0.0\r\n11\r\n44.150000\r\n21\r\n0.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n44.150000\r\n20\r\n0.000000\r\n30\r\n0.0\r\n11\r\n46.160000\r\n21\r\n0.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n46.160000\r\n20\r\n0.000000\r\n30\r\n0.0\r\n11\r\n46.160000\r\n21\r\n30.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n46.160000\r\n20\r\n30.000000\r\n30\r\n0.0\r\n11\r\n44.150000\r\n21\r\n30.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n44.150000\r\n20\r\n30.000000\r\n30\r\n0.0\r\n11\r\n37.130000\r\n21\r\n25.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n37.130000\r\n20\r\n25.000000\r\n30\r\n0.0\r\n11\r\n35.120000\r\n21\r\n25.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n35.120000\r\n20\r\n25.000000\r\n30\r\n0.0\r\n11\r\n35.120000\r\n21\r\n5.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nBEND\r\n10\r\n37.130000\r\n20\r\n5.000000\r\n30\r\n0.0\r\n11\r\n37.130000\r\n21\r\n25.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nBEND\r\n10\r\n44.150000\r\n20\r\n0.000000\r\n30\r\n0.0\r\n11\r\n44.150000\r\n21\r\n30.000000\r\n31\r\n0.0\r\n0\r\nTEXT\r\n8\r\nTEXT\r\n10\r\n35.120000\r\n20\r\n-0.750000\r\n30\r\n0.0\r\n40\r\n0.250000\r\n1\r\nCS2 #1 D-SIDE2\r\n0\r\nENDSEC\r\n0\r\nEOF\r\n"
+  }
+ ]
+}

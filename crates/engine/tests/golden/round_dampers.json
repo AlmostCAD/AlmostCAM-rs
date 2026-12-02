@@ -1,0 +1,211 @@
+{
+ "job": "RD-1",
+ "items": [
+  {
+   "name": "RD1",
+   "blanks": [
+    {
+     "name": "RD1 #1 DAMPER BLADE",
+     "closed": true,
+     "outline": [
+      {
+       "t": "A",
+       "c": [
+        5.9375,
+        5.9375
+       ],
+       "r": 5.9375,
+       "s": 0.0,
+       "e": 360.0
+      }
+     ],
+     "bend_lines": [],
+     "meta": {
+      "copy": 1
+     },
+     "item": {
+      "name": "RD1",
+      "diameter": 11.875,
+      "gauge": "24",
+      "material": "galvanized",
+      "qty": 1,
+      "fitting": "Round damper",
+      "gauge_table": "GALVANIZED"
+     }
+    }
+   ],
+   "warnings": [
+    "FIRST ARTICLE / SCOPE: round_damper builds ONLY the flat blade disc. No axle/quadrant-operator hardware is cut (none observed on any measured disc) and no separate collar is built (the round housing is the square_to_round collar, shared). Confirm hardware and mounting before cutting a production run."
+   ],
+   "notes": [
+    "Round damper blade: 11.875\" dia flat disc"
+   ],
+   "dxf": "0\r\nSECTION\r\n2\r\nHEADER\r\n9\r\n$ACADVER\r\n1\r\nAC1009\r\n9\r\n$INSUNITS\r\n70\r\n1\r\n9\r\n$MEASUREMENT\r\n70\r\n0\r\n9\r\n$EXTMIN\r\n10\r\n0.000000\r\n20\r\n0.000000\r\n30\r\n0.0\r\n9\r\n$EXTMAX\r\n10\r\n11.875000\r\n20\r\n11.875000\r\n30\r\n0.0\r\n0\r\nENDSEC\r\n0\r\nSECTION\r\n2\r\nTABLES\r\n0\r\nTABLE\r\n2\r\nLAYER\r\n70\r\n3\r\n0\r\nLAYER\r\n2\r\nCUT\r\n70\r\n0\r\n62\r\n7\r\n6\r\nCONTINUOUS\r\n0\r\nLAYER\r\n2\r\nBEND\r\n70\r\n0\r\n62\r\n3\r\n6\r\nCONTINUOUS\r\n0\r\nLAYER\r\n2\r\nTEXT\r\n70\r\n0\r\n62\r\n2\r\n6\r\nCONTINUOUS\r\n0\r\nENDTAB\r\n0\r\nENDSEC\r\n0\r\nSECTION\r\n2\r\nENTITIES\r\n0\r\nCIRCLE\r\n8\r\nCUT\r\n10\r\n5.937500\r\n20\r\n5.937500\r\n30\r\n0.0\r\n40\r\n5.937500\r\n0\r\nTEXT\r\n8\r\nTEXT\r\n10\r\n0.000000\r\n20\r\n-0.750000\r\n30\r\n0.0\r\n40\r\n0.250000\r\n1\r\nRD1 #1 DAMPER BLADE\r\n0\r\nENDSEC\r\n0\r\nEOF\r\n"
+  },
+  {
+   "name": "RD2",
+   "blanks": [
+    {
+     "name": "RD2 #1 DAMPER BLADE",
+     "closed": true,
+     "outline": [
+      {
+       "t": "A",
+       "c": [
+        6.9375,
+        6.9375
+       ],
+       "r": 6.9375,
+       "s": 0.0,
+       "e": 360.0
+      }
+     ],
+     "bend_lines": [],
+     "meta": {
+      "copy": 1
+     },
+     "item": {
+      "name": "RD2",
+      "diameter": 13.875,
+      "gauge": "24",
+      "material": "galvanized",
+      "qty": 1,
+      "fitting": "Round damper",
+      "gauge_table": "GALVANIZED"
+     }
+    }
+   ],
+   "warnings": [
+    "FIRST ARTICLE / SCOPE: round_damper builds ONLY the flat blade disc. No axle/quadrant-operator hardware is cut (none observed on any measured disc) and no separate collar is built (the round housing is the square_to_round collar, shared). Confirm hardware and mounting before cutting a production run."
+   ],
+   "notes": [
+    "Round damper blade: 13.875\" dia flat disc (duct 14\" - 0.125\" clearance)"
+   ],
+   "dxf": "0\r\nSECTION\r\n2\r\nHEADER\r\n9\r\n$ACADVER\r\n1\r\nAC1009\r\n9\r\n$INSUNITS\r\n70\r\n1\r\n9\r\n$MEASUREMENT\r\n70\r\n0\r\n9\r\n$EXTMIN\r\n10\r\n0.000000\r\n20\r\n0.000000\r\n30\r\n0.0\r\n9\r\n$EXTMAX\r\n10\r\n13.875000\r\n20\r\n13.875000\r\n30\r\n0.0\r\n0\r\nENDSEC\r\n0\r\nSECTION\r\n2\r\nTABLES\r\n0\r\nTABLE\r\n2\r\nLAYER\r\n70\r\n3\r\n0\r\nLAYER\r\n2\r\nCUT\r\n70\r\n0\r\n62\r\n7\r\n6\r\nCONTINUOUS\r\n0\r\nLAYER\r\n2\r\nBEND\r\n70\r\n0\r\n62\r\n3\r\n6\r\nCONTINUOUS\r\n0\r\nLAYER\r\n2\r\nTEXT\r\n70\r\n0\r\n62\r\n2\r\n6\r\nCONTINUOUS\r\n0\r\nENDTAB\r\n0\r\nENDSEC\r\n0\r\nSECTION\r\n2\r\nENTITIES\r\n0\r\nCIRCLE\r\n8\r\nCUT\r\n10\r\n6.937500\r\n20\r\n6.937500\r\n30\r\n0.0\r\n40\r\n6.937500\r\n0\r\nTEXT\r\n8\r\nTEXT\r\n10\r\n0.000000\r\n20\r\n-0.750000\r\n30\r\n0.0\r\n40\r\n0.250000\r\n1\r\nRD2 #1 DAMPER BLADE\r\n0\r\nENDSEC\r\n0\r\nEOF\r\n"
+  },
+  {
+   "name": "",
+   "blanks": [
+    {
+     "name": "DAMPER #1 DAMPER BLADE",
+     "closed": true,
+     "outline": [
+      {
+       "t": "A",
+       "c": [
+        4.0,
+        4.0
+       ],
+       "r": 4.0,
+       "s": 0.0,
+       "e": 360.0
+      }
+     ],
+     "bend_lines": [],
+     "meta": {
+      "copy": 1
+     },
+     "item": {
+      "name": "",
+      "diameter": 8.0,
+      "gauge": "20",
+      "material": "galvanized",
+      "qty": 3,
+      "fitting": "Round damper",
+      "gauge_table": "GALVANIZED"
+     }
+    },
+    {
+     "name": "DAMPER #2 DAMPER BLADE",
+     "closed": true,
+     "outline": [
+      {
+       "t": "A",
+       "c": [
+        4.0,
+        4.0
+       ],
+       "r": 4.0,
+       "s": 0.0,
+       "e": 360.0
+      }
+     ],
+     "bend_lines": [],
+     "meta": {
+      "copy": 2
+     },
+     "item": {
+      "name": "",
+      "diameter": 8.0,
+      "gauge": "20",
+      "material": "galvanized",
+      "qty": 3,
+      "fitting": "Round damper",
+      "gauge_table": "GALVANIZED"
+     }
+    },
+    {
+     "name": "DAMPER #3 DAMPER BLADE",
+     "closed": true,
+     "outline": [
+      {
+       "t": "A",
+       "c": [
+        4.0,
+        4.0
+       ],
+       "r": 4.0,
+       "s": 0.0,
+       "e": 360.0
+      }
+     ],
+     "bend_lines": [],
+     "meta": {
+      "copy": 3
+     },
+     "item": {
+      "name": "",
+      "diameter": 8.0,
+      "gauge": "20",
+      "material": "galvanized",
+      "qty": 3,
+      "fitting": "Round damper",
+      "gauge_table": "GALVANIZED"
+     }
+    }
+   ],
+   "warnings": [
+    "FIRST ARTICLE / SCOPE: round_damper builds ONLY the flat blade disc. No axle/quadrant-operator hardware is cut (none observed on any measured disc) and no separate collar is built (the round housing is the square_to_round collar, shared). Confirm hardware and mounting before cutting a production run."
+   ],
+   "notes": [
+    "Round damper blade: 8\" dia flat disc"
+   ],
+   "dxf": "0\r\nSECTION\r\n2\r\nHEADER\r\n9\r\n$ACADVER\r\n1\r\nAC1009\r\n9\r\n$INSUNITS\r\n70\r\n1\r\n9\r\n$MEASUREMENT\r\n70\r\n0\r\n9\r\n$EXTMIN\r\n10\r\n0.000000\r\n20\r\n0.000000\r\n30\r\n0.0\r\n9\r\n$EXTMAX\r\n10\r\n28.000000\r\n20\r\n8.000000\r\n30\r\n0.0\r\n0\r\nENDSEC\r\n0\r\nSECTION\r\n2\r\nTABLES\r\n0\r\nTABLE\r\n2\r\nLAYER\r\n70\r\n3\r\n0\r\nLAYER\r\n2\r\nCUT\r\n70\r\n0\r\n62\r\n7\r\n6\r\nCONTINUOUS\r\n0\r\nLAYER\r\n2\r\nBEND\r\n70\r\n0\r\n62\r\n3\r\n6\r\nCONTINUOUS\r\n0\r\nLAYER\r\n2\r\nTEXT\r\n70\r\n0\r\n62\r\n2\r\n6\r\nCONTINUOUS\r\n0\r\nENDTAB\r\n0\r\nENDSEC\r\n0\r\nSECTION\r\n2\r\nENTITIES\r\n0\r\nCIRCLE\r\n8\r\nCUT\r\n10\r\n4.000000\r\n20\r\n4.000000\r\n30\r\n0.0\r\n40\r\n4.000000\r\n0\r\nTEXT\r\n8\r\nTEXT\r\n10\r\n0.000000\r\n20\r\n-0.750000\r\n30\r\n0.0\r\n40\r\n0.250000\r\n1\r\nDAMPER #1 DAMPER BLADE\r\n0\r\nCIRCLE\r\n8\r\nCUT\r\n10\r\n14.000000\r\n20\r\n4.000000\r\n30\r\n0.0\r\n40\r\n4.000000\r\n0\r\nTEXT\r\n8\r\nTEXT\r\n10\r\n10.000000\r\n20\r\n-0.750000\r\n30\r\n0.0\r\n40\r\n0.250000\r\n1\r\nDAMPER #2 DAMPER BLADE\r\n0\r\nCIRCLE\r\n8\r\nCUT\r\n10\r\n24.000000\r\n20\r\n4.000000\r\n30\r\n0.0\r\n40\r\n4.000000\r\n0\r\nTEXT\r\n8\r\nTEXT\r\n10\r\n20.000000\r\n20\r\n-0.750000\r\n30\r\n0.0\r\n40\r\n0.250000\r\n1\r\nDAMPER #3 DAMPER BLADE\r\n0\r\nENDSEC\r\n0\r\nEOF\r\n"
+  },
+  {
+   "name": "RD4",
+   "error": "JobError",
+   "message": "RD4: could not convert string to float: '9-1/2'"
+  },
+  {
+   "name": "RD5",
+   "error": "JobError",
+   "message": "RD5: round_damper needs either 'diameter' (the blade's own cut size) or fit_params.duct_diameter (the mating collar size, from which the blade is derived by the measured clearance)"
+  },
+  {
+   "name": "RD6",
+   "error": "JobError",
+   "message": "RD6: round_damper: blade diameter must be positive (got -0.025)"
+  },
+  {
+   "name": "RD7",
+   "error": "JobError",
+   "message": "RD7: diameter 'abc' is not a number - type it in inches (20, 20.5 or 20-1/2)"
+  },
+  {
+   "name": "RD8",
+   "error": "JobError",
+   "message": "RD8: diameter -6 is a negative size - type it as a positive number of inches"
+  }
+ ]
+}

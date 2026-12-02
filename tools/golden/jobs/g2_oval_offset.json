@@ -1,0 +1,11 @@
+{"job": "G2-21", "dxf": true, "notes": true,
+ "items": [
+  {"type": "oval_offset", "name": "OO1", "width": 16, "depth": 8, "fit_params": {"offset": 14}},
+  {"type": "oval_offset", "name": "OO2", "width": 8, "depth": 16, "end_a": "raw", "end_b": "s_slip", "fit_params": {"offset": 18, "angle": 30, "straight": 5, "lap": 0.5}},
+  {"type": "oval_offset", "name": "OO3", "width": 20, "depth": 10, "qty": 2, "end_a": "raw", "end_b": "raw", "fit_params": {"way": "easy", "radius": 24, "pieces": 2, "seam_at": "heel"}},
+  {"type": "oval_offset", "name": "OO4", "width": 18, "depth": 10, "end_a": "raw", "end_b": "raw", "fit_params": {"offset": 16, "run": 40, "girth_pieces": 2}},
+  {"type": "oval_offset", "name": "OO5", "width": 12, "depth": 12, "fit_params": {"offset": 14}},
+  {"type": "oval_offset", "name": "OO6", "width": 16, "depth": 8, "fit_params": {"offset": 14, "way": "sideways"}},
+  {"type": "oval_offset", "name": "OO7", "width": 16, "depth": 8, "fit_params": {"offset": 14, "seam_at": "top"}},
+  {"type": "oval_offset", "name": "OO8", "width": 16, "fit_params": {"offset": 14}}
+ ]}

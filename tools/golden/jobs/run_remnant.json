@@ -1,0 +1,8 @@
+{"job": "T-975", "run": {"skip_failed": true},
+ "start_remnant": {"id": "REM-3", "w": "30", "len": 72, "gauge": 24, "material": "Galvanized"},
+ "items": [
+ {"type": "straight_rect", "name": "Q1", "width": 20, "depth": 12, "length": 48},
+ {"type": "radius_elbow", "name": "Q2", "width": 16, "depth": 10, "fit_params": {"throat": 6, "angle": 90}},
+ {"type": "straight_rect", "name": "Q3", "width": 10, "depth": 8, "length": 24, "gauge": "22", "qty": 2},
+ {"type": "transition_rect", "name": "Q4", "width": 14, "depth": 10, "width2": 10, "depth2": 8, "length": 12}
+]}

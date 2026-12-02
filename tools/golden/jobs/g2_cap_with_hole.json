@@ -1,0 +1,10 @@
+{"job": "G2-47", "dxf": true, "notes": true,
+ "items": [
+  {"type": "cap_with_hole", "name": "CP1", "width": 20, "depth": 12, "fit_params": {"hole_dia": 8}},
+  {"type": "cap_with_hole", "name": "CP2", "width": 24, "depth": 16, "fit_params": {"hole_w": 10, "hole_h": 6, "hole_x": 7, "hole_y": 6, "collar": "yes", "collar_length": 2.5}},
+  {"type": "cap_with_hole", "name": "CP3", "width": 18, "depth": 18, "end_a": "flange_out", "end_a_flange": 1.5, "qty": 2, "fit_params": {"hole_dia": 10, "collar": true}},
+  {"type": "cap_with_hole", "name": "CP4", "width": 18, "depth": 12, "fit_params": {"hole_shape": "oval", "hole_dia": 4}},
+  {"type": "cap_with_hole", "name": "CP5", "width": 18, "depth": 12, "fit_params": {"hole_dia": 11}},
+  {"type": "cap_with_hole", "name": "CP6", "width": 18, "depth": 12},
+  {"type": "cap_with_hole", "name": "CP7", "width": 18, "depth": 12, "fit_params": {"fold": "tdc", "hole_dia": 5}}
+ ]}

@@ -1,0 +1,13 @@
+{"job": "T-960", "gauge": "20", "items": [
+ {"type": "straight_rect", "name": "M1", "width": 20, "depth": 12, "length": 48, "gauge": 22, "qty": 2},
+ {"type": "straight_rect", "name": "M2", "width": 18, "depth": 10, "length": 36, "gauge": " 18 ", "material": "stainless"},
+ {"type": "radius_elbow", "name": "M3", "width": 16, "depth": 10, "material": "black_iron", "fit_params": {"throat": 6, "angle": 90}},
+ {"type": "transition_rect", "name": "M4", "width": 24, "depth": 12, "width2": 16, "depth2": 10, "length": 18, "gauge": "20", "gauge_table": "galvanized"},
+ {"type": "tee_rect", "name": "M5", "width": 14, "depth": 10, "length": 20, "material": "aluminum", "gauge": 24.0, "fit_params": {"branch_width": 8, "branch_depth": 6, "branch_length": 6}},
+ {"type": "boot_rect", "name": "M6", "width": 14, "depth": 8, "width2": 10, "depth2": 8, "length": 12, "gauge": "26"},
+ {"type": "rect_tap", "name": "M7", "fit_params": {"tap_width": 10, "tap_depth": 8, "insertion_depth": 2}, "material": "steel_uncoated"},
+ {"type": "straight_rect", "width": 12, "depth": 8, "length": 24, "construction": "pinwheel"},
+ {"type": "elbow_sq_throat_heel", "name": "M9", "width": 12, "depth": 10, "gauge": "22", "fit_params": {"throat_vertical": 6, "throat_horizontal": 6}},
+ {"type": "ogee_offset", "name": "M10", "width": 12, "depth": 8, "length": 30, "offset_y": 6, "material": "Stainless"},
+ {"type": "straight_rect", "name": "M11", "width": 18, "depth": 10, "length": 36, "gauge": "18", "material": "stainless", "qty": 3}
+]}

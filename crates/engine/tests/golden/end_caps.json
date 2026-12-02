@@ -1,0 +1,1052 @@
+{
+ "job": "T-560",
+ "items": [
+  {
+   "name": "C1",
+   "blanks": [
+    {
+     "name": "C1 #1 CAP",
+     "closed": true,
+     "outline": [
+      {
+       "t": "L",
+       "a": [
+        0.5,
+        0.0
+       ],
+       "b": [
+        20.5,
+        0.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        20.5,
+        0.0
+       ],
+       "b": [
+        20.5,
+        0.5
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        20.5,
+        0.5
+       ],
+       "b": [
+        21.0,
+        0.5
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        21.0,
+        0.5
+       ],
+       "b": [
+        21.0,
+        12.5
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        21.0,
+        12.5
+       ],
+       "b": [
+        20.5,
+        12.5
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        20.5,
+        12.5
+       ],
+       "b": [
+        20.5,
+        13.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        20.5,
+        13.0
+       ],
+       "b": [
+        0.5,
+        13.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        0.5,
+        13.0
+       ],
+       "b": [
+        0.5,
+        12.5
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        0.5,
+        12.5
+       ],
+       "b": [
+        0.0,
+        12.5
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        0.0,
+        12.5
+       ],
+       "b": [
+        0.0,
+        0.5
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        0.0,
+        0.5
+       ],
+       "b": [
+        0.5,
+        0.5
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        0.5,
+        0.5
+       ],
+       "b": [
+        0.5,
+        0.0
+       ]
+      }
+     ],
+     "bend_lines": [
+      [
+       0.5,
+       0.5,
+       20.5,
+       0.5
+      ],
+      [
+       20.5,
+       0.5,
+       20.5,
+       12.5
+      ],
+      [
+       20.5,
+       12.5,
+       0.5,
+       12.5
+      ],
+      [
+       0.5,
+       12.5,
+       0.5,
+       0.5
+      ]
+     ],
+     "meta": {
+      "drive_on": "depth",
+      "conn_side": "both",
+      "conn_role": "both",
+      "copy": 1
+     },
+     "item": {
+      "name": "C1",
+      "width": 20.0,
+      "depth": 12.0,
+      "length": 0.0,
+      "gauge": "24",
+      "gauge_table": "GALVANIZED",
+      "material": "galvanized",
+      "qty": 1,
+      "end_a": "raw",
+      "end_b": "raw",
+      "fitting": "End cap"
+     }
+    }
+   ],
+   "warnings": [
+    "unverified shop standard: ends.s_and_drive",
+    "FIRST ARTICLE: end_cap is NEW geometry. The fold allowance reuses the measured ends.s_and_drive (0.625\") or, for a raw flange, the flange's own per-item depth; the default corner relief is the generic trade-standard open-corner box/pan notch, NOT a shop-measured construction \u2014 no whole end cap has been checked against a cut part. Verify the first cut piece before production."
+   ],
+   "dxf": "0\r\nSECTION\r\n2\r\nHEADER\r\n9\r\n$ACADVER\r\n1\r\nAC1009\r\n9\r\n$INSUNITS\r\n70\r\n1\r\n9\r\n$MEASUREMENT\r\n70\r\n0\r\n9\r\n$EXTMIN\r\n10\r\n0.000000\r\n20\r\n0.000000\r\n30\r\n0.0\r\n9\r\n$EXTMAX\r\n10\r\n21.000000\r\n20\r\n13.000000\r\n30\r\n0.0\r\n0\r\nENDSEC\r\n0\r\nSECTION\r\n2\r\nTABLES\r\n0\r\nTABLE\r\n2\r\nLAYER\r\n70\r\n3\r\n0\r\nLAYER\r\n2\r\nCUT\r\n70\r\n0\r\n62\r\n7\r\n6\r\nCONTINUOUS\r\n0\r\nLAYER\r\n2\r\nBEND\r\n70\r\n0\r\n62\r\n3\r\n6\r\nCONTINUOUS\r\n0\r\nLAYER\r\n2\r\nTEXT\r\n70\r\n0\r\n62\r\n2\r\n6\r\nCONTINUOUS\r\n0\r\nENDTAB\r\n0\r\nENDSEC\r\n0\r\nSECTION\r\n2\r\nENTITIES\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n0.500000\r\n20\r\n0.000000\r\n30\r\n0.0\r\n11\r\n20.500000\r\n21\r\n0.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n20.500000\r\n20\r\n0.000000\r\n30\r\n0.0\r\n11\r\n20.500000\r\n21\r\n0.500000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n20.500000\r\n20\r\n0.500000\r\n30\r\n0.0\r\n11\r\n21.000000\r\n21\r\n0.500000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n21.000000\r\n20\r\n0.500000\r\n30\r\n0.0\r\n11\r\n21.000000\r\n21\r\n12.500000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n21.000000\r\n20\r\n12.500000\r\n30\r\n0.0\r\n11\r\n20.500000\r\n21\r\n12.500000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n20.500000\r\n20\r\n12.500000\r\n30\r\n0.0\r\n11\r\n20.500000\r\n21\r\n13.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n20.500000\r\n20\r\n13.000000\r\n30\r\n0.0\r\n11\r\n0.500000\r\n21\r\n13.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n0.500000\r\n20\r\n13.000000\r\n30\r\n0.0\r\n11\r\n0.500000\r\n21\r\n12.500000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n0.500000\r\n20\r\n12.500000\r\n30\r\n0.0\r\n11\r\n0.000000\r\n21\r\n12.500000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n0.000000\r\n20\r\n12.500000\r\n30\r\n0.0\r\n11\r\n0.000000\r\n21\r\n0.500000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n0.000000\r\n20\r\n0.500000\r\n30\r\n0.0\r\n11\r\n0.500000\r\n21\r\n0.500000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n0.500000\r\n20\r\n0.500000\r\n30\r\n0.0\r\n11\r\n0.500000\r\n21\r\n0.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nBEND\r\n10\r\n0.500000\r\n20\r\n0.500000\r\n30\r\n0.0\r\n11\r\n20.500000\r\n21\r\n0.500000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nBEND\r\n10\r\n20.500000\r\n20\r\n0.500000\r\n30\r\n0.0\r\n11\r\n20.500000\r\n21\r\n12.500000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nBEND\r\n10\r\n20.500000\r\n20\r\n12.500000\r\n30\r\n0.0\r\n11\r\n0.500000\r\n21\r\n12.500000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nBEND\r\n10\r\n0.500000\r\n20\r\n12.500000\r\n30\r\n0.0\r\n11\r\n0.500000\r\n21\r\n0.500000\r\n31\r\n0.0\r\n0\r\nTEXT\r\n8\r\nTEXT\r\n10\r\n0.000000\r\n20\r\n-0.750000\r\n30\r\n0.0\r\n40\r\n0.250000\r\n1\r\nC1 #1 CAP\r\n0\r\nENDSEC\r\n0\r\nEOF\r\n"
+  },
+  {
+   "name": "C2",
+   "blanks": [
+    {
+     "name": "C2 #1 CAP",
+     "closed": true,
+     "outline": [
+      {
+       "t": "L",
+       "a": [
+        1.5,
+        0.0
+       ],
+       "b": [
+        25.5,
+        0.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        25.5,
+        0.0
+       ],
+       "b": [
+        27.0,
+        1.5
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        27.0,
+        1.5
+       ],
+       "b": [
+        27.0,
+        15.5
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        27.0,
+        15.5
+       ],
+       "b": [
+        25.5,
+        17.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        25.5,
+        17.0
+       ],
+       "b": [
+        1.5,
+        17.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        1.5,
+        17.0
+       ],
+       "b": [
+        0.0,
+        15.5
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        0.0,
+        15.5
+       ],
+       "b": [
+        0.0,
+        1.5
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        0.0,
+        1.5
+       ],
+       "b": [
+        1.5,
+        0.0
+       ]
+      }
+     ],
+     "bend_lines": [
+      [
+       1.5,
+       1.5,
+       25.5,
+       1.5
+      ],
+      [
+       25.5,
+       1.5,
+       25.5,
+       15.5
+      ],
+      [
+       25.5,
+       15.5,
+       1.5,
+       15.5
+      ],
+      [
+       1.5,
+       15.5,
+       1.5,
+       1.5
+      ]
+     ],
+     "meta": {
+      "drive_on": "depth",
+      "conn_side": "both",
+      "conn_role": "both",
+      "copy": 1
+     },
+     "item": {
+      "name": "C2",
+      "width": 24.0,
+      "depth": 14.0,
+      "length": 0.0,
+      "gauge": "24",
+      "gauge_table": "GALVANIZED",
+      "material": "galvanized",
+      "qty": 2,
+      "end_a": "raw",
+      "end_b": "raw",
+      "fitting": "End cap"
+     }
+    },
+    {
+     "name": "C2 #2 CAP",
+     "closed": true,
+     "outline": [
+      {
+       "t": "L",
+       "a": [
+        1.5,
+        0.0
+       ],
+       "b": [
+        25.5,
+        0.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        25.5,
+        0.0
+       ],
+       "b": [
+        27.0,
+        1.5
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        27.0,
+        1.5
+       ],
+       "b": [
+        27.0,
+        15.5
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        27.0,
+        15.5
+       ],
+       "b": [
+        25.5,
+        17.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        25.5,
+        17.0
+       ],
+       "b": [
+        1.5,
+        17.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        1.5,
+        17.0
+       ],
+       "b": [
+        0.0,
+        15.5
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        0.0,
+        15.5
+       ],
+       "b": [
+        0.0,
+        1.5
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        0.0,
+        1.5
+       ],
+       "b": [
+        1.5,
+        0.0
+       ]
+      }
+     ],
+     "bend_lines": [
+      [
+       1.5,
+       1.5,
+       25.5,
+       1.5
+      ],
+      [
+       25.5,
+       1.5,
+       25.5,
+       15.5
+      ],
+      [
+       25.5,
+       15.5,
+       1.5,
+       15.5
+      ],
+      [
+       1.5,
+       15.5,
+       1.5,
+       1.5
+      ]
+     ],
+     "meta": {
+      "drive_on": "depth",
+      "conn_side": "both",
+      "conn_role": "both",
+      "copy": 2
+     },
+     "item": {
+      "name": "C2",
+      "width": 24.0,
+      "depth": 14.0,
+      "length": 0.0,
+      "gauge": "24",
+      "gauge_table": "GALVANIZED",
+      "material": "galvanized",
+      "qty": 2,
+      "end_a": "raw",
+      "end_b": "raw",
+      "fitting": "End cap"
+     }
+    }
+   ],
+   "warnings": [
+    "unverified shop standard: ends.flange_out",
+    "end_cap flange fold (1.5\"): all 4 corners cut the MEASURED 45-deg corner_clip_45 diagonal (leg == the flange depth; this fitting's own open-corner box-notch topology IS that construction once the interior L-corner point is dropped, so this is the best-supported corner case in the flange rollout, not a generic fallback). No whole end cap has been checked against a cut part either way \u2014 VERIFY first article before cutting a flanged end cap.",
+    "FIRST ARTICLE: end_cap is NEW geometry. The fold allowance reuses the measured ends.s_and_drive (0.625\") or, for a raw flange, the flange's own per-item depth; the default corner relief is the generic trade-standard open-corner box/pan notch, NOT a shop-measured construction \u2014 no whole end cap has been checked against a cut part. Verify the first cut piece before production."
+   ],
+   "dxf": "0\r\nSECTION\r\n2\r\nHEADER\r\n9\r\n$ACADVER\r\n1\r\nAC1009\r\n9\r\n$INSUNITS\r\n70\r\n1\r\n9\r\n$MEASUREMENT\r\n70\r\n0\r\n9\r\n$EXTMIN\r\n10\r\n0.000000\r\n20\r\n0.000000\r\n30\r\n0.0\r\n9\r\n$EXTMAX\r\n10\r\n56.000000\r\n20\r\n17.000000\r\n30\r\n0.0\r\n0\r\nENDSEC\r\n0\r\nSECTION\r\n2\r\nTABLES\r\n0\r\nTABLE\r\n2\r\nLAYER\r\n70\r\n3\r\n0\r\nLAYER\r\n2\r\nCUT\r\n70\r\n0\r\n62\r\n7\r\n6\r\nCONTINUOUS\r\n0\r\nLAYER\r\n2\r\nBEND\r\n70\r\n0\r\n62\r\n3\r\n6\r\nCONTINUOUS\r\n0\r\nLAYER\r\n2\r\nTEXT\r\n70\r\n0\r\n62\r\n2\r\n6\r\nCONTINUOUS\r\n0\r\nENDTAB\r\n0\r\nENDSEC\r\n0\r\nSECTION\r\n2\r\nENTITIES\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n1.500000\r\n20\r\n0.000000\r\n30\r\n0.0\r\n11\r\n25.500000\r\n21\r\n0.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n25.500000\r\n20\r\n0.000000\r\n30\r\n0.0\r\n11\r\n27.000000\r\n21\r\n1.500000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n27.000000\r\n20\r\n1.500000\r\n30\r\n0.0\r\n11\r\n27.000000\r\n21\r\n15.500000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n27.000000\r\n20\r\n15.500000\r\n30\r\n0.0\r\n11\r\n25.500000\r\n21\r\n17.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n25.500000\r\n20\r\n17.000000\r\n30\r\n0.0\r\n11\r\n1.500000\r\n21\r\n17.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n1.500000\r\n20\r\n17.000000\r\n30\r\n0.0\r\n11\r\n0.000000\r\n21\r\n15.500000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n0.000000\r\n20\r\n15.500000\r\n30\r\n0.0\r\n11\r\n0.000000\r\n21\r\n1.500000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n0.000000\r\n20\r\n1.500000\r\n30\r\n0.0\r\n11\r\n1.500000\r\n21\r\n0.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nBEND\r\n10\r\n1.500000\r\n20\r\n1.500000\r\n30\r\n0.0\r\n11\r\n25.500000\r\n21\r\n1.500000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nBEND\r\n10\r\n25.500000\r\n20\r\n1.500000\r\n30\r\n0.0\r\n11\r\n25.500000\r\n21\r\n15.500000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nBEND\r\n10\r\n25.500000\r\n20\r\n15.500000\r\n30\r\n0.0\r\n11\r\n1.500000\r\n21\r\n15.500000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nBEND\r\n10\r\n1.500000\r\n20\r\n15.500000\r\n30\r\n0.0\r\n11\r\n1.500000\r\n21\r\n1.500000\r\n31\r\n0.0\r\n0\r\nTEXT\r\n8\r\nTEXT\r\n10\r\n0.000000\r\n20\r\n-0.750000\r\n30\r\n0.0\r\n40\r\n0.250000\r\n1\r\nC2 #1 CAP\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n30.500000\r\n20\r\n0.000000\r\n30\r\n0.0\r\n11\r\n54.500000\r\n21\r\n0.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n54.500000\r\n20\r\n0.000000\r\n30\r\n0.0\r\n11\r\n56.000000\r\n21\r\n1.500000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n56.000000\r\n20\r\n1.500000\r\n30\r\n0.0\r\n11\r\n56.000000\r\n21\r\n15.500000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n56.000000\r\n20\r\n15.500000\r\n30\r\n0.0\r\n11\r\n54.500000\r\n21\r\n17.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n54.500000\r\n20\r\n17.000000\r\n30\r\n0.0\r\n11\r\n30.500000\r\n21\r\n17.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n30.500000\r\n20\r\n17.000000\r\n30\r\n0.0\r\n11\r\n29.000000\r\n21\r\n15.500000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n29.000000\r\n20\r\n15.500000\r\n30\r\n0.0\r\n11\r\n29.000000\r\n21\r\n1.500000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n29.000000\r\n20\r\n1.500000\r\n30\r\n0.0\r\n11\r\n30.500000\r\n21\r\n0.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nBEND\r\n10\r\n30.500000\r\n20\r\n1.500000\r\n30\r\n0.0\r\n11\r\n54.500000\r\n21\r\n1.500000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nBEND\r\n10\r\n54.500000\r\n20\r\n1.500000\r\n30\r\n0.0\r\n11\r\n54.500000\r\n21\r\n15.500000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nBEND\r\n10\r\n54.500000\r\n20\r\n15.500000\r\n30\r\n0.0\r\n11\r\n30.500000\r\n21\r\n15.500000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nBEND\r\n10\r\n30.500000\r\n20\r\n15.500000\r\n30\r\n0.0\r\n11\r\n30.500000\r\n21\r\n1.500000\r\n31\r\n0.0\r\n0\r\nTEXT\r\n8\r\nTEXT\r\n10\r\n29.000000\r\n20\r\n-0.750000\r\n30\r\n0.0\r\n40\r\n0.250000\r\n1\r\nC2 #2 CAP\r\n0\r\nENDSEC\r\n0\r\nEOF\r\n"
+  },
+  {
+   "name": "C3",
+   "blanks": [
+    {
+     "name": "C3 #1 CAP",
+     "closed": true,
+     "outline": [
+      {
+       "t": "L",
+       "a": [
+        0.75,
+        0.0
+       ],
+       "b": [
+        16.75,
+        0.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        16.75,
+        0.0
+       ],
+       "b": [
+        17.5,
+        0.75
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        17.5,
+        0.75
+       ],
+       "b": [
+        17.5,
+        10.75
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        17.5,
+        10.75
+       ],
+       "b": [
+        16.75,
+        11.5
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        16.75,
+        11.5
+       ],
+       "b": [
+        0.75,
+        11.5
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        0.75,
+        11.5
+       ],
+       "b": [
+        0.0,
+        10.75
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        0.0,
+        10.75
+       ],
+       "b": [
+        0.0,
+        0.75
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        0.0,
+        0.75
+       ],
+       "b": [
+        0.75,
+        0.0
+       ]
+      }
+     ],
+     "bend_lines": [
+      [
+       0.75,
+       0.75,
+       16.75,
+       0.75
+      ],
+      [
+       16.75,
+       0.75,
+       16.75,
+       10.75
+      ],
+      [
+       16.75,
+       10.75,
+       0.75,
+       10.75
+      ],
+      [
+       0.75,
+       10.75,
+       0.75,
+       0.75
+      ]
+     ],
+     "meta": {
+      "drive_on": "depth",
+      "conn_side": "both",
+      "conn_role": "both",
+      "copy": 1
+     },
+     "item": {
+      "name": "C3",
+      "width": 16.0,
+      "depth": 10.0,
+      "length": 0.0,
+      "gauge": "24",
+      "gauge_table": "GALVANIZED",
+      "material": "galvanized",
+      "qty": 1,
+      "end_a": "raw",
+      "end_b": "raw",
+      "fitting": "End cap"
+     }
+    }
+   ],
+   "warnings": [
+    "unverified shop standard: ends.flange_in",
+    "end_cap flange fold (0.75\"): all 4 corners cut the MEASURED 45-deg corner_clip_45 diagonal (leg == the flange depth; this fitting's own open-corner box-notch topology IS that construction once the interior L-corner point is dropped, so this is the best-supported corner case in the flange rollout, not a generic fallback). No whole end cap has been checked against a cut part either way \u2014 VERIFY first article before cutting a flanged end cap.",
+    "FIRST ARTICLE: end_cap is NEW geometry. The fold allowance reuses the measured ends.s_and_drive (0.625\") or, for a raw flange, the flange's own per-item depth; the default corner relief is the generic trade-standard open-corner box/pan notch, NOT a shop-measured construction \u2014 no whole end cap has been checked against a cut part. Verify the first cut piece before production."
+   ],
+   "dxf": "0\r\nSECTION\r\n2\r\nHEADER\r\n9\r\n$ACADVER\r\n1\r\nAC1009\r\n9\r\n$INSUNITS\r\n70\r\n1\r\n9\r\n$MEASUREMENT\r\n70\r\n0\r\n9\r\n$EXTMIN\r\n10\r\n0.000000\r\n20\r\n0.000000\r\n30\r\n0.0\r\n9\r\n$EXTMAX\r\n10\r\n17.500000\r\n20\r\n11.500000\r\n30\r\n0.0\r\n0\r\nENDSEC\r\n0\r\nSECTION\r\n2\r\nTABLES\r\n0\r\nTABLE\r\n2\r\nLAYER\r\n70\r\n3\r\n0\r\nLAYER\r\n2\r\nCUT\r\n70\r\n0\r\n62\r\n7\r\n6\r\nCONTINUOUS\r\n0\r\nLAYER\r\n2\r\nBEND\r\n70\r\n0\r\n62\r\n3\r\n6\r\nCONTINUOUS\r\n0\r\nLAYER\r\n2\r\nTEXT\r\n70\r\n0\r\n62\r\n2\r\n6\r\nCONTINUOUS\r\n0\r\nENDTAB\r\n0\r\nENDSEC\r\n0\r\nSECTION\r\n2\r\nENTITIES\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n0.750000\r\n20\r\n0.000000\r\n30\r\n0.0\r\n11\r\n16.750000\r\n21\r\n0.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n16.750000\r\n20\r\n0.000000\r\n30\r\n0.0\r\n11\r\n17.500000\r\n21\r\n0.750000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n17.500000\r\n20\r\n0.750000\r\n30\r\n0.0\r\n11\r\n17.500000\r\n21\r\n10.750000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n17.500000\r\n20\r\n10.750000\r\n30\r\n0.0\r\n11\r\n16.750000\r\n21\r\n11.500000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n16.750000\r\n20\r\n11.500000\r\n30\r\n0.0\r\n11\r\n0.750000\r\n21\r\n11.500000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n0.750000\r\n20\r\n11.500000\r\n30\r\n0.0\r\n11\r\n0.000000\r\n21\r\n10.750000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n0.000000\r\n20\r\n10.750000\r\n30\r\n0.0\r\n11\r\n0.000000\r\n21\r\n0.750000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n0.000000\r\n20\r\n0.750000\r\n30\r\n0.0\r\n11\r\n0.750000\r\n21\r\n0.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nBEND\r\n10\r\n0.750000\r\n20\r\n0.750000\r\n30\r\n0.0\r\n11\r\n16.750000\r\n21\r\n0.750000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nBEND\r\n10\r\n16.750000\r\n20\r\n0.750000\r\n30\r\n0.0\r\n11\r\n16.750000\r\n21\r\n10.750000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nBEND\r\n10\r\n16.750000\r\n20\r\n10.750000\r\n30\r\n0.0\r\n11\r\n0.750000\r\n21\r\n10.750000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nBEND\r\n10\r\n0.750000\r\n20\r\n10.750000\r\n30\r\n0.0\r\n11\r\n0.750000\r\n21\r\n0.750000\r\n31\r\n0.0\r\n0\r\nTEXT\r\n8\r\nTEXT\r\n10\r\n0.000000\r\n20\r\n-0.750000\r\n30\r\n0.0\r\n40\r\n0.250000\r\n1\r\nC3 #1 CAP\r\n0\r\nENDSEC\r\n0\r\nEOF\r\n"
+  },
+  {
+   "name": "C4",
+   "blanks": [
+    {
+     "name": "C4 #1 CAP",
+     "closed": true,
+     "outline": [
+      {
+       "t": "L",
+       "a": [
+        1.875,
+        0.0
+       ],
+       "b": [
+        31.875,
+        0.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        31.875,
+        0.0
+       ],
+       "b": [
+        31.875,
+        1.875
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        31.875,
+        1.875
+       ],
+       "b": [
+        33.75,
+        1.875
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        33.75,
+        1.875
+       ],
+       "b": [
+        33.75,
+        19.875
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        33.75,
+        19.875
+       ],
+       "b": [
+        31.875,
+        19.875
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        31.875,
+        19.875
+       ],
+       "b": [
+        31.875,
+        21.75
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        31.875,
+        21.75
+       ],
+       "b": [
+        1.875,
+        21.75
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        1.875,
+        21.75
+       ],
+       "b": [
+        1.875,
+        19.875
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        1.875,
+        19.875
+       ],
+       "b": [
+        0.0,
+        19.875
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        0.0,
+        19.875
+       ],
+       "b": [
+        0.0,
+        1.875
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        0.0,
+        1.875
+       ],
+       "b": [
+        1.875,
+        1.875
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        1.875,
+        1.875
+       ],
+       "b": [
+        1.875,
+        0.0
+       ]
+      }
+     ],
+     "bend_lines": [
+      [
+       1.875,
+       1.875,
+       31.875,
+       1.875
+      ],
+      [
+       31.875,
+       1.875,
+       31.875,
+       19.875
+      ],
+      [
+       31.875,
+       19.875,
+       1.875,
+       19.875
+      ],
+      [
+       1.875,
+       19.875,
+       1.875,
+       1.875
+      ]
+     ],
+     "meta": {
+      "drive_on": "depth",
+      "conn_side": "both",
+      "conn_role": "both",
+      "copy": 1
+     },
+     "item": {
+      "name": "C4",
+      "width": 30.0,
+      "depth": 18.0,
+      "length": 0.0,
+      "gauge": "24",
+      "gauge_table": "GALVANIZED",
+      "material": "galvanized",
+      "qty": 1,
+      "end_a": "raw",
+      "end_b": "raw",
+      "fitting": "End cap"
+     },
+     "holes": [
+      [
+       {
+        "t": "A",
+        "c": [
+         16.875,
+         10.875
+        ],
+        "r": 5.0,
+        "s": 0.0,
+        "e": 360.0
+       }
+      ]
+     ]
+    }
+   ],
+   "warnings": [
+    "unverified shop standard: ends.tdc",
+    "FIRST ARTICLE: end_cap is NEW geometry. The fold allowance reuses the measured ends.s_and_drive (0.625\") or, for a raw flange, the flange's own per-item depth; the default corner relief is the generic trade-standard open-corner box/pan notch, NOT a shop-measured construction \u2014 no whole end cap has been checked against a cut part. Verify the first cut piece before production."
+   ],
+   "dxf": "0\r\nSECTION\r\n2\r\nHEADER\r\n9\r\n$ACADVER\r\n1\r\nAC1009\r\n9\r\n$INSUNITS\r\n70\r\n1\r\n9\r\n$MEASUREMENT\r\n70\r\n0\r\n9\r\n$EXTMIN\r\n10\r\n0.000000\r\n20\r\n0.000000\r\n30\r\n0.0\r\n9\r\n$EXTMAX\r\n10\r\n33.750000\r\n20\r\n21.750000\r\n30\r\n0.0\r\n0\r\nENDSEC\r\n0\r\nSECTION\r\n2\r\nTABLES\r\n0\r\nTABLE\r\n2\r\nLAYER\r\n70\r\n3\r\n0\r\nLAYER\r\n2\r\nCUT\r\n70\r\n0\r\n62\r\n7\r\n6\r\nCONTINUOUS\r\n0\r\nLAYER\r\n2\r\nBEND\r\n70\r\n0\r\n62\r\n3\r\n6\r\nCONTINUOUS\r\n0\r\nLAYER\r\n2\r\nTEXT\r\n70\r\n0\r\n62\r\n2\r\n6\r\nCONTINUOUS\r\n0\r\nENDTAB\r\n0\r\nENDSEC\r\n0\r\nSECTION\r\n2\r\nENTITIES\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n1.875000\r\n20\r\n0.000000\r\n30\r\n0.0\r\n11\r\n31.875000\r\n21\r\n0.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n31.875000\r\n20\r\n0.000000\r\n30\r\n0.0\r\n11\r\n31.875000\r\n21\r\n1.875000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n31.875000\r\n20\r\n1.875000\r\n30\r\n0.0\r\n11\r\n33.750000\r\n21\r\n1.875000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n33.750000\r\n20\r\n1.875000\r\n30\r\n0.0\r\n11\r\n33.750000\r\n21\r\n19.875000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n33.750000\r\n20\r\n19.875000\r\n30\r\n0.0\r\n11\r\n31.875000\r\n21\r\n19.875000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n31.875000\r\n20\r\n19.875000\r\n30\r\n0.0\r\n11\r\n31.875000\r\n21\r\n21.750000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n31.875000\r\n20\r\n21.750000\r\n30\r\n0.0\r\n11\r\n1.875000\r\n21\r\n21.750000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n1.875000\r\n20\r\n21.750000\r\n30\r\n0.0\r\n11\r\n1.875000\r\n21\r\n19.875000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n1.875000\r\n20\r\n19.875000\r\n30\r\n0.0\r\n11\r\n0.000000\r\n21\r\n19.875000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n0.000000\r\n20\r\n19.875000\r\n30\r\n0.0\r\n11\r\n0.000000\r\n21\r\n1.875000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n0.000000\r\n20\r\n1.875000\r\n30\r\n0.0\r\n11\r\n1.875000\r\n21\r\n1.875000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n1.875000\r\n20\r\n1.875000\r\n30\r\n0.0\r\n11\r\n1.875000\r\n21\r\n0.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nBEND\r\n10\r\n1.875000\r\n20\r\n1.875000\r\n30\r\n0.0\r\n11\r\n31.875000\r\n21\r\n1.875000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nBEND\r\n10\r\n31.875000\r\n20\r\n1.875000\r\n30\r\n0.0\r\n11\r\n31.875000\r\n21\r\n19.875000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nBEND\r\n10\r\n31.875000\r\n20\r\n19.875000\r\n30\r\n0.0\r\n11\r\n1.875000\r\n21\r\n19.875000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nBEND\r\n10\r\n1.875000\r\n20\r\n19.875000\r\n30\r\n0.0\r\n11\r\n1.875000\r\n21\r\n1.875000\r\n31\r\n0.0\r\n0\r\nTEXT\r\n8\r\nTEXT\r\n10\r\n0.000000\r\n20\r\n-0.750000\r\n30\r\n0.0\r\n40\r\n0.250000\r\n1\r\nC4 #1 CAP\r\n0\r\nENDSEC\r\n0\r\nEOF\r\n"
+  },
+  {
+   "name": "C5",
+   "blanks": [
+    {
+     "name": "C5 #1 CAP",
+     "closed": true,
+     "outline": [
+      {
+       "t": "L",
+       "a": [
+        0.5,
+        0.0
+       ],
+       "b": [
+        2.5,
+        0.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        2.5,
+        0.0
+       ],
+       "b": [
+        2.5,
+        0.5
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        2.5,
+        0.5
+       ],
+       "b": [
+        3.0,
+        0.5
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        3.0,
+        0.5
+       ],
+       "b": [
+        3.0,
+        12.5
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        3.0,
+        12.5
+       ],
+       "b": [
+        2.5,
+        12.5
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        2.5,
+        12.5
+       ],
+       "b": [
+        2.5,
+        13.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        2.5,
+        13.0
+       ],
+       "b": [
+        0.5,
+        13.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        0.5,
+        13.0
+       ],
+       "b": [
+        0.5,
+        12.5
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        0.5,
+        12.5
+       ],
+       "b": [
+        0.0,
+        12.5
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        0.0,
+        12.5
+       ],
+       "b": [
+        0.0,
+        0.5
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        0.0,
+        0.5
+       ],
+       "b": [
+        0.5,
+        0.5
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        0.5,
+        0.5
+       ],
+       "b": [
+        0.5,
+        0.0
+       ]
+      }
+     ],
+     "bend_lines": [
+      [
+       0.5,
+       0.5,
+       2.5,
+       0.5
+      ],
+      [
+       2.5,
+       0.5,
+       2.5,
+       12.5
+      ],
+      [
+       2.5,
+       12.5,
+       0.5,
+       12.5
+      ],
+      [
+       0.5,
+       12.5,
+       0.5,
+       0.5
+      ]
+     ],
+     "meta": {
+      "drive_on": "width",
+      "conn_side": "both",
+      "conn_role": "both",
+      "copy": 1
+     },
+     "item": {
+      "name": "C5",
+      "width": 2.0,
+      "depth": 12.0,
+      "length": 0.0,
+      "gauge": "24",
+      "gauge_table": "GALVANIZED",
+      "material": "galvanized",
+      "qty": 1,
+      "end_a": "raw",
+      "end_b": "raw",
+      "fitting": "End cap"
+     }
+    }
+   ],
+   "warnings": [
+    "unverified shop standard: ends.s_and_drive",
+    "FIRST ARTICLE: end_cap is NEW geometry. The fold allowance reuses the measured ends.s_and_drive (0.625\") or, for a raw flange, the flange's own per-item depth; the default corner relief is the generic trade-standard open-corner box/pan notch, NOT a shop-measured construction \u2014 no whole end cap has been checked against a cut part. Verify the first cut piece before production."
+   ],
+   "dxf": "0\r\nSECTION\r\n2\r\nHEADER\r\n9\r\n$ACADVER\r\n1\r\nAC1009\r\n9\r\n$INSUNITS\r\n70\r\n1\r\n9\r\n$MEASUREMENT\r\n70\r\n0\r\n9\r\n$EXTMIN\r\n10\r\n0.000000\r\n20\r\n0.000000\r\n30\r\n0.0\r\n9\r\n$EXTMAX\r\n10\r\n3.000000\r\n20\r\n13.000000\r\n30\r\n0.0\r\n0\r\nENDSEC\r\n0\r\nSECTION\r\n2\r\nTABLES\r\n0\r\nTABLE\r\n2\r\nLAYER\r\n70\r\n3\r\n0\r\nLAYER\r\n2\r\nCUT\r\n70\r\n0\r\n62\r\n7\r\n6\r\nCONTINUOUS\r\n0\r\nLAYER\r\n2\r\nBEND\r\n70\r\n0\r\n62\r\n3\r\n6\r\nCONTINUOUS\r\n0\r\nLAYER\r\n2\r\nTEXT\r\n70\r\n0\r\n62\r\n2\r\n6\r\nCONTINUOUS\r\n0\r\nENDTAB\r\n0\r\nENDSEC\r\n0\r\nSECTION\r\n2\r\nENTITIES\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n0.500000\r\n20\r\n0.000000\r\n30\r\n0.0\r\n11\r\n2.500000\r\n21\r\n0.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n2.500000\r\n20\r\n0.000000\r\n30\r\n0.0\r\n11\r\n2.500000\r\n21\r\n0.500000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n2.500000\r\n20\r\n0.500000\r\n30\r\n0.0\r\n11\r\n3.000000\r\n21\r\n0.500000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n3.000000\r\n20\r\n0.500000\r\n30\r\n0.0\r\n11\r\n3.000000\r\n21\r\n12.500000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n3.000000\r\n20\r\n12.500000\r\n30\r\n0.0\r\n11\r\n2.500000\r\n21\r\n12.500000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n2.500000\r\n20\r\n12.500000\r\n30\r\n0.0\r\n11\r\n2.500000\r\n21\r\n13.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n2.500000\r\n20\r\n13.000000\r\n30\r\n0.0\r\n11\r\n0.500000\r\n21\r\n13.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n0.500000\r\n20\r\n13.000000\r\n30\r\n0.0\r\n11\r\n0.500000\r\n21\r\n12.500000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n0.500000\r\n20\r\n12.500000\r\n30\r\n0.0\r\n11\r\n0.000000\r\n21\r\n12.500000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n0.000000\r\n20\r\n12.500000\r\n30\r\n0.0\r\n11\r\n0.000000\r\n21\r\n0.500000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n0.000000\r\n20\r\n0.500000\r\n30\r\n0.0\r\n11\r\n0.500000\r\n21\r\n0.500000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n0.500000\r\n20\r\n0.500000\r\n30\r\n0.0\r\n11\r\n0.500000\r\n21\r\n0.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nBEND\r\n10\r\n0.500000\r\n20\r\n0.500000\r\n30\r\n0.0\r\n11\r\n2.500000\r\n21\r\n0.500000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nBEND\r\n10\r\n2.500000\r\n20\r\n0.500000\r\n30\r\n0.0\r\n11\r\n2.500000\r\n21\r\n12.500000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nBEND\r\n10\r\n2.500000\r\n20\r\n12.500000\r\n30\r\n0.0\r\n11\r\n0.500000\r\n21\r\n12.500000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nBEND\r\n10\r\n0.500000\r\n20\r\n12.500000\r\n30\r\n0.0\r\n11\r\n0.500000\r\n21\r\n0.500000\r\n31\r\n0.0\r\n0\r\nTEXT\r\n8\r\nTEXT\r\n10\r\n0.000000\r\n20\r\n-0.750000\r\n30\r\n0.0\r\n40\r\n0.250000\r\n1\r\nC5 #1 CAP\r\n0\r\nENDSEC\r\n0\r\nEOF\r\n"
+  },
+  {
+   "name": "C6",
+   "error": "JobError",
+   "message": "C6: end_cap: end treatment 'raw' has zero allowance \u2014 an end cap needs a folded edge"
+  },
+  {
+   "name": "C7",
+   "error": "JobError",
+   "message": "C7: cutout 1 (rect, 4.000 x 2.000 at 1.000, 6.000) is not inside the piece - it must sit wholly inside the 20.000 x 12.000 net area, not touching an edge"
+  },
+  {
+   "name": "C8",
+   "error": "JobError",
+   "message": "C8: flange depth must be positive, got -1.0"
+  }
+ ]
+}

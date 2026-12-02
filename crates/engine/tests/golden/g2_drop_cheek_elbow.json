@@ -1,0 +1,4908 @@
+{
+ "job": "DC-1",
+ "items": [
+  {
+   "name": "DC1",
+   "blanks": [
+    {
+     "name": "DC1 #1 CHK-L",
+     "closed": true,
+     "outline": [
+      {
+       "t": "L",
+       "a": [
+        18.5,
+        0.5
+       ],
+       "b": [
+        18.5,
+        0.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        18.5,
+        0.0
+       ],
+       "b": [
+        6.5,
+        0.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        6.5,
+        0.0
+       ],
+       "b": [
+        6.5,
+        0.5
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        6.5,
+        0.5
+       ],
+       "b": [
+        6.2498310268921315,
+        0.5440813133716625
+       ]
+      },
+      {
+       "t": "A",
+       "c": [
+        0.4999999999999996,
+        0.5
+       ],
+       "r": 5.75,
+       "s": 0.43925181777737954,
+       "e": 89.56074818222262
+      },
+      {
+       "t": "L",
+       "a": [
+        0.5440813133716622,
+        6.2498310268921315
+       ],
+       "b": [
+        0.5,
+        6.5
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        0.5,
+        6.5
+       ],
+       "b": [
+        0.0,
+        6.5
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        0.0,
+        6.5
+       ],
+       "b": [
+        1.0547118733938987e-15,
+        24.5
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        1.0547118733938987e-15,
+        24.5
+       ],
+       "b": [
+        0.5000000000000011,
+        24.5
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        0.5000000000000011,
+        24.5
+       ],
+       "b": [
+        0.5440817023124696,
+        24.749946761662656
+       ]
+      },
+      {
+       "t": "A",
+       "c": [
+        0.5,
+        6.5
+       ],
+       "r": 18.25,
+       "s": 89.86160559165918,
+       "e": 0.0
+      },
+      {
+       "t": "L",
+       "a": [
+        18.75,
+        6.5
+       ],
+       "b": [
+        18.75,
+        0.5440817451771163
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        18.75,
+        0.5440817451771163
+       ],
+       "b": [
+        18.5,
+        0.5
+       ]
+      }
+     ],
+     "bend_lines": [],
+     "meta": {
+      "copy": 1,
+      "throat_r": 6.0,
+      "heel_r": 18.0,
+      "sweep_deg": 90.0,
+      "seam_gender": "male"
+     },
+     "item": {
+      "name": "DC1",
+      "depth": 10.0,
+      "gauge": "24",
+      "gauge_table": "GALVANIZED",
+      "material": "galvanized",
+      "seam": "lg_pittsburgh",
+      "qty": 1,
+      "end_a": "s_and_drive",
+      "end_b": "s_and_drive",
+      "fitting": "Drop-cheek (transitional) elbow"
+     },
+     "seam_kinds": [
+      "tab"
+     ]
+    },
+    {
+     "name": "DC1 #1 CHK-R",
+     "closed": true,
+     "outline": [
+      {
+       "t": "L",
+       "a": [
+        0.25,
+        0.5
+       ],
+       "b": [
+        0.25,
+        0.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        0.25,
+        0.0
+       ],
+       "b": [
+        12.25,
+        0.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        12.25,
+        0.0
+       ],
+       "b": [
+        12.25,
+        0.5
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        12.25,
+        0.5
+       ],
+       "b": [
+        12.500168973107868,
+        0.5440813133716625
+       ]
+      },
+      {
+       "t": "A",
+       "c": [
+        18.25,
+        0.5
+       ],
+       "r": 5.75,
+       "s": 179.56074818222262,
+       "e": 90.43925181777738
+      },
+      {
+       "t": "L",
+       "a": [
+        18.205918686628337,
+        6.2498310268921315
+       ],
+       "b": [
+        18.25,
+        6.5
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        18.25,
+        6.5
+       ],
+       "b": [
+        18.75,
+        6.5
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        18.75,
+        6.5
+       ],
+       "b": [
+        18.75,
+        24.5
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        18.75,
+        24.5
+       ],
+       "b": [
+        18.25,
+        24.5
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        18.25,
+        24.5
+       ],
+       "b": [
+        18.205918297687532,
+        24.749946761662656
+       ]
+      },
+      {
+       "t": "A",
+       "c": [
+        18.25,
+        6.5
+       ],
+       "r": 18.25,
+       "s": 90.13839440834082,
+       "e": 180.0
+      },
+      {
+       "t": "L",
+       "a": [
+        0.0,
+        6.5
+       ],
+       "b": [
+        0.0,
+        0.5440817451771163
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        0.0,
+        0.5440817451771163
+       ],
+       "b": [
+        0.25,
+        0.5
+       ]
+      }
+     ],
+     "bend_lines": [],
+     "meta": {
+      "copy": 1,
+      "throat_r": 6.0,
+      "heel_r": 18.0,
+      "sweep_deg": 90.0,
+      "seam_gender": "male"
+     },
+     "item": {
+      "name": "DC1",
+      "depth": 10.0,
+      "gauge": "24",
+      "gauge_table": "GALVANIZED",
+      "material": "galvanized",
+      "seam": "lg_pittsburgh",
+      "qty": 1,
+      "end_a": "s_and_drive",
+      "end_b": "s_and_drive",
+      "fitting": "Drop-cheek (transitional) elbow"
+     },
+     "seam_kinds": [
+      "tab"
+     ]
+    },
+    {
+     "name": "DC1 #1 HEEL",
+     "closed": true,
+     "outline": [
+      {
+       "t": "L",
+       "a": [
+        11.0,
+        0.0
+       ],
+       "b": [
+        11.0,
+        0.5
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        11.0,
+        0.5
+       ],
+       "b": [
+        12.0,
+        0.676326980708465
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        12.0,
+        0.676326980708465
+       ],
+       "b": [
+        12.0,
+        6.465079230508252
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        12.0,
+        6.465079230508252
+       ],
+       "b": [
+        11.0,
+        6.5
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        11.0,
+        6.5
+       ],
+       "b": [
+        12.0,
+        6.534920769491748
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        12.0,
+        6.534920769491748
+       ],
+       "b": [
+        12.0,
+        34.598006901599675
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        12.0,
+        34.598006901599675
+       ],
+       "b": [
+        11.0,
+        34.77433388230814
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        11.0,
+        34.77433388230814
+       ],
+       "b": [
+        11.0,
+        35.27433388230814
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        11.0,
+        35.27433388230814
+       ],
+       "b": [
+        1.0,
+        35.27433388230814
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        1.0,
+        35.27433388230814
+       ],
+       "b": [
+        1.0,
+        34.77433388230814
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        1.0,
+        34.77433388230814
+       ],
+       "b": [
+        0.0,
+        34.598006901599675
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        0.0,
+        34.598006901599675
+       ],
+       "b": [
+        0.0,
+        6.534920769491748
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        0.0,
+        6.534920769491748
+       ],
+       "b": [
+        1.0,
+        6.5
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        1.0,
+        6.5
+       ],
+       "b": [
+        0.0,
+        6.465079230508252
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        0.0,
+        6.465079230508252
+       ],
+       "b": [
+        0.0,
+        0.676326980708465
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        0.0,
+        0.676326980708465
+       ],
+       "b": [
+        1.0,
+        0.5
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        1.0,
+        0.5
+       ],
+       "b": [
+        1.0,
+        0.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        1.0,
+        0.0
+       ],
+       "b": [
+        11.0,
+        0.0
+       ]
+      }
+     ],
+     "bend_lines": [
+      [
+       0.0,
+       6.5,
+       12.0,
+       6.5
+      ]
+     ],
+     "meta": {
+      "copy": 1,
+      "radius": 18.0,
+      "pocket": 1.0,
+      "seam_gender": "female"
+     },
+     "item": {
+      "name": "DC1",
+      "depth": 10.0,
+      "gauge": "24",
+      "gauge_table": "GALVANIZED",
+      "material": "galvanized",
+      "seam": "lg_pittsburgh",
+      "qty": 1,
+      "end_a": "s_and_drive",
+      "end_b": "s_and_drive",
+      "fitting": "Drop-cheek (transitional) elbow"
+     },
+     "seam_kinds": [
+      "pocket"
+     ]
+    },
+    {
+     "name": "DC1 #1 THRT",
+     "closed": true,
+     "outline": [
+      {
+       "t": "L",
+       "a": [
+        11.0,
+        0.0
+       ],
+       "b": [
+        11.0,
+        0.5
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        11.0,
+        0.5
+       ],
+       "b": [
+        12.0,
+        0.676326980708465
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        12.0,
+        0.676326980708465
+       ],
+       "b": [
+        12.0,
+        9.748450980060914
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        12.0,
+        9.748450980060914
+       ],
+       "b": [
+        11.0,
+        9.92477796076938
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        11.0,
+        9.92477796076938
+       ],
+       "b": [
+        11.0,
+        10.42477796076938
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        11.0,
+        10.42477796076938
+       ],
+       "b": [
+        1.0,
+        10.42477796076938
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        1.0,
+        10.42477796076938
+       ],
+       "b": [
+        1.0,
+        9.92477796076938
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        1.0,
+        9.92477796076938
+       ],
+       "b": [
+        0.0,
+        9.748450980060914
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        0.0,
+        9.748450980060914
+       ],
+       "b": [
+        0.0,
+        0.676326980708465
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        0.0,
+        0.676326980708465
+       ],
+       "b": [
+        1.0,
+        0.5
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        1.0,
+        0.5
+       ],
+       "b": [
+        1.0,
+        0.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        1.0,
+        0.0
+       ],
+       "b": [
+        11.0,
+        0.0
+       ]
+      }
+     ],
+     "bend_lines": [],
+     "meta": {
+      "copy": 1,
+      "pocket": 1.0,
+      "seam_gender": "female"
+     },
+     "item": {
+      "name": "DC1",
+      "depth": 10.0,
+      "gauge": "24",
+      "gauge_table": "GALVANIZED",
+      "material": "galvanized",
+      "seam": "lg_pittsburgh",
+      "qty": 1,
+      "end_a": "s_and_drive",
+      "end_b": "s_and_drive",
+      "fitting": "Drop-cheek (transitional) elbow"
+     },
+     "seam_kinds": [
+      "pocket"
+     ]
+    }
+   ],
+   "warnings": [
+    "drop-cheek / transitional elbow: NO reference cut part exists \u2014 construction is the handbook's own p.72/Fig.38-39 development plus this engine's generic male-tab/relief-taper idiom (cam.taper_deg, hold=0), not a measured shop rule for THIS fitting's cheek. FIRST ARTICLE required before cutting production metal."
+   ],
+   "notes": [
+    "Drop-cheek (transitional) elbow: end A 12, end B 18 (small side end A, large side end B), throat R 6, turn 90 deg, heel radius X = 18 (= throat R + small-side width, handbook p.72)",
+    "heel stretchout 34.2743 = straight 6.0000 (large-small width delta) + radius portion 28.2743 (X x turn angle); throat stretchout 9.4248 = Rt x turn angle",
+    "two MIRRORED cheeks (CHK-L / CHK-R), not identical copies \u2014 handbook Fig. 39 note ('flip the cheek pattern so that you have one left and one right pattern')",
+    "seamed construction (Pittsburgh lock): male 0.25\" tab on both cheek edges (throat arc + the compound heel edge, offset uniformly), female pocket on both wrapper pieces (shop rule, the duct construction standard 05 sec 4.2 \u2014 same convention as radius_elbow / square_elbow, applied here by inference)"
+   ],
+   "dxf": "0\r\nSECTION\r\n2\r\nHEADER\r\n9\r\n$ACADVER\r\n1\r\nAC1009\r\n9\r\n$INSUNITS\r\n70\r\n1\r\n9\r\n$MEASUREMENT\r\n70\r\n0\r\n9\r\n$EXTMIN\r\n10\r\n0.000000\r\n20\r\n0.000000\r\n30\r\n0.0\r\n9\r\n$EXTMAX\r\n10\r\n67.500000\r\n20\r\n35.274334\r\n30\r\n0.0\r\n0\r\nENDSEC\r\n0\r\nSECTION\r\n2\r\nTABLES\r\n0\r\nTABLE\r\n2\r\nLAYER\r\n70\r\n3\r\n0\r\nLAYER\r\n2\r\nCUT\r\n70\r\n0\r\n62\r\n7\r\n6\r\nCONTINUOUS\r\n0\r\nLAYER\r\n2\r\nBEND\r\n70\r\n0\r\n62\r\n3\r\n6\r\nCONTINUOUS\r\n0\r\nLAYER\r\n2\r\nTEXT\r\n70\r\n0\r\n62\r\n2\r\n6\r\nCONTINUOUS\r\n0\r\nENDTAB\r\n0\r\nENDSEC\r\n0\r\nSECTION\r\n2\r\nENTITIES\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n18.500000\r\n20\r\n0.500000\r\n30\r\n0.0\r\n11\r\n18.500000\r\n21\r\n0.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n18.500000\r\n20\r\n0.000000\r\n30\r\n0.0\r\n11\r\n6.500000\r\n21\r\n0.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n6.500000\r\n20\r\n0.000000\r\n30\r\n0.0\r\n11\r\n6.500000\r\n21\r\n0.500000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n6.500000\r\n20\r\n0.500000\r\n30\r\n0.0\r\n11\r\n6.249831\r\n21\r\n0.544081\r\n31\r\n0.0\r\n0\r\nARC\r\n8\r\nCUT\r\n10\r\n0.500000\r\n20\r\n0.500000\r\n30\r\n0.0\r\n40\r\n5.750000\r\n50\r\n0.439252\r\n51\r\n89.560748\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n0.544081\r\n20\r\n6.249831\r\n30\r\n0.0\r\n11\r\n0.500000\r\n21\r\n6.500000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n0.500000\r\n20\r\n6.500000\r\n30\r\n0.0\r\n11\r\n0.000000\r\n21\r\n6.500000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n0.000000\r\n20\r\n6.500000\r\n30\r\n0.0\r\n11\r\n0.000000\r\n21\r\n24.500000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n0.000000\r\n20\r\n24.500000\r\n30\r\n0.0\r\n11\r\n0.500000\r\n21\r\n24.500000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n0.500000\r\n20\r\n24.500000\r\n30\r\n0.0\r\n11\r\n0.544082\r\n21\r\n24.749947\r\n31\r\n0.0\r\n0\r\nARC\r\n8\r\nCUT\r\n10\r\n0.500000\r\n20\r\n6.500000\r\n30\r\n0.0\r\n40\r\n18.250000\r\n50\r\n0.000000\r\n51\r\n89.861606\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n18.750000\r\n20\r\n6.500000\r\n30\r\n0.0\r\n11\r\n18.750000\r\n21\r\n0.544082\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n18.750000\r\n20\r\n0.544082\r\n30\r\n0.0\r\n11\r\n18.500000\r\n21\r\n0.500000\r\n31\r\n0.0\r\n0\r\nTEXT\r\n8\r\nTEXT\r\n10\r\n0.000000\r\n20\r\n-0.750000\r\n30\r\n0.0\r\n40\r\n0.250000\r\n1\r\nDC1 #1 CHK-L\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n21.000000\r\n20\r\n0.500000\r\n30\r\n0.0\r\n11\r\n21.000000\r\n21\r\n0.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n21.000000\r\n20\r\n0.000000\r\n30\r\n0.0\r\n11\r\n33.000000\r\n21\r\n0.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n33.000000\r\n20\r\n0.000000\r\n30\r\n0.0\r\n11\r\n33.000000\r\n21\r\n0.500000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n33.000000\r\n20\r\n0.500000\r\n30\r\n0.0\r\n11\r\n33.250169\r\n21\r\n0.544081\r\n31\r\n0.0\r\n0\r\nARC\r\n8\r\nCUT\r\n10\r\n39.000000\r\n20\r\n0.500000\r\n30\r\n0.0\r\n40\r\n5.750000\r\n50\r\n90.439252\r\n51\r\n179.560748\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n38.955919\r\n20\r\n6.249831\r\n30\r\n0.0\r\n11\r\n39.000000\r\n21\r\n6.500000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n39.000000\r\n20\r\n6.500000\r\n30\r\n0.0\r\n11\r\n39.500000\r\n21\r\n6.500000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n39.500000\r\n20\r\n6.500000\r\n30\r\n0.0\r\n11\r\n39.500000\r\n21\r\n24.500000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n39.500000\r\n20\r\n24.500000\r\n30\r\n0.0\r\n11\r\n39.000000\r\n21\r\n24.500000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n39.000000\r\n20\r\n24.500000\r\n30\r\n0.0\r\n11\r\n38.955918\r\n21\r\n24.749947\r\n31\r\n0.0\r\n0\r\nARC\r\n8\r\nCUT\r\n10\r\n39.000000\r\n20\r\n6.500000\r\n30\r\n0.0\r\n40\r\n18.250000\r\n50\r\n90.138394\r\n51\r\n180.000000\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n20.750000\r\n20\r\n6.500000\r\n30\r\n0.0\r\n11\r\n20.750000\r\n21\r\n0.544082\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n20.750000\r\n20\r\n0.544082\r\n30\r\n0.0\r\n11\r\n21.000000\r\n21\r\n0.500000\r\n31\r\n0.0\r\n0\r\nTEXT\r\n8\r\nTEXT\r\n10\r\n20.750000\r\n20\r\n-0.750000\r\n30\r\n0.0\r\n40\r\n0.250000\r\n1\r\nDC1 #1 CHK-R\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n52.500000\r\n20\r\n0.000000\r\n30\r\n0.0\r\n11\r\n52.500000\r\n21\r\n0.500000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n52.500000\r\n20\r\n0.500000\r\n30\r\n0.0\r\n11\r\n53.500000\r\n21\r\n0.676327\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n53.500000\r\n20\r\n0.676327\r\n30\r\n0.0\r\n11\r\n53.500000\r\n21\r\n6.465079\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n53.500000\r\n20\r\n6.465079\r\n30\r\n0.0\r\n11\r\n52.500000\r\n21\r\n6.500000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n52.500000\r\n20\r\n6.500000\r\n30\r\n0.0\r\n11\r\n53.500000\r\n21\r\n6.534921\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n53.500000\r\n20\r\n6.534921\r\n30\r\n0.0\r\n11\r\n53.500000\r\n21\r\n34.598007\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n53.500000\r\n20\r\n34.598007\r\n30\r\n0.0\r\n11\r\n52.500000\r\n21\r\n34.774334\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n52.500000\r\n20\r\n34.774334\r\n30\r\n0.0\r\n11\r\n52.500000\r\n21\r\n35.274334\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n52.500000\r\n20\r\n35.274334\r\n30\r\n0.0\r\n11\r\n42.500000\r\n21\r\n35.274334\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n42.500000\r\n20\r\n35.274334\r\n30\r\n0.0\r\n11\r\n42.500000\r\n21\r\n34.774334\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n42.500000\r\n20\r\n34.774334\r\n30\r\n0.0\r\n11\r\n41.500000\r\n21\r\n34.598007\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n41.500000\r\n20\r\n34.598007\r\n30\r\n0.0\r\n11\r\n41.500000\r\n21\r\n6.534921\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n41.500000\r\n20\r\n6.534921\r\n30\r\n0.0\r\n11\r\n42.500000\r\n21\r\n6.500000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n42.500000\r\n20\r\n6.500000\r\n30\r\n0.0\r\n11\r\n41.500000\r\n21\r\n6.465079\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n41.500000\r\n20\r\n6.465079\r\n30\r\n0.0\r\n11\r\n41.500000\r\n21\r\n0.676327\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n41.500000\r\n20\r\n0.676327\r\n30\r\n0.0\r\n11\r\n42.500000\r\n21\r\n0.500000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n42.500000\r\n20\r\n0.500000\r\n30\r\n0.0\r\n11\r\n42.500000\r\n21\r\n0.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n42.500000\r\n20\r\n0.000000\r\n30\r\n0.0\r\n11\r\n52.500000\r\n21\r\n0.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nBEND\r\n10\r\n41.500000\r\n20\r\n6.500000\r\n30\r\n0.0\r\n11\r\n53.500000\r\n21\r\n6.500000\r\n31\r\n0.0\r\n0\r\nTEXT\r\n8\r\nTEXT\r\n10\r\n41.500000\r\n20\r\n-0.750000\r\n30\r\n0.0\r\n40\r\n0.250000\r\n1\r\nDC1 #1 HEEL\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n66.500000\r\n20\r\n0.000000\r\n30\r\n0.0\r\n11\r\n66.500000\r\n21\r\n0.500000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n66.500000\r\n20\r\n0.500000\r\n30\r\n0.0\r\n11\r\n67.500000\r\n21\r\n0.676327\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n67.500000\r\n20\r\n0.676327\r\n30\r\n0.0\r\n11\r\n67.500000\r\n21\r\n9.748451\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n67.500000\r\n20\r\n9.748451\r\n30\r\n0.0\r\n11\r\n66.500000\r\n21\r\n9.924778\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n66.500000\r\n20\r\n9.924778\r\n30\r\n0.0\r\n11\r\n66.500000\r\n21\r\n10.424778\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n66.500000\r\n20\r\n10.424778\r\n30\r\n0.0\r\n11\r\n56.500000\r\n21\r\n10.424778\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n56.500000\r\n20\r\n10.424778\r\n30\r\n0.0\r\n11\r\n56.500000\r\n21\r\n9.924778\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n56.500000\r\n20\r\n9.924778\r\n30\r\n0.0\r\n11\r\n55.500000\r\n21\r\n9.748451\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n55.500000\r\n20\r\n9.748451\r\n30\r\n0.0\r\n11\r\n55.500000\r\n21\r\n0.676327\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n55.500000\r\n20\r\n0.676327\r\n30\r\n0.0\r\n11\r\n56.500000\r\n21\r\n0.500000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n56.500000\r\n20\r\n0.500000\r\n30\r\n0.0\r\n11\r\n56.500000\r\n21\r\n0.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n56.500000\r\n20\r\n0.000000\r\n30\r\n0.0\r\n11\r\n66.500000\r\n21\r\n0.000000\r\n31\r\n0.0\r\n0\r\nTEXT\r\n8\r\nTEXT\r\n10\r\n55.500000\r\n20\r\n-0.750000\r\n30\r\n0.0\r\n40\r\n0.250000\r\n1\r\nDC1 #1 THRT\r\n0\r\nENDSEC\r\n0\r\nEOF\r\n"
+  },
+  {
+   "name": "DC2",
+   "blanks": [
+    {
+     "name": "DC2 #1 CHK-L",
+     "closed": true,
+     "outline": [
+      {
+       "t": "L",
+       "a": [
+        20.353553390593273,
+        0.5
+       ],
+       "b": [
+        20.353553390593273,
+        0.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        20.353553390593273,
+        0.0
+       ],
+       "b": [
+        0.35355339059327373,
+        0.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        0.35355339059327373,
+        0.0
+       ],
+       "b": [
+        0.35355339059327373,
+        0.5
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        0.35355339059327373,
+        0.5
+       ],
+       "b": [
+        0.0,
+        0.8535533905932737
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        0.0,
+        0.8535533905932737
+       ],
+       "b": [
+        9.899494936611665,
+        10.753048327204937
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        9.899494936611665,
+        10.753048327204937
+       ],
+       "b": [
+        10.253048327204938,
+        10.399494936611664
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        10.253048327204938,
+        10.399494936611664
+       ],
+       "b": [
+        16.25304832720494,
+        10.399494936611664
+       ]
+      },
+      {
+       "t": "A",
+       "c": [
+        6.353553390593274,
+        0.5
+       ],
+       "r": 14.0,
+       "s": 45.0,
+       "e": 0.0
+      }
+     ],
+     "bend_lines": [],
+     "meta": {
+      "copy": 1,
+      "throat_r": 0.0,
+      "heel_r": 14.0,
+      "sweep_deg": 45.0,
+      "seam_gender": ""
+     },
+     "item": {
+      "name": "DC2",
+      "depth": 8.0,
+      "gauge": "24",
+      "gauge_table": "GALVANIZED",
+      "material": "galvanized",
+      "seam": "lap_weld",
+      "qty": 1,
+      "end_a": "s_and_drive",
+      "end_b": "s_and_drive",
+      "fitting": "Drop-cheek (transitional) elbow"
+     },
+     "seam_kinds": [
+      "plain"
+     ]
+    },
+    {
+     "name": "DC2 #1 CHK-R",
+     "closed": true,
+     "outline": [
+      {
+       "t": "L",
+       "a": [
+        0.0,
+        0.5
+       ],
+       "b": [
+        0.0,
+        0.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        0.0,
+        0.0
+       ],
+       "b": [
+        20.0,
+        0.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        20.0,
+        0.0
+       ],
+       "b": [
+        20.0,
+        0.5
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        20.0,
+        0.5
+       ],
+       "b": [
+        20.353553390593273,
+        0.8535533905932737
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        20.353553390593273,
+        0.8535533905932737
+       ],
+       "b": [
+        10.454058453981608,
+        10.753048327204937
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        10.454058453981608,
+        10.753048327204937
+       ],
+       "b": [
+        10.100505063388335,
+        10.399494936611664
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        10.100505063388335,
+        10.399494936611664
+       ],
+       "b": [
+        4.100505063388333,
+        10.399494936611664
+       ]
+      },
+      {
+       "t": "A",
+       "c": [
+        14.0,
+        0.5
+       ],
+       "r": 14.0,
+       "s": 135.0,
+       "e": 180.0
+      }
+     ],
+     "bend_lines": [],
+     "meta": {
+      "copy": 1,
+      "throat_r": 0.0,
+      "heel_r": 14.0,
+      "sweep_deg": 45.0,
+      "seam_gender": ""
+     },
+     "item": {
+      "name": "DC2",
+      "depth": 8.0,
+      "gauge": "24",
+      "gauge_table": "GALVANIZED",
+      "material": "galvanized",
+      "seam": "lap_weld",
+      "qty": 1,
+      "end_a": "s_and_drive",
+      "end_b": "s_and_drive",
+      "fitting": "Drop-cheek (transitional) elbow"
+     },
+     "seam_kinds": [
+      "plain"
+     ]
+    },
+    {
+     "name": "DC2 #1 HEEL",
+     "closed": true,
+     "outline": [
+      {
+       "t": "L",
+       "a": [
+        9.0,
+        0.0
+       ],
+       "b": [
+        9.0,
+        0.5
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        9.0,
+        0.5
+       ],
+       "b": [
+        10.0,
+        0.676326980708465
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        10.0,
+        0.676326980708465
+       ],
+       "b": [
+        10.0,
+        11.460653518072528
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        10.0,
+        11.460653518072528
+       ],
+       "b": [
+        9.0,
+        11.495574287564276
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        9.0,
+        11.495574287564276
+       ],
+       "b": [
+        10.0,
+        11.530495057056024
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        10.0,
+        11.530495057056024
+       ],
+       "b": [
+        10.0,
+        17.31924730685581
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        10.0,
+        17.31924730685581
+       ],
+       "b": [
+        9.0,
+        17.495574287564274
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        9.0,
+        17.495574287564274
+       ],
+       "b": [
+        9.0,
+        17.995574287564274
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        9.0,
+        17.995574287564274
+       ],
+       "b": [
+        1.0,
+        17.995574287564274
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        1.0,
+        17.995574287564274
+       ],
+       "b": [
+        1.0,
+        17.495574287564274
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        1.0,
+        17.495574287564274
+       ],
+       "b": [
+        0.0,
+        17.31924730685581
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        0.0,
+        17.31924730685581
+       ],
+       "b": [
+        0.0,
+        11.530495057056024
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        0.0,
+        11.530495057056024
+       ],
+       "b": [
+        1.0,
+        11.495574287564276
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        1.0,
+        11.495574287564276
+       ],
+       "b": [
+        0.0,
+        11.460653518072528
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        0.0,
+        11.460653518072528
+       ],
+       "b": [
+        0.0,
+        0.676326980708465
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        0.0,
+        0.676326980708465
+       ],
+       "b": [
+        1.0,
+        0.5
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        1.0,
+        0.5
+       ],
+       "b": [
+        1.0,
+        0.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        1.0,
+        0.0
+       ],
+       "b": [
+        9.0,
+        0.0
+       ]
+      }
+     ],
+     "bend_lines": [
+      [
+       0.0,
+       11.495574287564276,
+       10.0,
+       11.495574287564276
+      ]
+     ],
+     "meta": {
+      "copy": 1,
+      "radius": 14.0,
+      "pocket": 1.0,
+      "seam_gender": "lap"
+     },
+     "item": {
+      "name": "DC2",
+      "depth": 8.0,
+      "gauge": "24",
+      "gauge_table": "GALVANIZED",
+      "material": "galvanized",
+      "seam": "lap_weld",
+      "qty": 1,
+      "end_a": "s_and_drive",
+      "end_b": "s_and_drive",
+      "fitting": "Drop-cheek (transitional) elbow"
+     },
+     "seam_kinds": [
+      "lap"
+     ]
+    }
+   ],
+   "warnings": [
+    "drop-cheek / transitional elbow: NO reference cut part exists \u2014 construction is the handbook's own p.72/Fig.38-39 development plus this engine's generic male-tab/relief-taper idiom (cam.taper_deg, hold=0), not a measured shop rule for THIS fitting's cheek. FIRST ARTICLE required before cutting production metal."
+   ],
+   "notes": [
+    "Drop-cheek (transitional) elbow: end A 20, end B 14 (small side end B, large side end A), throat R 0, turn 45 deg, heel radius X = 14 (= throat R + small-side width, handbook p.72)",
+    "heel stretchout 16.9956 = straight 6.0000 (large-small width delta) + radius portion 10.9956 (X x turn angle); throat stretchout 0.0000 = Rt x turn angle",
+    "two MIRRORED cheeks (CHK-L / CHK-R), not identical copies \u2014 handbook Fig. 39 note ('flip the cheek pattern so that you have one left and one right pattern')",
+    "seamed construction (Lap seam (spot welded)): male 0\" tab on both cheek edges (throat arc + the compound heel edge, offset uniformly), female pocket on both wrapper pieces (shop rule, the duct construction standard 05 sec 4.2 \u2014 same convention as radius_elbow / square_elbow, applied here by inference)"
+   ],
+   "dxf": "0\r\nSECTION\r\n2\r\nHEADER\r\n9\r\n$ACADVER\r\n1\r\nAC1009\r\n9\r\n$INSUNITS\r\n70\r\n1\r\n9\r\n$MEASUREMENT\r\n70\r\n0\r\n9\r\n$EXTMIN\r\n10\r\n0.000000\r\n20\r\n0.000000\r\n30\r\n0.0\r\n9\r\n$EXTMAX\r\n10\r\n54.707107\r\n20\r\n17.995574\r\n30\r\n0.0\r\n0\r\nENDSEC\r\n0\r\nSECTION\r\n2\r\nTABLES\r\n0\r\nTABLE\r\n2\r\nLAYER\r\n70\r\n3\r\n0\r\nLAYER\r\n2\r\nCUT\r\n70\r\n0\r\n62\r\n7\r\n6\r\nCONTINUOUS\r\n0\r\nLAYER\r\n2\r\nBEND\r\n70\r\n0\r\n62\r\n3\r\n6\r\nCONTINUOUS\r\n0\r\nLAYER\r\n2\r\nTEXT\r\n70\r\n0\r\n62\r\n2\r\n6\r\nCONTINUOUS\r\n0\r\nENDTAB\r\n0\r\nENDSEC\r\n0\r\nSECTION\r\n2\r\nENTITIES\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n20.353553\r\n20\r\n0.500000\r\n30\r\n0.0\r\n11\r\n20.353553\r\n21\r\n0.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n20.353553\r\n20\r\n0.000000\r\n30\r\n0.0\r\n11\r\n0.353553\r\n21\r\n0.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n0.353553\r\n20\r\n0.000000\r\n30\r\n0.0\r\n11\r\n0.353553\r\n21\r\n0.500000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n0.353553\r\n20\r\n0.500000\r\n30\r\n0.0\r\n11\r\n0.000000\r\n21\r\n0.853553\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n0.000000\r\n20\r\n0.853553\r\n30\r\n0.0\r\n11\r\n9.899495\r\n21\r\n10.753048\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n9.899495\r\n20\r\n10.753048\r\n30\r\n0.0\r\n11\r\n10.253048\r\n21\r\n10.399495\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n10.253048\r\n20\r\n10.399495\r\n30\r\n0.0\r\n11\r\n16.253048\r\n21\r\n10.399495\r\n31\r\n0.0\r\n0\r\nARC\r\n8\r\nCUT\r\n10\r\n6.353553\r\n20\r\n0.500000\r\n30\r\n0.0\r\n40\r\n14.000000\r\n50\r\n0.000000\r\n51\r\n45.000000\r\n0\r\nTEXT\r\n8\r\nTEXT\r\n10\r\n0.000000\r\n20\r\n-0.750000\r\n30\r\n0.0\r\n40\r\n0.250000\r\n1\r\nDC2 #1 CHK-L\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n22.353553\r\n20\r\n0.500000\r\n30\r\n0.0\r\n11\r\n22.353553\r\n21\r\n0.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n22.353553\r\n20\r\n0.000000\r\n30\r\n0.0\r\n11\r\n42.353553\r\n21\r\n0.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n42.353553\r\n20\r\n0.000000\r\n30\r\n0.0\r\n11\r\n42.353553\r\n21\r\n0.500000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n42.353553\r\n20\r\n0.500000\r\n30\r\n0.0\r\n11\r\n42.707107\r\n21\r\n0.853553\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n42.707107\r\n20\r\n0.853553\r\n30\r\n0.0\r\n11\r\n32.807612\r\n21\r\n10.753048\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n32.807612\r\n20\r\n10.753048\r\n30\r\n0.0\r\n11\r\n32.454058\r\n21\r\n10.399495\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n32.454058\r\n20\r\n10.399495\r\n30\r\n0.0\r\n11\r\n26.454058\r\n21\r\n10.399495\r\n31\r\n0.0\r\n0\r\nARC\r\n8\r\nCUT\r\n10\r\n36.353553\r\n20\r\n0.500000\r\n30\r\n0.0\r\n40\r\n14.000000\r\n50\r\n135.000000\r\n51\r\n180.000000\r\n0\r\nTEXT\r\n8\r\nTEXT\r\n10\r\n22.353553\r\n20\r\n-0.750000\r\n30\r\n0.0\r\n40\r\n0.250000\r\n1\r\nDC2 #1 CHK-R\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n53.707107\r\n20\r\n0.000000\r\n30\r\n0.0\r\n11\r\n53.707107\r\n21\r\n0.500000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n53.707107\r\n20\r\n0.500000\r\n30\r\n0.0\r\n11\r\n54.707107\r\n21\r\n0.676327\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n54.707107\r\n20\r\n0.676327\r\n30\r\n0.0\r\n11\r\n54.707107\r\n21\r\n11.460654\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n54.707107\r\n20\r\n11.460654\r\n30\r\n0.0\r\n11\r\n53.707107\r\n21\r\n11.495574\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n53.707107\r\n20\r\n11.495574\r\n30\r\n0.0\r\n11\r\n54.707107\r\n21\r\n11.530495\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n54.707107\r\n20\r\n11.530495\r\n30\r\n0.0\r\n11\r\n54.707107\r\n21\r\n17.319247\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n54.707107\r\n20\r\n17.319247\r\n30\r\n0.0\r\n11\r\n53.707107\r\n21\r\n17.495574\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n53.707107\r\n20\r\n17.495574\r\n30\r\n0.0\r\n11\r\n53.707107\r\n21\r\n17.995574\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n53.707107\r\n20\r\n17.995574\r\n30\r\n0.0\r\n11\r\n45.707107\r\n21\r\n17.995574\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n45.707107\r\n20\r\n17.995574\r\n30\r\n0.0\r\n11\r\n45.707107\r\n21\r\n17.495574\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n45.707107\r\n20\r\n17.495574\r\n30\r\n0.0\r\n11\r\n44.707107\r\n21\r\n17.319247\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n44.707107\r\n20\r\n17.319247\r\n30\r\n0.0\r\n11\r\n44.707107\r\n21\r\n11.530495\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n44.707107\r\n20\r\n11.530495\r\n30\r\n0.0\r\n11\r\n45.707107\r\n21\r\n11.495574\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n45.707107\r\n20\r\n11.495574\r\n30\r\n0.0\r\n11\r\n44.707107\r\n21\r\n11.460654\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n44.707107\r\n20\r\n11.460654\r\n30\r\n0.0\r\n11\r\n44.707107\r\n21\r\n0.676327\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n44.707107\r\n20\r\n0.676327\r\n30\r\n0.0\r\n11\r\n45.707107\r\n21\r\n0.500000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n45.707107\r\n20\r\n0.500000\r\n30\r\n0.0\r\n11\r\n45.707107\r\n21\r\n0.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n45.707107\r\n20\r\n0.000000\r\n30\r\n0.0\r\n11\r\n53.707107\r\n21\r\n0.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nBEND\r\n10\r\n44.707107\r\n20\r\n11.495574\r\n30\r\n0.0\r\n11\r\n54.707107\r\n21\r\n11.495574\r\n31\r\n0.0\r\n0\r\nTEXT\r\n8\r\nTEXT\r\n10\r\n44.707107\r\n20\r\n-0.750000\r\n30\r\n0.0\r\n40\r\n0.250000\r\n1\r\nDC2 #1 HEEL\r\n0\r\nENDSEC\r\n0\r\nEOF\r\n"
+  },
+  {
+   "name": "DC3",
+   "blanks": [
+    {
+     "name": "DC3 #1 CHK-L",
+     "closed": true,
+     "outline": [
+      {
+       "t": "L",
+       "a": [
+        14.933012701892219,
+        1.875
+       ],
+       "b": [
+        14.933012701892219,
+        0.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        14.933012701892219,
+        0.0
+       ],
+       "b": [
+        2.4330127018922187,
+        0.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        2.4330127018922187,
+        0.0
+       ],
+       "b": [
+        2.4330127018922187,
+        1.875
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        2.4330127018922187,
+        1.875
+       ],
+       "b": [
+        2.182753611508018,
+        1.9190807299585473
+       ]
+      },
+      {
+       "t": "A",
+       "c": [
+        -1.5669872981077813,
+        1.875
+       ],
+       "r": 3.75,
+       "s": 0.6735194539253153,
+       "e": 59.326480546074684
+      },
+      {
+       "t": "L",
+       "a": [
+        0.3460581886615819,
+        5.100330520357778
+       ],
+       "b": [
+        0.4330127018922192,
+        5.339101615137754
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        0.4330127018922192,
+        5.339101615137754
+       ],
+       "b": [
+        0.0,
+        5.589101615137754
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        0.0,
+        5.589101615137754
+       ],
+       "b": [
+        9.000000000000002,
+        21.17755888325765
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        9.000000000000002,
+        21.17755888325765
+       ],
+       "b": [
+        9.43301270189222,
+        20.92755888325765
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        9.43301270189222,
+        20.92755888325765
+       ],
+       "b": [
+        9.596159566018304,
+        21.121974152436636
+       ]
+      },
+      {
+       "t": "A",
+       "c": [
+        1.1830127018922192,
+        6.638139720814412
+       ],
+       "r": 16.75,
+       "s": 59.84921206255403,
+       "e": 0.0
+      },
+      {
+       "t": "L",
+       "a": [
+        17.933012701892217,
+        6.638139720814412
+       ],
+       "b": [
+        15.205053574480777,
+        1.9131759111665347
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        15.205053574480777,
+        1.9131759111665347
+       ],
+       "b": [
+        14.933012701892219,
+        1.875
+       ]
+      }
+     ],
+     "bend_lines": [],
+     "meta": {
+      "copy": 1,
+      "throat_r": 4.0,
+      "heel_r": 16.5,
+      "sweep_deg": 60.0,
+      "seam_gender": "male"
+     },
+     "item": {
+      "name": "DC3",
+      "depth": 10.0,
+      "gauge": "24",
+      "gauge_table": "GALVANIZED",
+      "material": "galvanized",
+      "seam": "lg_pittsburgh",
+      "qty": 2,
+      "end_a": "tdc",
+      "end_b": "s_and_drive",
+      "fitting": "Drop-cheek (transitional) elbow"
+     },
+     "seam_kinds": [
+      "tab"
+     ]
+    },
+    {
+     "name": "DC3 #1 CHK-R",
+     "closed": true,
+     "outline": [
+      {
+       "t": "L",
+       "a": [
+        3.0000000000000018,
+        1.875
+       ],
+       "b": [
+        3.0000000000000018,
+        0.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        3.0000000000000018,
+        0.0
+       ],
+       "b": [
+        15.500000000000002,
+        0.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        15.500000000000002,
+        0.0
+       ],
+       "b": [
+        15.500000000000002,
+        1.875
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        15.500000000000002,
+        1.875
+       ],
+       "b": [
+        15.750259090384203,
+        1.9190807299585473
+       ]
+      },
+      {
+       "t": "A",
+       "c": [
+        19.5,
+        1.875
+       ],
+       "r": 3.75,
+       "s": 179.3264805460747,
+       "e": 120.67351945392531
+      },
+      {
+       "t": "L",
+       "a": [
+        17.586954513230637,
+        5.100330520357778
+       ],
+       "b": [
+        17.5,
+        5.339101615137754
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        17.5,
+        5.339101615137754
+       ],
+       "b": [
+        17.93301270189222,
+        5.589101615137754
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        17.93301270189222,
+        5.589101615137754
+       ],
+       "b": [
+        8.933012701892219,
+        21.17755888325765
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        8.933012701892219,
+        21.17755888325765
+       ],
+       "b": [
+        8.5,
+        20.92755888325765
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        8.5,
+        20.92755888325765
+       ],
+       "b": [
+        8.336853135873916,
+        21.121974152436636
+       ]
+      },
+      {
+       "t": "A",
+       "c": [
+        16.75,
+        6.638139720814412
+       ],
+       "r": 16.75,
+       "s": 120.15078793744597,
+       "e": 180.0
+      },
+      {
+       "t": "L",
+       "a": [
+        3.552713678800501e-15,
+        6.638139720814412
+       ],
+       "b": [
+        2.7279591274114434,
+        1.9131759111665347
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        2.7279591274114434,
+        1.9131759111665347
+       ],
+       "b": [
+        3.0000000000000018,
+        1.875
+       ]
+      }
+     ],
+     "bend_lines": [],
+     "meta": {
+      "copy": 1,
+      "throat_r": 4.0,
+      "heel_r": 16.5,
+      "sweep_deg": 60.0,
+      "seam_gender": "male"
+     },
+     "item": {
+      "name": "DC3",
+      "depth": 10.0,
+      "gauge": "24",
+      "gauge_table": "GALVANIZED",
+      "material": "galvanized",
+      "seam": "lg_pittsburgh",
+      "qty": 2,
+      "end_a": "tdc",
+      "end_b": "s_and_drive",
+      "fitting": "Drop-cheek (transitional) elbow"
+     },
+     "seam_kinds": [
+      "tab"
+     ]
+    },
+    {
+     "name": "DC3 #1 HEEL",
+     "closed": true,
+     "outline": [
+      {
+       "t": "L",
+       "a": [
+        11.0,
+        0.0
+       ],
+       "b": [
+        11.0,
+        2.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        11.0,
+        2.0
+       ],
+       "b": [
+        12.0,
+        2.176326980708465
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        12.0,
+        2.176326980708465
+       ],
+       "b": [
+        12.0,
+        7.340079230508252
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        12.0,
+        7.340079230508252
+       ],
+       "b": [
+        11.0,
+        7.375
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        11.0,
+        7.375
+       ],
+       "b": [
+        12.0,
+        7.409920769491748
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        12.0,
+        7.409920769491748
+       ],
+       "b": [
+        12.0,
+        24.477432614035397
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        12.0,
+        24.477432614035397
+       ],
+       "b": [
+        11.0,
+        24.65375959474386
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        11.0,
+        24.65375959474386
+       ],
+       "b": [
+        11.0,
+        25.15375959474386
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        11.0,
+        25.15375959474386
+       ],
+       "b": [
+        1.0,
+        25.15375959474386
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        1.0,
+        25.15375959474386
+       ],
+       "b": [
+        1.0,
+        24.65375959474386
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        1.0,
+        24.65375959474386
+       ],
+       "b": [
+        0.0,
+        24.477432614035397
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        0.0,
+        24.477432614035397
+       ],
+       "b": [
+        0.0,
+        7.409920769491748
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        0.0,
+        7.409920769491748
+       ],
+       "b": [
+        1.0,
+        7.375
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        1.0,
+        7.375
+       ],
+       "b": [
+        0.0,
+        7.340079230508252
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        0.0,
+        7.340079230508252
+       ],
+       "b": [
+        0.0,
+        2.176326980708465
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        0.0,
+        2.176326980708465
+       ],
+       "b": [
+        1.0,
+        2.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        1.0,
+        2.0
+       ],
+       "b": [
+        1.0,
+        0.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        1.0,
+        0.0
+       ],
+       "b": [
+        11.0,
+        0.0
+       ]
+      }
+     ],
+     "bend_lines": [
+      [
+       0.0,
+       7.375,
+       12.0,
+       7.375
+      ]
+     ],
+     "meta": {
+      "copy": 1,
+      "radius": 16.5,
+      "pocket": 1.0,
+      "seam_gender": "female"
+     },
+     "item": {
+      "name": "DC3",
+      "depth": 10.0,
+      "gauge": "24",
+      "gauge_table": "GALVANIZED",
+      "material": "galvanized",
+      "seam": "lg_pittsburgh",
+      "qty": 2,
+      "end_a": "tdc",
+      "end_b": "s_and_drive",
+      "fitting": "Drop-cheek (transitional) elbow"
+     },
+     "seam_kinds": [
+      "pocket"
+     ]
+    },
+    {
+     "name": "DC3 #1 THRT",
+     "closed": true,
+     "outline": [
+      {
+       "t": "L",
+       "a": [
+        11.0,
+        0.0
+       ],
+       "b": [
+        11.0,
+        2.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        11.0,
+        2.0
+       ],
+       "b": [
+        12.0,
+        2.176326980708465
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        12.0,
+        2.176326980708465
+       ],
+       "b": [
+        12.0,
+        5.887463224077925
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        12.0,
+        5.887463224077925
+       ],
+       "b": [
+        11.0,
+        6.0637902047863905
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        11.0,
+        6.0637902047863905
+       ],
+       "b": [
+        11.0,
+        6.5637902047863905
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        11.0,
+        6.5637902047863905
+       ],
+       "b": [
+        1.0,
+        6.5637902047863905
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        1.0,
+        6.5637902047863905
+       ],
+       "b": [
+        1.0,
+        6.0637902047863905
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        1.0,
+        6.0637902047863905
+       ],
+       "b": [
+        0.0,
+        5.887463224077925
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        0.0,
+        5.887463224077925
+       ],
+       "b": [
+        0.0,
+        2.176326980708465
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        0.0,
+        2.176326980708465
+       ],
+       "b": [
+        1.0,
+        2.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        1.0,
+        2.0
+       ],
+       "b": [
+        1.0,
+        0.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        1.0,
+        0.0
+       ],
+       "b": [
+        11.0,
+        0.0
+       ]
+      }
+     ],
+     "bend_lines": [],
+     "meta": {
+      "copy": 1,
+      "pocket": 1.0,
+      "seam_gender": "female"
+     },
+     "item": {
+      "name": "DC3",
+      "depth": 10.0,
+      "gauge": "24",
+      "gauge_table": "GALVANIZED",
+      "material": "galvanized",
+      "seam": "lg_pittsburgh",
+      "qty": 2,
+      "end_a": "tdc",
+      "end_b": "s_and_drive",
+      "fitting": "Drop-cheek (transitional) elbow"
+     },
+     "seam_kinds": [
+      "pocket"
+     ]
+    },
+    {
+     "name": "DC3 #2 CHK-L",
+     "closed": true,
+     "outline": [
+      {
+       "t": "L",
+       "a": [
+        14.933012701892219,
+        1.875
+       ],
+       "b": [
+        14.933012701892219,
+        0.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        14.933012701892219,
+        0.0
+       ],
+       "b": [
+        2.4330127018922187,
+        0.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        2.4330127018922187,
+        0.0
+       ],
+       "b": [
+        2.4330127018922187,
+        1.875
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        2.4330127018922187,
+        1.875
+       ],
+       "b": [
+        2.182753611508018,
+        1.9190807299585473
+       ]
+      },
+      {
+       "t": "A",
+       "c": [
+        -1.5669872981077813,
+        1.875
+       ],
+       "r": 3.75,
+       "s": 0.6735194539253153,
+       "e": 59.326480546074684
+      },
+      {
+       "t": "L",
+       "a": [
+        0.3460581886615819,
+        5.100330520357778
+       ],
+       "b": [
+        0.4330127018922192,
+        5.339101615137754
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        0.4330127018922192,
+        5.339101615137754
+       ],
+       "b": [
+        0.0,
+        5.589101615137754
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        0.0,
+        5.589101615137754
+       ],
+       "b": [
+        9.000000000000002,
+        21.17755888325765
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        9.000000000000002,
+        21.17755888325765
+       ],
+       "b": [
+        9.43301270189222,
+        20.92755888325765
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        9.43301270189222,
+        20.92755888325765
+       ],
+       "b": [
+        9.596159566018304,
+        21.121974152436636
+       ]
+      },
+      {
+       "t": "A",
+       "c": [
+        1.1830127018922192,
+        6.638139720814412
+       ],
+       "r": 16.75,
+       "s": 59.84921206255403,
+       "e": 0.0
+      },
+      {
+       "t": "L",
+       "a": [
+        17.933012701892217,
+        6.638139720814412
+       ],
+       "b": [
+        15.205053574480777,
+        1.9131759111665347
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        15.205053574480777,
+        1.9131759111665347
+       ],
+       "b": [
+        14.933012701892219,
+        1.875
+       ]
+      }
+     ],
+     "bend_lines": [],
+     "meta": {
+      "copy": 2,
+      "throat_r": 4.0,
+      "heel_r": 16.5,
+      "sweep_deg": 60.0,
+      "seam_gender": "male"
+     },
+     "item": {
+      "name": "DC3",
+      "depth": 10.0,
+      "gauge": "24",
+      "gauge_table": "GALVANIZED",
+      "material": "galvanized",
+      "seam": "lg_pittsburgh",
+      "qty": 2,
+      "end_a": "tdc",
+      "end_b": "s_and_drive",
+      "fitting": "Drop-cheek (transitional) elbow"
+     },
+     "seam_kinds": [
+      "tab"
+     ]
+    },
+    {
+     "name": "DC3 #2 CHK-R",
+     "closed": true,
+     "outline": [
+      {
+       "t": "L",
+       "a": [
+        3.0000000000000018,
+        1.875
+       ],
+       "b": [
+        3.0000000000000018,
+        0.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        3.0000000000000018,
+        0.0
+       ],
+       "b": [
+        15.500000000000002,
+        0.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        15.500000000000002,
+        0.0
+       ],
+       "b": [
+        15.500000000000002,
+        1.875
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        15.500000000000002,
+        1.875
+       ],
+       "b": [
+        15.750259090384203,
+        1.9190807299585473
+       ]
+      },
+      {
+       "t": "A",
+       "c": [
+        19.5,
+        1.875
+       ],
+       "r": 3.75,
+       "s": 179.3264805460747,
+       "e": 120.67351945392531
+      },
+      {
+       "t": "L",
+       "a": [
+        17.586954513230637,
+        5.100330520357778
+       ],
+       "b": [
+        17.5,
+        5.339101615137754
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        17.5,
+        5.339101615137754
+       ],
+       "b": [
+        17.93301270189222,
+        5.589101615137754
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        17.93301270189222,
+        5.589101615137754
+       ],
+       "b": [
+        8.933012701892219,
+        21.17755888325765
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        8.933012701892219,
+        21.17755888325765
+       ],
+       "b": [
+        8.5,
+        20.92755888325765
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        8.5,
+        20.92755888325765
+       ],
+       "b": [
+        8.336853135873916,
+        21.121974152436636
+       ]
+      },
+      {
+       "t": "A",
+       "c": [
+        16.75,
+        6.638139720814412
+       ],
+       "r": 16.75,
+       "s": 120.15078793744597,
+       "e": 180.0
+      },
+      {
+       "t": "L",
+       "a": [
+        3.552713678800501e-15,
+        6.638139720814412
+       ],
+       "b": [
+        2.7279591274114434,
+        1.9131759111665347
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        2.7279591274114434,
+        1.9131759111665347
+       ],
+       "b": [
+        3.0000000000000018,
+        1.875
+       ]
+      }
+     ],
+     "bend_lines": [],
+     "meta": {
+      "copy": 2,
+      "throat_r": 4.0,
+      "heel_r": 16.5,
+      "sweep_deg": 60.0,
+      "seam_gender": "male"
+     },
+     "item": {
+      "name": "DC3",
+      "depth": 10.0,
+      "gauge": "24",
+      "gauge_table": "GALVANIZED",
+      "material": "galvanized",
+      "seam": "lg_pittsburgh",
+      "qty": 2,
+      "end_a": "tdc",
+      "end_b": "s_and_drive",
+      "fitting": "Drop-cheek (transitional) elbow"
+     },
+     "seam_kinds": [
+      "tab"
+     ]
+    },
+    {
+     "name": "DC3 #2 HEEL",
+     "closed": true,
+     "outline": [
+      {
+       "t": "L",
+       "a": [
+        11.0,
+        0.0
+       ],
+       "b": [
+        11.0,
+        2.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        11.0,
+        2.0
+       ],
+       "b": [
+        12.0,
+        2.176326980708465
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        12.0,
+        2.176326980708465
+       ],
+       "b": [
+        12.0,
+        7.340079230508252
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        12.0,
+        7.340079230508252
+       ],
+       "b": [
+        11.0,
+        7.375
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        11.0,
+        7.375
+       ],
+       "b": [
+        12.0,
+        7.409920769491748
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        12.0,
+        7.409920769491748
+       ],
+       "b": [
+        12.0,
+        24.477432614035397
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        12.0,
+        24.477432614035397
+       ],
+       "b": [
+        11.0,
+        24.65375959474386
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        11.0,
+        24.65375959474386
+       ],
+       "b": [
+        11.0,
+        25.15375959474386
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        11.0,
+        25.15375959474386
+       ],
+       "b": [
+        1.0,
+        25.15375959474386
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        1.0,
+        25.15375959474386
+       ],
+       "b": [
+        1.0,
+        24.65375959474386
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        1.0,
+        24.65375959474386
+       ],
+       "b": [
+        0.0,
+        24.477432614035397
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        0.0,
+        24.477432614035397
+       ],
+       "b": [
+        0.0,
+        7.409920769491748
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        0.0,
+        7.409920769491748
+       ],
+       "b": [
+        1.0,
+        7.375
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        1.0,
+        7.375
+       ],
+       "b": [
+        0.0,
+        7.340079230508252
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        0.0,
+        7.340079230508252
+       ],
+       "b": [
+        0.0,
+        2.176326980708465
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        0.0,
+        2.176326980708465
+       ],
+       "b": [
+        1.0,
+        2.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        1.0,
+        2.0
+       ],
+       "b": [
+        1.0,
+        0.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        1.0,
+        0.0
+       ],
+       "b": [
+        11.0,
+        0.0
+       ]
+      }
+     ],
+     "bend_lines": [
+      [
+       0.0,
+       7.375,
+       12.0,
+       7.375
+      ]
+     ],
+     "meta": {
+      "copy": 2,
+      "radius": 16.5,
+      "pocket": 1.0,
+      "seam_gender": "female"
+     },
+     "item": {
+      "name": "DC3",
+      "depth": 10.0,
+      "gauge": "24",
+      "gauge_table": "GALVANIZED",
+      "material": "galvanized",
+      "seam": "lg_pittsburgh",
+      "qty": 2,
+      "end_a": "tdc",
+      "end_b": "s_and_drive",
+      "fitting": "Drop-cheek (transitional) elbow"
+     },
+     "seam_kinds": [
+      "pocket"
+     ]
+    },
+    {
+     "name": "DC3 #2 THRT",
+     "closed": true,
+     "outline": [
+      {
+       "t": "L",
+       "a": [
+        11.0,
+        0.0
+       ],
+       "b": [
+        11.0,
+        2.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        11.0,
+        2.0
+       ],
+       "b": [
+        12.0,
+        2.176326980708465
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        12.0,
+        2.176326980708465
+       ],
+       "b": [
+        12.0,
+        5.887463224077925
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        12.0,
+        5.887463224077925
+       ],
+       "b": [
+        11.0,
+        6.0637902047863905
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        11.0,
+        6.0637902047863905
+       ],
+       "b": [
+        11.0,
+        6.5637902047863905
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        11.0,
+        6.5637902047863905
+       ],
+       "b": [
+        1.0,
+        6.5637902047863905
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        1.0,
+        6.5637902047863905
+       ],
+       "b": [
+        1.0,
+        6.0637902047863905
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        1.0,
+        6.0637902047863905
+       ],
+       "b": [
+        0.0,
+        5.887463224077925
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        0.0,
+        5.887463224077925
+       ],
+       "b": [
+        0.0,
+        2.176326980708465
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        0.0,
+        2.176326980708465
+       ],
+       "b": [
+        1.0,
+        2.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        1.0,
+        2.0
+       ],
+       "b": [
+        1.0,
+        0.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        1.0,
+        0.0
+       ],
+       "b": [
+        11.0,
+        0.0
+       ]
+      }
+     ],
+     "bend_lines": [],
+     "meta": {
+      "copy": 2,
+      "pocket": 1.0,
+      "seam_gender": "female"
+     },
+     "item": {
+      "name": "DC3",
+      "depth": 10.0,
+      "gauge": "24",
+      "gauge_table": "GALVANIZED",
+      "material": "galvanized",
+      "seam": "lg_pittsburgh",
+      "qty": 2,
+      "end_a": "tdc",
+      "end_b": "s_and_drive",
+      "fitting": "Drop-cheek (transitional) elbow"
+     },
+     "seam_kinds": [
+      "pocket"
+     ]
+    }
+   ],
+   "warnings": [
+    "drop-cheek / transitional elbow: NO reference cut part exists \u2014 construction is the handbook's own p.72/Fig.38-39 development plus this engine's generic male-tab/relief-taper idiom (cam.taper_deg, hold=0), not a measured shop rule for THIS fitting's cheek. FIRST ARTICLE required before cutting production metal."
+   ],
+   "notes": [
+    "Drop-cheek (transitional) elbow: end A 12.5, end B 18 (small side end A, large side end B), throat R 4, turn 60 deg, heel radius X = 16.5 (= throat R + small-side width, handbook p.72)",
+    "heel stretchout 22.7788 = straight 5.5000 (large-small width delta) + radius portion 17.2788 (X x turn angle); throat stretchout 4.1888 = Rt x turn angle",
+    "two MIRRORED cheeks (CHK-L / CHK-R), not identical copies \u2014 handbook Fig. 39 note ('flip the cheek pattern so that you have one left and one right pattern')",
+    "seamed construction (Pittsburgh lock): male 0.25\" tab on both cheek edges (throat arc + the compound heel edge, offset uniformly), female pocket on both wrapper pieces (shop rule, the duct construction standard 05 sec 4.2 \u2014 same convention as radius_elbow / square_elbow, applied here by inference)"
+   ],
+   "dxf": "0\r\nSECTION\r\n2\r\nHEADER\r\n9\r\n$ACADVER\r\n1\r\nAC1009\r\n9\r\n$INSUNITS\r\n70\r\n1\r\n9\r\n$MEASUREMENT\r\n70\r\n0\r\n9\r\n$EXTMIN\r\n10\r\n0.000000\r\n20\r\n0.000000\r\n30\r\n0.0\r\n9\r\n$EXTMAX\r\n10\r\n133.732051\r\n20\r\n25.153760\r\n30\r\n0.0\r\n0\r\nENDSEC\r\n0\r\nSECTION\r\n2\r\nTABLES\r\n0\r\nTABLE\r\n2\r\nLAYER\r\n70\r\n3\r\n0\r\nLAYER\r\n2\r\nCUT\r\n70\r\n0\r\n62\r\n7\r\n6\r\nCONTINUOUS\r\n0\r\nLAYER\r\n2\r\nBEND\r\n70\r\n0\r\n62\r\n3\r\n6\r\nCONTINUOUS\r\n0\r\nLAYER\r\n2\r\nTEXT\r\n70\r\n0\r\n62\r\n2\r\n6\r\nCONTINUOUS\r\n0\r\nENDTAB\r\n0\r\nENDSEC\r\n0\r\nSECTION\r\n2\r\nENTITIES\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n14.933013\r\n20\r\n1.875000\r\n30\r\n0.0\r\n11\r\n14.933013\r\n21\r\n0.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n14.933013\r\n20\r\n0.000000\r\n30\r\n0.0\r\n11\r\n2.433013\r\n21\r\n0.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n2.433013\r\n20\r\n0.000000\r\n30\r\n0.0\r\n11\r\n2.433013\r\n21\r\n1.875000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n2.433013\r\n20\r\n1.875000\r\n30\r\n0.0\r\n11\r\n2.182754\r\n21\r\n1.919081\r\n31\r\n0.0\r\n0\r\nARC\r\n8\r\nCUT\r\n10\r\n-1.566987\r\n20\r\n1.875000\r\n30\r\n0.0\r\n40\r\n3.750000\r\n50\r\n0.673519\r\n51\r\n59.326481\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n0.346058\r\n20\r\n5.100331\r\n30\r\n0.0\r\n11\r\n0.433013\r\n21\r\n5.339102\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n0.433013\r\n20\r\n5.339102\r\n30\r\n0.0\r\n11\r\n0.000000\r\n21\r\n5.589102\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n0.000000\r\n20\r\n5.589102\r\n30\r\n0.0\r\n11\r\n9.000000\r\n21\r\n21.177559\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n9.000000\r\n20\r\n21.177559\r\n30\r\n0.0\r\n11\r\n9.433013\r\n21\r\n20.927559\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n9.433013\r\n20\r\n20.927559\r\n30\r\n0.0\r\n11\r\n9.596160\r\n21\r\n21.121974\r\n31\r\n0.0\r\n0\r\nARC\r\n8\r\nCUT\r\n10\r\n1.183013\r\n20\r\n6.638140\r\n30\r\n0.0\r\n40\r\n16.750000\r\n50\r\n0.000000\r\n51\r\n59.849212\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n17.933013\r\n20\r\n6.638140\r\n30\r\n0.0\r\n11\r\n15.205054\r\n21\r\n1.913176\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n15.205054\r\n20\r\n1.913176\r\n30\r\n0.0\r\n11\r\n14.933013\r\n21\r\n1.875000\r\n31\r\n0.0\r\n0\r\nTEXT\r\n8\r\nTEXT\r\n10\r\n0.000000\r\n20\r\n-0.750000\r\n30\r\n0.0\r\n40\r\n0.250000\r\n1\r\nDC3 #1 CHK-L\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n22.933013\r\n20\r\n1.875000\r\n30\r\n0.0\r\n11\r\n22.933013\r\n21\r\n0.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n22.933013\r\n20\r\n0.000000\r\n30\r\n0.0\r\n11\r\n35.433013\r\n21\r\n0.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n35.433013\r\n20\r\n0.000000\r\n30\r\n0.0\r\n11\r\n35.433013\r\n21\r\n1.875000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n35.433013\r\n20\r\n1.875000\r\n30\r\n0.0\r\n11\r\n35.683272\r\n21\r\n1.919081\r\n31\r\n0.0\r\n0\r\nARC\r\n8\r\nCUT\r\n10\r\n39.433013\r\n20\r\n1.875000\r\n30\r\n0.0\r\n40\r\n3.750000\r\n50\r\n120.673519\r\n51\r\n179.326481\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n37.519967\r\n20\r\n5.100331\r\n30\r\n0.0\r\n11\r\n37.433013\r\n21\r\n5.339102\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n37.433013\r\n20\r\n5.339102\r\n30\r\n0.0\r\n11\r\n37.866025\r\n21\r\n5.589102\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n37.866025\r\n20\r\n5.589102\r\n30\r\n0.0\r\n11\r\n28.866025\r\n21\r\n21.177559\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n28.866025\r\n20\r\n21.177559\r\n30\r\n0.0\r\n11\r\n28.433013\r\n21\r\n20.927559\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n28.433013\r\n20\r\n20.927559\r\n30\r\n0.0\r\n11\r\n28.269866\r\n21\r\n21.121974\r\n31\r\n0.0\r\n0\r\nARC\r\n8\r\nCUT\r\n10\r\n36.683013\r\n20\r\n6.638140\r\n30\r\n0.0\r\n40\r\n16.750000\r\n50\r\n120.150788\r\n51\r\n180.000000\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n19.933013\r\n20\r\n6.638140\r\n30\r\n0.0\r\n11\r\n22.660972\r\n21\r\n1.913176\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n22.660972\r\n20\r\n1.913176\r\n30\r\n0.0\r\n11\r\n22.933013\r\n21\r\n1.875000\r\n31\r\n0.0\r\n0\r\nTEXT\r\n8\r\nTEXT\r\n10\r\n19.933013\r\n20\r\n-0.750000\r\n30\r\n0.0\r\n40\r\n0.250000\r\n1\r\nDC3 #1 CHK-R\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n50.866025\r\n20\r\n0.000000\r\n30\r\n0.0\r\n11\r\n50.866025\r\n21\r\n2.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n50.866025\r\n20\r\n2.000000\r\n30\r\n0.0\r\n11\r\n51.866025\r\n21\r\n2.176327\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n51.866025\r\n20\r\n2.176327\r\n30\r\n0.0\r\n11\r\n51.866025\r\n21\r\n7.340079\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n51.866025\r\n20\r\n7.340079\r\n30\r\n0.0\r\n11\r\n50.866025\r\n21\r\n7.375000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n50.866025\r\n20\r\n7.375000\r\n30\r\n0.0\r\n11\r\n51.866025\r\n21\r\n7.409921\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n51.866025\r\n20\r\n7.409921\r\n30\r\n0.0\r\n11\r\n51.866025\r\n21\r\n24.477433\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n51.866025\r\n20\r\n24.477433\r\n30\r\n0.0\r\n11\r\n50.866025\r\n21\r\n24.653760\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n50.866025\r\n20\r\n24.653760\r\n30\r\n0.0\r\n11\r\n50.866025\r\n21\r\n25.153760\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n50.866025\r\n20\r\n25.153760\r\n30\r\n0.0\r\n11\r\n40.866025\r\n21\r\n25.153760\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n40.866025\r\n20\r\n25.153760\r\n30\r\n0.0\r\n11\r\n40.866025\r\n21\r\n24.653760\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n40.866025\r\n20\r\n24.653760\r\n30\r\n0.0\r\n11\r\n39.866025\r\n21\r\n24.477433\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n39.866025\r\n20\r\n24.477433\r\n30\r\n0.0\r\n11\r\n39.866025\r\n21\r\n7.409921\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n39.866025\r\n20\r\n7.409921\r\n30\r\n0.0\r\n11\r\n40.866025\r\n21\r\n7.375000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n40.866025\r\n20\r\n7.375000\r\n30\r\n0.0\r\n11\r\n39.866025\r\n21\r\n7.340079\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n39.866025\r\n20\r\n7.340079\r\n30\r\n0.0\r\n11\r\n39.866025\r\n21\r\n2.176327\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n39.866025\r\n20\r\n2.176327\r\n30\r\n0.0\r\n11\r\n40.866025\r\n21\r\n2.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n40.866025\r\n20\r\n2.000000\r\n30\r\n0.0\r\n11\r\n40.866025\r\n21\r\n0.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n40.866025\r\n20\r\n0.000000\r\n30\r\n0.0\r\n11\r\n50.866025\r\n21\r\n0.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nBEND\r\n10\r\n39.866025\r\n20\r\n7.375000\r\n30\r\n0.0\r\n11\r\n51.866025\r\n21\r\n7.375000\r\n31\r\n0.0\r\n0\r\nTEXT\r\n8\r\nTEXT\r\n10\r\n39.866025\r\n20\r\n-0.750000\r\n30\r\n0.0\r\n40\r\n0.250000\r\n1\r\nDC3 #1 HEEL\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n64.866025\r\n20\r\n0.000000\r\n30\r\n0.0\r\n11\r\n64.866025\r\n21\r\n2.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n64.866025\r\n20\r\n2.000000\r\n30\r\n0.0\r\n11\r\n65.866025\r\n21\r\n2.176327\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n65.866025\r\n20\r\n2.176327\r\n30\r\n0.0\r\n11\r\n65.866025\r\n21\r\n5.887463\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n65.866025\r\n20\r\n5.887463\r\n30\r\n0.0\r\n11\r\n64.866025\r\n21\r\n6.063790\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n64.866025\r\n20\r\n6.063790\r\n30\r\n0.0\r\n11\r\n64.866025\r\n21\r\n6.563790\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n64.866025\r\n20\r\n6.563790\r\n30\r\n0.0\r\n11\r\n54.866025\r\n21\r\n6.563790\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n54.866025\r\n20\r\n6.563790\r\n30\r\n0.0\r\n11\r\n54.866025\r\n21\r\n6.063790\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n54.866025\r\n20\r\n6.063790\r\n30\r\n0.0\r\n11\r\n53.866025\r\n21\r\n5.887463\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n53.866025\r\n20\r\n5.887463\r\n30\r\n0.0\r\n11\r\n53.866025\r\n21\r\n2.176327\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n53.866025\r\n20\r\n2.176327\r\n30\r\n0.0\r\n11\r\n54.866025\r\n21\r\n2.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n54.866025\r\n20\r\n2.000000\r\n30\r\n0.0\r\n11\r\n54.866025\r\n21\r\n0.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n54.866025\r\n20\r\n0.000000\r\n30\r\n0.0\r\n11\r\n64.866025\r\n21\r\n0.000000\r\n31\r\n0.0\r\n0\r\nTEXT\r\n8\r\nTEXT\r\n10\r\n53.866025\r\n20\r\n-0.750000\r\n30\r\n0.0\r\n40\r\n0.250000\r\n1\r\nDC3 #1 THRT\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n82.799038\r\n20\r\n1.875000\r\n30\r\n0.0\r\n11\r\n82.799038\r\n21\r\n0.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n82.799038\r\n20\r\n0.000000\r\n30\r\n0.0\r\n11\r\n70.299038\r\n21\r\n0.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n70.299038\r\n20\r\n0.000000\r\n30\r\n0.0\r\n11\r\n70.299038\r\n21\r\n1.875000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n70.299038\r\n20\r\n1.875000\r\n30\r\n0.0\r\n11\r\n70.048779\r\n21\r\n1.919081\r\n31\r\n0.0\r\n0\r\nARC\r\n8\r\nCUT\r\n10\r\n66.299038\r\n20\r\n1.875000\r\n30\r\n0.0\r\n40\r\n3.750000\r\n50\r\n0.673519\r\n51\r\n59.326481\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n68.212084\r\n20\r\n5.100331\r\n30\r\n0.0\r\n11\r\n68.299038\r\n21\r\n5.339102\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n68.299038\r\n20\r\n5.339102\r\n30\r\n0.0\r\n11\r\n67.866025\r\n21\r\n5.589102\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n67.866025\r\n20\r\n5.589102\r\n30\r\n0.0\r\n11\r\n76.866025\r\n21\r\n21.177559\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n76.866025\r\n20\r\n21.177559\r\n30\r\n0.0\r\n11\r\n77.299038\r\n21\r\n20.927559\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n77.299038\r\n20\r\n20.927559\r\n30\r\n0.0\r\n11\r\n77.462185\r\n21\r\n21.121974\r\n31\r\n0.0\r\n0\r\nARC\r\n8\r\nCUT\r\n10\r\n69.049038\r\n20\r\n6.638140\r\n30\r\n0.0\r\n40\r\n16.750000\r\n50\r\n0.000000\r\n51\r\n59.849212\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n85.799038\r\n20\r\n6.638140\r\n30\r\n0.0\r\n11\r\n83.071079\r\n21\r\n1.913176\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n83.071079\r\n20\r\n1.913176\r\n30\r\n0.0\r\n11\r\n82.799038\r\n21\r\n1.875000\r\n31\r\n0.0\r\n0\r\nTEXT\r\n8\r\nTEXT\r\n10\r\n67.866025\r\n20\r\n-0.750000\r\n30\r\n0.0\r\n40\r\n0.250000\r\n1\r\nDC3 #2 CHK-L\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n90.799038\r\n20\r\n1.875000\r\n30\r\n0.0\r\n11\r\n90.799038\r\n21\r\n0.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n90.799038\r\n20\r\n0.000000\r\n30\r\n0.0\r\n11\r\n103.299038\r\n21\r\n0.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n103.299038\r\n20\r\n0.000000\r\n30\r\n0.0\r\n11\r\n103.299038\r\n21\r\n1.875000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n103.299038\r\n20\r\n1.875000\r\n30\r\n0.0\r\n11\r\n103.549297\r\n21\r\n1.919081\r\n31\r\n0.0\r\n0\r\nARC\r\n8\r\nCUT\r\n10\r\n107.299038\r\n20\r\n1.875000\r\n30\r\n0.0\r\n40\r\n3.750000\r\n50\r\n120.673519\r\n51\r\n179.326481\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n105.385993\r\n20\r\n5.100331\r\n30\r\n0.0\r\n11\r\n105.299038\r\n21\r\n5.339102\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n105.299038\r\n20\r\n5.339102\r\n30\r\n0.0\r\n11\r\n105.732051\r\n21\r\n5.589102\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n105.732051\r\n20\r\n5.589102\r\n30\r\n0.0\r\n11\r\n96.732051\r\n21\r\n21.177559\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n96.732051\r\n20\r\n21.177559\r\n30\r\n0.0\r\n11\r\n96.299038\r\n21\r\n20.927559\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n96.299038\r\n20\r\n20.927559\r\n30\r\n0.0\r\n11\r\n96.135891\r\n21\r\n21.121974\r\n31\r\n0.0\r\n0\r\nARC\r\n8\r\nCUT\r\n10\r\n104.549038\r\n20\r\n6.638140\r\n30\r\n0.0\r\n40\r\n16.750000\r\n50\r\n120.150788\r\n51\r\n180.000000\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n87.799038\r\n20\r\n6.638140\r\n30\r\n0.0\r\n11\r\n90.526997\r\n21\r\n1.913176\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n90.526997\r\n20\r\n1.913176\r\n30\r\n0.0\r\n11\r\n90.799038\r\n21\r\n1.875000\r\n31\r\n0.0\r\n0\r\nTEXT\r\n8\r\nTEXT\r\n10\r\n87.799038\r\n20\r\n-0.750000\r\n30\r\n0.0\r\n40\r\n0.250000\r\n1\r\nDC3 #2 CHK-R\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n118.732051\r\n20\r\n0.000000\r\n30\r\n0.0\r\n11\r\n118.732051\r\n21\r\n2.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n118.732051\r\n20\r\n2.000000\r\n30\r\n0.0\r\n11\r\n119.732051\r\n21\r\n2.176327\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n119.732051\r\n20\r\n2.176327\r\n30\r\n0.0\r\n11\r\n119.732051\r\n21\r\n7.340079\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n119.732051\r\n20\r\n7.340079\r\n30\r\n0.0\r\n11\r\n118.732051\r\n21\r\n7.375000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n118.732051\r\n20\r\n7.375000\r\n30\r\n0.0\r\n11\r\n119.732051\r\n21\r\n7.409921\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n119.732051\r\n20\r\n7.409921\r\n30\r\n0.0\r\n11\r\n119.732051\r\n21\r\n24.477433\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n119.732051\r\n20\r\n24.477433\r\n30\r\n0.0\r\n11\r\n118.732051\r\n21\r\n24.653760\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n118.732051\r\n20\r\n24.653760\r\n30\r\n0.0\r\n11\r\n118.732051\r\n21\r\n25.153760\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n118.732051\r\n20\r\n25.153760\r\n30\r\n0.0\r\n11\r\n108.732051\r\n21\r\n25.153760\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n108.732051\r\n20\r\n25.153760\r\n30\r\n0.0\r\n11\r\n108.732051\r\n21\r\n24.653760\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n108.732051\r\n20\r\n24.653760\r\n30\r\n0.0\r\n11\r\n107.732051\r\n21\r\n24.477433\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n107.732051\r\n20\r\n24.477433\r\n30\r\n0.0\r\n11\r\n107.732051\r\n21\r\n7.409921\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n107.732051\r\n20\r\n7.409921\r\n30\r\n0.0\r\n11\r\n108.732051\r\n21\r\n7.375000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n108.732051\r\n20\r\n7.375000\r\n30\r\n0.0\r\n11\r\n107.732051\r\n21\r\n7.340079\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n107.732051\r\n20\r\n7.340079\r\n30\r\n0.0\r\n11\r\n107.732051\r\n21\r\n2.176327\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n107.732051\r\n20\r\n2.176327\r\n30\r\n0.0\r\n11\r\n108.732051\r\n21\r\n2.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n108.732051\r\n20\r\n2.000000\r\n30\r\n0.0\r\n11\r\n108.732051\r\n21\r\n0.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n108.732051\r\n20\r\n0.000000\r\n30\r\n0.0\r\n11\r\n118.732051\r\n21\r\n0.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nBEND\r\n10\r\n107.732051\r\n20\r\n7.375000\r\n30\r\n0.0\r\n11\r\n119.732051\r\n21\r\n7.375000\r\n31\r\n0.0\r\n0\r\nTEXT\r\n8\r\nTEXT\r\n10\r\n107.732051\r\n20\r\n-0.750000\r\n30\r\n0.0\r\n40\r\n0.250000\r\n1\r\nDC3 #2 HEEL\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n132.732051\r\n20\r\n0.000000\r\n30\r\n0.0\r\n11\r\n132.732051\r\n21\r\n2.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n132.732051\r\n20\r\n2.000000\r\n30\r\n0.0\r\n11\r\n133.732051\r\n21\r\n2.176327\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n133.732051\r\n20\r\n2.176327\r\n30\r\n0.0\r\n11\r\n133.732051\r\n21\r\n5.887463\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n133.732051\r\n20\r\n5.887463\r\n30\r\n0.0\r\n11\r\n132.732051\r\n21\r\n6.063790\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n132.732051\r\n20\r\n6.063790\r\n30\r\n0.0\r\n11\r\n132.732051\r\n21\r\n6.563790\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n132.732051\r\n20\r\n6.563790\r\n30\r\n0.0\r\n11\r\n122.732051\r\n21\r\n6.563790\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n122.732051\r\n20\r\n6.563790\r\n30\r\n0.0\r\n11\r\n122.732051\r\n21\r\n6.063790\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n122.732051\r\n20\r\n6.063790\r\n30\r\n0.0\r\n11\r\n121.732051\r\n21\r\n5.887463\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n121.732051\r\n20\r\n5.887463\r\n30\r\n0.0\r\n11\r\n121.732051\r\n21\r\n2.176327\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n121.732051\r\n20\r\n2.176327\r\n30\r\n0.0\r\n11\r\n122.732051\r\n21\r\n2.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n122.732051\r\n20\r\n2.000000\r\n30\r\n0.0\r\n11\r\n122.732051\r\n21\r\n0.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n122.732051\r\n20\r\n0.000000\r\n30\r\n0.0\r\n11\r\n132.732051\r\n21\r\n0.000000\r\n31\r\n0.0\r\n0\r\nTEXT\r\n8\r\nTEXT\r\n10\r\n121.732051\r\n20\r\n-0.750000\r\n30\r\n0.0\r\n40\r\n0.250000\r\n1\r\nDC3 #2 THRT\r\n0\r\nENDSEC\r\n0\r\nEOF\r\n"
+  },
+  {
+   "name": "DC4",
+   "blanks": [
+    {
+     "name": "DC4 #1 CHK-L",
+     "closed": true,
+     "outline": [
+      {
+       "t": "L",
+       "a": [
+        25.0,
+        1.0
+       ],
+       "b": [
+        25.0,
+        0.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        25.0,
+        0.0
+       ],
+       "b": [
+        9.0,
+        0.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        9.0,
+        0.0
+       ],
+       "b": [
+        9.0,
+        1.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        9.0,
+        1.0
+       ],
+       "b": [
+        8.749874632579429,
+        1.0440815074816046
+       ]
+      },
+      {
+       "t": "A",
+       "c": [
+        0.9999999999999996,
+        1.0
+       ],
+       "r": 7.75,
+       "s": 0.32589650996386227,
+       "e": 89.67410349003613
+      },
+      {
+       "t": "L",
+       "a": [
+        1.0440815074816048,
+        8.74987463257943
+       ],
+       "b": [
+        1.0,
+        9.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        1.0,
+        9.0
+       ],
+       "b": [
+        0.0,
+        9.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        0.0,
+        9.0
+       ],
+       "b": [
+        1.5543122344752192e-15,
+        33.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        1.5543122344752192e-15,
+        33.0
+       ],
+       "b": [
+        1.0000000000000016,
+        33.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        1.0000000000000016,
+        33.0
+       ],
+       "b": [
+        1.0440817208997488,
+        33.249959934026336
+       ]
+      },
+      {
+       "t": "A",
+       "c": [
+        1.0,
+        9.0
+       ],
+       "r": 24.25,
+       "s": 89.89584750712496,
+       "e": 0.0
+      },
+      {
+       "t": "L",
+       "a": [
+        25.25,
+        9.0
+       ],
+       "b": [
+        25.25,
+        1.0440817451771163
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        25.25,
+        1.0440817451771163
+       ],
+       "b": [
+        25.0,
+        1.0
+       ]
+      }
+     ],
+     "bend_lines": [],
+     "meta": {
+      "copy": 1,
+      "throat_r": 8.0,
+      "heel_r": 24.0,
+      "sweep_deg": 90.0,
+      "seam_gender": "male"
+     },
+     "item": {
+      "name": "DC4",
+      "depth": 12.0,
+      "gauge": "24",
+      "gauge_table": "GALVANIZED",
+      "material": "galvanized",
+      "seam": "pittsburgh",
+      "qty": 1,
+      "end_a": "flange_out",
+      "end_b": "flange_out",
+      "fitting": "Drop-cheek (transitional) elbow"
+     },
+     "seam_kinds": [
+      "tab"
+     ]
+    },
+    {
+     "name": "DC4 #1 CHK-R",
+     "closed": true,
+     "outline": [
+      {
+       "t": "L",
+       "a": [
+        0.25,
+        1.0
+       ],
+       "b": [
+        0.25,
+        0.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        0.25,
+        0.0
+       ],
+       "b": [
+        16.25,
+        0.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        16.25,
+        0.0
+       ],
+       "b": [
+        16.25,
+        1.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        16.25,
+        1.0
+       ],
+       "b": [
+        16.500125367420573,
+        1.0440815074816046
+       ]
+      },
+      {
+       "t": "A",
+       "c": [
+        24.25,
+        1.0
+       ],
+       "r": 7.75,
+       "s": 179.67410349003615,
+       "e": 90.32589650996387
+      },
+      {
+       "t": "L",
+       "a": [
+        24.205918492518396,
+        8.74987463257943
+       ],
+       "b": [
+        24.25,
+        9.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        24.25,
+        9.0
+       ],
+       "b": [
+        25.25,
+        9.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        25.25,
+        9.0
+       ],
+       "b": [
+        25.25,
+        33.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        25.25,
+        33.0
+       ],
+       "b": [
+        24.25,
+        33.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        24.25,
+        33.0
+       ],
+       "b": [
+        24.205918279100253,
+        33.249959934026336
+       ]
+      },
+      {
+       "t": "A",
+       "c": [
+        24.25,
+        9.0
+       ],
+       "r": 24.25,
+       "s": 90.10415249287504,
+       "e": 180.0
+      },
+      {
+       "t": "L",
+       "a": [
+        0.0,
+        9.0
+       ],
+       "b": [
+        0.0,
+        1.0440817451771163
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        0.0,
+        1.0440817451771163
+       ],
+       "b": [
+        0.25,
+        1.0
+       ]
+      }
+     ],
+     "bend_lines": [],
+     "meta": {
+      "copy": 1,
+      "throat_r": 8.0,
+      "heel_r": 24.0,
+      "sweep_deg": 90.0,
+      "seam_gender": "male"
+     },
+     "item": {
+      "name": "DC4",
+      "depth": 12.0,
+      "gauge": "24",
+      "gauge_table": "GALVANIZED",
+      "material": "galvanized",
+      "seam": "pittsburgh",
+      "qty": 1,
+      "end_a": "flange_out",
+      "end_b": "flange_out",
+      "fitting": "Drop-cheek (transitional) elbow"
+     },
+     "seam_kinds": [
+      "tab"
+     ]
+    },
+    {
+     "name": "DC4 #1 HEEL",
+     "closed": true,
+     "outline": [
+      {
+       "t": "L",
+       "a": [
+        13.0,
+        0.0
+       ],
+       "b": [
+        13.0,
+        1.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        13.0,
+        1.0
+       ],
+       "b": [
+        14.0,
+        1.176326980708465
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        14.0,
+        1.176326980708465
+       ],
+       "b": [
+        14.0,
+        8.965079230508252
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        14.0,
+        8.965079230508252
+       ],
+       "b": [
+        13.0,
+        9.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        13.0,
+        9.0
+       ],
+       "b": [
+        14.0,
+        9.034920769491748
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        14.0,
+        9.034920769491748
+       ],
+       "b": [
+        14.0,
+        46.52278486236905
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        14.0,
+        46.52278486236905
+       ],
+       "b": [
+        13.0,
+        46.69911184307752
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        13.0,
+        46.69911184307752
+       ],
+       "b": [
+        13.0,
+        47.69911184307752
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        13.0,
+        47.69911184307752
+       ],
+       "b": [
+        1.0,
+        47.69911184307752
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        1.0,
+        47.69911184307752
+       ],
+       "b": [
+        1.0,
+        46.69911184307752
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        1.0,
+        46.69911184307752
+       ],
+       "b": [
+        0.0,
+        46.52278486236905
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        0.0,
+        46.52278486236905
+       ],
+       "b": [
+        0.0,
+        9.034920769491748
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        0.0,
+        9.034920769491748
+       ],
+       "b": [
+        1.0,
+        9.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        1.0,
+        9.0
+       ],
+       "b": [
+        0.0,
+        8.965079230508252
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        0.0,
+        8.965079230508252
+       ],
+       "b": [
+        0.0,
+        1.176326980708465
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        0.0,
+        1.176326980708465
+       ],
+       "b": [
+        1.0,
+        1.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        1.0,
+        1.0
+       ],
+       "b": [
+        1.0,
+        0.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        1.0,
+        0.0
+       ],
+       "b": [
+        13.0,
+        0.0
+       ]
+      }
+     ],
+     "bend_lines": [
+      [
+       0.0,
+       9.0,
+       14.0,
+       9.0
+      ]
+     ],
+     "meta": {
+      "copy": 1,
+      "radius": 24.0,
+      "pocket": 1.0,
+      "seam_gender": "female"
+     },
+     "item": {
+      "name": "DC4",
+      "depth": 12.0,
+      "gauge": "24",
+      "gauge_table": "GALVANIZED",
+      "material": "galvanized",
+      "seam": "pittsburgh",
+      "qty": 1,
+      "end_a": "flange_out",
+      "end_b": "flange_out",
+      "fitting": "Drop-cheek (transitional) elbow"
+     },
+     "seam_kinds": [
+      "pocket"
+     ]
+    },
+    {
+     "name": "DC4 #1 THRT",
+     "closed": true,
+     "outline": [
+      {
+       "t": "L",
+       "a": [
+        13.0,
+        0.0
+       ],
+       "b": [
+        13.0,
+        1.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        13.0,
+        1.0
+       ],
+       "b": [
+        14.0,
+        1.176326980708465
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        14.0,
+        1.176326980708465
+       ],
+       "b": [
+        14.0,
+        13.390043633650707
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        14.0,
+        13.390043633650707
+       ],
+       "b": [
+        13.0,
+        13.566370614359172
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        13.0,
+        13.566370614359172
+       ],
+       "b": [
+        13.0,
+        14.566370614359172
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        13.0,
+        14.566370614359172
+       ],
+       "b": [
+        1.0,
+        14.566370614359172
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        1.0,
+        14.566370614359172
+       ],
+       "b": [
+        1.0,
+        13.566370614359172
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        1.0,
+        13.566370614359172
+       ],
+       "b": [
+        0.0,
+        13.390043633650707
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        0.0,
+        13.390043633650707
+       ],
+       "b": [
+        0.0,
+        1.176326980708465
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        0.0,
+        1.176326980708465
+       ],
+       "b": [
+        1.0,
+        1.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        1.0,
+        1.0
+       ],
+       "b": [
+        1.0,
+        0.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        1.0,
+        0.0
+       ],
+       "b": [
+        13.0,
+        0.0
+       ]
+      }
+     ],
+     "bend_lines": [],
+     "meta": {
+      "copy": 1,
+      "pocket": 1.0,
+      "seam_gender": "female"
+     },
+     "item": {
+      "name": "DC4",
+      "depth": 12.0,
+      "gauge": "24",
+      "gauge_table": "GALVANIZED",
+      "material": "galvanized",
+      "seam": "pittsburgh",
+      "qty": 1,
+      "end_a": "flange_out",
+      "end_b": "flange_out",
+      "fitting": "Drop-cheek (transitional) elbow"
+     },
+     "seam_kinds": [
+      "pocket"
+     ]
+    }
+   ],
+   "warnings": [
+    "drop-cheek / transitional elbow: NO reference cut part exists \u2014 construction is the handbook's own p.72/Fig.38-39 development plus this engine's generic male-tab/relief-taper idiom (cam.taper_deg, hold=0), not a measured shop rule for THIS fitting's cheek. FIRST ARTICLE required before cutting production metal.",
+    "end_a 'Raw flange, bent out' flange (1\"): far corner of the cheek end-edge extension cuts the MEASURED 45-deg corner_clip_45 diagonal; the near corner, at the seam-tab taper touchdown, has no reference cut part and keeps the existing square-extension construction. Wrapper ends meet the female pocket seam strip on both long edges (an open flange-meets-seam-strip case) \u2014 square wrapper end, no clip. VERIFY first article.",
+    "end_b 'Raw flange, bent out' flange (1\"): far corner of the cheek end-edge extension cuts the MEASURED 45-deg corner_clip_45 diagonal; the near corner, at the seam-tab taper touchdown, has no reference cut part and keeps the existing square-extension construction. Wrapper ends meet the female pocket seam strip on both long edges (an open flange-meets-seam-strip case) \u2014 square wrapper end, no clip. VERIFY first article."
+   ],
+   "notes": [
+    "Drop-cheek (transitional) elbow: end A 16, end B 24 (small side end A, large side end B), throat R 8, turn 90 deg, heel radius X = 24 (= throat R + small-side width, handbook p.72)",
+    "heel stretchout 45.6991 = straight 8.0000 (large-small width delta) + radius portion 37.6991 (X x turn angle); throat stretchout 12.5664 = Rt x turn angle",
+    "two MIRRORED cheeks (CHK-L / CHK-R), not identical copies \u2014 handbook Fig. 39 note ('flip the cheek pattern so that you have one left and one right pattern')",
+    "seamed construction (Pittsburgh lock): male 0.25\" tab on both cheek edges (throat arc + the compound heel edge, offset uniformly), female pocket on both wrapper pieces (shop rule, the duct construction standard 05 sec 4.2 \u2014 same convention as radius_elbow / square_elbow, applied here by inference)"
+   ],
+   "dxf": "0\r\nSECTION\r\n2\r\nHEADER\r\n9\r\n$ACADVER\r\n1\r\nAC1009\r\n9\r\n$INSUNITS\r\n70\r\n1\r\n9\r\n$MEASUREMENT\r\n70\r\n0\r\n9\r\n$EXTMIN\r\n10\r\n0.000000\r\n20\r\n0.000000\r\n30\r\n0.0\r\n9\r\n$EXTMAX\r\n10\r\n84.500000\r\n20\r\n47.699112\r\n30\r\n0.0\r\n0\r\nENDSEC\r\n0\r\nSECTION\r\n2\r\nTABLES\r\n0\r\nTABLE\r\n2\r\nLAYER\r\n70\r\n3\r\n0\r\nLAYER\r\n2\r\nCUT\r\n70\r\n0\r\n62\r\n7\r\n6\r\nCONTINUOUS\r\n0\r\nLAYER\r\n2\r\nBEND\r\n70\r\n0\r\n62\r\n3\r\n6\r\nCONTINUOUS\r\n0\r\nLAYER\r\n2\r\nTEXT\r\n70\r\n0\r\n62\r\n2\r\n6\r\nCONTINUOUS\r\n0\r\nENDTAB\r\n0\r\nENDSEC\r\n0\r\nSECTION\r\n2\r\nENTITIES\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n25.000000\r\n20\r\n1.000000\r\n30\r\n0.0\r\n11\r\n25.000000\r\n21\r\n0.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n25.000000\r\n20\r\n0.000000\r\n30\r\n0.0\r\n11\r\n9.000000\r\n21\r\n0.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n9.000000\r\n20\r\n0.000000\r\n30\r\n0.0\r\n11\r\n9.000000\r\n21\r\n1.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n9.000000\r\n20\r\n1.000000\r\n30\r\n0.0\r\n11\r\n8.749875\r\n21\r\n1.044082\r\n31\r\n0.0\r\n0\r\nARC\r\n8\r\nCUT\r\n10\r\n1.000000\r\n20\r\n1.000000\r\n30\r\n0.0\r\n40\r\n7.750000\r\n50\r\n0.325897\r\n51\r\n89.674103\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n1.044082\r\n20\r\n8.749875\r\n30\r\n0.0\r\n11\r\n1.000000\r\n21\r\n9.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n1.000000\r\n20\r\n9.000000\r\n30\r\n0.0\r\n11\r\n0.000000\r\n21\r\n9.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n0.000000\r\n20\r\n9.000000\r\n30\r\n0.0\r\n11\r\n0.000000\r\n21\r\n33.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n0.000000\r\n20\r\n33.000000\r\n30\r\n0.0\r\n11\r\n1.000000\r\n21\r\n33.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n1.000000\r\n20\r\n33.000000\r\n30\r\n0.0\r\n11\r\n1.044082\r\n21\r\n33.249960\r\n31\r\n0.0\r\n0\r\nARC\r\n8\r\nCUT\r\n10\r\n1.000000\r\n20\r\n9.000000\r\n30\r\n0.0\r\n40\r\n24.250000\r\n50\r\n0.000000\r\n51\r\n89.895848\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n25.250000\r\n20\r\n9.000000\r\n30\r\n0.0\r\n11\r\n25.250000\r\n21\r\n1.044082\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n25.250000\r\n20\r\n1.044082\r\n30\r\n0.0\r\n11\r\n25.000000\r\n21\r\n1.000000\r\n31\r\n0.0\r\n0\r\nTEXT\r\n8\r\nTEXT\r\n10\r\n0.000000\r\n20\r\n-0.750000\r\n30\r\n0.0\r\n40\r\n0.250000\r\n1\r\nDC4 #1 CHK-L\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n27.500000\r\n20\r\n1.000000\r\n30\r\n0.0\r\n11\r\n27.500000\r\n21\r\n0.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n27.500000\r\n20\r\n0.000000\r\n30\r\n0.0\r\n11\r\n43.500000\r\n21\r\n0.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n43.500000\r\n20\r\n0.000000\r\n30\r\n0.0\r\n11\r\n43.500000\r\n21\r\n1.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n43.500000\r\n20\r\n1.000000\r\n30\r\n0.0\r\n11\r\n43.750125\r\n21\r\n1.044082\r\n31\r\n0.0\r\n0\r\nARC\r\n8\r\nCUT\r\n10\r\n51.500000\r\n20\r\n1.000000\r\n30\r\n0.0\r\n40\r\n7.750000\r\n50\r\n90.325897\r\n51\r\n179.674103\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n51.455918\r\n20\r\n8.749875\r\n30\r\n0.0\r\n11\r\n51.500000\r\n21\r\n9.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n51.500000\r\n20\r\n9.000000\r\n30\r\n0.0\r\n11\r\n52.500000\r\n21\r\n9.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n52.500000\r\n20\r\n9.000000\r\n30\r\n0.0\r\n11\r\n52.500000\r\n21\r\n33.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n52.500000\r\n20\r\n33.000000\r\n30\r\n0.0\r\n11\r\n51.500000\r\n21\r\n33.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n51.500000\r\n20\r\n33.000000\r\n30\r\n0.0\r\n11\r\n51.455918\r\n21\r\n33.249960\r\n31\r\n0.0\r\n0\r\nARC\r\n8\r\nCUT\r\n10\r\n51.500000\r\n20\r\n9.000000\r\n30\r\n0.0\r\n40\r\n24.250000\r\n50\r\n90.104152\r\n51\r\n180.000000\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n27.250000\r\n20\r\n9.000000\r\n30\r\n0.0\r\n11\r\n27.250000\r\n21\r\n1.044082\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n27.250000\r\n20\r\n1.044082\r\n30\r\n0.0\r\n11\r\n27.500000\r\n21\r\n1.000000\r\n31\r\n0.0\r\n0\r\nTEXT\r\n8\r\nTEXT\r\n10\r\n27.250000\r\n20\r\n-0.750000\r\n30\r\n0.0\r\n40\r\n0.250000\r\n1\r\nDC4 #1 CHK-R\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n67.500000\r\n20\r\n0.000000\r\n30\r\n0.0\r\n11\r\n67.500000\r\n21\r\n1.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n67.500000\r\n20\r\n1.000000\r\n30\r\n0.0\r\n11\r\n68.500000\r\n21\r\n1.176327\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n68.500000\r\n20\r\n1.176327\r\n30\r\n0.0\r\n11\r\n68.500000\r\n21\r\n8.965079\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n68.500000\r\n20\r\n8.965079\r\n30\r\n0.0\r\n11\r\n67.500000\r\n21\r\n9.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n67.500000\r\n20\r\n9.000000\r\n30\r\n0.0\r\n11\r\n68.500000\r\n21\r\n9.034921\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n68.500000\r\n20\r\n9.034921\r\n30\r\n0.0\r\n11\r\n68.500000\r\n21\r\n46.522785\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n68.500000\r\n20\r\n46.522785\r\n30\r\n0.0\r\n11\r\n67.500000\r\n21\r\n46.699112\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n67.500000\r\n20\r\n46.699112\r\n30\r\n0.0\r\n11\r\n67.500000\r\n21\r\n47.699112\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n67.500000\r\n20\r\n47.699112\r\n30\r\n0.0\r\n11\r\n55.500000\r\n21\r\n47.699112\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n55.500000\r\n20\r\n47.699112\r\n30\r\n0.0\r\n11\r\n55.500000\r\n21\r\n46.699112\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n55.500000\r\n20\r\n46.699112\r\n30\r\n0.0\r\n11\r\n54.500000\r\n21\r\n46.522785\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n54.500000\r\n20\r\n46.522785\r\n30\r\n0.0\r\n11\r\n54.500000\r\n21\r\n9.034921\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n54.500000\r\n20\r\n9.034921\r\n30\r\n0.0\r\n11\r\n55.500000\r\n21\r\n9.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n55.500000\r\n20\r\n9.000000\r\n30\r\n0.0\r\n11\r\n54.500000\r\n21\r\n8.965079\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n54.500000\r\n20\r\n8.965079\r\n30\r\n0.0\r\n11\r\n54.500000\r\n21\r\n1.176327\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n54.500000\r\n20\r\n1.176327\r\n30\r\n0.0\r\n11\r\n55.500000\r\n21\r\n1.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n55.500000\r\n20\r\n1.000000\r\n30\r\n0.0\r\n11\r\n55.500000\r\n21\r\n0.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n55.500000\r\n20\r\n0.000000\r\n30\r\n0.0\r\n11\r\n67.500000\r\n21\r\n0.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nBEND\r\n10\r\n54.500000\r\n20\r\n9.000000\r\n30\r\n0.0\r\n11\r\n68.500000\r\n21\r\n9.000000\r\n31\r\n0.0\r\n0\r\nTEXT\r\n8\r\nTEXT\r\n10\r\n54.500000\r\n20\r\n-0.750000\r\n30\r\n0.0\r\n40\r\n0.250000\r\n1\r\nDC4 #1 HEEL\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n83.500000\r\n20\r\n0.000000\r\n30\r\n0.0\r\n11\r\n83.500000\r\n21\r\n1.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n83.500000\r\n20\r\n1.000000\r\n30\r\n0.0\r\n11\r\n84.500000\r\n21\r\n1.176327\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n84.500000\r\n20\r\n1.176327\r\n30\r\n0.0\r\n11\r\n84.500000\r\n21\r\n13.390044\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n84.500000\r\n20\r\n13.390044\r\n30\r\n0.0\r\n11\r\n83.500000\r\n21\r\n13.566371\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n83.500000\r\n20\r\n13.566371\r\n30\r\n0.0\r\n11\r\n83.500000\r\n21\r\n14.566371\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n83.500000\r\n20\r\n14.566371\r\n30\r\n0.0\r\n11\r\n71.500000\r\n21\r\n14.566371\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n71.500000\r\n20\r\n14.566371\r\n30\r\n0.0\r\n11\r\n71.500000\r\n21\r\n13.566371\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n71.500000\r\n20\r\n13.566371\r\n30\r\n0.0\r\n11\r\n70.500000\r\n21\r\n13.390044\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n70.500000\r\n20\r\n13.390044\r\n30\r\n0.0\r\n11\r\n70.500000\r\n21\r\n1.176327\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n70.500000\r\n20\r\n1.176327\r\n30\r\n0.0\r\n11\r\n71.500000\r\n21\r\n1.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n71.500000\r\n20\r\n1.000000\r\n30\r\n0.0\r\n11\r\n71.500000\r\n21\r\n0.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n71.500000\r\n20\r\n0.000000\r\n30\r\n0.0\r\n11\r\n83.500000\r\n21\r\n0.000000\r\n31\r\n0.0\r\n0\r\nTEXT\r\n8\r\nTEXT\r\n10\r\n70.500000\r\n20\r\n-0.750000\r\n30\r\n0.0\r\n40\r\n0.250000\r\n1\r\nDC4 #1 THRT\r\n0\r\nENDSEC\r\n0\r\nEOF\r\n"
+  },
+  {
+   "name": "DC5",
+   "blanks": [
+    {
+     "name": "DC5 #1 CHK-L",
+     "closed": true,
+     "outline": [
+      {
+       "t": "L",
+       "a": [
+        18.5,
+        0.5
+       ],
+       "b": [
+        18.5,
+        0.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        18.5,
+        0.0
+       ],
+       "b": [
+        6.5,
+        0.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        6.5,
+        0.0
+       ],
+       "b": [
+        6.5,
+        0.5
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        6.5,
+        0.5
+       ],
+       "b": [
+        6.2498310268921315,
+        0.5440813133716625
+       ]
+      },
+      {
+       "t": "A",
+       "c": [
+        0.4999999999999996,
+        0.5
+       ],
+       "r": 5.75,
+       "s": 0.43925181777737954,
+       "e": 89.56074818222262
+      },
+      {
+       "t": "L",
+       "a": [
+        0.5440813133716622,
+        6.2498310268921315
+       ],
+       "b": [
+        0.5,
+        6.5
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        0.5,
+        6.5
+       ],
+       "b": [
+        0.0,
+        6.5
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        0.0,
+        6.5
+       ],
+       "b": [
+        7.216449660063518e-16,
+        18.7
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        7.216449660063518e-16,
+        18.7
+       ],
+       "b": [
+        0.5000000000000008,
+        18.7
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        0.5000000000000008,
+        18.7
+       ],
+       "b": [
+        0.5440817023124692,
+        18.949946761662655
+       ]
+      },
+      {
+       "t": "A",
+       "c": [
+        0.4999999999999996,
+        0.6999999999999993
+       ],
+       "r": 18.25,
+       "s": 89.86160559165918,
+       "e": 0.0
+      },
+      {
+       "t": "L",
+       "a": [
+        18.75,
+        0.6999999999999993
+       ],
+       "b": [
+        18.75,
+        0.5440817451771163
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        18.75,
+        0.5440817451771163
+       ],
+       "b": [
+        18.5,
+        0.5
+       ]
+      }
+     ],
+     "bend_lines": [],
+     "meta": {
+      "copy": 1,
+      "throat_r": 6.0,
+      "heel_r": 18.0,
+      "sweep_deg": 90.0,
+      "seam_gender": "male"
+     },
+     "item": {
+      "name": "DC5",
+      "depth": 10.0,
+      "gauge": "24",
+      "gauge_table": "GALVANIZED",
+      "material": "galvanized",
+      "seam": "lg_pittsburgh",
+      "qty": 1,
+      "end_a": "s_and_drive",
+      "end_b": "s_and_drive",
+      "fitting": "Drop-cheek (transitional) elbow"
+     },
+     "seam_kinds": [
+      "tab"
+     ]
+    },
+    {
+     "name": "DC5 #1 CHK-R",
+     "closed": true,
+     "outline": [
+      {
+       "t": "L",
+       "a": [
+        0.25,
+        0.5
+       ],
+       "b": [
+        0.25,
+        0.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        0.25,
+        0.0
+       ],
+       "b": [
+        12.25,
+        0.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        12.25,
+        0.0
+       ],
+       "b": [
+        12.25,
+        0.5
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        12.25,
+        0.5
+       ],
+       "b": [
+        12.500168973107868,
+        0.5440813133716625
+       ]
+      },
+      {
+       "t": "A",
+       "c": [
+        18.25,
+        0.5
+       ],
+       "r": 5.75,
+       "s": 179.56074818222262,
+       "e": 90.43925181777738
+      },
+      {
+       "t": "L",
+       "a": [
+        18.205918686628337,
+        6.2498310268921315
+       ],
+       "b": [
+        18.25,
+        6.5
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        18.25,
+        6.5
+       ],
+       "b": [
+        18.75,
+        6.5
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        18.75,
+        6.5
+       ],
+       "b": [
+        18.75,
+        18.7
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        18.75,
+        18.7
+       ],
+       "b": [
+        18.25,
+        18.7
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        18.25,
+        18.7
+       ],
+       "b": [
+        18.205918297687532,
+        18.949946761662655
+       ]
+      },
+      {
+       "t": "A",
+       "c": [
+        18.25,
+        0.6999999999999993
+       ],
+       "r": 18.25,
+       "s": 90.13839440834082,
+       "e": 180.0
+      },
+      {
+       "t": "L",
+       "a": [
+        0.0,
+        0.6999999999999993
+       ],
+       "b": [
+        0.0,
+        0.5440817451771163
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        0.0,
+        0.5440817451771163
+       ],
+       "b": [
+        0.25,
+        0.5
+       ]
+      }
+     ],
+     "bend_lines": [],
+     "meta": {
+      "copy": 1,
+      "throat_r": 6.0,
+      "heel_r": 18.0,
+      "sweep_deg": 90.0,
+      "seam_gender": "male"
+     },
+     "item": {
+      "name": "DC5",
+      "depth": 10.0,
+      "gauge": "24",
+      "gauge_table": "GALVANIZED",
+      "material": "galvanized",
+      "seam": "lg_pittsburgh",
+      "qty": 1,
+      "end_a": "s_and_drive",
+      "end_b": "s_and_drive",
+      "fitting": "Drop-cheek (transitional) elbow"
+     },
+     "seam_kinds": [
+      "tab"
+     ]
+    },
+    {
+     "name": "DC5 #1 HEEL",
+     "closed": true,
+     "outline": [
+      {
+       "t": "L",
+       "a": [
+        11.0,
+        0.0
+       ],
+       "b": [
+        11.0,
+        0.5
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        11.0,
+        0.5
+       ],
+       "b": [
+        12.0,
+        0.676326980708465
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        12.0,
+        0.676326980708465
+       ],
+       "b": [
+        12.0,
+        0.6650792305082516
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        12.0,
+        0.6650792305082516
+       ],
+       "b": [
+        11.0,
+        0.6999999999999993
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        11.0,
+        0.6999999999999993
+       ],
+       "b": [
+        12.0,
+        0.734920769491747
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        12.0,
+        0.734920769491747
+       ],
+       "b": [
+        12.0,
+        28.798006901599674
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        12.0,
+        28.798006901599674
+       ],
+       "b": [
+        11.0,
+        28.974333882308137
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        11.0,
+        28.974333882308137
+       ],
+       "b": [
+        11.0,
+        29.474333882308137
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        11.0,
+        29.474333882308137
+       ],
+       "b": [
+        1.0,
+        29.474333882308137
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        1.0,
+        29.474333882308137
+       ],
+       "b": [
+        1.0,
+        28.974333882308137
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        1.0,
+        28.974333882308137
+       ],
+       "b": [
+        0.0,
+        28.798006901599674
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        0.0,
+        28.798006901599674
+       ],
+       "b": [
+        0.0,
+        0.734920769491747
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        0.0,
+        0.734920769491747
+       ],
+       "b": [
+        1.0,
+        0.6999999999999993
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        1.0,
+        0.6999999999999993
+       ],
+       "b": [
+        0.0,
+        0.6650792305082516
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        0.0,
+        0.6650792305082516
+       ],
+       "b": [
+        0.0,
+        0.676326980708465
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        0.0,
+        0.676326980708465
+       ],
+       "b": [
+        1.0,
+        0.5
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        1.0,
+        0.5
+       ],
+       "b": [
+        1.0,
+        0.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        1.0,
+        0.0
+       ],
+       "b": [
+        11.0,
+        0.0
+       ]
+      }
+     ],
+     "bend_lines": [
+      [
+       0.0,
+       0.6999999999999993,
+       12.0,
+       0.6999999999999993
+      ]
+     ],
+     "meta": {
+      "copy": 1,
+      "radius": 18.0,
+      "pocket": 1.0,
+      "seam_gender": "female"
+     },
+     "item": {
+      "name": "DC5",
+      "depth": 10.0,
+      "gauge": "24",
+      "gauge_table": "GALVANIZED",
+      "material": "galvanized",
+      "seam": "lg_pittsburgh",
+      "qty": 1,
+      "end_a": "s_and_drive",
+      "end_b": "s_and_drive",
+      "fitting": "Drop-cheek (transitional) elbow"
+     },
+     "seam_kinds": [
+      "pocket"
+     ]
+    },
+    {
+     "name": "DC5 #1 THRT",
+     "closed": true,
+     "outline": [
+      {
+       "t": "L",
+       "a": [
+        11.0,
+        0.0
+       ],
+       "b": [
+        11.0,
+        0.5
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        11.0,
+        0.5
+       ],
+       "b": [
+        12.0,
+        0.676326980708465
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        12.0,
+        0.676326980708465
+       ],
+       "b": [
+        12.0,
+        9.748450980060914
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        12.0,
+        9.748450980060914
+       ],
+       "b": [
+        11.0,
+        9.92477796076938
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        11.0,
+        9.92477796076938
+       ],
+       "b": [
+        11.0,
+        10.42477796076938
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        11.0,
+        10.42477796076938
+       ],
+       "b": [
+        1.0,
+        10.42477796076938
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        1.0,
+        10.42477796076938
+       ],
+       "b": [
+        1.0,
+        9.92477796076938
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        1.0,
+        9.92477796076938
+       ],
+       "b": [
+        0.0,
+        9.748450980060914
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        0.0,
+        9.748450980060914
+       ],
+       "b": [
+        0.0,
+        0.676326980708465
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        0.0,
+        0.676326980708465
+       ],
+       "b": [
+        1.0,
+        0.5
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        1.0,
+        0.5
+       ],
+       "b": [
+        1.0,
+        0.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        1.0,
+        0.0
+       ],
+       "b": [
+        11.0,
+        0.0
+       ]
+      }
+     ],
+     "bend_lines": [],
+     "meta": {
+      "copy": 1,
+      "pocket": 1.0,
+      "seam_gender": "female"
+     },
+     "item": {
+      "name": "DC5",
+      "depth": 10.0,
+      "gauge": "24",
+      "gauge_table": "GALVANIZED",
+      "material": "galvanized",
+      "seam": "lg_pittsburgh",
+      "qty": 1,
+      "end_a": "s_and_drive",
+      "end_b": "s_and_drive",
+      "fitting": "Drop-cheek (transitional) elbow"
+     },
+     "seam_kinds": [
+      "pocket"
+     ]
+    }
+   ],
+   "warnings": [
+    "drop-cheek / transitional elbow: NO reference cut part exists \u2014 construction is the handbook's own p.72/Fig.38-39 development plus this engine's generic male-tab/relief-taper idiom (cam.taper_deg, hold=0), not a measured shop rule for THIS fitting's cheek. FIRST ARTICLE required before cutting production metal.",
+    "VERIFY: at these sizes the HEEL cut crosses itself (near x 11.95, y 0.67 on the flat) - the torch will cut through the crossing; check the part before cutting, or change the sizes or the connectors and seams"
+   ],
+   "notes": [
+    "Drop-cheek (transitional) elbow: end A 12, end B 12.2 (small side end A, large side end B), throat R 6, turn 90 deg, heel radius X = 18 (= throat R + small-side width, handbook p.72)",
+    "heel stretchout 28.4743 = straight 0.2000 (large-small width delta) + radius portion 28.2743 (X x turn angle); throat stretchout 9.4248 = Rt x turn angle",
+    "two MIRRORED cheeks (CHK-L / CHK-R), not identical copies \u2014 handbook Fig. 39 note ('flip the cheek pattern so that you have one left and one right pattern')",
+    "seamed construction (Pittsburgh lock): male 0.25\" tab on both cheek edges (throat arc + the compound heel edge, offset uniformly), female pocket on both wrapper pieces (shop rule, the duct construction standard 05 sec 4.2 \u2014 same convention as radius_elbow / square_elbow, applied here by inference)"
+   ],
+   "dxf": "0\r\nSECTION\r\n2\r\nHEADER\r\n9\r\n$ACADVER\r\n1\r\nAC1009\r\n9\r\n$INSUNITS\r\n70\r\n1\r\n9\r\n$MEASUREMENT\r\n70\r\n0\r\n9\r\n$EXTMIN\r\n10\r\n0.000000\r\n20\r\n0.000000\r\n30\r\n0.0\r\n9\r\n$EXTMAX\r\n10\r\n67.500000\r\n20\r\n29.474334\r\n30\r\n0.0\r\n0\r\nENDSEC\r\n0\r\nSECTION\r\n2\r\nTABLES\r\n0\r\nTABLE\r\n2\r\nLAYER\r\n70\r\n3\r\n0\r\nLAYER\r\n2\r\nCUT\r\n70\r\n0\r\n62\r\n7\r\n6\r\nCONTINUOUS\r\n0\r\nLAYER\r\n2\r\nBEND\r\n70\r\n0\r\n62\r\n3\r\n6\r\nCONTINUOUS\r\n0\r\nLAYER\r\n2\r\nTEXT\r\n70\r\n0\r\n62\r\n2\r\n6\r\nCONTINUOUS\r\n0\r\nENDTAB\r\n0\r\nENDSEC\r\n0\r\nSECTION\r\n2\r\nENTITIES\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n18.500000\r\n20\r\n0.500000\r\n30\r\n0.0\r\n11\r\n18.500000\r\n21\r\n0.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n18.500000\r\n20\r\n0.000000\r\n30\r\n0.0\r\n11\r\n6.500000\r\n21\r\n0.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n6.500000\r\n20\r\n0.000000\r\n30\r\n0.0\r\n11\r\n6.500000\r\n21\r\n0.500000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n6.500000\r\n20\r\n0.500000\r\n30\r\n0.0\r\n11\r\n6.249831\r\n21\r\n0.544081\r\n31\r\n0.0\r\n0\r\nARC\r\n8\r\nCUT\r\n10\r\n0.500000\r\n20\r\n0.500000\r\n30\r\n0.0\r\n40\r\n5.750000\r\n50\r\n0.439252\r\n51\r\n89.560748\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n0.544081\r\n20\r\n6.249831\r\n30\r\n0.0\r\n11\r\n0.500000\r\n21\r\n6.500000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n0.500000\r\n20\r\n6.500000\r\n30\r\n0.0\r\n11\r\n0.000000\r\n21\r\n6.500000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n0.000000\r\n20\r\n6.500000\r\n30\r\n0.0\r\n11\r\n0.000000\r\n21\r\n18.700000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n0.000000\r\n20\r\n18.700000\r\n30\r\n0.0\r\n11\r\n0.500000\r\n21\r\n18.700000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n0.500000\r\n20\r\n18.700000\r\n30\r\n0.0\r\n11\r\n0.544082\r\n21\r\n18.949947\r\n31\r\n0.0\r\n0\r\nARC\r\n8\r\nCUT\r\n10\r\n0.500000\r\n20\r\n0.700000\r\n30\r\n0.0\r\n40\r\n18.250000\r\n50\r\n0.000000\r\n51\r\n89.861606\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n18.750000\r\n20\r\n0.700000\r\n30\r\n0.0\r\n11\r\n18.750000\r\n21\r\n0.544082\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n18.750000\r\n20\r\n0.544082\r\n30\r\n0.0\r\n11\r\n18.500000\r\n21\r\n0.500000\r\n31\r\n0.0\r\n0\r\nTEXT\r\n8\r\nTEXT\r\n10\r\n0.000000\r\n20\r\n-0.750000\r\n30\r\n0.0\r\n40\r\n0.250000\r\n1\r\nDC5 #1 CHK-L\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n21.000000\r\n20\r\n0.500000\r\n30\r\n0.0\r\n11\r\n21.000000\r\n21\r\n0.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n21.000000\r\n20\r\n0.000000\r\n30\r\n0.0\r\n11\r\n33.000000\r\n21\r\n0.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n33.000000\r\n20\r\n0.000000\r\n30\r\n0.0\r\n11\r\n33.000000\r\n21\r\n0.500000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n33.000000\r\n20\r\n0.500000\r\n30\r\n0.0\r\n11\r\n33.250169\r\n21\r\n0.544081\r\n31\r\n0.0\r\n0\r\nARC\r\n8\r\nCUT\r\n10\r\n39.000000\r\n20\r\n0.500000\r\n30\r\n0.0\r\n40\r\n5.750000\r\n50\r\n90.439252\r\n51\r\n179.560748\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n38.955919\r\n20\r\n6.249831\r\n30\r\n0.0\r\n11\r\n39.000000\r\n21\r\n6.500000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n39.000000\r\n20\r\n6.500000\r\n30\r\n0.0\r\n11\r\n39.500000\r\n21\r\n6.500000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n39.500000\r\n20\r\n6.500000\r\n30\r\n0.0\r\n11\r\n39.500000\r\n21\r\n18.700000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n39.500000\r\n20\r\n18.700000\r\n30\r\n0.0\r\n11\r\n39.000000\r\n21\r\n18.700000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n39.000000\r\n20\r\n18.700000\r\n30\r\n0.0\r\n11\r\n38.955918\r\n21\r\n18.949947\r\n31\r\n0.0\r\n0\r\nARC\r\n8\r\nCUT\r\n10\r\n39.000000\r\n20\r\n0.700000\r\n30\r\n0.0\r\n40\r\n18.250000\r\n50\r\n90.138394\r\n51\r\n180.000000\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n20.750000\r\n20\r\n0.700000\r\n30\r\n0.0\r\n11\r\n20.750000\r\n21\r\n0.544082\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n20.750000\r\n20\r\n0.544082\r\n30\r\n0.0\r\n11\r\n21.000000\r\n21\r\n0.500000\r\n31\r\n0.0\r\n0\r\nTEXT\r\n8\r\nTEXT\r\n10\r\n20.750000\r\n20\r\n-0.750000\r\n30\r\n0.0\r\n40\r\n0.250000\r\n1\r\nDC5 #1 CHK-R\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n52.500000\r\n20\r\n0.000000\r\n30\r\n0.0\r\n11\r\n52.500000\r\n21\r\n0.500000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n52.500000\r\n20\r\n0.500000\r\n30\r\n0.0\r\n11\r\n53.500000\r\n21\r\n0.676327\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n53.500000\r\n20\r\n0.676327\r\n30\r\n0.0\r\n11\r\n53.500000\r\n21\r\n0.665079\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n53.500000\r\n20\r\n0.665079\r\n30\r\n0.0\r\n11\r\n52.500000\r\n21\r\n0.700000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n52.500000\r\n20\r\n0.700000\r\n30\r\n0.0\r\n11\r\n53.500000\r\n21\r\n0.734921\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n53.500000\r\n20\r\n0.734921\r\n30\r\n0.0\r\n11\r\n53.500000\r\n21\r\n28.798007\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n53.500000\r\n20\r\n28.798007\r\n30\r\n0.0\r\n11\r\n52.500000\r\n21\r\n28.974334\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n52.500000\r\n20\r\n28.974334\r\n30\r\n0.0\r\n11\r\n52.500000\r\n21\r\n29.474334\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n52.500000\r\n20\r\n29.474334\r\n30\r\n0.0\r\n11\r\n42.500000\r\n21\r\n29.474334\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n42.500000\r\n20\r\n29.474334\r\n30\r\n0.0\r\n11\r\n42.500000\r\n21\r\n28.974334\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n42.500000\r\n20\r\n28.974334\r\n30\r\n0.0\r\n11\r\n41.500000\r\n21\r\n28.798007\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n41.500000\r\n20\r\n28.798007\r\n30\r\n0.0\r\n11\r\n41.500000\r\n21\r\n0.734921\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n41.500000\r\n20\r\n0.734921\r\n30\r\n0.0\r\n11\r\n42.500000\r\n21\r\n0.700000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n42.500000\r\n20\r\n0.700000\r\n30\r\n0.0\r\n11\r\n41.500000\r\n21\r\n0.665079\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n41.500000\r\n20\r\n0.665079\r\n30\r\n0.0\r\n11\r\n41.500000\r\n21\r\n0.676327\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n41.500000\r\n20\r\n0.676327\r\n30\r\n0.0\r\n11\r\n42.500000\r\n21\r\n0.500000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n42.500000\r\n20\r\n0.500000\r\n30\r\n0.0\r\n11\r\n42.500000\r\n21\r\n0.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n42.500000\r\n20\r\n0.000000\r\n30\r\n0.0\r\n11\r\n52.500000\r\n21\r\n0.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nBEND\r\n10\r\n41.500000\r\n20\r\n0.700000\r\n30\r\n0.0\r\n11\r\n53.500000\r\n21\r\n0.700000\r\n31\r\n0.0\r\n0\r\nTEXT\r\n8\r\nTEXT\r\n10\r\n41.500000\r\n20\r\n-0.750000\r\n30\r\n0.0\r\n40\r\n0.250000\r\n1\r\nDC5 #1 HEEL\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n66.500000\r\n20\r\n0.000000\r\n30\r\n0.0\r\n11\r\n66.500000\r\n21\r\n0.500000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n66.500000\r\n20\r\n0.500000\r\n30\r\n0.0\r\n11\r\n67.500000\r\n21\r\n0.676327\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n67.500000\r\n20\r\n0.676327\r\n30\r\n0.0\r\n11\r\n67.500000\r\n21\r\n9.748451\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n67.500000\r\n20\r\n9.748451\r\n30\r\n0.0\r\n11\r\n66.500000\r\n21\r\n9.924778\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n66.500000\r\n20\r\n9.924778\r\n30\r\n0.0\r\n11\r\n66.500000\r\n21\r\n10.424778\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n66.500000\r\n20\r\n10.424778\r\n30\r\n0.0\r\n11\r\n56.500000\r\n21\r\n10.424778\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n56.500000\r\n20\r\n10.424778\r\n30\r\n0.0\r\n11\r\n56.500000\r\n21\r\n9.924778\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n56.500000\r\n20\r\n9.924778\r\n30\r\n0.0\r\n11\r\n55.500000\r\n21\r\n9.748451\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n55.500000\r\n20\r\n9.748451\r\n30\r\n0.0\r\n11\r\n55.500000\r\n21\r\n0.676327\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n55.500000\r\n20\r\n0.676327\r\n30\r\n0.0\r\n11\r\n56.500000\r\n21\r\n0.500000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n56.500000\r\n20\r\n0.500000\r\n30\r\n0.0\r\n11\r\n56.500000\r\n21\r\n0.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n56.500000\r\n20\r\n0.000000\r\n30\r\n0.0\r\n11\r\n66.500000\r\n21\r\n0.000000\r\n31\r\n0.0\r\n0\r\nTEXT\r\n8\r\nTEXT\r\n10\r\n55.500000\r\n20\r\n-0.750000\r\n30\r\n0.0\r\n40\r\n0.250000\r\n1\r\nDC5 #1 THRT\r\n0\r\nENDSEC\r\n0\r\nEOF\r\n"
+  },
+  {
+   "name": "",
+   "blanks": [
+    {
+     "name": "DROP #1 CHK-L",
+     "closed": true,
+     "outline": [
+      {
+       "t": "L",
+       "a": [
+        10.651923788646684,
+        1.0
+       ],
+       "b": [
+        10.651923788646684,
+        0.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        10.651923788646684,
+        0.0
+       ],
+       "b": [
+        0.651923788646684,
+        0.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        0.651923788646684,
+        0.0
+       ],
+       "b": [
+        0.651923788646684,
+        1.0
+       ]
+      },
+      {
+       "t": "A",
+       "c": [
+        -2.348076211353316,
+        1.0
+       ],
+       "r": 3.0,
+       "s": 0.0,
+       "e": 30.0
+      },
+      {
+       "t": "L",
+       "a": [
+        0.25,
+        2.5
+       ],
+       "b": [
+        0.0,
+        2.933012701892219
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        0.0,
+        2.933012701892219
+       ],
+       "b": [
+        13.856406460551021,
+        10.933012701892217
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        13.856406460551021,
+        10.933012701892217
+       ],
+       "b": [
+        14.106406460551021,
+        10.499999999999998
+       ]
+      },
+      {
+       "t": "A",
+       "c": [
+        2.848076211353316,
+        3.9999999999999996
+       ],
+       "r": 13.0,
+       "s": 30.0,
+       "e": 0.0
+      },
+      {
+       "t": "L",
+       "a": [
+        15.848076211353316,
+        3.9999999999999996
+       ],
+       "b": [
+        10.651923788646684,
+        1.0
+       ]
+      }
+     ],
+     "bend_lines": [],
+     "meta": {
+      "copy": 1,
+      "throat_r": 3.0,
+      "heel_r": 13.0,
+      "sweep_deg": 30.0,
+      "seam_gender": ""
+     },
+     "item": {
+      "name": "",
+      "depth": 8.0,
+      "gauge": "24",
+      "gauge_table": "GALVANIZED",
+      "material": "galvanized",
+      "seam": "lap_weld",
+      "qty": 1,
+      "end_a": "flange_out",
+      "end_b": "s_and_drive",
+      "fitting": "Drop-cheek (transitional) elbow"
+     },
+     "seam_kinds": [
+      "plain"
+     ]
+    },
+    {
+     "name": "DROP #1 CHK-R",
+     "closed": true,
+     "outline": [
+      {
+       "t": "L",
+       "a": [
+        5.196152422706632,
+        1.0
+       ],
+       "b": [
+        5.196152422706632,
+        0.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        5.196152422706632,
+        0.0
+       ],
+       "b": [
+        15.196152422706632,
+        0.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        15.196152422706632,
+        0.0
+       ],
+       "b": [
+        15.196152422706632,
+        1.0
+       ]
+      },
+      {
+       "t": "A",
+       "c": [
+        18.196152422706632,
+        1.0
+       ],
+       "r": 3.0,
+       "s": 180.0,
+       "e": 150.0
+      },
+      {
+       "t": "L",
+       "a": [
+        15.598076211353316,
+        2.5
+       ],
+       "b": [
+        15.848076211353316,
+        2.933012701892219
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        15.848076211353316,
+        2.933012701892219
+       ],
+       "b": [
+        1.991669750802295,
+        10.933012701892217
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        1.991669750802295,
+        10.933012701892217
+       ],
+       "b": [
+        1.741669750802295,
+        10.499999999999998
+       ]
+      },
+      {
+       "t": "A",
+       "c": [
+        13.0,
+        3.9999999999999996
+       ],
+       "r": 13.0,
+       "s": 150.0,
+       "e": 180.0
+      },
+      {
+       "t": "L",
+       "a": [
+        0.0,
+        3.9999999999999996
+       ],
+       "b": [
+        5.196152422706632,
+        1.0
+       ]
+      }
+     ],
+     "bend_lines": [],
+     "meta": {
+      "copy": 1,
+      "throat_r": 3.0,
+      "heel_r": 13.0,
+      "sweep_deg": 30.0,
+      "seam_gender": ""
+     },
+     "item": {
+      "name": "",
+      "depth": 8.0,
+      "gauge": "24",
+      "gauge_table": "GALVANIZED",
+      "material": "galvanized",
+      "seam": "lap_weld",
+      "qty": 1,
+      "end_a": "flange_out",
+      "end_b": "s_and_drive",
+      "fitting": "Drop-cheek (transitional) elbow"
+     },
+     "seam_kinds": [
+      "plain"
+     ]
+    },
+    {
+     "name": "DROP #1 HEEL",
+     "closed": true,
+     "outline": [
+      {
+       "t": "L",
+       "a": [
+        9.0,
+        0.0
+       ],
+       "b": [
+        9.0,
+        1.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        9.0,
+        1.0
+       ],
+       "b": [
+        10.0,
+        1.176326980708465
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        10.0,
+        1.176326980708465
+       ],
+       "b": [
+        10.0,
+        6.965079230508252
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        10.0,
+        6.965079230508252
+       ],
+       "b": [
+        9.0,
+        7.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        9.0,
+        7.0
+       ],
+       "b": [
+        10.0,
+        7.034920769491748
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        10.0,
+        7.034920769491748
+       ],
+       "b": [
+        10.0,
+        13.63045710206942
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        10.0,
+        13.63045710206942
+       ],
+       "b": [
+        9.0,
+        13.806784082777884
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        9.0,
+        13.806784082777884
+       ],
+       "b": [
+        9.0,
+        14.306784082777884
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        9.0,
+        14.306784082777884
+       ],
+       "b": [
+        1.0,
+        14.306784082777884
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        1.0,
+        14.306784082777884
+       ],
+       "b": [
+        1.0,
+        13.806784082777884
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        1.0,
+        13.806784082777884
+       ],
+       "b": [
+        0.0,
+        13.63045710206942
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        0.0,
+        13.63045710206942
+       ],
+       "b": [
+        0.0,
+        7.034920769491748
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        0.0,
+        7.034920769491748
+       ],
+       "b": [
+        1.0,
+        7.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        1.0,
+        7.0
+       ],
+       "b": [
+        0.0,
+        6.965079230508252
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        0.0,
+        6.965079230508252
+       ],
+       "b": [
+        0.0,
+        1.176326980708465
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        0.0,
+        1.176326980708465
+       ],
+       "b": [
+        1.0,
+        1.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        1.0,
+        1.0
+       ],
+       "b": [
+        1.0,
+        0.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        1.0,
+        0.0
+       ],
+       "b": [
+        9.0,
+        0.0
+       ]
+      }
+     ],
+     "bend_lines": [
+      [
+       0.0,
+       7.0,
+       10.0,
+       7.0
+      ]
+     ],
+     "meta": {
+      "copy": 1,
+      "radius": 13.0,
+      "pocket": 1.0,
+      "seam_gender": "lap"
+     },
+     "item": {
+      "name": "",
+      "depth": 8.0,
+      "gauge": "24",
+      "gauge_table": "GALVANIZED",
+      "material": "galvanized",
+      "seam": "lap_weld",
+      "qty": 1,
+      "end_a": "flange_out",
+      "end_b": "s_and_drive",
+      "fitting": "Drop-cheek (transitional) elbow"
+     },
+     "seam_kinds": [
+      "lap"
+     ]
+    },
+    {
+     "name": "DROP #1 THRT",
+     "closed": true,
+     "outline": [
+      {
+       "t": "L",
+       "a": [
+        9.0,
+        0.0
+       ],
+       "b": [
+        9.0,
+        1.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        9.0,
+        1.0
+       ],
+       "b": [
+        10.0,
+        1.176326980708465
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        10.0,
+        1.176326980708465
+       ],
+       "b": [
+        10.0,
+        2.3944693460864315
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        10.0,
+        2.3944693460864315
+       ],
+       "b": [
+        9.0,
+        2.5707963267948966
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        9.0,
+        2.5707963267948966
+       ],
+       "b": [
+        9.0,
+        3.0707963267948966
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        9.0,
+        3.0707963267948966
+       ],
+       "b": [
+        1.0,
+        3.0707963267948966
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        1.0,
+        3.0707963267948966
+       ],
+       "b": [
+        1.0,
+        2.5707963267948966
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        1.0,
+        2.5707963267948966
+       ],
+       "b": [
+        0.0,
+        2.3944693460864315
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        0.0,
+        2.3944693460864315
+       ],
+       "b": [
+        0.0,
+        1.176326980708465
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        0.0,
+        1.176326980708465
+       ],
+       "b": [
+        1.0,
+        1.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        1.0,
+        1.0
+       ],
+       "b": [
+        1.0,
+        0.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        1.0,
+        0.0
+       ],
+       "b": [
+        9.0,
+        0.0
+       ]
+      }
+     ],
+     "bend_lines": [],
+     "meta": {
+      "copy": 1,
+      "pocket": 1.0,
+      "seam_gender": "lap"
+     },
+     "item": {
+      "name": "",
+      "depth": 8.0,
+      "gauge": "24",
+      "gauge_table": "GALVANIZED",
+      "material": "galvanized",
+      "seam": "lap_weld",
+      "qty": 1,
+      "end_a": "flange_out",
+      "end_b": "s_and_drive",
+      "fitting": "Drop-cheek (transitional) elbow"
+     },
+     "seam_kinds": [
+      "lap"
+     ]
+    }
+   ],
+   "warnings": [
+    "drop-cheek / transitional elbow: NO reference cut part exists \u2014 construction is the handbook's own p.72/Fig.38-39 development plus this engine's generic male-tab/relief-taper idiom (cam.taper_deg, hold=0), not a measured shop rule for THIS fitting's cheek. FIRST ARTICLE required before cutting production metal.",
+    "end_a 'Raw flange, bent out' flange (1\"): far corner of the cheek end-edge extension cuts the MEASURED 45-deg corner_clip_45 diagonal; the near corner, at the seam-tab taper touchdown, has no reference cut part and keeps the existing square-extension construction. Wrapper ends meet the female pocket seam strip on both long edges (an open flange-meets-seam-strip case) \u2014 square wrapper end, no clip. VERIFY first article."
+   ],
+   "notes": [
+    "Drop-cheek (transitional) elbow: end A 10, end B 16 (small side end A, large side end B), throat R 3, turn 30 deg, heel radius X = 13 (= throat R + small-side width, handbook p.72)",
+    "heel stretchout 12.8068 = straight 6.0000 (large-small width delta) + radius portion 6.8068 (X x turn angle); throat stretchout 1.5708 = Rt x turn angle",
+    "two MIRRORED cheeks (CHK-L / CHK-R), not identical copies \u2014 handbook Fig. 39 note ('flip the cheek pattern so that you have one left and one right pattern')",
+    "seamed construction (Lap seam (spot welded)): male 0\" tab on both cheek edges (throat arc + the compound heel edge, offset uniformly), female pocket on both wrapper pieces (shop rule, the duct construction standard 05 sec 4.2 \u2014 same convention as radius_elbow / square_elbow, applied here by inference)"
+   ],
+   "dxf": "0\r\nSECTION\r\n2\r\nHEADER\r\n9\r\n$ACADVER\r\n1\r\nAC1009\r\n9\r\n$INSUNITS\r\n70\r\n1\r\n9\r\n$MEASUREMENT\r\n70\r\n0\r\n9\r\n$EXTMIN\r\n10\r\n0.000000\r\n20\r\n0.000000\r\n30\r\n0.0\r\n9\r\n$EXTMAX\r\n10\r\n57.696152\r\n20\r\n14.306784\r\n30\r\n0.0\r\n0\r\nENDSEC\r\n0\r\nSECTION\r\n2\r\nTABLES\r\n0\r\nTABLE\r\n2\r\nLAYER\r\n70\r\n3\r\n0\r\nLAYER\r\n2\r\nCUT\r\n70\r\n0\r\n62\r\n7\r\n6\r\nCONTINUOUS\r\n0\r\nLAYER\r\n2\r\nBEND\r\n70\r\n0\r\n62\r\n3\r\n6\r\nCONTINUOUS\r\n0\r\nLAYER\r\n2\r\nTEXT\r\n70\r\n0\r\n62\r\n2\r\n6\r\nCONTINUOUS\r\n0\r\nENDTAB\r\n0\r\nENDSEC\r\n0\r\nSECTION\r\n2\r\nENTITIES\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n10.651924\r\n20\r\n1.000000\r\n30\r\n0.0\r\n11\r\n10.651924\r\n21\r\n0.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n10.651924\r\n20\r\n0.000000\r\n30\r\n0.0\r\n11\r\n0.651924\r\n21\r\n0.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n0.651924\r\n20\r\n0.000000\r\n30\r\n0.0\r\n11\r\n0.651924\r\n21\r\n1.000000\r\n31\r\n0.0\r\n0\r\nARC\r\n8\r\nCUT\r\n10\r\n-2.348076\r\n20\r\n1.000000\r\n30\r\n0.0\r\n40\r\n3.000000\r\n50\r\n0.000000\r\n51\r\n30.000000\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n0.250000\r\n20\r\n2.500000\r\n30\r\n0.0\r\n11\r\n0.000000\r\n21\r\n2.933013\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n0.000000\r\n20\r\n2.933013\r\n30\r\n0.0\r\n11\r\n13.856406\r\n21\r\n10.933013\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n13.856406\r\n20\r\n10.933013\r\n30\r\n0.0\r\n11\r\n14.106406\r\n21\r\n10.500000\r\n31\r\n0.0\r\n0\r\nARC\r\n8\r\nCUT\r\n10\r\n2.848076\r\n20\r\n4.000000\r\n30\r\n0.0\r\n40\r\n13.000000\r\n50\r\n0.000000\r\n51\r\n30.000000\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n15.848076\r\n20\r\n4.000000\r\n30\r\n0.0\r\n11\r\n10.651924\r\n21\r\n1.000000\r\n31\r\n0.0\r\n0\r\nTEXT\r\n8\r\nTEXT\r\n10\r\n0.000000\r\n20\r\n-0.750000\r\n30\r\n0.0\r\n40\r\n0.250000\r\n1\r\nDROP #1 CHK-L\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n23.044229\r\n20\r\n1.000000\r\n30\r\n0.0\r\n11\r\n23.044229\r\n21\r\n0.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n23.044229\r\n20\r\n0.000000\r\n30\r\n0.0\r\n11\r\n33.044229\r\n21\r\n0.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n33.044229\r\n20\r\n0.000000\r\n30\r\n0.0\r\n11\r\n33.044229\r\n21\r\n1.000000\r\n31\r\n0.0\r\n0\r\nARC\r\n8\r\nCUT\r\n10\r\n36.044229\r\n20\r\n1.000000\r\n30\r\n0.0\r\n40\r\n3.000000\r\n50\r\n150.000000\r\n51\r\n180.000000\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n33.446152\r\n20\r\n2.500000\r\n30\r\n0.0\r\n11\r\n33.696152\r\n21\r\n2.933013\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n33.696152\r\n20\r\n2.933013\r\n30\r\n0.0\r\n11\r\n19.839746\r\n21\r\n10.933013\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n19.839746\r\n20\r\n10.933013\r\n30\r\n0.0\r\n11\r\n19.589746\r\n21\r\n10.500000\r\n31\r\n0.0\r\n0\r\nARC\r\n8\r\nCUT\r\n10\r\n30.848076\r\n20\r\n4.000000\r\n30\r\n0.0\r\n40\r\n13.000000\r\n50\r\n150.000000\r\n51\r\n180.000000\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n17.848076\r\n20\r\n4.000000\r\n30\r\n0.0\r\n11\r\n23.044229\r\n21\r\n1.000000\r\n31\r\n0.0\r\n0\r\nTEXT\r\n8\r\nTEXT\r\n10\r\n17.848076\r\n20\r\n-0.750000\r\n30\r\n0.0\r\n40\r\n0.250000\r\n1\r\nDROP #1 CHK-R\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n44.696152\r\n20\r\n0.000000\r\n30\r\n0.0\r\n11\r\n44.696152\r\n21\r\n1.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n44.696152\r\n20\r\n1.000000\r\n30\r\n0.0\r\n11\r\n45.696152\r\n21\r\n1.176327\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n45.696152\r\n20\r\n1.176327\r\n30\r\n0.0\r\n11\r\n45.696152\r\n21\r\n6.965079\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n45.696152\r\n20\r\n6.965079\r\n30\r\n0.0\r\n11\r\n44.696152\r\n21\r\n7.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n44.696152\r\n20\r\n7.000000\r\n30\r\n0.0\r\n11\r\n45.696152\r\n21\r\n7.034921\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n45.696152\r\n20\r\n7.034921\r\n30\r\n0.0\r\n11\r\n45.696152\r\n21\r\n13.630457\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n45.696152\r\n20\r\n13.630457\r\n30\r\n0.0\r\n11\r\n44.696152\r\n21\r\n13.806784\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n44.696152\r\n20\r\n13.806784\r\n30\r\n0.0\r\n11\r\n44.696152\r\n21\r\n14.306784\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n44.696152\r\n20\r\n14.306784\r\n30\r\n0.0\r\n11\r\n36.696152\r\n21\r\n14.306784\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n36.696152\r\n20\r\n14.306784\r\n30\r\n0.0\r\n11\r\n36.696152\r\n21\r\n13.806784\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n36.696152\r\n20\r\n13.806784\r\n30\r\n0.0\r\n11\r\n35.696152\r\n21\r\n13.630457\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n35.696152\r\n20\r\n13.630457\r\n30\r\n0.0\r\n11\r\n35.696152\r\n21\r\n7.034921\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n35.696152\r\n20\r\n7.034921\r\n30\r\n0.0\r\n11\r\n36.696152\r\n21\r\n7.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n36.696152\r\n20\r\n7.000000\r\n30\r\n0.0\r\n11\r\n35.696152\r\n21\r\n6.965079\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n35.696152\r\n20\r\n6.965079\r\n30\r\n0.0\r\n11\r\n35.696152\r\n21\r\n1.176327\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n35.696152\r\n20\r\n1.176327\r\n30\r\n0.0\r\n11\r\n36.696152\r\n21\r\n1.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n36.696152\r\n20\r\n1.000000\r\n30\r\n0.0\r\n11\r\n36.696152\r\n21\r\n0.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n36.696152\r\n20\r\n0.000000\r\n30\r\n0.0\r\n11\r\n44.696152\r\n21\r\n0.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nBEND\r\n10\r\n35.696152\r\n20\r\n7.000000\r\n30\r\n0.0\r\n11\r\n45.696152\r\n21\r\n7.000000\r\n31\r\n0.0\r\n0\r\nTEXT\r\n8\r\nTEXT\r\n10\r\n35.696152\r\n20\r\n-0.750000\r\n30\r\n0.0\r\n40\r\n0.250000\r\n1\r\nDROP #1 HEEL\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n56.696152\r\n20\r\n0.000000\r\n30\r\n0.0\r\n11\r\n56.696152\r\n21\r\n1.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n56.696152\r\n20\r\n1.000000\r\n30\r\n0.0\r\n11\r\n57.696152\r\n21\r\n1.176327\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n57.696152\r\n20\r\n1.176327\r\n30\r\n0.0\r\n11\r\n57.696152\r\n21\r\n2.394469\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n57.696152\r\n20\r\n2.394469\r\n30\r\n0.0\r\n11\r\n56.696152\r\n21\r\n2.570796\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n56.696152\r\n20\r\n2.570796\r\n30\r\n0.0\r\n11\r\n56.696152\r\n21\r\n3.070796\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n56.696152\r\n20\r\n3.070796\r\n30\r\n0.0\r\n11\r\n48.696152\r\n21\r\n3.070796\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n48.696152\r\n20\r\n3.070796\r\n30\r\n0.0\r\n11\r\n48.696152\r\n21\r\n2.570796\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n48.696152\r\n20\r\n2.570796\r\n30\r\n0.0\r\n11\r\n47.696152\r\n21\r\n2.394469\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n47.696152\r\n20\r\n2.394469\r\n30\r\n0.0\r\n11\r\n47.696152\r\n21\r\n1.176327\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n47.696152\r\n20\r\n1.176327\r\n30\r\n0.0\r\n11\r\n48.696152\r\n21\r\n1.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n48.696152\r\n20\r\n1.000000\r\n30\r\n0.0\r\n11\r\n48.696152\r\n21\r\n0.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n48.696152\r\n20\r\n0.000000\r\n30\r\n0.0\r\n11\r\n56.696152\r\n21\r\n0.000000\r\n31\r\n0.0\r\n0\r\nTEXT\r\n8\r\nTEXT\r\n10\r\n47.696152\r\n20\r\n-0.750000\r\n30\r\n0.0\r\n40\r\n0.250000\r\n1\r\nDROP #1 THRT\r\n0\r\nENDSEC\r\n0\r\nEOF\r\n"
+  },
+  {
+   "name": "DC7",
+   "error": "JobError",
+   "message": "DC7: no width at side B was given - this fitting needs its width at side B (in inches)"
+  },
+  {
+   "name": "DC8",
+   "error": "JobError",
+   "message": "DC8: width at side A 'abc' is not a number - type it in inches (20, 20.5 or 20-1/2)"
+  },
+  {
+   "name": "DC9",
+   "error": "JobError",
+   "message": "DC9: turn angle 180 out of range (0..180)"
+  },
+  {
+   "name": "DC10",
+   "error": "JobError",
+   "message": "DC10: throat radius 0.2 too small for the 0.25\" seam tab"
+  },
+  {
+   "name": "DC11",
+   "error": "JobError",
+   "message": "DC11: throat radius cannot be negative"
+  },
+  {
+   "name": "DC12",
+   "error": "JobError",
+   "message": "DC12: drop-cheek elbow needs positive width_a, width_b and depth"
+  },
+  {
+   "name": "DC13",
+   "error": "JobError",
+   "message": "DC13: throat radius 'x' is not a number - type it in inches (20, 20.5 or 20-1/2)"
+  },
+  {
+   "name": "DC14",
+   "error": "JobError",
+   "message": "DC14: wrapper length 1.31416 too short for the pocket-strip hold-offs (0.5 + 0.5)"
+  }
+ ]
+}

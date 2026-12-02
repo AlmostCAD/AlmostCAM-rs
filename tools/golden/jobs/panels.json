@@ -1,0 +1,15 @@
+{"job": "T-540", "dxf": true, "items": [
+ {"type": "panel", "name": "P1", "width": 20, "length": 24},
+ {"type": "panel", "name": "P2", "width": 30, "length": 18, "end_a": "s_and_drive", "end_b": "s_and_drive", "qty": 2},
+ {"type": "panel", "name": "P3", "width": 40, "length": 30, "end_a": "tdc", "end_b": "tdf", "fit_params": {"breaks": [12, "28"]}},
+ {"type": "panel", "name": "P4", "width": 24, "length": 20, "end_a": "s_and_drive", "end_b": "pocket_2", "fit_params": {"seam_left": "pocket", "seam_right": "tab"}},
+ {"type": "panel", "name": "P5", "width": 24, "length": 20, "end_a": "flange_out", "end_a_flange": 1.5, "fit_params": {"miter": 4, "miter_side": "right"}},
+ {"type": "panel", "name": "P6", "width": 24, "length": 20, "end_a": "s_and_drive", "end_b": "s_and_drive", "fit_params": {"breaks": [0.5]}},
+ {"type": "panel", "name": "P7", "width": 24, "length": 20, "end_a": "s_and_drive", "end_b": "s_and_drive", "fit_params": {"breaks": [10, 10.6]}},
+ {"type": "panel", "name": "P8", "width": 24, "length": 20, "fit_params": {"breaks": [30]}},
+ {"type": "panel", "name": "P9", "width": 24, "length": 20, "fit_params": {"seam_left": "lap"}},
+ {"type": "panel", "name": "P10", "width": 24, "length": 20, "fit_params": {"miter": 3, "breaks": [10]}},
+ {"type": "panel", "name": "P11", "width": 30, "length": 20, "end_a": "s_and_drive", "fit_params": {"seam_right": "Pocket", "breaks": [15]}, "cutouts": [{"shape": "circle", "x": 8, "y": 10, "dia": 4}, {"shape": "rect", "x": 22, "y": 10, "w": 4, "h": 3}]},
+ {"type": "panel", "name": "P12", "width": 30, "length": 20, "end_a": "s_and_drive", "end_b": "s_and_drive", "fit_params": {"breaks": [29.2]}},
+ {"type": "panel", "name": "P13", "width": 20, "length": 15, "end_a": "s_and_drive", "cutouts": [{"shape": "circle", "x": 1, "y": 5, "dia": 4}]}
+]}

@@ -1,0 +1,13 @@
+{"job": "G2-13", "dxf": true, "notes": true,
+ "items": [
+  {"type": "round_three_way", "name": "TW1", "fit_params": {"dia": 18, "dia_left": 8, "angle_left": 40}},
+  {"type": "round_three_way", "name": "TW2", "length": 20, "end_b": "s_and_drive", "fit_params": {"dia": 20, "dia_left": 8, "dia_center": 10, "dia_right": 7, "angle_left": 45, "angle_right": 50, "angle_center": 5}},
+  {"type": "round_three_way", "name": "TW3", "qty": 2, "end_a": "s_and_drive", "fit_params": {"dia": 16, "dia_left": 7, "angle_left": 45, "trunk": 2.5, "join_end": "drive"}},
+  {"type": "round_three_way", "name": "TW4", "fit_params": {"dia": 16, "dia_left": 7, "angle_left": 40, "angle_center": 45}},
+  {"type": "round_three_way", "name": "TW5", "fit_params": {"dia": 16, "dia_left": 7, "angle_left": 40, "trunk": -1}},
+  {"type": "round_three_way", "name": "TW6", "fit_params": {"dia_left": 7, "angle_left": 40}},
+  {"type": "round_three_way", "name": "TW7", "fit_params": {"dia": 16, "dia_left": 7, "dia_center": 0, "angle_left": 40}},
+  {"type": "round_three_way", "name": "TW8", "length": 8, "fit_params": {"dia": 16, "dia_left": 7, "angle_left": 30}},
+  {"type": "round_three_way", "name": "TW9", "fit_params": {"dia": 16, "dia_left": 7, "angle_left": 3, "angle_center": 0}},
+  {"type": "round_three_way", "name": "TW10", "fit_params": {"dia": 16, "dia_left": 7, "angle_left": 40, "length_center": 14, "length_left": -2}}
+ ]}

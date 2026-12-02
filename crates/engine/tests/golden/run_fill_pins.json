@@ -1,0 +1,244 @@
+{
+ "job": "FL-2",
+ "items": [
+  {
+   "name": "G-01",
+   "blanks": [
+    {
+     "name": "G-01 #1 BLANK",
+     "closed": true,
+     "outline": [
+      {
+       "t": "L",
+       "a": [
+        0,
+        0
+       ],
+       "b": [
+        30.0,
+        0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        30.0,
+        0
+       ],
+       "b": [
+        30.0,
+        30.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        30.0,
+        30.0
+       ],
+       "b": [
+        0,
+        30.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        0,
+        30.0
+       ],
+       "b": [
+        0,
+        0
+       ]
+      }
+     ],
+     "bend_lines": [],
+     "meta": {
+      "copy": 1
+     },
+     "item": {
+      "name": "G-01",
+      "width": 30.0,
+      "depth": 0.0,
+      "length": 30.0,
+      "gauge": "24",
+      "gauge_table": "GALVANIZED",
+      "material": "galvanized",
+      "seam": "none",
+      "qty": 1,
+      "end_a": "raw",
+      "end_b": "raw",
+      "fitting": "Blank"
+     }
+    }
+   ],
+   "warnings": []
+  },
+  {
+   "name": "G-02",
+   "blanks": [
+    {
+     "name": "G-02 #1 BLANK",
+     "closed": true,
+     "outline": [
+      {
+       "t": "L",
+       "a": [
+        0,
+        0
+       ],
+       "b": [
+        20.0,
+        0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        20.0,
+        0
+       ],
+       "b": [
+        20.0,
+        20.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        20.0,
+        20.0
+       ],
+       "b": [
+        0,
+        20.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        0,
+        20.0
+       ],
+       "b": [
+        0,
+        0
+       ]
+      }
+     ],
+     "bend_lines": [],
+     "meta": {
+      "copy": 1
+     },
+     "item": {
+      "name": "G-02",
+      "width": 20.0,
+      "depth": 0.0,
+      "length": 20.0,
+      "gauge": "24",
+      "gauge_table": "GALVANIZED",
+      "material": "galvanized",
+      "seam": "none",
+      "qty": 1,
+      "end_a": "raw",
+      "end_b": "raw",
+      "fitting": "Blank"
+     }
+    }
+   ],
+   "warnings": []
+  }
+ ],
+ "run": {
+  "notes": [
+   "G-01: 1 blank(s), blank 30 x 30",
+   "G-02: 1 blank(s), blank 20 x 20",
+   "FILLER TAB #2 BLANK: its sheet is gone - placed automatically",
+   "FILLER GONE #1 BLANK: no longer in the filler list - left out",
+   "FILLER PLATE 4 #3 BLANK: no longer fits where it was put - placed automatically",
+   "FILLER PLATE 4 #1 BLANK: its place could not be read - placed automatically",
+   "filler parts nested into scrap: 2 x PLATE 4, 2 x TAB (no sheet made longer)",
+   "metal weight: 10.8 lb (blanks, w/ allowances)"
+  ],
+  "item_errors": [],
+  "gauge": "24",
+  "material": "galvanized",
+  "coil_width": 60.0,
+  "pieces": [
+   "G-01 #1 BLANK",
+   "G-02 #1 BLANK",
+   "FILLER PLATE 4 #2 BLANK",
+   "FILLER TAB #1 BLANK",
+   "FILLER PLATE 4 #3 BLANK",
+   "FILLER TAB #2 BLANK"
+  ],
+  "report": "sheet 1: 6 piece(s), 30.25\" of coil, 74% utilisation",
+  "sheets": [
+   {
+    "stock": [
+     "galvanized",
+     "24"
+    ],
+    "separation_x": 30.25,
+    "coil_edge_seps": [],
+    "coil_height": null,
+    "remnant": null,
+    "placements": [
+     [
+      "G-01 #1 BLANK",
+      0.125,
+      0.125,
+      0,
+      0
+     ],
+     [
+      "G-02 #1 BLANK",
+      0.125,
+      30.375,
+      0,
+      0
+     ],
+     [
+      "FILLER PLATE 4 #2 BLANK",
+      22.0,
+      32.0,
+      0,
+      0
+     ],
+     [
+      "FILLER TAB #1 BLANK",
+      26.0,
+      40.0,
+      90,
+      1
+     ],
+     [
+      "FILLER PLATE 4 #3 BLANK",
+      0.25,
+      50.75,
+      0,
+      0
+     ],
+     [
+      "FILLER TAB #2 BLANK",
+      0.25,
+      55.25,
+      0,
+      0
+     ]
+    ]
+   }
+  ],
+  "programs": [
+   [
+    "FL-2-001.cnc",
+    "G90\nG70\nF250\nG00X0.125Y0.125\nM03\nG01X0.125Y30.125\nG01X30.125Y30.125\nG01X30.125Y0.125\nG01X0.125Y0.125\nM05\nG00X0.125Y30.375\nM03\nG01X0.125Y50.375\nG01X20.125Y50.375\nG01X20.125Y30.375\nG01X0.125Y30.375\nM05\nG00X22.000Y32.000\nM03\nG01X22.000Y36.000\nG01X26.000Y36.000\nG01X26.000Y32.000\nG01X22.000Y32.000\nM05\nG00X26.000Y40.000\nM03\nG01X26.000Y43.000\nG01X28.000Y43.000\nG01X28.000Y40.000\nG01X26.000Y40.000\nM05\nG00X0.250Y50.750\nM03\nG01X0.250Y54.750\nG01X4.250Y54.750\nG01X4.250Y50.750\nG01X0.250Y50.750\nM05\nG00X0.250Y55.250\nM03\nG01X0.250Y57.250\nG01X3.250Y57.250\nG01X3.250Y55.250\nG01X0.250Y55.250\nM05\nG00X30.250Y0.000\nM03\nG01X30.250Y60.000\nM05\nG00X120.000Y0.000\nM30\n"
+   ]
+  ],
+  "post_notes": [],
+  "dxfs": [
+   "0\nSECTION\n2\nHEADER\n9\n$ACADVER\n1\nAC1009\n9\n$INSUNITS\n70\n1\n9\n$MEASUREMENT\n70\n0\n9\n$EXTMIN\n10\n0.125000\n20\n0.125000\n30\n0.0\n9\n$EXTMAX\n10\n30.125000\n20\n57.250000\n30\n0.0\n0\nENDSEC\n0\nSECTION\n2\nTABLES\n0\nTABLE\n2\nLAYER\n70\n6\n0\nLAYER\n2\nOUTER_PROFILES\n70\n0\n62\n7\n6\nCONTINUOUS\n0\nLAYER\n2\nINTERIOR_PROFILES\n70\n0\n62\n1\n6\nCONTINUOUS\n0\nLAYER\n2\nBEND_UP\n70\n0\n62\n3\n6\nCONTINUOUS\n0\nLAYER\n2\nBEND_DOWN\n70\n0\n62\n5\n6\nCONTINUOUS\n0\nLAYER\n2\nETCH\n70\n0\n62\n6\n6\nCONTINUOUS\n0\nLAYER\n2\nTEXT\n70\n0\n62\n2\n6\nCONTINUOUS\n0\nENDTAB\n0\nENDSEC\n0\nSECTION\n2\nENTITIES\n0\nLINE\n8\nOUTER_PROFILES\n10\n0.125000\n20\n0.125000\n30\n0.0\n11\n0.125000\n21\n30.125000\n31\n0.0\n0\nLINE\n8\nOUTER_PROFILES\n10\n0.125000\n20\n30.125000\n30\n0.0\n11\n30.125000\n21\n30.125000\n31\n0.0\n0\nLINE\n8\nOUTER_PROFILES\n10\n30.125000\n20\n30.125000\n30\n0.0\n11\n30.125000\n21\n0.125000\n31\n0.0\n0\nLINE\n8\nOUTER_PROFILES\n10\n30.125000\n20\n0.125000\n30\n0.0\n11\n0.125000\n21\n0.125000\n31\n0.0\n0\nLINE\n8\nOUTER_PROFILES\n10\n0.125000\n20\n30.375000\n30\n0.0\n11\n0.125000\n21\n50.375000\n31\n0.0\n0\nLINE\n8\nOUTER_PROFILES\n10\n0.125000\n20\n50.375000\n30\n0.0\n11\n20.125000\n21\n50.375000\n31\n0.0\n0\nLINE\n8\nOUTER_PROFILES\n10\n20.125000\n20\n50.375000\n30\n0.0\n11\n20.125000\n21\n30.375000\n31\n0.0\n0\nLINE\n8\nOUTER_PROFILES\n10\n20.125000\n20\n30.375000\n30\n0.0\n11\n0.125000\n21\n30.375000\n31\n0.0\n0\nLINE\n8\nOUTER_PROFILES\n10\n22.000000\n20\n32.000000\n30\n0.0\n11\n22.000000\n21\n36.000000\n31\n0.0\n0\nLINE\n8\nOUTER_PROFILES\n10\n22.000000\n20\n36.000000\n30\n0.0\n11\n26.000000\n21\n36.000000\n31\n0.0\n0\nLINE\n8\nOUTER_PROFILES\n10\n26.000000\n20\n36.000000\n30\n0.0\n11\n26.000000\n21\n32.000000\n31\n0.0\n0\nLINE\n8\nOUTER_PROFILES\n10\n26.000000\n20\n32.000000\n30\n0.0\n11\n22.000000\n21\n32.000000\n31\n0.0\n0\nLINE\n8\nOUTER_PROFILES\n10\n26.000000\n20\n40.000000\n30\n0.0\n11\n26.000000\n21\n43.000000\n31\n0.0\n0\nLINE\n8\nOUTER_PROFILES\n10\n26.000000\n20\n43.000000\n30\n0.0\n11\n28.000000\n21\n43.000000\n31\n0.0\n0\nLINE\n8\nOUTER_PROFILES\n10\n28.000000\n20\n43.000000\n30\n0.0\n11\n28.000000\n21\n40.000000\n31\n0.0\n0\nLINE\n8\nOUTER_PROFILES\n10\n28.000000\n20\n40.000000\n30\n0.0\n11\n26.000000\n21\n40.000000\n31\n0.0\n0\nLINE\n8\nOUTER_PROFILES\n10\n0.250000\n20\n50.750000\n30\n0.0\n11\n0.250000\n21\n54.750000\n31\n0.0\n0\nLINE\n8\nOUTER_PROFILES\n10\n0.250000\n20\n54.750000\n30\n0.0\n11\n4.250000\n21\n54.750000\n31\n0.0\n0\nLINE\n8\nOUTER_PROFILES\n10\n4.250000\n20\n54.750000\n30\n0.0\n11\n4.250000\n21\n50.750000\n31\n0.0\n0\nLINE\n8\nOUTER_PROFILES\n10\n4.250000\n20\n50.750000\n30\n0.0\n11\n0.250000\n21\n50.750000\n31\n0.0\n0\nLINE\n8\nOUTER_PROFILES\n10\n0.250000\n20\n55.250000\n30\n0.0\n11\n0.250000\n21\n57.250000\n31\n0.0\n0\nLINE\n8\nOUTER_PROFILES\n10\n0.250000\n20\n57.250000\n30\n0.0\n11\n3.250000\n21\n57.250000\n31\n0.0\n0\nLINE\n8\nOUTER_PROFILES\n10\n3.250000\n20\n57.250000\n30\n0.0\n11\n3.250000\n21\n55.250000\n31\n0.0\n0\nLINE\n8\nOUTER_PROFILES\n10\n3.250000\n20\n55.250000\n30\n0.0\n11\n0.250000\n21\n55.250000\n31\n0.0\n0\nENDSEC\n0\nEOF\n"
+  ]
+ }
+}

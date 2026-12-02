@@ -1,0 +1,4873 @@
+{
+ "job": "CB-1",
+ "items": [
+  {
+   "name": "CB1",
+   "blanks": [
+    {
+     "name": "CB1 #1 W-WALL1",
+     "closed": true,
+     "outline": [
+      {
+       "t": "L",
+       "a": [
+        0.0,
+        5.0
+       ],
+       "b": [
+        1.0,
+        5.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        1.0,
+        5.0
+       ],
+       "b": [
+        3.0,
+        3.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        3.0,
+        3.0
+       ],
+       "b": [
+        15.0,
+        3.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        15.0,
+        3.0
+       ],
+       "b": [
+        18.0,
+        0.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        18.0,
+        0.0
+       ],
+       "b": [
+        18.0,
+        46.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        18.0,
+        46.0
+       ],
+       "b": [
+        15.0,
+        43.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        15.0,
+        43.0
+       ],
+       "b": [
+        3.0,
+        43.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        3.0,
+        43.0
+       ],
+       "b": [
+        1.0,
+        41.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        1.0,
+        41.0
+       ],
+       "b": [
+        0.0,
+        41.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        0.0,
+        41.0
+       ],
+       "b": [
+        0.0,
+        5.0
+       ]
+      }
+     ],
+     "bend_lines": [
+      [
+       1.0,
+       5.0,
+       1.0,
+       41.0
+      ],
+      [
+       3.0,
+       3.0,
+       3.0,
+       43.0
+      ],
+      [
+       15.0,
+       3.0,
+       15.0,
+       43.0
+      ]
+     ],
+     "meta": {
+      "drive_on": "depth",
+      "conn_side": "both",
+      "conn_role": "both",
+      "copy": 1
+     },
+     "item": {
+      "name": "CB1",
+      "width": 40.0,
+      "depth": 30.0,
+      "length": 0.0,
+      "gauge": "24",
+      "gauge_table": "GALVANIZED",
+      "material": "galvanized",
+      "seam": "butt_weld",
+      "qty": 1,
+      "end_a": "raw",
+      "end_b": "raw",
+      "fitting": "Curb"
+     }
+    },
+    {
+     "name": "CB1 #1 W-WALL2",
+     "closed": true,
+     "outline": [
+      {
+       "t": "L",
+       "a": [
+        0.0,
+        5.0
+       ],
+       "b": [
+        1.0,
+        5.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        1.0,
+        5.0
+       ],
+       "b": [
+        3.0,
+        3.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        3.0,
+        3.0
+       ],
+       "b": [
+        15.0,
+        3.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        15.0,
+        3.0
+       ],
+       "b": [
+        18.0,
+        0.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        18.0,
+        0.0
+       ],
+       "b": [
+        18.0,
+        46.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        18.0,
+        46.0
+       ],
+       "b": [
+        15.0,
+        43.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        15.0,
+        43.0
+       ],
+       "b": [
+        3.0,
+        43.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        3.0,
+        43.0
+       ],
+       "b": [
+        1.0,
+        41.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        1.0,
+        41.0
+       ],
+       "b": [
+        0.0,
+        41.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        0.0,
+        41.0
+       ],
+       "b": [
+        0.0,
+        5.0
+       ]
+      }
+     ],
+     "bend_lines": [
+      [
+       1.0,
+       5.0,
+       1.0,
+       41.0
+      ],
+      [
+       3.0,
+       3.0,
+       3.0,
+       43.0
+      ],
+      [
+       15.0,
+       3.0,
+       15.0,
+       43.0
+      ]
+     ],
+     "meta": {
+      "drive_on": "depth",
+      "conn_side": "both",
+      "conn_role": "both",
+      "copy": 1
+     },
+     "item": {
+      "name": "CB1",
+      "width": 40.0,
+      "depth": 30.0,
+      "length": 0.0,
+      "gauge": "24",
+      "gauge_table": "GALVANIZED",
+      "material": "galvanized",
+      "seam": "butt_weld",
+      "qty": 1,
+      "end_a": "raw",
+      "end_b": "raw",
+      "fitting": "Curb"
+     }
+    },
+    {
+     "name": "CB1 #1 D-WALL1",
+     "closed": true,
+     "outline": [
+      {
+       "t": "L",
+       "a": [
+        0.0,
+        5.0
+       ],
+       "b": [
+        1.0,
+        5.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        1.0,
+        5.0
+       ],
+       "b": [
+        3.0,
+        3.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        3.0,
+        3.0
+       ],
+       "b": [
+        15.0,
+        3.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        15.0,
+        3.0
+       ],
+       "b": [
+        18.0,
+        0.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        18.0,
+        0.0
+       ],
+       "b": [
+        18.0,
+        36.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        18.0,
+        36.0
+       ],
+       "b": [
+        15.0,
+        33.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        15.0,
+        33.0
+       ],
+       "b": [
+        3.0,
+        33.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        3.0,
+        33.0
+       ],
+       "b": [
+        1.0,
+        31.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        1.0,
+        31.0
+       ],
+       "b": [
+        0.0,
+        31.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        0.0,
+        31.0
+       ],
+       "b": [
+        0.0,
+        5.0
+       ]
+      }
+     ],
+     "bend_lines": [
+      [
+       1.0,
+       5.0,
+       1.0,
+       31.0
+      ],
+      [
+       3.0,
+       3.0,
+       3.0,
+       33.0
+      ],
+      [
+       15.0,
+       3.0,
+       15.0,
+       33.0
+      ]
+     ],
+     "meta": {
+      "drive_on": "depth",
+      "conn_side": "both",
+      "conn_role": "both",
+      "copy": 1
+     },
+     "item": {
+      "name": "CB1",
+      "width": 40.0,
+      "depth": 30.0,
+      "length": 0.0,
+      "gauge": "24",
+      "gauge_table": "GALVANIZED",
+      "material": "galvanized",
+      "seam": "butt_weld",
+      "qty": 1,
+      "end_a": "raw",
+      "end_b": "raw",
+      "fitting": "Curb"
+     }
+    },
+    {
+     "name": "CB1 #1 D-WALL2",
+     "closed": true,
+     "outline": [
+      {
+       "t": "L",
+       "a": [
+        0.0,
+        5.0
+       ],
+       "b": [
+        1.0,
+        5.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        1.0,
+        5.0
+       ],
+       "b": [
+        3.0,
+        3.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        3.0,
+        3.0
+       ],
+       "b": [
+        15.0,
+        3.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        15.0,
+        3.0
+       ],
+       "b": [
+        18.0,
+        0.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        18.0,
+        0.0
+       ],
+       "b": [
+        18.0,
+        36.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        18.0,
+        36.0
+       ],
+       "b": [
+        15.0,
+        33.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        15.0,
+        33.0
+       ],
+       "b": [
+        3.0,
+        33.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        3.0,
+        33.0
+       ],
+       "b": [
+        1.0,
+        31.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        1.0,
+        31.0
+       ],
+       "b": [
+        0.0,
+        31.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        0.0,
+        31.0
+       ],
+       "b": [
+        0.0,
+        5.0
+       ]
+      }
+     ],
+     "bend_lines": [
+      [
+       1.0,
+       5.0,
+       1.0,
+       31.0
+      ],
+      [
+       3.0,
+       3.0,
+       3.0,
+       33.0
+      ],
+      [
+       15.0,
+       3.0,
+       15.0,
+       33.0
+      ]
+     ],
+     "meta": {
+      "drive_on": "depth",
+      "conn_side": "both",
+      "conn_role": "both",
+      "copy": 1
+     },
+     "item": {
+      "name": "CB1",
+      "width": 40.0,
+      "depth": 30.0,
+      "length": 0.0,
+      "gauge": "24",
+      "gauge_table": "GALVANIZED",
+      "material": "galvanized",
+      "seam": "butt_weld",
+      "qty": 1,
+      "end_a": "raw",
+      "end_b": "raw",
+      "fitting": "Curb"
+     }
+    }
+   ],
+   "warnings": [
+    "FIRST ARTICLE: curb is new geometry - checked against real cut parts (46 x 46 and 28.5 x 28.5, 3 / 12 / 2 / 1); verify the first cut on any other proportions or gauge before production.",
+    "unverified shop standard: curb block"
+   ],
+   "notes": [
+    "Curb 40 x 30 (wall lengths at the fold lines - ID or OD is the job's call), wall 12, base flange 3 OUT, top flange 2 IN, return 1 UP; four walls mitred (45-deg clips at the flanges, wall ends square) and WELDED at the corners",
+    "Top opening 36 x 26 inside the return; flat per wall 18 wide - no bend allowance (the shop's flat)"
+   ],
+   "dxf": "0\r\nSECTION\r\n2\r\nHEADER\r\n9\r\n$ACADVER\r\n1\r\nAC1009\r\n9\r\n$INSUNITS\r\n70\r\n1\r\n9\r\n$MEASUREMENT\r\n70\r\n0\r\n9\r\n$EXTMIN\r\n10\r\n0.000000\r\n20\r\n0.000000\r\n30\r\n0.0\r\n9\r\n$EXTMAX\r\n10\r\n78.000000\r\n20\r\n46.000000\r\n30\r\n0.0\r\n0\r\nENDSEC\r\n0\r\nSECTION\r\n2\r\nTABLES\r\n0\r\nTABLE\r\n2\r\nLAYER\r\n70\r\n3\r\n0\r\nLAYER\r\n2\r\nCUT\r\n70\r\n0\r\n62\r\n7\r\n6\r\nCONTINUOUS\r\n0\r\nLAYER\r\n2\r\nBEND\r\n70\r\n0\r\n62\r\n3\r\n6\r\nCONTINUOUS\r\n0\r\nLAYER\r\n2\r\nTEXT\r\n70\r\n0\r\n62\r\n2\r\n6\r\nCONTINUOUS\r\n0\r\nENDTAB\r\n0\r\nENDSEC\r\n0\r\nSECTION\r\n2\r\nENTITIES\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n0.000000\r\n20\r\n5.000000\r\n30\r\n0.0\r\n11\r\n1.000000\r\n21\r\n5.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n1.000000\r\n20\r\n5.000000\r\n30\r\n0.0\r\n11\r\n3.000000\r\n21\r\n3.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n3.000000\r\n20\r\n3.000000\r\n30\r\n0.0\r\n11\r\n15.000000\r\n21\r\n3.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n15.000000\r\n20\r\n3.000000\r\n30\r\n0.0\r\n11\r\n18.000000\r\n21\r\n0.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n18.000000\r\n20\r\n0.000000\r\n30\r\n0.0\r\n11\r\n18.000000\r\n21\r\n46.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n18.000000\r\n20\r\n46.000000\r\n30\r\n0.0\r\n11\r\n15.000000\r\n21\r\n43.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n15.000000\r\n20\r\n43.000000\r\n30\r\n0.0\r\n11\r\n3.000000\r\n21\r\n43.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n3.000000\r\n20\r\n43.000000\r\n30\r\n0.0\r\n11\r\n1.000000\r\n21\r\n41.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n1.000000\r\n20\r\n41.000000\r\n30\r\n0.0\r\n11\r\n0.000000\r\n21\r\n41.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n0.000000\r\n20\r\n41.000000\r\n30\r\n0.0\r\n11\r\n0.000000\r\n21\r\n5.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nBEND\r\n10\r\n1.000000\r\n20\r\n5.000000\r\n30\r\n0.0\r\n11\r\n1.000000\r\n21\r\n41.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nBEND\r\n10\r\n3.000000\r\n20\r\n3.000000\r\n30\r\n0.0\r\n11\r\n3.000000\r\n21\r\n43.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nBEND\r\n10\r\n15.000000\r\n20\r\n3.000000\r\n30\r\n0.0\r\n11\r\n15.000000\r\n21\r\n43.000000\r\n31\r\n0.0\r\n0\r\nTEXT\r\n8\r\nTEXT\r\n10\r\n0.000000\r\n20\r\n-0.750000\r\n30\r\n0.0\r\n40\r\n0.250000\r\n1\r\nCB1 #1 W-WALL1\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n20.000000\r\n20\r\n5.000000\r\n30\r\n0.0\r\n11\r\n21.000000\r\n21\r\n5.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n21.000000\r\n20\r\n5.000000\r\n30\r\n0.0\r\n11\r\n23.000000\r\n21\r\n3.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n23.000000\r\n20\r\n3.000000\r\n30\r\n0.0\r\n11\r\n35.000000\r\n21\r\n3.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n35.000000\r\n20\r\n3.000000\r\n30\r\n0.0\r\n11\r\n38.000000\r\n21\r\n0.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n38.000000\r\n20\r\n0.000000\r\n30\r\n0.0\r\n11\r\n38.000000\r\n21\r\n46.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n38.000000\r\n20\r\n46.000000\r\n30\r\n0.0\r\n11\r\n35.000000\r\n21\r\n43.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n35.000000\r\n20\r\n43.000000\r\n30\r\n0.0\r\n11\r\n23.000000\r\n21\r\n43.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n23.000000\r\n20\r\n43.000000\r\n30\r\n0.0\r\n11\r\n21.000000\r\n21\r\n41.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n21.000000\r\n20\r\n41.000000\r\n30\r\n0.0\r\n11\r\n20.000000\r\n21\r\n41.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n20.000000\r\n20\r\n41.000000\r\n30\r\n0.0\r\n11\r\n20.000000\r\n21\r\n5.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nBEND\r\n10\r\n21.000000\r\n20\r\n5.000000\r\n30\r\n0.0\r\n11\r\n21.000000\r\n21\r\n41.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nBEND\r\n10\r\n23.000000\r\n20\r\n3.000000\r\n30\r\n0.0\r\n11\r\n23.000000\r\n21\r\n43.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nBEND\r\n10\r\n35.000000\r\n20\r\n3.000000\r\n30\r\n0.0\r\n11\r\n35.000000\r\n21\r\n43.000000\r\n31\r\n0.0\r\n0\r\nTEXT\r\n8\r\nTEXT\r\n10\r\n20.000000\r\n20\r\n-0.750000\r\n30\r\n0.0\r\n40\r\n0.250000\r\n1\r\nCB1 #1 W-WALL2\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n40.000000\r\n20\r\n5.000000\r\n30\r\n0.0\r\n11\r\n41.000000\r\n21\r\n5.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n41.000000\r\n20\r\n5.000000\r\n30\r\n0.0\r\n11\r\n43.000000\r\n21\r\n3.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n43.000000\r\n20\r\n3.000000\r\n30\r\n0.0\r\n11\r\n55.000000\r\n21\r\n3.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n55.000000\r\n20\r\n3.000000\r\n30\r\n0.0\r\n11\r\n58.000000\r\n21\r\n0.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n58.000000\r\n20\r\n0.000000\r\n30\r\n0.0\r\n11\r\n58.000000\r\n21\r\n36.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n58.000000\r\n20\r\n36.000000\r\n30\r\n0.0\r\n11\r\n55.000000\r\n21\r\n33.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n55.000000\r\n20\r\n33.000000\r\n30\r\n0.0\r\n11\r\n43.000000\r\n21\r\n33.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n43.000000\r\n20\r\n33.000000\r\n30\r\n0.0\r\n11\r\n41.000000\r\n21\r\n31.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n41.000000\r\n20\r\n31.000000\r\n30\r\n0.0\r\n11\r\n40.000000\r\n21\r\n31.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n40.000000\r\n20\r\n31.000000\r\n30\r\n0.0\r\n11\r\n40.000000\r\n21\r\n5.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nBEND\r\n10\r\n41.000000\r\n20\r\n5.000000\r\n30\r\n0.0\r\n11\r\n41.000000\r\n21\r\n31.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nBEND\r\n10\r\n43.000000\r\n20\r\n3.000000\r\n30\r\n0.0\r\n11\r\n43.000000\r\n21\r\n33.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nBEND\r\n10\r\n55.000000\r\n20\r\n3.000000\r\n30\r\n0.0\r\n11\r\n55.000000\r\n21\r\n33.000000\r\n31\r\n0.0\r\n0\r\nTEXT\r\n8\r\nTEXT\r\n10\r\n40.000000\r\n20\r\n-0.750000\r\n30\r\n0.0\r\n40\r\n0.250000\r\n1\r\nCB1 #1 D-WALL1\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n60.000000\r\n20\r\n5.000000\r\n30\r\n0.0\r\n11\r\n61.000000\r\n21\r\n5.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n61.000000\r\n20\r\n5.000000\r\n30\r\n0.0\r\n11\r\n63.000000\r\n21\r\n3.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n63.000000\r\n20\r\n3.000000\r\n30\r\n0.0\r\n11\r\n75.000000\r\n21\r\n3.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n75.000000\r\n20\r\n3.000000\r\n30\r\n0.0\r\n11\r\n78.000000\r\n21\r\n0.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n78.000000\r\n20\r\n0.000000\r\n30\r\n0.0\r\n11\r\n78.000000\r\n21\r\n36.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n78.000000\r\n20\r\n36.000000\r\n30\r\n0.0\r\n11\r\n75.000000\r\n21\r\n33.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n75.000000\r\n20\r\n33.000000\r\n30\r\n0.0\r\n11\r\n63.000000\r\n21\r\n33.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n63.000000\r\n20\r\n33.000000\r\n30\r\n0.0\r\n11\r\n61.000000\r\n21\r\n31.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n61.000000\r\n20\r\n31.000000\r\n30\r\n0.0\r\n11\r\n60.000000\r\n21\r\n31.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n60.000000\r\n20\r\n31.000000\r\n30\r\n0.0\r\n11\r\n60.000000\r\n21\r\n5.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nBEND\r\n10\r\n61.000000\r\n20\r\n5.000000\r\n30\r\n0.0\r\n11\r\n61.000000\r\n21\r\n31.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nBEND\r\n10\r\n63.000000\r\n20\r\n3.000000\r\n30\r\n0.0\r\n11\r\n63.000000\r\n21\r\n33.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nBEND\r\n10\r\n75.000000\r\n20\r\n3.000000\r\n30\r\n0.0\r\n11\r\n75.000000\r\n21\r\n33.000000\r\n31\r\n0.0\r\n0\r\nTEXT\r\n8\r\nTEXT\r\n10\r\n60.000000\r\n20\r\n-0.750000\r\n30\r\n0.0\r\n40\r\n0.250000\r\n1\r\nCB1 #1 D-WALL2\r\n0\r\nENDSEC\r\n0\r\nEOF\r\n"
+  },
+  {
+   "name": "CB2",
+   "blanks": [
+    {
+     "name": "CB2 #1 W-WALL1",
+     "closed": true,
+     "outline": [
+      {
+       "t": "L",
+       "a": [
+        0.0,
+        3.5
+       ],
+       "b": [
+        1.5,
+        2.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        1.5,
+        2.0
+       ],
+       "b": [
+        11.5,
+        2.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        11.5,
+        2.0
+       ],
+       "b": [
+        13.5,
+        0.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        13.5,
+        0.0
+       ],
+       "b": [
+        13.5,
+        36.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        13.5,
+        36.0
+       ],
+       "b": [
+        11.5,
+        34.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        11.5,
+        34.0
+       ],
+       "b": [
+        1.5,
+        34.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        1.5,
+        34.0
+       ],
+       "b": [
+        0.0,
+        32.5
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        0.0,
+        32.5
+       ],
+       "b": [
+        0.0,
+        3.5
+       ]
+      }
+     ],
+     "bend_lines": [
+      [
+       1.5,
+       2.0,
+       1.5,
+       34.0
+      ],
+      [
+       11.5,
+       2.0,
+       11.5,
+       34.0
+      ]
+     ],
+     "meta": {
+      "drive_on": "depth",
+      "conn_side": "both",
+      "conn_role": "both",
+      "copy": 1
+     },
+     "item": {
+      "name": "CB2",
+      "width": 32.0,
+      "depth": 24.0,
+      "length": 0.0,
+      "gauge": "24",
+      "gauge_table": "GALVANIZED",
+      "material": "galvanized",
+      "seam": "butt_weld",
+      "qty": 2,
+      "end_a": "raw",
+      "end_b": "raw",
+      "fitting": "Curb"
+     }
+    },
+    {
+     "name": "CB2 #1 W-WALL2",
+     "closed": true,
+     "outline": [
+      {
+       "t": "L",
+       "a": [
+        0.0,
+        3.5
+       ],
+       "b": [
+        1.5,
+        2.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        1.5,
+        2.0
+       ],
+       "b": [
+        11.5,
+        2.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        11.5,
+        2.0
+       ],
+       "b": [
+        13.5,
+        0.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        13.5,
+        0.0
+       ],
+       "b": [
+        13.5,
+        36.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        13.5,
+        36.0
+       ],
+       "b": [
+        11.5,
+        34.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        11.5,
+        34.0
+       ],
+       "b": [
+        1.5,
+        34.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        1.5,
+        34.0
+       ],
+       "b": [
+        0.0,
+        32.5
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        0.0,
+        32.5
+       ],
+       "b": [
+        0.0,
+        3.5
+       ]
+      }
+     ],
+     "bend_lines": [
+      [
+       1.5,
+       2.0,
+       1.5,
+       34.0
+      ],
+      [
+       11.5,
+       2.0,
+       11.5,
+       34.0
+      ]
+     ],
+     "meta": {
+      "drive_on": "depth",
+      "conn_side": "both",
+      "conn_role": "both",
+      "copy": 1
+     },
+     "item": {
+      "name": "CB2",
+      "width": 32.0,
+      "depth": 24.0,
+      "length": 0.0,
+      "gauge": "24",
+      "gauge_table": "GALVANIZED",
+      "material": "galvanized",
+      "seam": "butt_weld",
+      "qty": 2,
+      "end_a": "raw",
+      "end_b": "raw",
+      "fitting": "Curb"
+     }
+    },
+    {
+     "name": "CB2 #1 D-WALL1",
+     "closed": true,
+     "outline": [
+      {
+       "t": "L",
+       "a": [
+        0.0,
+        3.5
+       ],
+       "b": [
+        1.5,
+        2.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        1.5,
+        2.0
+       ],
+       "b": [
+        11.5,
+        2.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        11.5,
+        2.0
+       ],
+       "b": [
+        13.5,
+        0.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        13.5,
+        0.0
+       ],
+       "b": [
+        13.5,
+        28.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        13.5,
+        28.0
+       ],
+       "b": [
+        11.5,
+        26.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        11.5,
+        26.0
+       ],
+       "b": [
+        1.5,
+        26.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        1.5,
+        26.0
+       ],
+       "b": [
+        0.0,
+        24.5
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        0.0,
+        24.5
+       ],
+       "b": [
+        0.0,
+        3.5
+       ]
+      }
+     ],
+     "bend_lines": [
+      [
+       1.5,
+       2.0,
+       1.5,
+       26.0
+      ],
+      [
+       11.5,
+       2.0,
+       11.5,
+       26.0
+      ]
+     ],
+     "meta": {
+      "drive_on": "depth",
+      "conn_side": "both",
+      "conn_role": "both",
+      "copy": 1
+     },
+     "item": {
+      "name": "CB2",
+      "width": 32.0,
+      "depth": 24.0,
+      "length": 0.0,
+      "gauge": "24",
+      "gauge_table": "GALVANIZED",
+      "material": "galvanized",
+      "seam": "butt_weld",
+      "qty": 2,
+      "end_a": "raw",
+      "end_b": "raw",
+      "fitting": "Curb"
+     }
+    },
+    {
+     "name": "CB2 #1 D-WALL2",
+     "closed": true,
+     "outline": [
+      {
+       "t": "L",
+       "a": [
+        0.0,
+        3.5
+       ],
+       "b": [
+        1.5,
+        2.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        1.5,
+        2.0
+       ],
+       "b": [
+        11.5,
+        2.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        11.5,
+        2.0
+       ],
+       "b": [
+        13.5,
+        0.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        13.5,
+        0.0
+       ],
+       "b": [
+        13.5,
+        28.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        13.5,
+        28.0
+       ],
+       "b": [
+        11.5,
+        26.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        11.5,
+        26.0
+       ],
+       "b": [
+        1.5,
+        26.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        1.5,
+        26.0
+       ],
+       "b": [
+        0.0,
+        24.5
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        0.0,
+        24.5
+       ],
+       "b": [
+        0.0,
+        3.5
+       ]
+      }
+     ],
+     "bend_lines": [
+      [
+       1.5,
+       2.0,
+       1.5,
+       26.0
+      ],
+      [
+       11.5,
+       2.0,
+       11.5,
+       26.0
+      ]
+     ],
+     "meta": {
+      "drive_on": "depth",
+      "conn_side": "both",
+      "conn_role": "both",
+      "copy": 1
+     },
+     "item": {
+      "name": "CB2",
+      "width": 32.0,
+      "depth": 24.0,
+      "length": 0.0,
+      "gauge": "24",
+      "gauge_table": "GALVANIZED",
+      "material": "galvanized",
+      "seam": "butt_weld",
+      "qty": 2,
+      "end_a": "raw",
+      "end_b": "raw",
+      "fitting": "Curb"
+     }
+    },
+    {
+     "name": "CB2 #2 W-WALL1",
+     "closed": true,
+     "outline": [
+      {
+       "t": "L",
+       "a": [
+        0.0,
+        3.5
+       ],
+       "b": [
+        1.5,
+        2.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        1.5,
+        2.0
+       ],
+       "b": [
+        11.5,
+        2.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        11.5,
+        2.0
+       ],
+       "b": [
+        13.5,
+        0.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        13.5,
+        0.0
+       ],
+       "b": [
+        13.5,
+        36.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        13.5,
+        36.0
+       ],
+       "b": [
+        11.5,
+        34.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        11.5,
+        34.0
+       ],
+       "b": [
+        1.5,
+        34.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        1.5,
+        34.0
+       ],
+       "b": [
+        0.0,
+        32.5
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        0.0,
+        32.5
+       ],
+       "b": [
+        0.0,
+        3.5
+       ]
+      }
+     ],
+     "bend_lines": [
+      [
+       1.5,
+       2.0,
+       1.5,
+       34.0
+      ],
+      [
+       11.5,
+       2.0,
+       11.5,
+       34.0
+      ]
+     ],
+     "meta": {
+      "drive_on": "depth",
+      "conn_side": "both",
+      "conn_role": "both",
+      "copy": 2
+     },
+     "item": {
+      "name": "CB2",
+      "width": 32.0,
+      "depth": 24.0,
+      "length": 0.0,
+      "gauge": "24",
+      "gauge_table": "GALVANIZED",
+      "material": "galvanized",
+      "seam": "butt_weld",
+      "qty": 2,
+      "end_a": "raw",
+      "end_b": "raw",
+      "fitting": "Curb"
+     }
+    },
+    {
+     "name": "CB2 #2 W-WALL2",
+     "closed": true,
+     "outline": [
+      {
+       "t": "L",
+       "a": [
+        0.0,
+        3.5
+       ],
+       "b": [
+        1.5,
+        2.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        1.5,
+        2.0
+       ],
+       "b": [
+        11.5,
+        2.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        11.5,
+        2.0
+       ],
+       "b": [
+        13.5,
+        0.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        13.5,
+        0.0
+       ],
+       "b": [
+        13.5,
+        36.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        13.5,
+        36.0
+       ],
+       "b": [
+        11.5,
+        34.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        11.5,
+        34.0
+       ],
+       "b": [
+        1.5,
+        34.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        1.5,
+        34.0
+       ],
+       "b": [
+        0.0,
+        32.5
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        0.0,
+        32.5
+       ],
+       "b": [
+        0.0,
+        3.5
+       ]
+      }
+     ],
+     "bend_lines": [
+      [
+       1.5,
+       2.0,
+       1.5,
+       34.0
+      ],
+      [
+       11.5,
+       2.0,
+       11.5,
+       34.0
+      ]
+     ],
+     "meta": {
+      "drive_on": "depth",
+      "conn_side": "both",
+      "conn_role": "both",
+      "copy": 2
+     },
+     "item": {
+      "name": "CB2",
+      "width": 32.0,
+      "depth": 24.0,
+      "length": 0.0,
+      "gauge": "24",
+      "gauge_table": "GALVANIZED",
+      "material": "galvanized",
+      "seam": "butt_weld",
+      "qty": 2,
+      "end_a": "raw",
+      "end_b": "raw",
+      "fitting": "Curb"
+     }
+    },
+    {
+     "name": "CB2 #2 D-WALL1",
+     "closed": true,
+     "outline": [
+      {
+       "t": "L",
+       "a": [
+        0.0,
+        3.5
+       ],
+       "b": [
+        1.5,
+        2.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        1.5,
+        2.0
+       ],
+       "b": [
+        11.5,
+        2.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        11.5,
+        2.0
+       ],
+       "b": [
+        13.5,
+        0.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        13.5,
+        0.0
+       ],
+       "b": [
+        13.5,
+        28.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        13.5,
+        28.0
+       ],
+       "b": [
+        11.5,
+        26.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        11.5,
+        26.0
+       ],
+       "b": [
+        1.5,
+        26.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        1.5,
+        26.0
+       ],
+       "b": [
+        0.0,
+        24.5
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        0.0,
+        24.5
+       ],
+       "b": [
+        0.0,
+        3.5
+       ]
+      }
+     ],
+     "bend_lines": [
+      [
+       1.5,
+       2.0,
+       1.5,
+       26.0
+      ],
+      [
+       11.5,
+       2.0,
+       11.5,
+       26.0
+      ]
+     ],
+     "meta": {
+      "drive_on": "depth",
+      "conn_side": "both",
+      "conn_role": "both",
+      "copy": 2
+     },
+     "item": {
+      "name": "CB2",
+      "width": 32.0,
+      "depth": 24.0,
+      "length": 0.0,
+      "gauge": "24",
+      "gauge_table": "GALVANIZED",
+      "material": "galvanized",
+      "seam": "butt_weld",
+      "qty": 2,
+      "end_a": "raw",
+      "end_b": "raw",
+      "fitting": "Curb"
+     }
+    },
+    {
+     "name": "CB2 #2 D-WALL2",
+     "closed": true,
+     "outline": [
+      {
+       "t": "L",
+       "a": [
+        0.0,
+        3.5
+       ],
+       "b": [
+        1.5,
+        2.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        1.5,
+        2.0
+       ],
+       "b": [
+        11.5,
+        2.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        11.5,
+        2.0
+       ],
+       "b": [
+        13.5,
+        0.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        13.5,
+        0.0
+       ],
+       "b": [
+        13.5,
+        28.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        13.5,
+        28.0
+       ],
+       "b": [
+        11.5,
+        26.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        11.5,
+        26.0
+       ],
+       "b": [
+        1.5,
+        26.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        1.5,
+        26.0
+       ],
+       "b": [
+        0.0,
+        24.5
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        0.0,
+        24.5
+       ],
+       "b": [
+        0.0,
+        3.5
+       ]
+      }
+     ],
+     "bend_lines": [
+      [
+       1.5,
+       2.0,
+       1.5,
+       26.0
+      ],
+      [
+       11.5,
+       2.0,
+       11.5,
+       26.0
+      ]
+     ],
+     "meta": {
+      "drive_on": "depth",
+      "conn_side": "both",
+      "conn_role": "both",
+      "copy": 2
+     },
+     "item": {
+      "name": "CB2",
+      "width": 32.0,
+      "depth": 24.0,
+      "length": 0.0,
+      "gauge": "24",
+      "gauge_table": "GALVANIZED",
+      "material": "galvanized",
+      "seam": "butt_weld",
+      "qty": 2,
+      "end_a": "raw",
+      "end_b": "raw",
+      "fitting": "Curb"
+     }
+    }
+   ],
+   "warnings": [
+    "FIRST ARTICLE: curb is new geometry - checked against real cut parts (46 x 46 and 28.5 x 28.5, 3 / 12 / 2 / 1); verify the first cut on any other proportions or gauge before production.",
+    "unverified shop standard: curb block"
+   ],
+   "notes": [
+    "Curb 32 x 24 (wall lengths at the fold lines - ID or OD is the job's call), wall 10, base flange 2 OUT, top flange 1.5 IN, return 0 UP; four walls mitred (45-deg clips at the flanges, wall ends square) and WELDED at the corners",
+    "Top opening 29 x 21 inside the return; flat per wall 13.5 wide - no bend allowance (the shop's flat)"
+   ],
+   "dxf": "0\r\nSECTION\r\n2\r\nHEADER\r\n9\r\n$ACADVER\r\n1\r\nAC1009\r\n9\r\n$INSUNITS\r\n70\r\n1\r\n9\r\n$MEASUREMENT\r\n70\r\n0\r\n9\r\n$EXTMIN\r\n10\r\n0.000000\r\n20\r\n0.000000\r\n30\r\n0.0\r\n9\r\n$EXTMAX\r\n10\r\n122.000000\r\n20\r\n36.000000\r\n30\r\n0.0\r\n0\r\nENDSEC\r\n0\r\nSECTION\r\n2\r\nTABLES\r\n0\r\nTABLE\r\n2\r\nLAYER\r\n70\r\n3\r\n0\r\nLAYER\r\n2\r\nCUT\r\n70\r\n0\r\n62\r\n7\r\n6\r\nCONTINUOUS\r\n0\r\nLAYER\r\n2\r\nBEND\r\n70\r\n0\r\n62\r\n3\r\n6\r\nCONTINUOUS\r\n0\r\nLAYER\r\n2\r\nTEXT\r\n70\r\n0\r\n62\r\n2\r\n6\r\nCONTINUOUS\r\n0\r\nENDTAB\r\n0\r\nENDSEC\r\n0\r\nSECTION\r\n2\r\nENTITIES\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n0.000000\r\n20\r\n3.500000\r\n30\r\n0.0\r\n11\r\n1.500000\r\n21\r\n2.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n1.500000\r\n20\r\n2.000000\r\n30\r\n0.0\r\n11\r\n11.500000\r\n21\r\n2.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n11.500000\r\n20\r\n2.000000\r\n30\r\n0.0\r\n11\r\n13.500000\r\n21\r\n0.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n13.500000\r\n20\r\n0.000000\r\n30\r\n0.0\r\n11\r\n13.500000\r\n21\r\n36.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n13.500000\r\n20\r\n36.000000\r\n30\r\n0.0\r\n11\r\n11.500000\r\n21\r\n34.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n11.500000\r\n20\r\n34.000000\r\n30\r\n0.0\r\n11\r\n1.500000\r\n21\r\n34.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n1.500000\r\n20\r\n34.000000\r\n30\r\n0.0\r\n11\r\n0.000000\r\n21\r\n32.500000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n0.000000\r\n20\r\n32.500000\r\n30\r\n0.0\r\n11\r\n0.000000\r\n21\r\n3.500000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nBEND\r\n10\r\n1.500000\r\n20\r\n2.000000\r\n30\r\n0.0\r\n11\r\n1.500000\r\n21\r\n34.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nBEND\r\n10\r\n11.500000\r\n20\r\n2.000000\r\n30\r\n0.0\r\n11\r\n11.500000\r\n21\r\n34.000000\r\n31\r\n0.0\r\n0\r\nTEXT\r\n8\r\nTEXT\r\n10\r\n0.000000\r\n20\r\n-0.750000\r\n30\r\n0.0\r\n40\r\n0.250000\r\n1\r\nCB2 #1 W-WALL1\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n15.500000\r\n20\r\n3.500000\r\n30\r\n0.0\r\n11\r\n17.000000\r\n21\r\n2.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n17.000000\r\n20\r\n2.000000\r\n30\r\n0.0\r\n11\r\n27.000000\r\n21\r\n2.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n27.000000\r\n20\r\n2.000000\r\n30\r\n0.0\r\n11\r\n29.000000\r\n21\r\n0.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n29.000000\r\n20\r\n0.000000\r\n30\r\n0.0\r\n11\r\n29.000000\r\n21\r\n36.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n29.000000\r\n20\r\n36.000000\r\n30\r\n0.0\r\n11\r\n27.000000\r\n21\r\n34.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n27.000000\r\n20\r\n34.000000\r\n30\r\n0.0\r\n11\r\n17.000000\r\n21\r\n34.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n17.000000\r\n20\r\n34.000000\r\n30\r\n0.0\r\n11\r\n15.500000\r\n21\r\n32.500000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n15.500000\r\n20\r\n32.500000\r\n30\r\n0.0\r\n11\r\n15.500000\r\n21\r\n3.500000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nBEND\r\n10\r\n17.000000\r\n20\r\n2.000000\r\n30\r\n0.0\r\n11\r\n17.000000\r\n21\r\n34.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nBEND\r\n10\r\n27.000000\r\n20\r\n2.000000\r\n30\r\n0.0\r\n11\r\n27.000000\r\n21\r\n34.000000\r\n31\r\n0.0\r\n0\r\nTEXT\r\n8\r\nTEXT\r\n10\r\n15.500000\r\n20\r\n-0.750000\r\n30\r\n0.0\r\n40\r\n0.250000\r\n1\r\nCB2 #1 W-WALL2\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n31.000000\r\n20\r\n3.500000\r\n30\r\n0.0\r\n11\r\n32.500000\r\n21\r\n2.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n32.500000\r\n20\r\n2.000000\r\n30\r\n0.0\r\n11\r\n42.500000\r\n21\r\n2.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n42.500000\r\n20\r\n2.000000\r\n30\r\n0.0\r\n11\r\n44.500000\r\n21\r\n0.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n44.500000\r\n20\r\n0.000000\r\n30\r\n0.0\r\n11\r\n44.500000\r\n21\r\n28.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n44.500000\r\n20\r\n28.000000\r\n30\r\n0.0\r\n11\r\n42.500000\r\n21\r\n26.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n42.500000\r\n20\r\n26.000000\r\n30\r\n0.0\r\n11\r\n32.500000\r\n21\r\n26.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n32.500000\r\n20\r\n26.000000\r\n30\r\n0.0\r\n11\r\n31.000000\r\n21\r\n24.500000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n31.000000\r\n20\r\n24.500000\r\n30\r\n0.0\r\n11\r\n31.000000\r\n21\r\n3.500000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nBEND\r\n10\r\n32.500000\r\n20\r\n2.000000\r\n30\r\n0.0\r\n11\r\n32.500000\r\n21\r\n26.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nBEND\r\n10\r\n42.500000\r\n20\r\n2.000000\r\n30\r\n0.0\r\n11\r\n42.500000\r\n21\r\n26.000000\r\n31\r\n0.0\r\n0\r\nTEXT\r\n8\r\nTEXT\r\n10\r\n31.000000\r\n20\r\n-0.750000\r\n30\r\n0.0\r\n40\r\n0.250000\r\n1\r\nCB2 #1 D-WALL1\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n46.500000\r\n20\r\n3.500000\r\n30\r\n0.0\r\n11\r\n48.000000\r\n21\r\n2.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n48.000000\r\n20\r\n2.000000\r\n30\r\n0.0\r\n11\r\n58.000000\r\n21\r\n2.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n58.000000\r\n20\r\n2.000000\r\n30\r\n0.0\r\n11\r\n60.000000\r\n21\r\n0.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n60.000000\r\n20\r\n0.000000\r\n30\r\n0.0\r\n11\r\n60.000000\r\n21\r\n28.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n60.000000\r\n20\r\n28.000000\r\n30\r\n0.0\r\n11\r\n58.000000\r\n21\r\n26.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n58.000000\r\n20\r\n26.000000\r\n30\r\n0.0\r\n11\r\n48.000000\r\n21\r\n26.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n48.000000\r\n20\r\n26.000000\r\n30\r\n0.0\r\n11\r\n46.500000\r\n21\r\n24.500000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n46.500000\r\n20\r\n24.500000\r\n30\r\n0.0\r\n11\r\n46.500000\r\n21\r\n3.500000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nBEND\r\n10\r\n48.000000\r\n20\r\n2.000000\r\n30\r\n0.0\r\n11\r\n48.000000\r\n21\r\n26.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nBEND\r\n10\r\n58.000000\r\n20\r\n2.000000\r\n30\r\n0.0\r\n11\r\n58.000000\r\n21\r\n26.000000\r\n31\r\n0.0\r\n0\r\nTEXT\r\n8\r\nTEXT\r\n10\r\n46.500000\r\n20\r\n-0.750000\r\n30\r\n0.0\r\n40\r\n0.250000\r\n1\r\nCB2 #1 D-WALL2\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n62.000000\r\n20\r\n3.500000\r\n30\r\n0.0\r\n11\r\n63.500000\r\n21\r\n2.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n63.500000\r\n20\r\n2.000000\r\n30\r\n0.0\r\n11\r\n73.500000\r\n21\r\n2.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n73.500000\r\n20\r\n2.000000\r\n30\r\n0.0\r\n11\r\n75.500000\r\n21\r\n0.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n75.500000\r\n20\r\n0.000000\r\n30\r\n0.0\r\n11\r\n75.500000\r\n21\r\n36.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n75.500000\r\n20\r\n36.000000\r\n30\r\n0.0\r\n11\r\n73.500000\r\n21\r\n34.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n73.500000\r\n20\r\n34.000000\r\n30\r\n0.0\r\n11\r\n63.500000\r\n21\r\n34.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n63.500000\r\n20\r\n34.000000\r\n30\r\n0.0\r\n11\r\n62.000000\r\n21\r\n32.500000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n62.000000\r\n20\r\n32.500000\r\n30\r\n0.0\r\n11\r\n62.000000\r\n21\r\n3.500000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nBEND\r\n10\r\n63.500000\r\n20\r\n2.000000\r\n30\r\n0.0\r\n11\r\n63.500000\r\n21\r\n34.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nBEND\r\n10\r\n73.500000\r\n20\r\n2.000000\r\n30\r\n0.0\r\n11\r\n73.500000\r\n21\r\n34.000000\r\n31\r\n0.0\r\n0\r\nTEXT\r\n8\r\nTEXT\r\n10\r\n62.000000\r\n20\r\n-0.750000\r\n30\r\n0.0\r\n40\r\n0.250000\r\n1\r\nCB2 #2 W-WALL1\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n77.500000\r\n20\r\n3.500000\r\n30\r\n0.0\r\n11\r\n79.000000\r\n21\r\n2.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n79.000000\r\n20\r\n2.000000\r\n30\r\n0.0\r\n11\r\n89.000000\r\n21\r\n2.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n89.000000\r\n20\r\n2.000000\r\n30\r\n0.0\r\n11\r\n91.000000\r\n21\r\n0.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n91.000000\r\n20\r\n0.000000\r\n30\r\n0.0\r\n11\r\n91.000000\r\n21\r\n36.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n91.000000\r\n20\r\n36.000000\r\n30\r\n0.0\r\n11\r\n89.000000\r\n21\r\n34.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n89.000000\r\n20\r\n34.000000\r\n30\r\n0.0\r\n11\r\n79.000000\r\n21\r\n34.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n79.000000\r\n20\r\n34.000000\r\n30\r\n0.0\r\n11\r\n77.500000\r\n21\r\n32.500000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n77.500000\r\n20\r\n32.500000\r\n30\r\n0.0\r\n11\r\n77.500000\r\n21\r\n3.500000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nBEND\r\n10\r\n79.000000\r\n20\r\n2.000000\r\n30\r\n0.0\r\n11\r\n79.000000\r\n21\r\n34.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nBEND\r\n10\r\n89.000000\r\n20\r\n2.000000\r\n30\r\n0.0\r\n11\r\n89.000000\r\n21\r\n34.000000\r\n31\r\n0.0\r\n0\r\nTEXT\r\n8\r\nTEXT\r\n10\r\n77.500000\r\n20\r\n-0.750000\r\n30\r\n0.0\r\n40\r\n0.250000\r\n1\r\nCB2 #2 W-WALL2\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n93.000000\r\n20\r\n3.500000\r\n30\r\n0.0\r\n11\r\n94.500000\r\n21\r\n2.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n94.500000\r\n20\r\n2.000000\r\n30\r\n0.0\r\n11\r\n104.500000\r\n21\r\n2.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n104.500000\r\n20\r\n2.000000\r\n30\r\n0.0\r\n11\r\n106.500000\r\n21\r\n0.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n106.500000\r\n20\r\n0.000000\r\n30\r\n0.0\r\n11\r\n106.500000\r\n21\r\n28.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n106.500000\r\n20\r\n28.000000\r\n30\r\n0.0\r\n11\r\n104.500000\r\n21\r\n26.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n104.500000\r\n20\r\n26.000000\r\n30\r\n0.0\r\n11\r\n94.500000\r\n21\r\n26.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n94.500000\r\n20\r\n26.000000\r\n30\r\n0.0\r\n11\r\n93.000000\r\n21\r\n24.500000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n93.000000\r\n20\r\n24.500000\r\n30\r\n0.0\r\n11\r\n93.000000\r\n21\r\n3.500000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nBEND\r\n10\r\n94.500000\r\n20\r\n2.000000\r\n30\r\n0.0\r\n11\r\n94.500000\r\n21\r\n26.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nBEND\r\n10\r\n104.500000\r\n20\r\n2.000000\r\n30\r\n0.0\r\n11\r\n104.500000\r\n21\r\n26.000000\r\n31\r\n0.0\r\n0\r\nTEXT\r\n8\r\nTEXT\r\n10\r\n93.000000\r\n20\r\n-0.750000\r\n30\r\n0.0\r\n40\r\n0.250000\r\n1\r\nCB2 #2 D-WALL1\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n108.500000\r\n20\r\n3.500000\r\n30\r\n0.0\r\n11\r\n110.000000\r\n21\r\n2.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n110.000000\r\n20\r\n2.000000\r\n30\r\n0.0\r\n11\r\n120.000000\r\n21\r\n2.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n120.000000\r\n20\r\n2.000000\r\n30\r\n0.0\r\n11\r\n122.000000\r\n21\r\n0.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n122.000000\r\n20\r\n0.000000\r\n30\r\n0.0\r\n11\r\n122.000000\r\n21\r\n28.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n122.000000\r\n20\r\n28.000000\r\n30\r\n0.0\r\n11\r\n120.000000\r\n21\r\n26.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n120.000000\r\n20\r\n26.000000\r\n30\r\n0.0\r\n11\r\n110.000000\r\n21\r\n26.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n110.000000\r\n20\r\n26.000000\r\n30\r\n0.0\r\n11\r\n108.500000\r\n21\r\n24.500000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n108.500000\r\n20\r\n24.500000\r\n30\r\n0.0\r\n11\r\n108.500000\r\n21\r\n3.500000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nBEND\r\n10\r\n110.000000\r\n20\r\n2.000000\r\n30\r\n0.0\r\n11\r\n110.000000\r\n21\r\n26.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nBEND\r\n10\r\n120.000000\r\n20\r\n2.000000\r\n30\r\n0.0\r\n11\r\n120.000000\r\n21\r\n26.000000\r\n31\r\n0.0\r\n0\r\nTEXT\r\n8\r\nTEXT\r\n10\r\n108.500000\r\n20\r\n-0.750000\r\n30\r\n0.0\r\n40\r\n0.250000\r\n1\r\nCB2 #2 D-WALL2\r\n0\r\nENDSEC\r\n0\r\nEOF\r\n"
+  },
+  {
+   "name": "",
+   "blanks": [
+    {
+     "name": "CURB #1 W-WALL1",
+     "closed": true,
+     "outline": [
+      {
+       "t": "L",
+       "a": [
+        0.0,
+        1.0
+       ],
+       "b": [
+        0.75,
+        1.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        0.75,
+        1.0
+       ],
+       "b": [
+        1.75,
+        0.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        1.75,
+        0.0
+       ],
+       "b": [
+        9.75,
+        0.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        9.75,
+        0.0
+       ],
+       "b": [
+        9.75,
+        36.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        9.75,
+        36.0
+       ],
+       "b": [
+        1.75,
+        36.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        1.75,
+        36.0
+       ],
+       "b": [
+        0.75,
+        35.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        0.75,
+        35.0
+       ],
+       "b": [
+        0.0,
+        35.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        0.0,
+        35.0
+       ],
+       "b": [
+        0.0,
+        1.0
+       ]
+      }
+     ],
+     "bend_lines": [
+      [
+       0.75,
+       1.0,
+       0.75,
+       35.0
+      ],
+      [
+       1.75,
+       0.0,
+       1.75,
+       36.0
+      ]
+     ],
+     "meta": {
+      "drive_on": "depth",
+      "conn_side": "both",
+      "conn_role": "both",
+      "copy": 1
+     },
+     "item": {
+      "name": "",
+      "width": 36.0,
+      "depth": 20.0,
+      "length": 0.0,
+      "gauge": "24",
+      "gauge_table": "GALVANIZED",
+      "material": "galvanized",
+      "seam": "butt_weld",
+      "qty": 1,
+      "end_a": "raw",
+      "end_b": "raw",
+      "fitting": "Curb"
+     }
+    },
+    {
+     "name": "CURB #1 W-WALL2",
+     "closed": true,
+     "outline": [
+      {
+       "t": "L",
+       "a": [
+        0.0,
+        1.0
+       ],
+       "b": [
+        0.75,
+        1.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        0.75,
+        1.0
+       ],
+       "b": [
+        1.75,
+        0.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        1.75,
+        0.0
+       ],
+       "b": [
+        9.75,
+        0.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        9.75,
+        0.0
+       ],
+       "b": [
+        9.75,
+        36.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        9.75,
+        36.0
+       ],
+       "b": [
+        1.75,
+        36.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        1.75,
+        36.0
+       ],
+       "b": [
+        0.75,
+        35.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        0.75,
+        35.0
+       ],
+       "b": [
+        0.0,
+        35.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        0.0,
+        35.0
+       ],
+       "b": [
+        0.0,
+        1.0
+       ]
+      }
+     ],
+     "bend_lines": [
+      [
+       0.75,
+       1.0,
+       0.75,
+       35.0
+      ],
+      [
+       1.75,
+       0.0,
+       1.75,
+       36.0
+      ]
+     ],
+     "meta": {
+      "drive_on": "depth",
+      "conn_side": "both",
+      "conn_role": "both",
+      "copy": 1
+     },
+     "item": {
+      "name": "",
+      "width": 36.0,
+      "depth": 20.0,
+      "length": 0.0,
+      "gauge": "24",
+      "gauge_table": "GALVANIZED",
+      "material": "galvanized",
+      "seam": "butt_weld",
+      "qty": 1,
+      "end_a": "raw",
+      "end_b": "raw",
+      "fitting": "Curb"
+     }
+    },
+    {
+     "name": "CURB #1 D-WALL1",
+     "closed": true,
+     "outline": [
+      {
+       "t": "L",
+       "a": [
+        0.0,
+        1.0
+       ],
+       "b": [
+        0.75,
+        1.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        0.75,
+        1.0
+       ],
+       "b": [
+        1.75,
+        0.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        1.75,
+        0.0
+       ],
+       "b": [
+        9.75,
+        0.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        9.75,
+        0.0
+       ],
+       "b": [
+        9.75,
+        20.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        9.75,
+        20.0
+       ],
+       "b": [
+        1.75,
+        20.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        1.75,
+        20.0
+       ],
+       "b": [
+        0.75,
+        19.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        0.75,
+        19.0
+       ],
+       "b": [
+        0.0,
+        19.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        0.0,
+        19.0
+       ],
+       "b": [
+        0.0,
+        1.0
+       ]
+      }
+     ],
+     "bend_lines": [
+      [
+       0.75,
+       1.0,
+       0.75,
+       19.0
+      ],
+      [
+       1.75,
+       0.0,
+       1.75,
+       20.0
+      ]
+     ],
+     "meta": {
+      "drive_on": "depth",
+      "conn_side": "both",
+      "conn_role": "both",
+      "copy": 1
+     },
+     "item": {
+      "name": "",
+      "width": 36.0,
+      "depth": 20.0,
+      "length": 0.0,
+      "gauge": "24",
+      "gauge_table": "GALVANIZED",
+      "material": "galvanized",
+      "seam": "butt_weld",
+      "qty": 1,
+      "end_a": "raw",
+      "end_b": "raw",
+      "fitting": "Curb"
+     }
+    },
+    {
+     "name": "CURB #1 D-WALL2",
+     "closed": true,
+     "outline": [
+      {
+       "t": "L",
+       "a": [
+        0.0,
+        1.0
+       ],
+       "b": [
+        0.75,
+        1.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        0.75,
+        1.0
+       ],
+       "b": [
+        1.75,
+        0.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        1.75,
+        0.0
+       ],
+       "b": [
+        9.75,
+        0.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        9.75,
+        0.0
+       ],
+       "b": [
+        9.75,
+        20.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        9.75,
+        20.0
+       ],
+       "b": [
+        1.75,
+        20.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        1.75,
+        20.0
+       ],
+       "b": [
+        0.75,
+        19.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        0.75,
+        19.0
+       ],
+       "b": [
+        0.0,
+        19.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        0.0,
+        19.0
+       ],
+       "b": [
+        0.0,
+        1.0
+       ]
+      }
+     ],
+     "bend_lines": [
+      [
+       0.75,
+       1.0,
+       0.75,
+       19.0
+      ],
+      [
+       1.75,
+       0.0,
+       1.75,
+       20.0
+      ]
+     ],
+     "meta": {
+      "drive_on": "depth",
+      "conn_side": "both",
+      "conn_role": "both",
+      "copy": 1
+     },
+     "item": {
+      "name": "",
+      "width": 36.0,
+      "depth": 20.0,
+      "length": 0.0,
+      "gauge": "24",
+      "gauge_table": "GALVANIZED",
+      "material": "galvanized",
+      "seam": "butt_weld",
+      "qty": 1,
+      "end_a": "raw",
+      "end_b": "raw",
+      "fitting": "Curb"
+     }
+    }
+   ],
+   "warnings": [
+    "FIRST ARTICLE: curb is new geometry - checked against real cut parts (46 x 46 and 28.5 x 28.5, 3 / 12 / 2 / 1); verify the first cut on any other proportions or gauge before production.",
+    "unverified shop standard: curb block"
+   ],
+   "notes": [
+    "Curb 36 x 20 (wall lengths at the fold lines - ID or OD is the job's call), wall 8, base flange 0 OUT, top flange 1 IN, return 0.75 UP; four walls mitred (45-deg clips at the flanges, wall ends square) and WELDED at the corners",
+    "Top opening 34 x 18 inside the return; flat per wall 9.75 wide - no bend allowance (the shop's flat)"
+   ],
+   "dxf": "0\r\nSECTION\r\n2\r\nHEADER\r\n9\r\n$ACADVER\r\n1\r\nAC1009\r\n9\r\n$INSUNITS\r\n70\r\n1\r\n9\r\n$MEASUREMENT\r\n70\r\n0\r\n9\r\n$EXTMIN\r\n10\r\n0.000000\r\n20\r\n0.000000\r\n30\r\n0.0\r\n9\r\n$EXTMAX\r\n10\r\n45.000000\r\n20\r\n36.000000\r\n30\r\n0.0\r\n0\r\nENDSEC\r\n0\r\nSECTION\r\n2\r\nTABLES\r\n0\r\nTABLE\r\n2\r\nLAYER\r\n70\r\n3\r\n0\r\nLAYER\r\n2\r\nCUT\r\n70\r\n0\r\n62\r\n7\r\n6\r\nCONTINUOUS\r\n0\r\nLAYER\r\n2\r\nBEND\r\n70\r\n0\r\n62\r\n3\r\n6\r\nCONTINUOUS\r\n0\r\nLAYER\r\n2\r\nTEXT\r\n70\r\n0\r\n62\r\n2\r\n6\r\nCONTINUOUS\r\n0\r\nENDTAB\r\n0\r\nENDSEC\r\n0\r\nSECTION\r\n2\r\nENTITIES\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n0.000000\r\n20\r\n1.000000\r\n30\r\n0.0\r\n11\r\n0.750000\r\n21\r\n1.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n0.750000\r\n20\r\n1.000000\r\n30\r\n0.0\r\n11\r\n1.750000\r\n21\r\n0.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n1.750000\r\n20\r\n0.000000\r\n30\r\n0.0\r\n11\r\n9.750000\r\n21\r\n0.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n9.750000\r\n20\r\n0.000000\r\n30\r\n0.0\r\n11\r\n9.750000\r\n21\r\n36.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n9.750000\r\n20\r\n36.000000\r\n30\r\n0.0\r\n11\r\n1.750000\r\n21\r\n36.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n1.750000\r\n20\r\n36.000000\r\n30\r\n0.0\r\n11\r\n0.750000\r\n21\r\n35.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n0.750000\r\n20\r\n35.000000\r\n30\r\n0.0\r\n11\r\n0.000000\r\n21\r\n35.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n0.000000\r\n20\r\n35.000000\r\n30\r\n0.0\r\n11\r\n0.000000\r\n21\r\n1.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nBEND\r\n10\r\n0.750000\r\n20\r\n1.000000\r\n30\r\n0.0\r\n11\r\n0.750000\r\n21\r\n35.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nBEND\r\n10\r\n1.750000\r\n20\r\n0.000000\r\n30\r\n0.0\r\n11\r\n1.750000\r\n21\r\n36.000000\r\n31\r\n0.0\r\n0\r\nTEXT\r\n8\r\nTEXT\r\n10\r\n0.000000\r\n20\r\n-0.750000\r\n30\r\n0.0\r\n40\r\n0.250000\r\n1\r\nCURB #1 W-WALL1\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n11.750000\r\n20\r\n1.000000\r\n30\r\n0.0\r\n11\r\n12.500000\r\n21\r\n1.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n12.500000\r\n20\r\n1.000000\r\n30\r\n0.0\r\n11\r\n13.500000\r\n21\r\n0.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n13.500000\r\n20\r\n0.000000\r\n30\r\n0.0\r\n11\r\n21.500000\r\n21\r\n0.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n21.500000\r\n20\r\n0.000000\r\n30\r\n0.0\r\n11\r\n21.500000\r\n21\r\n36.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n21.500000\r\n20\r\n36.000000\r\n30\r\n0.0\r\n11\r\n13.500000\r\n21\r\n36.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n13.500000\r\n20\r\n36.000000\r\n30\r\n0.0\r\n11\r\n12.500000\r\n21\r\n35.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n12.500000\r\n20\r\n35.000000\r\n30\r\n0.0\r\n11\r\n11.750000\r\n21\r\n35.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n11.750000\r\n20\r\n35.000000\r\n30\r\n0.0\r\n11\r\n11.750000\r\n21\r\n1.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nBEND\r\n10\r\n12.500000\r\n20\r\n1.000000\r\n30\r\n0.0\r\n11\r\n12.500000\r\n21\r\n35.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nBEND\r\n10\r\n13.500000\r\n20\r\n0.000000\r\n30\r\n0.0\r\n11\r\n13.500000\r\n21\r\n36.000000\r\n31\r\n0.0\r\n0\r\nTEXT\r\n8\r\nTEXT\r\n10\r\n11.750000\r\n20\r\n-0.750000\r\n30\r\n0.0\r\n40\r\n0.250000\r\n1\r\nCURB #1 W-WALL2\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n23.500000\r\n20\r\n1.000000\r\n30\r\n0.0\r\n11\r\n24.250000\r\n21\r\n1.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n24.250000\r\n20\r\n1.000000\r\n30\r\n0.0\r\n11\r\n25.250000\r\n21\r\n0.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n25.250000\r\n20\r\n0.000000\r\n30\r\n0.0\r\n11\r\n33.250000\r\n21\r\n0.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n33.250000\r\n20\r\n0.000000\r\n30\r\n0.0\r\n11\r\n33.250000\r\n21\r\n20.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n33.250000\r\n20\r\n20.000000\r\n30\r\n0.0\r\n11\r\n25.250000\r\n21\r\n20.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n25.250000\r\n20\r\n20.000000\r\n30\r\n0.0\r\n11\r\n24.250000\r\n21\r\n19.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n24.250000\r\n20\r\n19.000000\r\n30\r\n0.0\r\n11\r\n23.500000\r\n21\r\n19.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n23.500000\r\n20\r\n19.000000\r\n30\r\n0.0\r\n11\r\n23.500000\r\n21\r\n1.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nBEND\r\n10\r\n24.250000\r\n20\r\n1.000000\r\n30\r\n0.0\r\n11\r\n24.250000\r\n21\r\n19.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nBEND\r\n10\r\n25.250000\r\n20\r\n0.000000\r\n30\r\n0.0\r\n11\r\n25.250000\r\n21\r\n20.000000\r\n31\r\n0.0\r\n0\r\nTEXT\r\n8\r\nTEXT\r\n10\r\n23.500000\r\n20\r\n-0.750000\r\n30\r\n0.0\r\n40\r\n0.250000\r\n1\r\nCURB #1 D-WALL1\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n35.250000\r\n20\r\n1.000000\r\n30\r\n0.0\r\n11\r\n36.000000\r\n21\r\n1.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n36.000000\r\n20\r\n1.000000\r\n30\r\n0.0\r\n11\r\n37.000000\r\n21\r\n0.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n37.000000\r\n20\r\n0.000000\r\n30\r\n0.0\r\n11\r\n45.000000\r\n21\r\n0.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n45.000000\r\n20\r\n0.000000\r\n30\r\n0.0\r\n11\r\n45.000000\r\n21\r\n20.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n45.000000\r\n20\r\n20.000000\r\n30\r\n0.0\r\n11\r\n37.000000\r\n21\r\n20.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n37.000000\r\n20\r\n20.000000\r\n30\r\n0.0\r\n11\r\n36.000000\r\n21\r\n19.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n36.000000\r\n20\r\n19.000000\r\n30\r\n0.0\r\n11\r\n35.250000\r\n21\r\n19.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n35.250000\r\n20\r\n19.000000\r\n30\r\n0.0\r\n11\r\n35.250000\r\n21\r\n1.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nBEND\r\n10\r\n36.000000\r\n20\r\n1.000000\r\n30\r\n0.0\r\n11\r\n36.000000\r\n21\r\n19.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nBEND\r\n10\r\n37.000000\r\n20\r\n0.000000\r\n30\r\n0.0\r\n11\r\n37.000000\r\n21\r\n20.000000\r\n31\r\n0.0\r\n0\r\nTEXT\r\n8\r\nTEXT\r\n10\r\n35.250000\r\n20\r\n-0.750000\r\n30\r\n0.0\r\n40\r\n0.250000\r\n1\r\nCURB #1 D-WALL2\r\n0\r\nENDSEC\r\n0\r\nEOF\r\n"
+  },
+  {
+   "name": "CB4",
+   "blanks": [
+    {
+     "name": "CB4 #1 W-WALL1",
+     "closed": true,
+     "outline": [
+      {
+       "t": "L",
+       "a": [
+        0.0,
+        0.08816349035423343
+       ],
+       "b": [
+        0.5,
+        0.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        0.5,
+        0.0
+       ],
+       "b": [
+        9.5,
+        0.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        9.5,
+        0.0
+       ],
+       "b": [
+        10.5,
+        1.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        10.5,
+        1.0
+       ],
+       "b": [
+        10.5,
+        35.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        10.5,
+        35.0
+       ],
+       "b": [
+        9.5,
+        36.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        9.5,
+        36.0
+       ],
+       "b": [
+        0.5,
+        36.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        0.5,
+        36.0
+       ],
+       "b": [
+        0.0,
+        35.91183650964577
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        0.0,
+        35.91183650964577
+       ],
+       "b": [
+        0.0,
+        0.08816349035423343
+       ]
+      }
+     ],
+     "bend_lines": [
+      [
+       0.5,
+       0.0,
+       0.5,
+       36.0
+      ],
+      [
+       9.5,
+       0.0,
+       9.5,
+       36.0
+      ]
+     ],
+     "meta": {
+      "drive_on": "depth",
+      "conn_side": "both",
+      "conn_role": "both",
+      "copy": 1
+     },
+     "item": {
+      "name": "CB4",
+      "width": 36.0,
+      "depth": 22.0,
+      "length": 0.0,
+      "gauge": "24",
+      "gauge_table": "GALVANIZED",
+      "material": "galvanized",
+      "seam": "butt_weld",
+      "qty": 1,
+      "end_a": "raw",
+      "end_b": "raw",
+      "fitting": "Curb"
+     }
+    },
+    {
+     "name": "CB4 #1 W-WALL2",
+     "closed": true,
+     "outline": [
+      {
+       "t": "L",
+       "a": [
+        0.0,
+        0.08816349035423343
+       ],
+       "b": [
+        0.5,
+        0.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        0.5,
+        0.0
+       ],
+       "b": [
+        9.5,
+        0.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        9.5,
+        0.0
+       ],
+       "b": [
+        10.5,
+        1.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        10.5,
+        1.0
+       ],
+       "b": [
+        10.5,
+        35.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        10.5,
+        35.0
+       ],
+       "b": [
+        9.5,
+        36.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        9.5,
+        36.0
+       ],
+       "b": [
+        0.5,
+        36.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        0.5,
+        36.0
+       ],
+       "b": [
+        0.0,
+        35.91183650964577
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        0.0,
+        35.91183650964577
+       ],
+       "b": [
+        0.0,
+        0.08816349035423343
+       ]
+      }
+     ],
+     "bend_lines": [
+      [
+       0.5,
+       0.0,
+       0.5,
+       36.0
+      ],
+      [
+       9.5,
+       0.0,
+       9.5,
+       36.0
+      ]
+     ],
+     "meta": {
+      "drive_on": "depth",
+      "conn_side": "both",
+      "conn_role": "both",
+      "copy": 1
+     },
+     "item": {
+      "name": "CB4",
+      "width": 36.0,
+      "depth": 22.0,
+      "length": 0.0,
+      "gauge": "24",
+      "gauge_table": "GALVANIZED",
+      "material": "galvanized",
+      "seam": "butt_weld",
+      "qty": 1,
+      "end_a": "raw",
+      "end_b": "raw",
+      "fitting": "Curb"
+     }
+    },
+    {
+     "name": "CB4 #1 D-WALL1",
+     "closed": true,
+     "outline": [
+      {
+       "t": "L",
+       "a": [
+        0.7204087258855812,
+        0.25
+       ],
+       "b": [
+        0.7204087258855812,
+        0.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        0.7204087258855812,
+        0.0
+       ],
+       "b": [
+        0.5,
+        1.25
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        0.5,
+        1.25
+       ],
+       "b": [
+        0.0,
+        1.3381634903542317
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        0.0,
+        1.3381634903542317
+       ],
+       "b": [
+        0.0,
+        23.411836509645767
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        0.0,
+        23.411836509645767
+       ],
+       "b": [
+        0.5,
+        23.5
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        0.5,
+        23.5
+       ],
+       "b": [
+        0.7204087258855812,
+        24.75
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        0.7204087258855812,
+        24.75
+       ],
+       "b": [
+        0.7204087258855812,
+        24.5
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        0.7204087258855812,
+        24.5
+       ],
+       "b": [
+        9.323673019291535,
+        24.5
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        9.323673019291535,
+        24.5
+       ],
+       "b": [
+        9.5,
+        23.5
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        9.5,
+        23.5
+       ],
+       "b": [
+        10.5,
+        22.5
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        10.5,
+        22.5
+       ],
+       "b": [
+        10.5,
+        2.25
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        10.5,
+        2.25
+       ],
+       "b": [
+        9.5,
+        1.25
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        9.5,
+        1.25
+       ],
+       "b": [
+        9.323673019291535,
+        0.25
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        9.323673019291535,
+        0.25
+       ],
+       "b": [
+        0.7204087258855812,
+        0.25
+       ]
+      }
+     ],
+     "bend_lines": [
+      [
+       0.5,
+       1.375,
+       0.5,
+       23.375
+      ],
+      [
+       9.5,
+       1.375,
+       9.5,
+       23.375
+      ],
+      [
+       0.5,
+       1.375,
+       9.5,
+       1.375
+      ],
+      [
+       0.5,
+       23.375,
+       9.5,
+       23.375
+      ]
+     ],
+     "meta": {
+      "drive_on": "depth",
+      "conn_side": "both",
+      "conn_role": "both",
+      "copy": 1
+     },
+     "item": {
+      "name": "CB4",
+      "width": 36.0,
+      "depth": 22.0,
+      "length": 0.0,
+      "gauge": "24",
+      "gauge_table": "GALVANIZED",
+      "material": "galvanized",
+      "seam": "butt_weld",
+      "qty": 1,
+      "end_a": "raw",
+      "end_b": "raw",
+      "fitting": "Curb"
+     }
+    },
+    {
+     "name": "CB4 #1 D-WALL2",
+     "closed": true,
+     "outline": [
+      {
+       "t": "L",
+       "a": [
+        0.7204087258855812,
+        0.25
+       ],
+       "b": [
+        0.7204087258855812,
+        0.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        0.7204087258855812,
+        0.0
+       ],
+       "b": [
+        0.5,
+        1.25
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        0.5,
+        1.25
+       ],
+       "b": [
+        0.0,
+        1.3381634903542317
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        0.0,
+        1.3381634903542317
+       ],
+       "b": [
+        0.0,
+        23.411836509645767
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        0.0,
+        23.411836509645767
+       ],
+       "b": [
+        0.5,
+        23.5
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        0.5,
+        23.5
+       ],
+       "b": [
+        0.7204087258855812,
+        24.75
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        0.7204087258855812,
+        24.75
+       ],
+       "b": [
+        0.7204087258855812,
+        24.5
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        0.7204087258855812,
+        24.5
+       ],
+       "b": [
+        9.323673019291535,
+        24.5
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        9.323673019291535,
+        24.5
+       ],
+       "b": [
+        9.5,
+        23.5
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        9.5,
+        23.5
+       ],
+       "b": [
+        10.5,
+        22.5
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        10.5,
+        22.5
+       ],
+       "b": [
+        10.5,
+        2.25
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        10.5,
+        2.25
+       ],
+       "b": [
+        9.5,
+        1.25
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        9.5,
+        1.25
+       ],
+       "b": [
+        9.323673019291535,
+        0.25
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        9.323673019291535,
+        0.25
+       ],
+       "b": [
+        0.7204087258855812,
+        0.25
+       ]
+      }
+     ],
+     "bend_lines": [
+      [
+       0.5,
+       1.375,
+       0.5,
+       23.375
+      ],
+      [
+       9.5,
+       1.375,
+       9.5,
+       23.375
+      ],
+      [
+       0.5,
+       1.375,
+       9.5,
+       1.375
+      ],
+      [
+       0.5,
+       23.375,
+       9.5,
+       23.375
+      ]
+     ],
+     "meta": {
+      "drive_on": "depth",
+      "conn_side": "both",
+      "conn_role": "both",
+      "copy": 1
+     },
+     "item": {
+      "name": "CB4",
+      "width": 36.0,
+      "depth": 22.0,
+      "length": 0.0,
+      "gauge": "24",
+      "gauge_table": "GALVANIZED",
+      "material": "galvanized",
+      "seam": "butt_weld",
+      "qty": 1,
+      "end_a": "raw",
+      "end_b": "raw",
+      "fitting": "Curb"
+     }
+    }
+   ],
+   "warnings": [
+    "FIRST ARTICLE: end-flange curb is checked against real cut parts (38 x 25 x 9, hem 0.5, top 1, flange 1.125); verify the first cut on other proportions or gauge before production.",
+    "unverified shop standard: curb block"
+   ],
+   "notes": [
+    "Curb 36 x 22 outside (corner: END FLANGE - the D walls carry a 1.125 end flange at each end, folded out to lap the OUTSIDE of the W walls, welded), wall 9, hem 0.5 at the bottom, top flange 1 IN with 45-deg clips",
+    "Flats: W walls 10.5 x 36; D walls 10.5 x 24.75 (fold 1.375 from each end, flange tip 0.25 inside it) - no bend allowance (the shop's flat)"
+   ],
+   "dxf": "0\r\nSECTION\r\n2\r\nHEADER\r\n9\r\n$ACADVER\r\n1\r\nAC1009\r\n9\r\n$INSUNITS\r\n70\r\n1\r\n9\r\n$MEASUREMENT\r\n70\r\n0\r\n9\r\n$EXTMIN\r\n10\r\n0.000000\r\n20\r\n0.000000\r\n30\r\n0.0\r\n9\r\n$EXTMAX\r\n10\r\n48.000000\r\n20\r\n36.000000\r\n30\r\n0.0\r\n0\r\nENDSEC\r\n0\r\nSECTION\r\n2\r\nTABLES\r\n0\r\nTABLE\r\n2\r\nLAYER\r\n70\r\n3\r\n0\r\nLAYER\r\n2\r\nCUT\r\n70\r\n0\r\n62\r\n7\r\n6\r\nCONTINUOUS\r\n0\r\nLAYER\r\n2\r\nBEND\r\n70\r\n0\r\n62\r\n3\r\n6\r\nCONTINUOUS\r\n0\r\nLAYER\r\n2\r\nTEXT\r\n70\r\n0\r\n62\r\n2\r\n6\r\nCONTINUOUS\r\n0\r\nENDTAB\r\n0\r\nENDSEC\r\n0\r\nSECTION\r\n2\r\nENTITIES\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n0.000000\r\n20\r\n0.088163\r\n30\r\n0.0\r\n11\r\n0.500000\r\n21\r\n0.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n0.500000\r\n20\r\n0.000000\r\n30\r\n0.0\r\n11\r\n9.500000\r\n21\r\n0.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n9.500000\r\n20\r\n0.000000\r\n30\r\n0.0\r\n11\r\n10.500000\r\n21\r\n1.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n10.500000\r\n20\r\n1.000000\r\n30\r\n0.0\r\n11\r\n10.500000\r\n21\r\n35.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n10.500000\r\n20\r\n35.000000\r\n30\r\n0.0\r\n11\r\n9.500000\r\n21\r\n36.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n9.500000\r\n20\r\n36.000000\r\n30\r\n0.0\r\n11\r\n0.500000\r\n21\r\n36.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n0.500000\r\n20\r\n36.000000\r\n30\r\n0.0\r\n11\r\n0.000000\r\n21\r\n35.911837\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n0.000000\r\n20\r\n35.911837\r\n30\r\n0.0\r\n11\r\n0.000000\r\n21\r\n0.088163\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nBEND\r\n10\r\n0.500000\r\n20\r\n0.000000\r\n30\r\n0.0\r\n11\r\n0.500000\r\n21\r\n36.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nBEND\r\n10\r\n9.500000\r\n20\r\n0.000000\r\n30\r\n0.0\r\n11\r\n9.500000\r\n21\r\n36.000000\r\n31\r\n0.0\r\n0\r\nTEXT\r\n8\r\nTEXT\r\n10\r\n0.000000\r\n20\r\n-0.750000\r\n30\r\n0.0\r\n40\r\n0.250000\r\n1\r\nCB4 #1 W-WALL1\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n12.500000\r\n20\r\n0.088163\r\n30\r\n0.0\r\n11\r\n13.000000\r\n21\r\n0.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n13.000000\r\n20\r\n0.000000\r\n30\r\n0.0\r\n11\r\n22.000000\r\n21\r\n0.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n22.000000\r\n20\r\n0.000000\r\n30\r\n0.0\r\n11\r\n23.000000\r\n21\r\n1.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n23.000000\r\n20\r\n1.000000\r\n30\r\n0.0\r\n11\r\n23.000000\r\n21\r\n35.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n23.000000\r\n20\r\n35.000000\r\n30\r\n0.0\r\n11\r\n22.000000\r\n21\r\n36.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n22.000000\r\n20\r\n36.000000\r\n30\r\n0.0\r\n11\r\n13.000000\r\n21\r\n36.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n13.000000\r\n20\r\n36.000000\r\n30\r\n0.0\r\n11\r\n12.500000\r\n21\r\n35.911837\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n12.500000\r\n20\r\n35.911837\r\n30\r\n0.0\r\n11\r\n12.500000\r\n21\r\n0.088163\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nBEND\r\n10\r\n13.000000\r\n20\r\n0.000000\r\n30\r\n0.0\r\n11\r\n13.000000\r\n21\r\n36.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nBEND\r\n10\r\n22.000000\r\n20\r\n0.000000\r\n30\r\n0.0\r\n11\r\n22.000000\r\n21\r\n36.000000\r\n31\r\n0.0\r\n0\r\nTEXT\r\n8\r\nTEXT\r\n10\r\n12.500000\r\n20\r\n-0.750000\r\n30\r\n0.0\r\n40\r\n0.250000\r\n1\r\nCB4 #1 W-WALL2\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n25.720409\r\n20\r\n0.250000\r\n30\r\n0.0\r\n11\r\n25.720409\r\n21\r\n0.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n25.720409\r\n20\r\n0.000000\r\n30\r\n0.0\r\n11\r\n25.500000\r\n21\r\n1.250000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n25.500000\r\n20\r\n1.250000\r\n30\r\n0.0\r\n11\r\n25.000000\r\n21\r\n1.338163\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n25.000000\r\n20\r\n1.338163\r\n30\r\n0.0\r\n11\r\n25.000000\r\n21\r\n23.411837\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n25.000000\r\n20\r\n23.411837\r\n30\r\n0.0\r\n11\r\n25.500000\r\n21\r\n23.500000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n25.500000\r\n20\r\n23.500000\r\n30\r\n0.0\r\n11\r\n25.720409\r\n21\r\n24.750000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n25.720409\r\n20\r\n24.750000\r\n30\r\n0.0\r\n11\r\n25.720409\r\n21\r\n24.500000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n25.720409\r\n20\r\n24.500000\r\n30\r\n0.0\r\n11\r\n34.323673\r\n21\r\n24.500000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n34.323673\r\n20\r\n24.500000\r\n30\r\n0.0\r\n11\r\n34.500000\r\n21\r\n23.500000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n34.500000\r\n20\r\n23.500000\r\n30\r\n0.0\r\n11\r\n35.500000\r\n21\r\n22.500000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n35.500000\r\n20\r\n22.500000\r\n30\r\n0.0\r\n11\r\n35.500000\r\n21\r\n2.250000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n35.500000\r\n20\r\n2.250000\r\n30\r\n0.0\r\n11\r\n34.500000\r\n21\r\n1.250000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n34.500000\r\n20\r\n1.250000\r\n30\r\n0.0\r\n11\r\n34.323673\r\n21\r\n0.250000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n34.323673\r\n20\r\n0.250000\r\n30\r\n0.0\r\n11\r\n25.720409\r\n21\r\n0.250000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nBEND\r\n10\r\n25.500000\r\n20\r\n1.375000\r\n30\r\n0.0\r\n11\r\n25.500000\r\n21\r\n23.375000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nBEND\r\n10\r\n34.500000\r\n20\r\n1.375000\r\n30\r\n0.0\r\n11\r\n34.500000\r\n21\r\n23.375000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nBEND\r\n10\r\n25.500000\r\n20\r\n1.375000\r\n30\r\n0.0\r\n11\r\n34.500000\r\n21\r\n1.375000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nBEND\r\n10\r\n25.500000\r\n20\r\n23.375000\r\n30\r\n0.0\r\n11\r\n34.500000\r\n21\r\n23.375000\r\n31\r\n0.0\r\n0\r\nTEXT\r\n8\r\nTEXT\r\n10\r\n25.000000\r\n20\r\n-0.750000\r\n30\r\n0.0\r\n40\r\n0.250000\r\n1\r\nCB4 #1 D-WALL1\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n38.220409\r\n20\r\n0.250000\r\n30\r\n0.0\r\n11\r\n38.220409\r\n21\r\n0.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n38.220409\r\n20\r\n0.000000\r\n30\r\n0.0\r\n11\r\n38.000000\r\n21\r\n1.250000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n38.000000\r\n20\r\n1.250000\r\n30\r\n0.0\r\n11\r\n37.500000\r\n21\r\n1.338163\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n37.500000\r\n20\r\n1.338163\r\n30\r\n0.0\r\n11\r\n37.500000\r\n21\r\n23.411837\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n37.500000\r\n20\r\n23.411837\r\n30\r\n0.0\r\n11\r\n38.000000\r\n21\r\n23.500000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n38.000000\r\n20\r\n23.500000\r\n30\r\n0.0\r\n11\r\n38.220409\r\n21\r\n24.750000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n38.220409\r\n20\r\n24.750000\r\n30\r\n0.0\r\n11\r\n38.220409\r\n21\r\n24.500000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n38.220409\r\n20\r\n24.500000\r\n30\r\n0.0\r\n11\r\n46.823673\r\n21\r\n24.500000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n46.823673\r\n20\r\n24.500000\r\n30\r\n0.0\r\n11\r\n47.000000\r\n21\r\n23.500000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n47.000000\r\n20\r\n23.500000\r\n30\r\n0.0\r\n11\r\n48.000000\r\n21\r\n22.500000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n48.000000\r\n20\r\n22.500000\r\n30\r\n0.0\r\n11\r\n48.000000\r\n21\r\n2.250000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n48.000000\r\n20\r\n2.250000\r\n30\r\n0.0\r\n11\r\n47.000000\r\n21\r\n1.250000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n47.000000\r\n20\r\n1.250000\r\n30\r\n0.0\r\n11\r\n46.823673\r\n21\r\n0.250000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n46.823673\r\n20\r\n0.250000\r\n30\r\n0.0\r\n11\r\n38.220409\r\n21\r\n0.250000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nBEND\r\n10\r\n38.000000\r\n20\r\n1.375000\r\n30\r\n0.0\r\n11\r\n38.000000\r\n21\r\n23.375000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nBEND\r\n10\r\n47.000000\r\n20\r\n1.375000\r\n30\r\n0.0\r\n11\r\n47.000000\r\n21\r\n23.375000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nBEND\r\n10\r\n38.000000\r\n20\r\n1.375000\r\n30\r\n0.0\r\n11\r\n47.000000\r\n21\r\n1.375000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nBEND\r\n10\r\n38.000000\r\n20\r\n23.375000\r\n30\r\n0.0\r\n11\r\n47.000000\r\n21\r\n23.375000\r\n31\r\n0.0\r\n0\r\nTEXT\r\n8\r\nTEXT\r\n10\r\n37.500000\r\n20\r\n-0.750000\r\n30\r\n0.0\r\n40\r\n0.250000\r\n1\r\nCB4 #1 D-WALL2\r\n0\r\nENDSEC\r\n0\r\nEOF\r\n"
+  },
+  {
+   "name": "CB5",
+   "blanks": [
+    {
+     "name": "CB5 #1 D-WALL1",
+     "closed": true,
+     "outline": [
+      {
+       "t": "L",
+       "a": [
+        0.0,
+        0.13224523553134837
+       ],
+       "b": [
+        0.75,
+        0.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        0.75,
+        0.0
+       ],
+       "b": [
+        7.75,
+        0.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        7.75,
+        0.0
+       ],
+       "b": [
+        9.0,
+        1.25
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        9.0,
+        1.25
+       ],
+       "b": [
+        9.0,
+        24.75
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        9.0,
+        24.75
+       ],
+       "b": [
+        7.75,
+        26.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        7.75,
+        26.0
+       ],
+       "b": [
+        0.75,
+        26.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        0.75,
+        26.0
+       ],
+       "b": [
+        0.0,
+        25.86775476446865
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        0.0,
+        25.86775476446865
+       ],
+       "b": [
+        0.0,
+        0.13224523553134837
+       ]
+      }
+     ],
+     "bend_lines": [
+      [
+       0.75,
+       0.0,
+       0.75,
+       26.0
+      ],
+      [
+       7.75,
+       0.0,
+       7.75,
+       26.0
+      ]
+     ],
+     "meta": {
+      "drive_on": "depth",
+      "conn_side": "both",
+      "conn_role": "both",
+      "copy": 1
+     },
+     "item": {
+      "name": "CB5",
+      "width": 30.0,
+      "depth": 26.0,
+      "length": 0.0,
+      "gauge": "24",
+      "gauge_table": "GALVANIZED",
+      "material": "galvanized",
+      "seam": "butt_weld",
+      "qty": 1,
+      "end_a": "raw",
+      "end_b": "raw",
+      "fitting": "Curb"
+     }
+    },
+    {
+     "name": "CB5 #1 D-WALL2",
+     "closed": true,
+     "outline": [
+      {
+       "t": "L",
+       "a": [
+        0.0,
+        0.13224523553134837
+       ],
+       "b": [
+        0.75,
+        0.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        0.75,
+        0.0
+       ],
+       "b": [
+        7.75,
+        0.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        7.75,
+        0.0
+       ],
+       "b": [
+        9.0,
+        1.25
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        9.0,
+        1.25
+       ],
+       "b": [
+        9.0,
+        24.75
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        9.0,
+        24.75
+       ],
+       "b": [
+        7.75,
+        26.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        7.75,
+        26.0
+       ],
+       "b": [
+        0.75,
+        26.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        0.75,
+        26.0
+       ],
+       "b": [
+        0.0,
+        25.86775476446865
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        0.0,
+        25.86775476446865
+       ],
+       "b": [
+        0.0,
+        0.13224523553134837
+       ]
+      }
+     ],
+     "bend_lines": [
+      [
+       0.75,
+       0.0,
+       0.75,
+       26.0
+      ],
+      [
+       7.75,
+       0.0,
+       7.75,
+       26.0
+      ]
+     ],
+     "meta": {
+      "drive_on": "depth",
+      "conn_side": "both",
+      "conn_role": "both",
+      "copy": 1
+     },
+     "item": {
+      "name": "CB5",
+      "width": 30.0,
+      "depth": 26.0,
+      "length": 0.0,
+      "gauge": "24",
+      "gauge_table": "GALVANIZED",
+      "material": "galvanized",
+      "seam": "butt_weld",
+      "qty": 1,
+      "end_a": "raw",
+      "end_b": "raw",
+      "fitting": "Curb"
+     }
+    },
+    {
+     "name": "CB5 #1 W-WALL1",
+     "closed": true,
+     "outline": [
+      {
+       "t": "L",
+       "a": [
+        1.0365313436512555,
+        0.25
+       ],
+       "b": [
+        1.0365313436512555,
+        0.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        1.0365313436512555,
+        0.0
+       ],
+       "b": [
+        0.75,
+        1.625
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        0.75,
+        1.625
+       ],
+       "b": [
+        0.0,
+        1.7572452355313484
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        0.0,
+        1.7572452355313484
+       ],
+       "b": [
+        0.0,
+        31.74275476446865
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        0.0,
+        31.74275476446865
+       ],
+       "b": [
+        0.75,
+        31.875
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        0.75,
+        31.875
+       ],
+       "b": [
+        1.0365313436512555,
+        33.5
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        1.0365313436512555,
+        33.5
+       ],
+       "b": [
+        1.0365313436512555,
+        33.25
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        1.0365313436512555,
+        33.25
+       ],
+       "b": [
+        7.507550401525861,
+        33.25
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        7.507550401525861,
+        33.25
+       ],
+       "b": [
+        7.75,
+        31.875
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        7.75,
+        31.875
+       ],
+       "b": [
+        9.0,
+        30.625
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        9.0,
+        30.625
+       ],
+       "b": [
+        9.0,
+        2.875
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        9.0,
+        2.875
+       ],
+       "b": [
+        7.75,
+        1.625
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        7.75,
+        1.625
+       ],
+       "b": [
+        7.507550401525861,
+        0.25
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        7.507550401525861,
+        0.25
+       ],
+       "b": [
+        1.0365313436512555,
+        0.25
+       ]
+      }
+     ],
+     "bend_lines": [
+      [
+       0.75,
+       1.75,
+       0.75,
+       31.75
+      ],
+      [
+       7.75,
+       1.75,
+       7.75,
+       31.75
+      ],
+      [
+       0.75,
+       1.75,
+       7.75,
+       1.75
+      ],
+      [
+       0.75,
+       31.75,
+       7.75,
+       31.75
+      ]
+     ],
+     "meta": {
+      "drive_on": "depth",
+      "conn_side": "both",
+      "conn_role": "both",
+      "copy": 1
+     },
+     "item": {
+      "name": "CB5",
+      "width": 30.0,
+      "depth": 26.0,
+      "length": 0.0,
+      "gauge": "24",
+      "gauge_table": "GALVANIZED",
+      "material": "galvanized",
+      "seam": "butt_weld",
+      "qty": 1,
+      "end_a": "raw",
+      "end_b": "raw",
+      "fitting": "Curb"
+     }
+    },
+    {
+     "name": "CB5 #1 W-WALL2",
+     "closed": true,
+     "outline": [
+      {
+       "t": "L",
+       "a": [
+        1.0365313436512555,
+        0.25
+       ],
+       "b": [
+        1.0365313436512555,
+        0.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        1.0365313436512555,
+        0.0
+       ],
+       "b": [
+        0.75,
+        1.625
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        0.75,
+        1.625
+       ],
+       "b": [
+        0.0,
+        1.7572452355313484
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        0.0,
+        1.7572452355313484
+       ],
+       "b": [
+        0.0,
+        31.74275476446865
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        0.0,
+        31.74275476446865
+       ],
+       "b": [
+        0.75,
+        31.875
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        0.75,
+        31.875
+       ],
+       "b": [
+        1.0365313436512555,
+        33.5
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        1.0365313436512555,
+        33.5
+       ],
+       "b": [
+        1.0365313436512555,
+        33.25
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        1.0365313436512555,
+        33.25
+       ],
+       "b": [
+        7.507550401525861,
+        33.25
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        7.507550401525861,
+        33.25
+       ],
+       "b": [
+        7.75,
+        31.875
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        7.75,
+        31.875
+       ],
+       "b": [
+        9.0,
+        30.625
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        9.0,
+        30.625
+       ],
+       "b": [
+        9.0,
+        2.875
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        9.0,
+        2.875
+       ],
+       "b": [
+        7.75,
+        1.625
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        7.75,
+        1.625
+       ],
+       "b": [
+        7.507550401525861,
+        0.25
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        7.507550401525861,
+        0.25
+       ],
+       "b": [
+        1.0365313436512555,
+        0.25
+       ]
+      }
+     ],
+     "bend_lines": [
+      [
+       0.75,
+       1.75,
+       0.75,
+       31.75
+      ],
+      [
+       7.75,
+       1.75,
+       7.75,
+       31.75
+      ],
+      [
+       0.75,
+       1.75,
+       7.75,
+       1.75
+      ],
+      [
+       0.75,
+       31.75,
+       7.75,
+       31.75
+      ]
+     ],
+     "meta": {
+      "drive_on": "depth",
+      "conn_side": "both",
+      "conn_role": "both",
+      "copy": 1
+     },
+     "item": {
+      "name": "CB5",
+      "width": 30.0,
+      "depth": 26.0,
+      "length": 0.0,
+      "gauge": "24",
+      "gauge_table": "GALVANIZED",
+      "material": "galvanized",
+      "seam": "butt_weld",
+      "qty": 1,
+      "end_a": "raw",
+      "end_b": "raw",
+      "fitting": "Curb"
+     }
+    }
+   ],
+   "warnings": [
+    "FIRST ARTICLE: end-flange curb is checked against real cut parts (38 x 25 x 9, hem 0.5, top 1, flange 1.125); verify the first cut on other proportions or gauge before production.",
+    "unverified shop standard: curb block"
+   ],
+   "notes": [
+    "Curb 30 x 26 outside (corner: END FLANGE - the W walls carry a 1.5 end flange at each end, folded out to lap the OUTSIDE of the D walls, welded), wall 7, hem 0.75 at the bottom, top flange 1.25 IN with 45-deg clips",
+    "Flats: D walls 9 x 26; W walls 9 x 33.5 (fold 1.75 from each end, flange tip 0.25 inside it) - no bend allowance (the shop's flat)"
+   ],
+   "dxf": "0\r\nSECTION\r\n2\r\nHEADER\r\n9\r\n$ACADVER\r\n1\r\nAC1009\r\n9\r\n$INSUNITS\r\n70\r\n1\r\n9\r\n$MEASUREMENT\r\n70\r\n0\r\n9\r\n$EXTMIN\r\n10\r\n0.000000\r\n20\r\n0.000000\r\n30\r\n0.0\r\n9\r\n$EXTMAX\r\n10\r\n42.000000\r\n20\r\n33.500000\r\n30\r\n0.0\r\n0\r\nENDSEC\r\n0\r\nSECTION\r\n2\r\nTABLES\r\n0\r\nTABLE\r\n2\r\nLAYER\r\n70\r\n3\r\n0\r\nLAYER\r\n2\r\nCUT\r\n70\r\n0\r\n62\r\n7\r\n6\r\nCONTINUOUS\r\n0\r\nLAYER\r\n2\r\nBEND\r\n70\r\n0\r\n62\r\n3\r\n6\r\nCONTINUOUS\r\n0\r\nLAYER\r\n2\r\nTEXT\r\n70\r\n0\r\n62\r\n2\r\n6\r\nCONTINUOUS\r\n0\r\nENDTAB\r\n0\r\nENDSEC\r\n0\r\nSECTION\r\n2\r\nENTITIES\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n0.000000\r\n20\r\n0.132245\r\n30\r\n0.0\r\n11\r\n0.750000\r\n21\r\n0.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n0.750000\r\n20\r\n0.000000\r\n30\r\n0.0\r\n11\r\n7.750000\r\n21\r\n0.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n7.750000\r\n20\r\n0.000000\r\n30\r\n0.0\r\n11\r\n9.000000\r\n21\r\n1.250000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n9.000000\r\n20\r\n1.250000\r\n30\r\n0.0\r\n11\r\n9.000000\r\n21\r\n24.750000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n9.000000\r\n20\r\n24.750000\r\n30\r\n0.0\r\n11\r\n7.750000\r\n21\r\n26.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n7.750000\r\n20\r\n26.000000\r\n30\r\n0.0\r\n11\r\n0.750000\r\n21\r\n26.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n0.750000\r\n20\r\n26.000000\r\n30\r\n0.0\r\n11\r\n0.000000\r\n21\r\n25.867755\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n0.000000\r\n20\r\n25.867755\r\n30\r\n0.0\r\n11\r\n0.000000\r\n21\r\n0.132245\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nBEND\r\n10\r\n0.750000\r\n20\r\n0.000000\r\n30\r\n0.0\r\n11\r\n0.750000\r\n21\r\n26.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nBEND\r\n10\r\n7.750000\r\n20\r\n0.000000\r\n30\r\n0.0\r\n11\r\n7.750000\r\n21\r\n26.000000\r\n31\r\n0.0\r\n0\r\nTEXT\r\n8\r\nTEXT\r\n10\r\n0.000000\r\n20\r\n-0.750000\r\n30\r\n0.0\r\n40\r\n0.250000\r\n1\r\nCB5 #1 D-WALL1\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n11.000000\r\n20\r\n0.132245\r\n30\r\n0.0\r\n11\r\n11.750000\r\n21\r\n0.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n11.750000\r\n20\r\n0.000000\r\n30\r\n0.0\r\n11\r\n18.750000\r\n21\r\n0.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n18.750000\r\n20\r\n0.000000\r\n30\r\n0.0\r\n11\r\n20.000000\r\n21\r\n1.250000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n20.000000\r\n20\r\n1.250000\r\n30\r\n0.0\r\n11\r\n20.000000\r\n21\r\n24.750000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n20.000000\r\n20\r\n24.750000\r\n30\r\n0.0\r\n11\r\n18.750000\r\n21\r\n26.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n18.750000\r\n20\r\n26.000000\r\n30\r\n0.0\r\n11\r\n11.750000\r\n21\r\n26.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n11.750000\r\n20\r\n26.000000\r\n30\r\n0.0\r\n11\r\n11.000000\r\n21\r\n25.867755\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n11.000000\r\n20\r\n25.867755\r\n30\r\n0.0\r\n11\r\n11.000000\r\n21\r\n0.132245\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nBEND\r\n10\r\n11.750000\r\n20\r\n0.000000\r\n30\r\n0.0\r\n11\r\n11.750000\r\n21\r\n26.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nBEND\r\n10\r\n18.750000\r\n20\r\n0.000000\r\n30\r\n0.0\r\n11\r\n18.750000\r\n21\r\n26.000000\r\n31\r\n0.0\r\n0\r\nTEXT\r\n8\r\nTEXT\r\n10\r\n11.000000\r\n20\r\n-0.750000\r\n30\r\n0.0\r\n40\r\n0.250000\r\n1\r\nCB5 #1 D-WALL2\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n23.036531\r\n20\r\n0.250000\r\n30\r\n0.0\r\n11\r\n23.036531\r\n21\r\n0.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n23.036531\r\n20\r\n0.000000\r\n30\r\n0.0\r\n11\r\n22.750000\r\n21\r\n1.625000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n22.750000\r\n20\r\n1.625000\r\n30\r\n0.0\r\n11\r\n22.000000\r\n21\r\n1.757245\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n22.000000\r\n20\r\n1.757245\r\n30\r\n0.0\r\n11\r\n22.000000\r\n21\r\n31.742755\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n22.000000\r\n20\r\n31.742755\r\n30\r\n0.0\r\n11\r\n22.750000\r\n21\r\n31.875000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n22.750000\r\n20\r\n31.875000\r\n30\r\n0.0\r\n11\r\n23.036531\r\n21\r\n33.500000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n23.036531\r\n20\r\n33.500000\r\n30\r\n0.0\r\n11\r\n23.036531\r\n21\r\n33.250000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n23.036531\r\n20\r\n33.250000\r\n30\r\n0.0\r\n11\r\n29.507550\r\n21\r\n33.250000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n29.507550\r\n20\r\n33.250000\r\n30\r\n0.0\r\n11\r\n29.750000\r\n21\r\n31.875000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n29.750000\r\n20\r\n31.875000\r\n30\r\n0.0\r\n11\r\n31.000000\r\n21\r\n30.625000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n31.000000\r\n20\r\n30.625000\r\n30\r\n0.0\r\n11\r\n31.000000\r\n21\r\n2.875000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n31.000000\r\n20\r\n2.875000\r\n30\r\n0.0\r\n11\r\n29.750000\r\n21\r\n1.625000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n29.750000\r\n20\r\n1.625000\r\n30\r\n0.0\r\n11\r\n29.507550\r\n21\r\n0.250000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n29.507550\r\n20\r\n0.250000\r\n30\r\n0.0\r\n11\r\n23.036531\r\n21\r\n0.250000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nBEND\r\n10\r\n22.750000\r\n20\r\n1.750000\r\n30\r\n0.0\r\n11\r\n22.750000\r\n21\r\n31.750000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nBEND\r\n10\r\n29.750000\r\n20\r\n1.750000\r\n30\r\n0.0\r\n11\r\n29.750000\r\n21\r\n31.750000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nBEND\r\n10\r\n22.750000\r\n20\r\n1.750000\r\n30\r\n0.0\r\n11\r\n29.750000\r\n21\r\n1.750000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nBEND\r\n10\r\n22.750000\r\n20\r\n31.750000\r\n30\r\n0.0\r\n11\r\n29.750000\r\n21\r\n31.750000\r\n31\r\n0.0\r\n0\r\nTEXT\r\n8\r\nTEXT\r\n10\r\n22.000000\r\n20\r\n-0.750000\r\n30\r\n0.0\r\n40\r\n0.250000\r\n1\r\nCB5 #1 W-WALL1\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n34.036531\r\n20\r\n0.250000\r\n30\r\n0.0\r\n11\r\n34.036531\r\n21\r\n0.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n34.036531\r\n20\r\n0.000000\r\n30\r\n0.0\r\n11\r\n33.750000\r\n21\r\n1.625000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n33.750000\r\n20\r\n1.625000\r\n30\r\n0.0\r\n11\r\n33.000000\r\n21\r\n1.757245\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n33.000000\r\n20\r\n1.757245\r\n30\r\n0.0\r\n11\r\n33.000000\r\n21\r\n31.742755\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n33.000000\r\n20\r\n31.742755\r\n30\r\n0.0\r\n11\r\n33.750000\r\n21\r\n31.875000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n33.750000\r\n20\r\n31.875000\r\n30\r\n0.0\r\n11\r\n34.036531\r\n21\r\n33.500000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n34.036531\r\n20\r\n33.500000\r\n30\r\n0.0\r\n11\r\n34.036531\r\n21\r\n33.250000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n34.036531\r\n20\r\n33.250000\r\n30\r\n0.0\r\n11\r\n40.507550\r\n21\r\n33.250000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n40.507550\r\n20\r\n33.250000\r\n30\r\n0.0\r\n11\r\n40.750000\r\n21\r\n31.875000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n40.750000\r\n20\r\n31.875000\r\n30\r\n0.0\r\n11\r\n42.000000\r\n21\r\n30.625000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n42.000000\r\n20\r\n30.625000\r\n30\r\n0.0\r\n11\r\n42.000000\r\n21\r\n2.875000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n42.000000\r\n20\r\n2.875000\r\n30\r\n0.0\r\n11\r\n40.750000\r\n21\r\n1.625000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n40.750000\r\n20\r\n1.625000\r\n30\r\n0.0\r\n11\r\n40.507550\r\n21\r\n0.250000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n40.507550\r\n20\r\n0.250000\r\n30\r\n0.0\r\n11\r\n34.036531\r\n21\r\n0.250000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nBEND\r\n10\r\n33.750000\r\n20\r\n1.750000\r\n30\r\n0.0\r\n11\r\n33.750000\r\n21\r\n31.750000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nBEND\r\n10\r\n40.750000\r\n20\r\n1.750000\r\n30\r\n0.0\r\n11\r\n40.750000\r\n21\r\n31.750000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nBEND\r\n10\r\n33.750000\r\n20\r\n1.750000\r\n30\r\n0.0\r\n11\r\n40.750000\r\n21\r\n1.750000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nBEND\r\n10\r\n33.750000\r\n20\r\n31.750000\r\n30\r\n0.0\r\n11\r\n40.750000\r\n21\r\n31.750000\r\n31\r\n0.0\r\n0\r\nTEXT\r\n8\r\nTEXT\r\n10\r\n33.000000\r\n20\r\n-0.750000\r\n30\r\n0.0\r\n40\r\n0.250000\r\n1\r\nCB5 #1 W-WALL2\r\n0\r\nENDSEC\r\n0\r\nEOF\r\n"
+  },
+  {
+   "name": "CB6",
+   "blanks": [
+    {
+     "name": "CB6 #1 W-WALL1",
+     "closed": true,
+     "outline": [
+      {
+       "t": "L",
+       "a": [
+        0.0,
+        0.0
+       ],
+       "b": [
+        7.0,
+        0.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        7.0,
+        0.0
+       ],
+       "b": [
+        8.0,
+        1.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        8.0,
+        1.0
+       ],
+       "b": [
+        8.0,
+        29.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        8.0,
+        29.0
+       ],
+       "b": [
+        7.0,
+        30.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        7.0,
+        30.0
+       ],
+       "b": [
+        0.0,
+        30.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        0.0,
+        30.0
+       ],
+       "b": [
+        0.0,
+        0.0
+       ]
+      }
+     ],
+     "bend_lines": [
+      [
+       7.0,
+       0.0,
+       7.0,
+       30.0
+      ]
+     ],
+     "meta": {
+      "drive_on": "depth",
+      "conn_side": "both",
+      "conn_role": "both",
+      "copy": 1
+     },
+     "item": {
+      "name": "CB6",
+      "width": 30.0,
+      "depth": 26.0,
+      "length": 0.0,
+      "gauge": "24",
+      "gauge_table": "GALVANIZED",
+      "material": "galvanized",
+      "seam": "butt_weld",
+      "qty": 1,
+      "end_a": "raw",
+      "end_b": "raw",
+      "fitting": "Curb"
+     }
+    },
+    {
+     "name": "CB6 #1 W-WALL2",
+     "closed": true,
+     "outline": [
+      {
+       "t": "L",
+       "a": [
+        0.0,
+        0.0
+       ],
+       "b": [
+        7.0,
+        0.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        7.0,
+        0.0
+       ],
+       "b": [
+        8.0,
+        1.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        8.0,
+        1.0
+       ],
+       "b": [
+        8.0,
+        29.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        8.0,
+        29.0
+       ],
+       "b": [
+        7.0,
+        30.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        7.0,
+        30.0
+       ],
+       "b": [
+        0.0,
+        30.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        0.0,
+        30.0
+       ],
+       "b": [
+        0.0,
+        0.0
+       ]
+      }
+     ],
+     "bend_lines": [
+      [
+       7.0,
+       0.0,
+       7.0,
+       30.0
+      ]
+     ],
+     "meta": {
+      "drive_on": "depth",
+      "conn_side": "both",
+      "conn_role": "both",
+      "copy": 1
+     },
+     "item": {
+      "name": "CB6",
+      "width": 30.0,
+      "depth": 26.0,
+      "length": 0.0,
+      "gauge": "24",
+      "gauge_table": "GALVANIZED",
+      "material": "galvanized",
+      "seam": "butt_weld",
+      "qty": 1,
+      "end_a": "raw",
+      "end_b": "raw",
+      "fitting": "Curb"
+     }
+    },
+    {
+     "name": "CB6 #1 D-WALL1",
+     "closed": true,
+     "outline": [
+      {
+       "t": "L",
+       "a": [
+        0.22040872588558122,
+        0.25
+       ],
+       "b": [
+        0.22040872588558122,
+        0.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        0.22040872588558122,
+        0.0
+       ],
+       "b": [
+        0.0,
+        1.25
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        0.0,
+        1.25
+       ],
+       "b": [
+        0.0,
+        27.5
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        0.0,
+        27.5
+       ],
+       "b": [
+        0.22040872588558122,
+        28.75
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        0.22040872588558122,
+        28.75
+       ],
+       "b": [
+        0.22040872588558122,
+        28.5
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        0.22040872588558122,
+        28.5
+       ],
+       "b": [
+        6.823673019291535,
+        28.5
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        6.823673019291535,
+        28.5
+       ],
+       "b": [
+        7.0,
+        27.5
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        7.0,
+        27.5
+       ],
+       "b": [
+        8.0,
+        26.5
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        8.0,
+        26.5
+       ],
+       "b": [
+        8.0,
+        2.25
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        8.0,
+        2.25
+       ],
+       "b": [
+        7.0,
+        1.25
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        7.0,
+        1.25
+       ],
+       "b": [
+        6.823673019291535,
+        0.25
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        6.823673019291535,
+        0.25
+       ],
+       "b": [
+        0.22040872588558122,
+        0.25
+       ]
+      }
+     ],
+     "bend_lines": [
+      [
+       7.0,
+       1.375,
+       7.0,
+       27.375
+      ],
+      [
+       0.0,
+       1.375,
+       7.0,
+       1.375
+      ],
+      [
+       0.0,
+       27.375,
+       7.0,
+       27.375
+      ]
+     ],
+     "meta": {
+      "drive_on": "depth",
+      "conn_side": "both",
+      "conn_role": "both",
+      "copy": 1
+     },
+     "item": {
+      "name": "CB6",
+      "width": 30.0,
+      "depth": 26.0,
+      "length": 0.0,
+      "gauge": "24",
+      "gauge_table": "GALVANIZED",
+      "material": "galvanized",
+      "seam": "butt_weld",
+      "qty": 1,
+      "end_a": "raw",
+      "end_b": "raw",
+      "fitting": "Curb"
+     }
+    },
+    {
+     "name": "CB6 #1 D-WALL2",
+     "closed": true,
+     "outline": [
+      {
+       "t": "L",
+       "a": [
+        0.22040872588558122,
+        0.25
+       ],
+       "b": [
+        0.22040872588558122,
+        0.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        0.22040872588558122,
+        0.0
+       ],
+       "b": [
+        0.0,
+        1.25
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        0.0,
+        1.25
+       ],
+       "b": [
+        0.0,
+        27.5
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        0.0,
+        27.5
+       ],
+       "b": [
+        0.22040872588558122,
+        28.75
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        0.22040872588558122,
+        28.75
+       ],
+       "b": [
+        0.22040872588558122,
+        28.5
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        0.22040872588558122,
+        28.5
+       ],
+       "b": [
+        6.823673019291535,
+        28.5
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        6.823673019291535,
+        28.5
+       ],
+       "b": [
+        7.0,
+        27.5
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        7.0,
+        27.5
+       ],
+       "b": [
+        8.0,
+        26.5
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        8.0,
+        26.5
+       ],
+       "b": [
+        8.0,
+        2.25
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        8.0,
+        2.25
+       ],
+       "b": [
+        7.0,
+        1.25
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        7.0,
+        1.25
+       ],
+       "b": [
+        6.823673019291535,
+        0.25
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        6.823673019291535,
+        0.25
+       ],
+       "b": [
+        0.22040872588558122,
+        0.25
+       ]
+      }
+     ],
+     "bend_lines": [
+      [
+       7.0,
+       1.375,
+       7.0,
+       27.375
+      ],
+      [
+       0.0,
+       1.375,
+       7.0,
+       1.375
+      ],
+      [
+       0.0,
+       27.375,
+       7.0,
+       27.375
+      ]
+     ],
+     "meta": {
+      "drive_on": "depth",
+      "conn_side": "both",
+      "conn_role": "both",
+      "copy": 1
+     },
+     "item": {
+      "name": "CB6",
+      "width": 30.0,
+      "depth": 26.0,
+      "length": 0.0,
+      "gauge": "24",
+      "gauge_table": "GALVANIZED",
+      "material": "galvanized",
+      "seam": "butt_weld",
+      "qty": 1,
+      "end_a": "raw",
+      "end_b": "raw",
+      "fitting": "Curb"
+     }
+    }
+   ],
+   "warnings": [
+    "FIRST ARTICLE: end-flange curb is checked against real cut parts (38 x 25 x 9, hem 0.5, top 1, flange 1.125); verify the first cut on other proportions or gauge before production.",
+    "unverified shop standard: curb block"
+   ],
+   "notes": [
+    "Curb 30 x 26 outside (corner: END FLANGE - the D walls carry a 1.125 end flange at each end, folded out to lap the OUTSIDE of the W walls, welded), wall 7, hem 0 at the bottom, top flange 1 IN with 45-deg clips",
+    "Flats: W walls 8 x 30; D walls 8 x 28.75 (fold 1.375 from each end, flange tip 0.25 inside it) - no bend allowance (the shop's flat)"
+   ],
+   "dxf": "0\r\nSECTION\r\n2\r\nHEADER\r\n9\r\n$ACADVER\r\n1\r\nAC1009\r\n9\r\n$INSUNITS\r\n70\r\n1\r\n9\r\n$MEASUREMENT\r\n70\r\n0\r\n9\r\n$EXTMIN\r\n10\r\n0.000000\r\n20\r\n0.000000\r\n30\r\n0.0\r\n9\r\n$EXTMAX\r\n10\r\n38.000000\r\n20\r\n30.000000\r\n30\r\n0.0\r\n0\r\nENDSEC\r\n0\r\nSECTION\r\n2\r\nTABLES\r\n0\r\nTABLE\r\n2\r\nLAYER\r\n70\r\n3\r\n0\r\nLAYER\r\n2\r\nCUT\r\n70\r\n0\r\n62\r\n7\r\n6\r\nCONTINUOUS\r\n0\r\nLAYER\r\n2\r\nBEND\r\n70\r\n0\r\n62\r\n3\r\n6\r\nCONTINUOUS\r\n0\r\nLAYER\r\n2\r\nTEXT\r\n70\r\n0\r\n62\r\n2\r\n6\r\nCONTINUOUS\r\n0\r\nENDTAB\r\n0\r\nENDSEC\r\n0\r\nSECTION\r\n2\r\nENTITIES\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n0.000000\r\n20\r\n0.000000\r\n30\r\n0.0\r\n11\r\n7.000000\r\n21\r\n0.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n7.000000\r\n20\r\n0.000000\r\n30\r\n0.0\r\n11\r\n8.000000\r\n21\r\n1.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n8.000000\r\n20\r\n1.000000\r\n30\r\n0.0\r\n11\r\n8.000000\r\n21\r\n29.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n8.000000\r\n20\r\n29.000000\r\n30\r\n0.0\r\n11\r\n7.000000\r\n21\r\n30.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n7.000000\r\n20\r\n30.000000\r\n30\r\n0.0\r\n11\r\n0.000000\r\n21\r\n30.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n0.000000\r\n20\r\n30.000000\r\n30\r\n0.0\r\n11\r\n0.000000\r\n21\r\n0.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nBEND\r\n10\r\n7.000000\r\n20\r\n0.000000\r\n30\r\n0.0\r\n11\r\n7.000000\r\n21\r\n30.000000\r\n31\r\n0.0\r\n0\r\nTEXT\r\n8\r\nTEXT\r\n10\r\n0.000000\r\n20\r\n-0.750000\r\n30\r\n0.0\r\n40\r\n0.250000\r\n1\r\nCB6 #1 W-WALL1\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n10.000000\r\n20\r\n0.000000\r\n30\r\n0.0\r\n11\r\n17.000000\r\n21\r\n0.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n17.000000\r\n20\r\n0.000000\r\n30\r\n0.0\r\n11\r\n18.000000\r\n21\r\n1.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n18.000000\r\n20\r\n1.000000\r\n30\r\n0.0\r\n11\r\n18.000000\r\n21\r\n29.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n18.000000\r\n20\r\n29.000000\r\n30\r\n0.0\r\n11\r\n17.000000\r\n21\r\n30.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n17.000000\r\n20\r\n30.000000\r\n30\r\n0.0\r\n11\r\n10.000000\r\n21\r\n30.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n10.000000\r\n20\r\n30.000000\r\n30\r\n0.0\r\n11\r\n10.000000\r\n21\r\n0.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nBEND\r\n10\r\n17.000000\r\n20\r\n0.000000\r\n30\r\n0.0\r\n11\r\n17.000000\r\n21\r\n30.000000\r\n31\r\n0.0\r\n0\r\nTEXT\r\n8\r\nTEXT\r\n10\r\n10.000000\r\n20\r\n-0.750000\r\n30\r\n0.0\r\n40\r\n0.250000\r\n1\r\nCB6 #1 W-WALL2\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n20.220409\r\n20\r\n0.250000\r\n30\r\n0.0\r\n11\r\n20.220409\r\n21\r\n0.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n20.220409\r\n20\r\n0.000000\r\n30\r\n0.0\r\n11\r\n20.000000\r\n21\r\n1.250000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n20.000000\r\n20\r\n1.250000\r\n30\r\n0.0\r\n11\r\n20.000000\r\n21\r\n27.500000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n20.000000\r\n20\r\n27.500000\r\n30\r\n0.0\r\n11\r\n20.220409\r\n21\r\n28.750000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n20.220409\r\n20\r\n28.750000\r\n30\r\n0.0\r\n11\r\n20.220409\r\n21\r\n28.500000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n20.220409\r\n20\r\n28.500000\r\n30\r\n0.0\r\n11\r\n26.823673\r\n21\r\n28.500000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n26.823673\r\n20\r\n28.500000\r\n30\r\n0.0\r\n11\r\n27.000000\r\n21\r\n27.500000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n27.000000\r\n20\r\n27.500000\r\n30\r\n0.0\r\n11\r\n28.000000\r\n21\r\n26.500000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n28.000000\r\n20\r\n26.500000\r\n30\r\n0.0\r\n11\r\n28.000000\r\n21\r\n2.250000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n28.000000\r\n20\r\n2.250000\r\n30\r\n0.0\r\n11\r\n27.000000\r\n21\r\n1.250000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n27.000000\r\n20\r\n1.250000\r\n30\r\n0.0\r\n11\r\n26.823673\r\n21\r\n0.250000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n26.823673\r\n20\r\n0.250000\r\n30\r\n0.0\r\n11\r\n20.220409\r\n21\r\n0.250000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nBEND\r\n10\r\n27.000000\r\n20\r\n1.375000\r\n30\r\n0.0\r\n11\r\n27.000000\r\n21\r\n27.375000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nBEND\r\n10\r\n20.000000\r\n20\r\n1.375000\r\n30\r\n0.0\r\n11\r\n27.000000\r\n21\r\n1.375000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nBEND\r\n10\r\n20.000000\r\n20\r\n27.375000\r\n30\r\n0.0\r\n11\r\n27.000000\r\n21\r\n27.375000\r\n31\r\n0.0\r\n0\r\nTEXT\r\n8\r\nTEXT\r\n10\r\n20.000000\r\n20\r\n-0.750000\r\n30\r\n0.0\r\n40\r\n0.250000\r\n1\r\nCB6 #1 D-WALL1\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n30.220409\r\n20\r\n0.250000\r\n30\r\n0.0\r\n11\r\n30.220409\r\n21\r\n0.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n30.220409\r\n20\r\n0.000000\r\n30\r\n0.0\r\n11\r\n30.000000\r\n21\r\n1.250000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n30.000000\r\n20\r\n1.250000\r\n30\r\n0.0\r\n11\r\n30.000000\r\n21\r\n27.500000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n30.000000\r\n20\r\n27.500000\r\n30\r\n0.0\r\n11\r\n30.220409\r\n21\r\n28.750000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n30.220409\r\n20\r\n28.750000\r\n30\r\n0.0\r\n11\r\n30.220409\r\n21\r\n28.500000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n30.220409\r\n20\r\n28.500000\r\n30\r\n0.0\r\n11\r\n36.823673\r\n21\r\n28.500000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n36.823673\r\n20\r\n28.500000\r\n30\r\n0.0\r\n11\r\n37.000000\r\n21\r\n27.500000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n37.000000\r\n20\r\n27.500000\r\n30\r\n0.0\r\n11\r\n38.000000\r\n21\r\n26.500000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n38.000000\r\n20\r\n26.500000\r\n30\r\n0.0\r\n11\r\n38.000000\r\n21\r\n2.250000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n38.000000\r\n20\r\n2.250000\r\n30\r\n0.0\r\n11\r\n37.000000\r\n21\r\n1.250000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n37.000000\r\n20\r\n1.250000\r\n30\r\n0.0\r\n11\r\n36.823673\r\n21\r\n0.250000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n36.823673\r\n20\r\n0.250000\r\n30\r\n0.0\r\n11\r\n30.220409\r\n21\r\n0.250000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nBEND\r\n10\r\n37.000000\r\n20\r\n1.375000\r\n30\r\n0.0\r\n11\r\n37.000000\r\n21\r\n27.375000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nBEND\r\n10\r\n30.000000\r\n20\r\n1.375000\r\n30\r\n0.0\r\n11\r\n37.000000\r\n21\r\n1.375000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nBEND\r\n10\r\n30.000000\r\n20\r\n27.375000\r\n30\r\n0.0\r\n11\r\n37.000000\r\n21\r\n27.375000\r\n31\r\n0.0\r\n0\r\nTEXT\r\n8\r\nTEXT\r\n10\r\n30.000000\r\n20\r\n-0.750000\r\n30\r\n0.0\r\n40\r\n0.250000\r\n1\r\nCB6 #1 D-WALL2\r\n0\r\nENDSEC\r\n0\r\nEOF\r\n"
+  },
+  {
+   "name": "CB7",
+   "error": "JobError",
+   "message": "CB7: curb: corner 'lapped' has no construction yet (built: ('miter', 'end_flange'))"
+  },
+  {
+   "name": "CB8",
+   "error": "JobError",
+   "message": "CB8: curb: a bottom hem on the mitred corner is not supported yet - use the end-flange corner for a hem"
+  },
+  {
+   "name": "CB9",
+   "error": "JobError",
+   "message": "CB9: curb: a return needs a top flange to stand on"
+  },
+  {
+   "name": "CB10",
+   "error": "JobError",
+   "message": "CB10: curb: top flange 2 x 2 closes the 30 x 3 opening"
+  },
+  {
+   "name": "CB11",
+   "error": "JobError",
+   "message": "CB11: curb: the end-flange corner does not support a base flange - it cuts a hem at the bottom (base_flange 0)"
+  },
+  {
+   "name": "CB12",
+   "error": "JobError",
+   "message": "CB12: curb: end flange 0.1 is shorter than its bend relief 0.125"
+  },
+  {
+   "name": "CB13",
+   "error": "JobError",
+   "message": "CB13: curb: end_flange_on must be 'depth' or 'width'"
+  },
+  {
+   "name": "CB14",
+   "error": "JobError",
+   "message": "CB14: curb: the wall must be positive"
+  },
+  {
+   "name": "CB15",
+   "error": "JobError",
+   "message": "CB15: curb: flanges cannot be negative"
+  },
+  {
+   "name": "CB16",
+   "blanks": [
+    {
+     "name": "CB16 #1 W-WALL1",
+     "closed": true,
+     "outline": [
+      {
+       "t": "L",
+       "a": [
+        0.0,
+        0.7053079228338603
+       ],
+       "b": [
+        4.0,
+        0.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        4.0,
+        0.0
+       ],
+       "b": [
+        7.0,
+        0.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        7.0,
+        0.0
+       ],
+       "b": [
+        9.0,
+        2.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        9.0,
+        2.0
+       ],
+       "b": [
+        9.0,
+        28.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        9.0,
+        28.0
+       ],
+       "b": [
+        7.0,
+        30.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        7.0,
+        30.0
+       ],
+       "b": [
+        4.0,
+        30.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        4.0,
+        30.0
+       ],
+       "b": [
+        0.0,
+        29.29469207716614
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        0.0,
+        29.29469207716614
+       ],
+       "b": [
+        0.0,
+        0.7053079228338603
+       ]
+      }
+     ],
+     "bend_lines": [
+      [
+       4.0,
+       0.0,
+       4.0,
+       30.0
+      ],
+      [
+       7.0,
+       0.0,
+       7.0,
+       30.0
+      ]
+     ],
+     "meta": {
+      "drive_on": "depth",
+      "conn_side": "both",
+      "conn_role": "both",
+      "copy": 1
+     },
+     "item": {
+      "name": "CB16",
+      "width": 30.0,
+      "depth": 26.0,
+      "length": 0.0,
+      "gauge": "24",
+      "gauge_table": "GALVANIZED",
+      "material": "galvanized",
+      "seam": "butt_weld",
+      "qty": 1,
+      "end_a": "raw",
+      "end_b": "raw",
+      "fitting": "Curb"
+     }
+    },
+    {
+     "name": "CB16 #1 W-WALL2",
+     "closed": true,
+     "outline": [
+      {
+       "t": "L",
+       "a": [
+        0.0,
+        0.7053079228338603
+       ],
+       "b": [
+        4.0,
+        0.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        4.0,
+        0.0
+       ],
+       "b": [
+        7.0,
+        0.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        7.0,
+        0.0
+       ],
+       "b": [
+        9.0,
+        2.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        9.0,
+        2.0
+       ],
+       "b": [
+        9.0,
+        28.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        9.0,
+        28.0
+       ],
+       "b": [
+        7.0,
+        30.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        7.0,
+        30.0
+       ],
+       "b": [
+        4.0,
+        30.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        4.0,
+        30.0
+       ],
+       "b": [
+        0.0,
+        29.29469207716614
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        0.0,
+        29.29469207716614
+       ],
+       "b": [
+        0.0,
+        0.7053079228338603
+       ]
+      }
+     ],
+     "bend_lines": [
+      [
+       4.0,
+       0.0,
+       4.0,
+       30.0
+      ],
+      [
+       7.0,
+       0.0,
+       7.0,
+       30.0
+      ]
+     ],
+     "meta": {
+      "drive_on": "depth",
+      "conn_side": "both",
+      "conn_role": "both",
+      "copy": 1
+     },
+     "item": {
+      "name": "CB16",
+      "width": 30.0,
+      "depth": 26.0,
+      "length": 0.0,
+      "gauge": "24",
+      "gauge_table": "GALVANIZED",
+      "material": "galvanized",
+      "seam": "butt_weld",
+      "qty": 1,
+      "end_a": "raw",
+      "end_b": "raw",
+      "fitting": "Curb"
+     }
+    },
+    {
+     "name": "CB16 #1 D-WALL1",
+     "closed": true,
+     "outline": [
+      {
+       "t": "L",
+       "a": [
+        4.220408725885581,
+        0.25
+       ],
+       "b": [
+        4.220408725885581,
+        0.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        4.220408725885581,
+        0.0
+       ],
+       "b": [
+        4.0,
+        1.25
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        4.0,
+        1.25
+       ],
+       "b": [
+        0.0,
+        1.9553079228338603
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        0.0,
+        1.9553079228338603
+       ],
+       "b": [
+        0.0,
+        26.79469207716614
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        0.0,
+        26.79469207716614
+       ],
+       "b": [
+        4.0,
+        27.5
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        4.0,
+        27.5
+       ],
+       "b": [
+        4.220408725885581,
+        28.75
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        4.220408725885581,
+        28.75
+       ],
+       "b": [
+        4.220408725885581,
+        28.5
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        4.220408725885581,
+        28.5
+       ],
+       "b": [
+        6.823673019291535,
+        28.5
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        6.823673019291535,
+        28.5
+       ],
+       "b": [
+        7.0,
+        27.5
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        7.0,
+        27.5
+       ],
+       "b": [
+        9.0,
+        25.5
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        9.0,
+        25.5
+       ],
+       "b": [
+        9.0,
+        3.25
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        9.0,
+        3.25
+       ],
+       "b": [
+        7.0,
+        1.25
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        7.0,
+        1.25
+       ],
+       "b": [
+        6.823673019291535,
+        0.25
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        6.823673019291535,
+        0.25
+       ],
+       "b": [
+        4.220408725885581,
+        0.25
+       ]
+      }
+     ],
+     "bend_lines": [
+      [
+       4.0,
+       1.375,
+       4.0,
+       27.375
+      ],
+      [
+       7.0,
+       1.375,
+       7.0,
+       27.375
+      ],
+      [
+       4.0,
+       1.375,
+       7.0,
+       1.375
+      ],
+      [
+       4.0,
+       27.375,
+       7.0,
+       27.375
+      ]
+     ],
+     "meta": {
+      "drive_on": "depth",
+      "conn_side": "both",
+      "conn_role": "both",
+      "copy": 1
+     },
+     "item": {
+      "name": "CB16",
+      "width": 30.0,
+      "depth": 26.0,
+      "length": 0.0,
+      "gauge": "24",
+      "gauge_table": "GALVANIZED",
+      "material": "galvanized",
+      "seam": "butt_weld",
+      "qty": 1,
+      "end_a": "raw",
+      "end_b": "raw",
+      "fitting": "Curb"
+     }
+    },
+    {
+     "name": "CB16 #1 D-WALL2",
+     "closed": true,
+     "outline": [
+      {
+       "t": "L",
+       "a": [
+        4.220408725885581,
+        0.25
+       ],
+       "b": [
+        4.220408725885581,
+        0.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        4.220408725885581,
+        0.0
+       ],
+       "b": [
+        4.0,
+        1.25
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        4.0,
+        1.25
+       ],
+       "b": [
+        0.0,
+        1.9553079228338603
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        0.0,
+        1.9553079228338603
+       ],
+       "b": [
+        0.0,
+        26.79469207716614
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        0.0,
+        26.79469207716614
+       ],
+       "b": [
+        4.0,
+        27.5
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        4.0,
+        27.5
+       ],
+       "b": [
+        4.220408725885581,
+        28.75
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        4.220408725885581,
+        28.75
+       ],
+       "b": [
+        4.220408725885581,
+        28.5
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        4.220408725885581,
+        28.5
+       ],
+       "b": [
+        6.823673019291535,
+        28.5
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        6.823673019291535,
+        28.5
+       ],
+       "b": [
+        7.0,
+        27.5
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        7.0,
+        27.5
+       ],
+       "b": [
+        9.0,
+        25.5
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        9.0,
+        25.5
+       ],
+       "b": [
+        9.0,
+        3.25
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        9.0,
+        3.25
+       ],
+       "b": [
+        7.0,
+        1.25
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        7.0,
+        1.25
+       ],
+       "b": [
+        6.823673019291535,
+        0.25
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        6.823673019291535,
+        0.25
+       ],
+       "b": [
+        4.220408725885581,
+        0.25
+       ]
+      }
+     ],
+     "bend_lines": [
+      [
+       4.0,
+       1.375,
+       4.0,
+       27.375
+      ],
+      [
+       7.0,
+       1.375,
+       7.0,
+       27.375
+      ],
+      [
+       4.0,
+       1.375,
+       7.0,
+       1.375
+      ],
+      [
+       4.0,
+       27.375,
+       7.0,
+       27.375
+      ]
+     ],
+     "meta": {
+      "drive_on": "depth",
+      "conn_side": "both",
+      "conn_role": "both",
+      "copy": 1
+     },
+     "item": {
+      "name": "CB16",
+      "width": 30.0,
+      "depth": 26.0,
+      "length": 0.0,
+      "gauge": "24",
+      "gauge_table": "GALVANIZED",
+      "material": "galvanized",
+      "seam": "butt_weld",
+      "qty": 1,
+      "end_a": "raw",
+      "end_b": "raw",
+      "fitting": "Curb"
+     }
+    }
+   ],
+   "warnings": [
+    "FIRST ARTICLE: end-flange curb is checked against real cut parts (38 x 25 x 9, hem 0.5, top 1, flange 1.125); verify the first cut on other proportions or gauge before production.",
+    "unverified shop standard: curb block"
+   ],
+   "notes": [
+    "Curb 30 x 26 outside (corner: END FLANGE - the D walls carry a 1.125 end flange at each end, folded out to lap the OUTSIDE of the W walls, welded), wall 3, hem 4 at the bottom, top flange 2 IN with 45-deg clips",
+    "Flats: W walls 9 x 30; D walls 9 x 28.75 (fold 1.375 from each end, flange tip 0.25 inside it) - no bend allowance (the shop's flat)"
+   ],
+   "dxf": "0\r\nSECTION\r\n2\r\nHEADER\r\n9\r\n$ACADVER\r\n1\r\nAC1009\r\n9\r\n$INSUNITS\r\n70\r\n1\r\n9\r\n$MEASUREMENT\r\n70\r\n0\r\n9\r\n$EXTMIN\r\n10\r\n0.000000\r\n20\r\n0.000000\r\n30\r\n0.0\r\n9\r\n$EXTMAX\r\n10\r\n42.000000\r\n20\r\n30.000000\r\n30\r\n0.0\r\n0\r\nENDSEC\r\n0\r\nSECTION\r\n2\r\nTABLES\r\n0\r\nTABLE\r\n2\r\nLAYER\r\n70\r\n3\r\n0\r\nLAYER\r\n2\r\nCUT\r\n70\r\n0\r\n62\r\n7\r\n6\r\nCONTINUOUS\r\n0\r\nLAYER\r\n2\r\nBEND\r\n70\r\n0\r\n62\r\n3\r\n6\r\nCONTINUOUS\r\n0\r\nLAYER\r\n2\r\nTEXT\r\n70\r\n0\r\n62\r\n2\r\n6\r\nCONTINUOUS\r\n0\r\nENDTAB\r\n0\r\nENDSEC\r\n0\r\nSECTION\r\n2\r\nENTITIES\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n0.000000\r\n20\r\n0.705308\r\n30\r\n0.0\r\n11\r\n4.000000\r\n21\r\n0.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n4.000000\r\n20\r\n0.000000\r\n30\r\n0.0\r\n11\r\n7.000000\r\n21\r\n0.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n7.000000\r\n20\r\n0.000000\r\n30\r\n0.0\r\n11\r\n9.000000\r\n21\r\n2.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n9.000000\r\n20\r\n2.000000\r\n30\r\n0.0\r\n11\r\n9.000000\r\n21\r\n28.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n9.000000\r\n20\r\n28.000000\r\n30\r\n0.0\r\n11\r\n7.000000\r\n21\r\n30.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n7.000000\r\n20\r\n30.000000\r\n30\r\n0.0\r\n11\r\n4.000000\r\n21\r\n30.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n4.000000\r\n20\r\n30.000000\r\n30\r\n0.0\r\n11\r\n0.000000\r\n21\r\n29.294692\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n0.000000\r\n20\r\n29.294692\r\n30\r\n0.0\r\n11\r\n0.000000\r\n21\r\n0.705308\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nBEND\r\n10\r\n4.000000\r\n20\r\n0.000000\r\n30\r\n0.0\r\n11\r\n4.000000\r\n21\r\n30.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nBEND\r\n10\r\n7.000000\r\n20\r\n0.000000\r\n30\r\n0.0\r\n11\r\n7.000000\r\n21\r\n30.000000\r\n31\r\n0.0\r\n0\r\nTEXT\r\n8\r\nTEXT\r\n10\r\n0.000000\r\n20\r\n-0.750000\r\n30\r\n0.0\r\n40\r\n0.250000\r\n1\r\nCB16 #1 W-WALL1\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n11.000000\r\n20\r\n0.705308\r\n30\r\n0.0\r\n11\r\n15.000000\r\n21\r\n0.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n15.000000\r\n20\r\n0.000000\r\n30\r\n0.0\r\n11\r\n18.000000\r\n21\r\n0.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n18.000000\r\n20\r\n0.000000\r\n30\r\n0.0\r\n11\r\n20.000000\r\n21\r\n2.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n20.000000\r\n20\r\n2.000000\r\n30\r\n0.0\r\n11\r\n20.000000\r\n21\r\n28.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n20.000000\r\n20\r\n28.000000\r\n30\r\n0.0\r\n11\r\n18.000000\r\n21\r\n30.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n18.000000\r\n20\r\n30.000000\r\n30\r\n0.0\r\n11\r\n15.000000\r\n21\r\n30.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n15.000000\r\n20\r\n30.000000\r\n30\r\n0.0\r\n11\r\n11.000000\r\n21\r\n29.294692\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n11.000000\r\n20\r\n29.294692\r\n30\r\n0.0\r\n11\r\n11.000000\r\n21\r\n0.705308\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nBEND\r\n10\r\n15.000000\r\n20\r\n0.000000\r\n30\r\n0.0\r\n11\r\n15.000000\r\n21\r\n30.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nBEND\r\n10\r\n18.000000\r\n20\r\n0.000000\r\n30\r\n0.0\r\n11\r\n18.000000\r\n21\r\n30.000000\r\n31\r\n0.0\r\n0\r\nTEXT\r\n8\r\nTEXT\r\n10\r\n11.000000\r\n20\r\n-0.750000\r\n30\r\n0.0\r\n40\r\n0.250000\r\n1\r\nCB16 #1 W-WALL2\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n26.220409\r\n20\r\n0.250000\r\n30\r\n0.0\r\n11\r\n26.220409\r\n21\r\n0.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n26.220409\r\n20\r\n0.000000\r\n30\r\n0.0\r\n11\r\n26.000000\r\n21\r\n1.250000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n26.000000\r\n20\r\n1.250000\r\n30\r\n0.0\r\n11\r\n22.000000\r\n21\r\n1.955308\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n22.000000\r\n20\r\n1.955308\r\n30\r\n0.0\r\n11\r\n22.000000\r\n21\r\n26.794692\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n22.000000\r\n20\r\n26.794692\r\n30\r\n0.0\r\n11\r\n26.000000\r\n21\r\n27.500000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n26.000000\r\n20\r\n27.500000\r\n30\r\n0.0\r\n11\r\n26.220409\r\n21\r\n28.750000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n26.220409\r\n20\r\n28.750000\r\n30\r\n0.0\r\n11\r\n26.220409\r\n21\r\n28.500000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n26.220409\r\n20\r\n28.500000\r\n30\r\n0.0\r\n11\r\n28.823673\r\n21\r\n28.500000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n28.823673\r\n20\r\n28.500000\r\n30\r\n0.0\r\n11\r\n29.000000\r\n21\r\n27.500000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n29.000000\r\n20\r\n27.500000\r\n30\r\n0.0\r\n11\r\n31.000000\r\n21\r\n25.500000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n31.000000\r\n20\r\n25.500000\r\n30\r\n0.0\r\n11\r\n31.000000\r\n21\r\n3.250000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n31.000000\r\n20\r\n3.250000\r\n30\r\n0.0\r\n11\r\n29.000000\r\n21\r\n1.250000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n29.000000\r\n20\r\n1.250000\r\n30\r\n0.0\r\n11\r\n28.823673\r\n21\r\n0.250000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n28.823673\r\n20\r\n0.250000\r\n30\r\n0.0\r\n11\r\n26.220409\r\n21\r\n0.250000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nBEND\r\n10\r\n26.000000\r\n20\r\n1.375000\r\n30\r\n0.0\r\n11\r\n26.000000\r\n21\r\n27.375000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nBEND\r\n10\r\n29.000000\r\n20\r\n1.375000\r\n30\r\n0.0\r\n11\r\n29.000000\r\n21\r\n27.375000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nBEND\r\n10\r\n26.000000\r\n20\r\n1.375000\r\n30\r\n0.0\r\n11\r\n29.000000\r\n21\r\n1.375000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nBEND\r\n10\r\n26.000000\r\n20\r\n27.375000\r\n30\r\n0.0\r\n11\r\n29.000000\r\n21\r\n27.375000\r\n31\r\n0.0\r\n0\r\nTEXT\r\n8\r\nTEXT\r\n10\r\n22.000000\r\n20\r\n-0.750000\r\n30\r\n0.0\r\n40\r\n0.250000\r\n1\r\nCB16 #1 D-WALL1\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n37.220409\r\n20\r\n0.250000\r\n30\r\n0.0\r\n11\r\n37.220409\r\n21\r\n0.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n37.220409\r\n20\r\n0.000000\r\n30\r\n0.0\r\n11\r\n37.000000\r\n21\r\n1.250000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n37.000000\r\n20\r\n1.250000\r\n30\r\n0.0\r\n11\r\n33.000000\r\n21\r\n1.955308\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n33.000000\r\n20\r\n1.955308\r\n30\r\n0.0\r\n11\r\n33.000000\r\n21\r\n26.794692\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n33.000000\r\n20\r\n26.794692\r\n30\r\n0.0\r\n11\r\n37.000000\r\n21\r\n27.500000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n37.000000\r\n20\r\n27.500000\r\n30\r\n0.0\r\n11\r\n37.220409\r\n21\r\n28.750000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n37.220409\r\n20\r\n28.750000\r\n30\r\n0.0\r\n11\r\n37.220409\r\n21\r\n28.500000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n37.220409\r\n20\r\n28.500000\r\n30\r\n0.0\r\n11\r\n39.823673\r\n21\r\n28.500000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n39.823673\r\n20\r\n28.500000\r\n30\r\n0.0\r\n11\r\n40.000000\r\n21\r\n27.500000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n40.000000\r\n20\r\n27.500000\r\n30\r\n0.0\r\n11\r\n42.000000\r\n21\r\n25.500000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n42.000000\r\n20\r\n25.500000\r\n30\r\n0.0\r\n11\r\n42.000000\r\n21\r\n3.250000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n42.000000\r\n20\r\n3.250000\r\n30\r\n0.0\r\n11\r\n40.000000\r\n21\r\n1.250000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n40.000000\r\n20\r\n1.250000\r\n30\r\n0.0\r\n11\r\n39.823673\r\n21\r\n0.250000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n39.823673\r\n20\r\n0.250000\r\n30\r\n0.0\r\n11\r\n37.220409\r\n21\r\n0.250000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nBEND\r\n10\r\n37.000000\r\n20\r\n1.375000\r\n30\r\n0.0\r\n11\r\n37.000000\r\n21\r\n27.375000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nBEND\r\n10\r\n40.000000\r\n20\r\n1.375000\r\n30\r\n0.0\r\n11\r\n40.000000\r\n21\r\n27.375000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nBEND\r\n10\r\n37.000000\r\n20\r\n1.375000\r\n30\r\n0.0\r\n11\r\n40.000000\r\n21\r\n1.375000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nBEND\r\n10\r\n37.000000\r\n20\r\n27.375000\r\n30\r\n0.0\r\n11\r\n40.000000\r\n21\r\n27.375000\r\n31\r\n0.0\r\n0\r\nTEXT\r\n8\r\nTEXT\r\n10\r\n33.000000\r\n20\r\n-0.750000\r\n30\r\n0.0\r\n40\r\n0.250000\r\n1\r\nCB16 #1 D-WALL2\r\n0\r\nENDSEC\r\n0\r\nEOF\r\n"
+  },
+  {
+   "name": "CB17",
+   "error": "JobError",
+   "message": "CB17: a 9\" end flange is past what the walls carry - the deepest end flange these walls cut is 5-3/4\" (the end flange leans in at each end of the wall and at this depth the two leans run into each other, so the cut crosses itself)"
+  }
+ ]
+}

@@ -1,0 +1,4 @@
+{"job": "T-974", "run": {}, "items": [
+ {"type": "straight_rect", "name": "W1", "width": 20, "depth": 12, "length": 48},
+ {"type": "radius_elbow", "name": "W2", "width": 54, "depth": 12, "fit_params": {"throat": 27, "angle": 90}}
+]}

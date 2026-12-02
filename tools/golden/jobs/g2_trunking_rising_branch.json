@@ -1,0 +1,10 @@
+{"job": "G2-52", "dxf": true, "notes": true,
+ "standards": {"ends": {"tdc": {"design_inset": 1.0}}},
+ "items": [
+  {"type": "trunking_rising_branch", "name": "TB1", "width": 24, "depth": 12, "length": 36, "fit_params": {"branch_w": 10, "branch_d": 8, "branch_len": 10}},
+  {"type": "trunking_rising_branch", "name": "TB2", "width": 30, "depth": 14, "length": 48, "end_a": "tdc", "fit_params": {"branch_w": 12, "branch_d": 10, "branch_len": 14, "branch_x": 20, "branch_u": 4, "branch_end": "tdc", "attach_end": "raw"}},
+  {"type": "trunking_rising_branch", "name": "TB3", "width": 20, "depth": 10, "length": 30, "qty": 2, "fit_params": {"branch_w": 8, "branch_d": 8, "branch_len": 6}},
+  {"type": "trunking_rising_branch", "name": "TB4", "width": 20, "depth": 10, "length": 30, "fit_params": {"branch_w": 19, "branch_d": 8, "branch_len": 6}},
+  {"type": "trunking_rising_branch", "name": "TB5", "width": 20, "depth": 10, "length": 30, "fit_params": {"branch_w": 8, "branch_d": 8, "branch_len": 0.75, "branch_end": "tdc"}},
+  {"type": "trunking_rising_branch", "name": "TB6", "width": 20, "depth": 10, "length": 30, "fit_params": {"branch_w": 8, "branch_len": 6}}
+ ]}

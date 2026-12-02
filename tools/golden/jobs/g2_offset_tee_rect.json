@@ -1,0 +1,12 @@
+{"job": "G2-38", "dxf": true, "notes": true,
+ "standards": {"ends": {"s_and_drive": {"allow": 1.125}, "tdc": {"design_inset": 1.0}}},
+ "items": [
+  {"type": "offset_tee_rect", "name": "OT1", "width": 20, "depth": 12, "length": 36, "fit_params": {"branch_width": 10, "branch_length": 16, "branch_offset": 4, "offset_length": 6}},
+  {"type": "offset_tee_rect", "name": "OT2", "width": 24, "depth": 10, "length": 40, "end_a": "tdc", "end_b": "raw", "fit_params": {"branch_width": 10, "branch_length": 20, "branch_offset": -5, "offset_length": 8, "branch_straight": 4, "branch_position": 3, "throat_radius": 2}},
+  {"type": "offset_tee_rect", "name": "OT3", "width": 18, "depth": 8, "length": 30, "seam": "butt_weld", "qty": 2, "fit_params": {"branch_width": 10, "branch_length": 12, "branch_offset": 0}},
+  {"type": "offset_tee_rect", "name": "OT4", "width": 18, "depth": 8, "length": 30, "fit_params": {"branch_width": 10, "branch_length": 12}},
+  {"type": "offset_tee_rect", "name": "OT5", "width": 18, "depth": 8, "length": 30, "fit_params": {"branch_width": 10, "branch_length": 12, "branch_offset": 3}},
+  {"type": "offset_tee_rect", "name": "OT6", "width": 18, "depth": 8, "length": 30, "fit_params": {"branch_width": 10, "branch_length": 12, "branch_offset": 3, "offset_length": 9, "branch_straight": 4}},
+  {"type": "offset_tee_rect", "name": "OT7", "width": 18, "depth": 8, "length": 30, "fit_params": {"branch_width": 10, "branch_length": 12, "branch_offset": 3, "offset_length": 4, "branch_position": 12}},
+  {"type": "offset_tee_rect", "name": "OT8", "width": 18, "depth": 8, "length": 30, "fit_params": {"branch_width": 10, "branch_length": 14, "branch_offset": 6, "offset_length": 5, "branch_end": "tdc"}}
+ ]}

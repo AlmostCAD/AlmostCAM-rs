@@ -1,0 +1,18 @@
+{"job": "G2-73", "dxf": true, "notes": true,
+ "items": [
+  {"type": "s2r_angled", "name": "SA1", "width": 20, "depth": 12, "length": 14, "fit_params": {"dia": 12, "tilt_deg": 15}},
+  {"type": "s2r_angled", "name": "SA2", "width": 16, "depth": 16, "length": 16, "end_a": "s_and_drive", "fit_params": {"dia": 10, "tilt_deg": -20, "tilt_about": "depth"}},
+  {"type": "s2r_angled", "name": "SA3", "width": 24, "depth": 14, "length": 18, "end_a": "s_and_drive", "offset_x": 2, "offset_y": 1.5, "fit_params": {"dia": 14, "tilt_deg": 10, "tilt_about": "Y", "collar_height": 3, "collar_lap": 0.75}},
+  {"type": "s2r_angled", "name": "SA4", "width": 12, "depth": 10, "length": 10, "qty": 2, "fit_params": {"dia": 8, "collar": false}},
+  {"type": "s2r_angled", "name": "SA5", "width": 18, "depth": 12, "length": 12, "end_a": "s_and_drive", "fit_params": {"dia": 16, "tilt_deg": 25, "offset_y": -2}},
+  {"type": "s2r_angled", "name": "SA6", "width": 20, "depth": 12, "length": 4, "fit_params": {"dia": 12, "tilt_deg": 60}},
+  {"type": "s2r_angled", "name": "SA7", "width": 20, "depth": 12, "length": 14, "fit_params": {"dia": 12, "tilt_deg": 85}},
+  {"type": "s2r_angled", "name": "SA8", "width": 20, "depth": 12, "length": 14, "fit_params": {"dia": 12, "tilt_about": "diagonal"}},
+  {"type": "s2r_angled", "name": "SA9", "width": 20, "depth": 12, "length": 14, "seam": "pittsburgh", "fit_params": {"dia": 12}},
+  {"type": "s2r_angled", "name": "SA10", "width": 20, "depth": 12, "length": 14, "end_a": "tdc", "fit_params": {"dia": 12}},
+  {"type": "s2r_angled", "name": "SA11", "width": 20, "depth": 12, "length": 14},
+  {"type": "s2r_angled", "name": "SA12", "width": 20, "depth": 12, "length": 14, "fit_params": {"dia": 12, "tilt_deg": "steep"}},
+  {"type": "s2r_angled", "name": "SA13", "width": 20, "depth": 4, "length": 5, "end_a": "s_and_drive", "fit_params": {"dia": 36, "offset_x": 15, "offset_y": -12}},
+  {"type": "s2r_angled", "name": "SA14", "width": 20, "depth": 4, "length": 3, "end_a": "s_and_drive", "fit_params": {"dia": 14, "offset_x": 5, "offset_y": 5}},
+  {"type": "s2r_angled", "name": "SA15", "width": 20, "depth": 12, "length": 14, "seam": "butt_weld", "fit_params": {"dia": 12, "tilt_deg": 5}}
+ ]}

@@ -1,0 +1,3482 @@
+{
+ "job": "DS-1",
+ "items": [],
+ "descriptors": {
+  "exprs": [
+   [
+    "width > 0 and depth > 0 and length > 0",
+    {
+     "width": 20.0,
+     "depth": 12.0,
+     "width2": 0.0,
+     "depth2": 8.0,
+     "length": 16.0,
+     "offset_x": 0.0,
+     "offset_y": 2.0,
+     "u_open_face": "TOP",
+     "back_flat": 1
+    }
+   ],
+   [
+    "width2 == 0 or width2 > 0",
+    {
+     "width": 20.0,
+     "depth": 12.0,
+     "width2": 0.0,
+     "depth2": 8.0,
+     "length": 16.0,
+     "offset_x": 0.0,
+     "offset_y": 2.0,
+     "u_open_face": "TOP",
+     "back_flat": 1
+    }
+   ],
+   [
+    "abs(width - max(width2, width)) + abs(depth - max(depth2, depth)) < 1e9",
+    {
+     "width": 20.0,
+     "depth": 12.0,
+     "width2": 0.0,
+     "depth2": 8.0,
+     "length": 16.0,
+     "offset_x": 0.0,
+     "offset_y": 2.0,
+     "u_open_face": "TOP",
+     "back_flat": 1
+    }
+   ],
+   [
+    "(abs(offset_x) + abs(offset_y)) / max(length, 0.001) <= 3.0",
+    {
+     "width": 20.0,
+     "depth": 12.0,
+     "width2": 0.0,
+     "depth2": 8.0,
+     "length": 16.0,
+     "offset_x": 0.0,
+     "offset_y": 2.0,
+     "u_open_face": "TOP",
+     "back_flat": 1
+    }
+   ],
+   [
+    "depth and width2",
+    {
+     "width": 20.0,
+     "depth": 12.0,
+     "width2": 0.0,
+     "depth2": 8.0,
+     "length": 16.0,
+     "offset_x": 0.0,
+     "offset_y": 2.0,
+     "u_open_face": "TOP",
+     "back_flat": 1
+    }
+   ],
+   [
+    "width2 or depth",
+    {
+     "width": 20.0,
+     "depth": 12.0,
+     "width2": 0.0,
+     "depth2": 8.0,
+     "length": 16.0,
+     "offset_x": 0.0,
+     "offset_y": 2.0,
+     "u_open_face": "TOP",
+     "back_flat": 1
+    }
+   ],
+   [
+    "not width2",
+    {
+     "width": 20.0,
+     "depth": 12.0,
+     "width2": 0.0,
+     "depth2": 8.0,
+     "length": 16.0,
+     "offset_x": 0.0,
+     "offset_y": 2.0,
+     "u_open_face": "TOP",
+     "back_flat": 1
+    }
+   ],
+   [
+    "width if depth2 else length",
+    {
+     "width": 20.0,
+     "depth": 12.0,
+     "width2": 0.0,
+     "depth2": 8.0,
+     "length": 16.0,
+     "offset_x": 0.0,
+     "offset_y": 2.0,
+     "u_open_face": "TOP",
+     "back_flat": 1
+    }
+   ],
+   [
+    "-width + 3 * depth ** 2 % 7",
+    {
+     "width": 20.0,
+     "depth": 12.0,
+     "width2": 0.0,
+     "depth2": 8.0,
+     "length": 16.0,
+     "offset_x": 0.0,
+     "offset_y": 2.0,
+     "u_open_face": "TOP",
+     "back_flat": 1
+    }
+   ],
+   [
+    "1 < depth < width",
+    {
+     "width": 20.0,
+     "depth": 12.0,
+     "width2": 0.0,
+     "depth2": 8.0,
+     "length": 16.0,
+     "offset_x": 0.0,
+     "offset_y": 2.0,
+     "u_open_face": "TOP",
+     "back_flat": 1
+    }
+   ],
+   [
+    "1 < width < depth",
+    {
+     "width": 20.0,
+     "depth": 12.0,
+     "width2": 0.0,
+     "depth2": 8.0,
+     "length": 16.0,
+     "offset_x": 0.0,
+     "offset_y": 2.0,
+     "u_open_face": "TOP",
+     "back_flat": 1
+    }
+   ],
+   [
+    "u_open_face == 'TOP'",
+    {
+     "width": 20.0,
+     "depth": 12.0,
+     "width2": 0.0,
+     "depth2": 8.0,
+     "length": 16.0,
+     "offset_x": 0.0,
+     "offset_y": 2.0,
+     "u_open_face": "TOP",
+     "back_flat": 1
+    }
+   ],
+   [
+    "u_open_face != 'BTM' and back_flat == True",
+    {
+     "width": 20.0,
+     "depth": 12.0,
+     "width2": 0.0,
+     "depth2": 8.0,
+     "length": 16.0,
+     "offset_x": 0.0,
+     "offset_y": 2.0,
+     "u_open_face": "TOP",
+     "back_flat": 1
+    }
+   ],
+   [
+    "min(width, depth, length)",
+    {
+     "width": 20.0,
+     "depth": 12.0,
+     "width2": 0.0,
+     "depth2": 8.0,
+     "length": 16.0,
+     "offset_x": 0.0,
+     "offset_y": 2.0,
+     "u_open_face": "TOP",
+     "back_flat": 1
+    }
+   ],
+   [
+    "max(1, 2.5) * 2",
+    {
+     "width": 20.0,
+     "depth": 12.0,
+     "width2": 0.0,
+     "depth2": 8.0,
+     "length": 16.0,
+     "offset_x": 0.0,
+     "offset_y": 2.0,
+     "u_open_face": "TOP",
+     "back_flat": 1
+    }
+   ],
+   [
+    "width // 2",
+    {
+     "width": 20.0,
+     "depth": 12.0,
+     "width2": 0.0,
+     "depth2": 8.0,
+     "length": 16.0,
+     "offset_x": 0.0,
+     "offset_y": 2.0,
+     "u_open_face": "TOP",
+     "back_flat": 1
+    }
+   ],
+   [
+    "width.real",
+    {
+     "width": 20.0,
+     "depth": 12.0,
+     "width2": 0.0,
+     "depth2": 8.0,
+     "length": 16.0,
+     "offset_x": 0.0,
+     "offset_y": 2.0,
+     "u_open_face": "TOP",
+     "back_flat": 1
+    }
+   ],
+   [
+    "width[0]",
+    {
+     "width": 20.0,
+     "depth": 12.0,
+     "width2": 0.0,
+     "depth2": 8.0,
+     "length": 16.0,
+     "offset_x": 0.0,
+     "offset_y": 2.0,
+     "u_open_face": "TOP",
+     "back_flat": 1
+    }
+   ],
+   [
+    "foo > 1",
+    {
+     "width": 20.0,
+     "depth": 12.0,
+     "width2": 0.0,
+     "depth2": 8.0,
+     "length": 16.0,
+     "offset_x": 0.0,
+     "offset_y": 2.0,
+     "u_open_face": "TOP",
+     "back_flat": 1
+    }
+   ],
+   [
+    "len(width) > 1",
+    {
+     "width": 20.0,
+     "depth": 12.0,
+     "width2": 0.0,
+     "depth2": 8.0,
+     "length": 16.0,
+     "offset_x": 0.0,
+     "offset_y": 2.0,
+     "u_open_face": "TOP",
+     "back_flat": 1
+    }
+   ],
+   [
+    "abs(x=width)",
+    {
+     "width": 20.0,
+     "depth": 12.0,
+     "width2": 0.0,
+     "depth2": 8.0,
+     "length": 16.0,
+     "offset_x": 0.0,
+     "offset_y": 2.0,
+     "u_open_face": "TOP",
+     "back_flat": 1
+    }
+   ],
+   [
+    "width in (1, 2)",
+    {
+     "width": 20.0,
+     "depth": 12.0,
+     "width2": 0.0,
+     "depth2": 8.0,
+     "length": 16.0,
+     "offset_x": 0.0,
+     "offset_y": 2.0,
+     "u_open_face": "TOP",
+     "back_flat": 1
+    }
+   ],
+   [
+    "width, depth",
+    {
+     "width": 20.0,
+     "depth": 12.0,
+     "width2": 0.0,
+     "depth2": 8.0,
+     "length": 16.0,
+     "offset_x": 0.0,
+     "offset_y": 2.0,
+     "u_open_face": "TOP",
+     "back_flat": 1
+    }
+   ],
+   [
+    "[width]",
+    {
+     "width": 20.0,
+     "depth": 12.0,
+     "width2": 0.0,
+     "depth2": 8.0,
+     "length": 16.0,
+     "offset_x": 0.0,
+     "offset_y": 2.0,
+     "u_open_face": "TOP",
+     "back_flat": 1
+    }
+   ],
+   [
+    "width >",
+    {
+     "width": 20.0,
+     "depth": 12.0,
+     "width2": 0.0,
+     "depth2": 8.0,
+     "length": 16.0,
+     "offset_x": 0.0,
+     "offset_y": 2.0,
+     "u_open_face": "TOP",
+     "back_flat": 1
+    }
+   ],
+   [
+    "~width",
+    {
+     "width": 20.0,
+     "depth": 12.0,
+     "width2": 0.0,
+     "depth2": 8.0,
+     "length": 16.0,
+     "offset_x": 0.0,
+     "offset_y": 2.0,
+     "u_open_face": "TOP",
+     "back_flat": 1
+    }
+   ],
+   [
+    "width is None",
+    {
+     "width": 20.0,
+     "depth": 12.0,
+     "width2": 0.0,
+     "depth2": 8.0,
+     "length": 16.0,
+     "offset_x": 0.0,
+     "offset_y": 2.0,
+     "u_open_face": "TOP",
+     "back_flat": 1
+    }
+   ],
+   [
+    "lambda: 1",
+    {
+     "width": 20.0,
+     "depth": 12.0,
+     "width2": 0.0,
+     "depth2": 8.0,
+     "length": 16.0,
+     "offset_x": 0.0,
+     "offset_y": 2.0,
+     "u_open_face": "TOP",
+     "back_flat": 1
+    }
+   ],
+   [
+    "width & 1",
+    {
+     "width": 20.0,
+     "depth": 12.0,
+     "width2": 0.0,
+     "depth2": 8.0,
+     "length": 16.0,
+     "offset_x": 0.0,
+     "offset_y": 2.0,
+     "u_open_face": "TOP",
+     "back_flat": 1
+    }
+   ],
+   [
+    "(width2 == 0 or width2 == width) and (depth2 == 0 or depth2 == depth) and ((offset_x != 0) != (offset_y != 0)) and length > 6.5",
+    {
+     "width": 20.0,
+     "depth": 12.0,
+     "width2": 0.0,
+     "depth2": 8.0,
+     "length": 16.0,
+     "offset_x": 0.0,
+     "offset_y": 2.0,
+     "u_open_face": "TOP",
+     "back_flat": 1
+    }
+   ]
+  ],
+  "validate": [
+   {
+    "schema_version": 1,
+    "id": "transition_rect",
+    "family": "transition",
+    "engine": {
+     "supported_type": "transition_rect"
+    },
+    "inputs": [
+     {
+      "key": "width",
+      "letter": "A",
+      "label": "Width, end A",
+      "units": "in",
+      "required": true
+     },
+     {
+      "key": "depth",
+      "letter": "B",
+      "label": "Depth, end A",
+      "units": "in",
+      "required": true
+     },
+     {
+      "key": "width2",
+      "letter": "C",
+      "label": "Width, end B",
+      "units": "in",
+      "required": false,
+      "default": 0
+     },
+     {
+      "key": "depth2",
+      "letter": "D",
+      "label": "Depth, end B",
+      "units": "in",
+      "required": false,
+      "default": 0
+     },
+     {
+      "key": "offset_x",
+      "letter": "X",
+      "label": "Offset, width axis",
+      "units": "in",
+      "required": false,
+      "default": 0
+     },
+     {
+      "key": "offset_y",
+      "letter": "Y",
+      "label": "Offset, depth axis",
+      "units": "in",
+      "required": false,
+      "default": 0
+     },
+     {
+      "key": "length",
+      "letter": "L",
+      "label": "Length",
+      "units": "in",
+      "required": true
+     }
+    ],
+    "constraints": [
+     {
+      "expr": "width > 0 and depth > 0 and length > 0",
+      "level": "error",
+      "message": "Width, depth and length must all be positive."
+     },
+     {
+      "expr": "(width2 == 0 or width2 > 0) and (depth2 == 0 or depth2 > 0)",
+      "level": "error",
+      "message": "End-B dimensions cannot be negative. Leave blank for 'same as end A'."
+     },
+     {
+      "expr": "length >= 1.0",
+      "level": "warn",
+      "message": "Very short transition \u2014 the end allowances and seam setbacks may not fit on the slant height. The engine will reject it outright if they do not."
+     },
+     {
+      "expr": "abs(width - max(width2, width)) + abs(depth - max(depth2, depth)) < 1e9",
+      "level": "warn",
+      "message": "VERIFY: steep tapers can bowtie \u2014 the strip-aware taper clamp is not implemented. Eyeball the first article."
+     }
+    ],
+    "connectors": {
+     "end_a": {
+      "key": "end_a",
+      "default": "s_and_drive",
+      "allowed": [
+       "s_and_drive",
+       "tdf",
+       "tdc",
+       "raw"
+      ]
+     },
+     "end_b": {
+      "key": "end_b",
+      "default": "s_and_drive",
+      "allowed": [
+       "s_and_drive",
+       "tdf",
+       "tdc",
+       "raw"
+      ]
+     }
+    },
+    "constructions": [
+     {
+      "id": "panels_cheeks",
+      "label": "Panels + cheeks \u2014 2 broke panels, 2 flat cheeks (offset)",
+      "pieces": 4,
+      "piece_names": [
+       "PANEL-TOP",
+       "PANEL-BTM",
+       "CHEEK-LFT",
+       "CHEEK-RGT"
+      ],
+      "piece_shapes": [
+       "flat",
+       "flat",
+       "flat",
+       "flat"
+      ],
+      "bends_per_piece": [
+       2,
+       2,
+       0,
+       0
+      ],
+      "seam": "none",
+      "seam_count": 0,
+      "applies_when": "(width2 == 0 or width2 == width) and (depth2 == 0 or depth2 == depth) and ((offset_x != 0) != (offset_y != 0)) and length > 6.5",
+      "applies_when_message": "Panels + cheeks is the single-axis OFFSET construction: end sizes equal, exactly one offset axis, and length over twice the 3.25\" brake landing.",
+      "default": false
+     },
+     {
+      "id": "four_piece",
+      "label": "4 piece \u2014 four flat panels, corner seams",
+      "pieces": 4,
+      "piece_names": [
+       "BTM",
+       "RGT",
+       "TOP",
+       "LFT"
+      ],
+      "piece_shapes": [
+       "flat",
+       "flat",
+       "flat",
+       "flat"
+      ],
+      "bends_per_piece": [
+       0,
+       0,
+       0,
+       0
+      ],
+      "seam": "pittsburgh",
+      "seam_count": 4,
+      "default": true
+     },
+     {
+      "id": "four_panel_pitts",
+      "label": "4 panel \u2014 four flat panels, Big Pitts tab pair + pocket pair, band corner chains",
+      "pieces": 4,
+      "piece_names": [
+       "BTM",
+       "RGT",
+       "TOP",
+       "LFT"
+      ],
+      "piece_shapes": [
+       "flat",
+       "flat",
+       "flat",
+       "flat"
+      ],
+      "bends_per_piece": [
+       0,
+       0,
+       0,
+       0
+      ],
+      "seam": "pittsburgh",
+      "seam_count": 4,
+      "default": false
+     },
+     {
+      "id": "wrap_breaks",
+      "label": "Wrap w/ breaks \u2014 2 combined-panel wraps, notched at the break",
+      "pieces": 2,
+      "piece_names": [
+       "WRAP-BTM-RGT",
+       "WRAP-TOP-LFT"
+      ],
+      "piece_shapes": [
+       "flat",
+       "flat"
+      ],
+      "bends_per_piece": [
+       1,
+       1
+      ],
+      "seam": "pittsburgh",
+      "seam_count": 2,
+      "default": false
+     }
+    ],
+    "_as": "transition_rect"
+   },
+   {
+    "schema_version": 2,
+    "id": "transition_rect",
+    "family": "transition",
+    "engine": {
+     "supported_type": "transition_rect"
+    },
+    "inputs": [
+     {
+      "key": "width",
+      "letter": "A",
+      "label": "Width, end A",
+      "units": "in",
+      "required": true
+     },
+     {
+      "key": "depth",
+      "letter": "B",
+      "label": "Depth, end A",
+      "units": "in",
+      "required": true
+     },
+     {
+      "key": "width2",
+      "letter": "C",
+      "label": "Width, end B",
+      "units": "in",
+      "required": false,
+      "default": 0
+     },
+     {
+      "key": "depth2",
+      "letter": "D",
+      "label": "Depth, end B",
+      "units": "in",
+      "required": false,
+      "default": 0
+     },
+     {
+      "key": "offset_x",
+      "letter": "X",
+      "label": "Offset, width axis",
+      "units": "in",
+      "required": false,
+      "default": 0
+     },
+     {
+      "key": "offset_y",
+      "letter": "Y",
+      "label": "Offset, depth axis",
+      "units": "in",
+      "required": false,
+      "default": 0
+     },
+     {
+      "key": "length",
+      "letter": "L",
+      "label": "Length",
+      "units": "in",
+      "required": true
+     }
+    ],
+    "constraints": [
+     {
+      "expr": "width > 0 and depth > 0 and length > 0",
+      "level": "error",
+      "message": "Width, depth and length must all be positive."
+     },
+     {
+      "expr": "(width2 == 0 or width2 > 0) and (depth2 == 0 or depth2 > 0)",
+      "level": "error",
+      "message": "End-B dimensions cannot be negative. Leave blank for 'same as end A'."
+     },
+     {
+      "expr": "length >= 1.0",
+      "level": "warn",
+      "message": "Very short transition \u2014 the end allowances and seam setbacks may not fit on the slant height. The engine will reject it outright if they do not."
+     },
+     {
+      "expr": "abs(width - max(width2, width)) + abs(depth - max(depth2, depth)) < 1e9",
+      "level": "warn",
+      "message": "VERIFY: steep tapers can bowtie \u2014 the strip-aware taper clamp is not implemented. Eyeball the first article."
+     }
+    ],
+    "connectors": {
+     "end_a": {
+      "key": "end_a",
+      "default": "s_and_drive",
+      "allowed": [
+       "s_and_drive",
+       "tdf",
+       "tdc",
+       "raw"
+      ]
+     },
+     "end_b": {
+      "key": "end_b",
+      "default": "s_and_drive",
+      "allowed": [
+       "s_and_drive",
+       "tdf",
+       "tdc",
+       "raw"
+      ]
+     }
+    },
+    "constructions": [
+     {
+      "id": "panels_cheeks",
+      "label": "Panels + cheeks \u2014 2 broke panels, 2 flat cheeks (offset)",
+      "pieces": 4,
+      "piece_names": [
+       "PANEL-TOP",
+       "PANEL-BTM",
+       "CHEEK-LFT",
+       "CHEEK-RGT"
+      ],
+      "piece_shapes": [
+       "flat",
+       "flat",
+       "flat",
+       "flat"
+      ],
+      "bends_per_piece": [
+       2,
+       2,
+       0,
+       0
+      ],
+      "seam": "none",
+      "seam_count": 0,
+      "applies_when": "(width2 == 0 or width2 == width) and (depth2 == 0 or depth2 == depth) and ((offset_x != 0) != (offset_y != 0)) and length > 6.5",
+      "applies_when_message": "Panels + cheeks is the single-axis OFFSET construction: end sizes equal, exactly one offset axis, and length over twice the 3.25\" brake landing.",
+      "default": false
+     },
+     {
+      "id": "four_piece",
+      "label": "4 piece \u2014 four flat panels, corner seams",
+      "pieces": 4,
+      "piece_names": [
+       "BTM",
+       "RGT",
+       "TOP",
+       "LFT"
+      ],
+      "piece_shapes": [
+       "flat",
+       "flat",
+       "flat",
+       "flat"
+      ],
+      "bends_per_piece": [
+       0,
+       0,
+       0,
+       0
+      ],
+      "seam": "pittsburgh",
+      "seam_count": 4,
+      "default": true
+     },
+     {
+      "id": "four_panel_pitts",
+      "label": "4 panel \u2014 four flat panels, Big Pitts tab pair + pocket pair, band corner chains",
+      "pieces": 4,
+      "piece_names": [
+       "BTM",
+       "RGT",
+       "TOP",
+       "LFT"
+      ],
+      "piece_shapes": [
+       "flat",
+       "flat",
+       "flat",
+       "flat"
+      ],
+      "bends_per_piece": [
+       0,
+       0,
+       0,
+       0
+      ],
+      "seam": "pittsburgh",
+      "seam_count": 4,
+      "default": false
+     },
+     {
+      "id": "wrap_breaks",
+      "label": "Wrap w/ breaks \u2014 2 combined-panel wraps, notched at the break",
+      "pieces": 2,
+      "piece_names": [
+       "WRAP-BTM-RGT",
+       "WRAP-TOP-LFT"
+      ],
+      "piece_shapes": [
+       "flat",
+       "flat"
+      ],
+      "bends_per_piece": [
+       1,
+       1
+      ],
+      "seam": "pittsburgh",
+      "seam_count": 2,
+      "default": false
+     }
+    ]
+   },
+   {
+    "schema_version": 1,
+    "id": "transition_rect",
+    "family": "transition",
+    "engine": {
+     "supported_type": "transition_rect"
+    },
+    "inputs": [
+     {
+      "key": "width",
+      "letter": "A",
+      "label": "Width, end A",
+      "units": "in",
+      "required": true
+     },
+     {
+      "key": "depth",
+      "letter": "B",
+      "label": "Depth, end A",
+      "units": "in",
+      "required": true
+     },
+     {
+      "key": "width2",
+      "letter": "C",
+      "label": "Width, end B",
+      "units": "in",
+      "required": false,
+      "default": 0
+     },
+     {
+      "key": "depth2",
+      "letter": "D",
+      "label": "Depth, end B",
+      "units": "in",
+      "required": false,
+      "default": 0
+     },
+     {
+      "key": "offset_x",
+      "letter": "X",
+      "label": "Offset, width axis",
+      "units": "in",
+      "required": false,
+      "default": 0
+     },
+     {
+      "key": "offset_y",
+      "letter": "Y",
+      "label": "Offset, depth axis",
+      "units": "in",
+      "required": false,
+      "default": 0
+     },
+     {
+      "key": "length",
+      "letter": "L",
+      "label": "Length",
+      "units": "in",
+      "required": true
+     }
+    ],
+    "constraints": [
+     {
+      "expr": "width > 0 and depth > 0 and length > 0",
+      "level": "error",
+      "message": "Width, depth and length must all be positive."
+     },
+     {
+      "expr": "(width2 == 0 or width2 > 0) and (depth2 == 0 or depth2 > 0)",
+      "level": "error",
+      "message": "End-B dimensions cannot be negative. Leave blank for 'same as end A'."
+     },
+     {
+      "expr": "length >= 1.0",
+      "level": "warn",
+      "message": "Very short transition \u2014 the end allowances and seam setbacks may not fit on the slant height. The engine will reject it outright if they do not."
+     },
+     {
+      "expr": "abs(width - max(width2, width)) + abs(depth - max(depth2, depth)) < 1e9",
+      "level": "warn",
+      "message": "VERIFY: steep tapers can bowtie \u2014 the strip-aware taper clamp is not implemented. Eyeball the first article."
+     }
+    ],
+    "connectors": {
+     "end_a": {
+      "key": "end_a",
+      "default": "s_and_drive",
+      "allowed": [
+       "s_and_drive",
+       "tdf",
+       "tdc",
+       "raw"
+      ]
+     },
+     "end_b": {
+      "key": "end_b",
+      "default": "s_and_drive",
+      "allowed": [
+       "s_and_drive",
+       "tdf",
+       "tdc",
+       "raw"
+      ]
+     }
+    },
+    "constructions": [
+     {
+      "id": "panels_cheeks",
+      "label": "Panels + cheeks \u2014 2 broke panels, 2 flat cheeks (offset)",
+      "pieces": 4,
+      "piece_names": [
+       "PANEL-TOP",
+       "PANEL-BTM",
+       "CHEEK-LFT",
+       "CHEEK-RGT"
+      ],
+      "piece_shapes": [
+       "flat",
+       "flat",
+       "flat",
+       "flat"
+      ],
+      "bends_per_piece": [
+       2,
+       2,
+       0,
+       0
+      ],
+      "seam": "none",
+      "seam_count": 0,
+      "applies_when": "(width2 == 0 or width2 == width) and (depth2 == 0 or depth2 == depth) and ((offset_x != 0) != (offset_y != 0)) and length > 6.5",
+      "applies_when_message": "Panels + cheeks is the single-axis OFFSET construction: end sizes equal, exactly one offset axis, and length over twice the 3.25\" brake landing.",
+      "default": false
+     },
+     {
+      "id": "four_piece",
+      "label": "4 piece \u2014 four flat panels, corner seams",
+      "pieces": 4,
+      "piece_names": [
+       "BTM",
+       "RGT",
+       "TOP",
+       "LFT"
+      ],
+      "piece_shapes": [
+       "flat",
+       "flat",
+       "flat",
+       "flat"
+      ],
+      "bends_per_piece": [
+       0,
+       0,
+       0,
+       0
+      ],
+      "seam": "pittsburgh",
+      "seam_count": 4,
+      "default": true
+     },
+     {
+      "id": "four_panel_pitts",
+      "label": "4 panel \u2014 four flat panels, Big Pitts tab pair + pocket pair, band corner chains",
+      "pieces": 4,
+      "piece_names": [
+       "BTM",
+       "RGT",
+       "TOP",
+       "LFT"
+      ],
+      "piece_shapes": [
+       "flat",
+       "flat",
+       "flat",
+       "flat"
+      ],
+      "bends_per_piece": [
+       0,
+       0,
+       0,
+       0
+      ],
+      "seam": "pittsburgh",
+      "seam_count": 4,
+      "default": false
+     },
+     {
+      "id": "wrap_breaks",
+      "label": "Wrap w/ breaks \u2014 2 combined-panel wraps, notched at the break",
+      "pieces": 2,
+      "piece_names": [
+       "WRAP-BTM-RGT",
+       "WRAP-TOP-LFT"
+      ],
+      "piece_shapes": [
+       "flat",
+       "flat"
+      ],
+      "bends_per_piece": [
+       1,
+       1
+      ],
+      "seam": "pittsburgh",
+      "seam_count": 2,
+      "default": false
+     }
+    ],
+    "_as": "other_id"
+   },
+   {
+    "schema_version": 1,
+    "id": "transition_rect",
+    "engine": {
+     "supported_type": "transition_rect"
+    },
+    "inputs": [
+     {
+      "key": "width",
+      "letter": "A",
+      "label": "Width, end A",
+      "units": "in",
+      "required": true
+     },
+     {
+      "key": "depth",
+      "letter": "B",
+      "label": "Depth, end A",
+      "units": "in",
+      "required": true
+     },
+     {
+      "key": "width2",
+      "letter": "C",
+      "label": "Width, end B",
+      "units": "in",
+      "required": false,
+      "default": 0
+     },
+     {
+      "key": "depth2",
+      "letter": "D",
+      "label": "Depth, end B",
+      "units": "in",
+      "required": false,
+      "default": 0
+     },
+     {
+      "key": "offset_x",
+      "letter": "X",
+      "label": "Offset, width axis",
+      "units": "in",
+      "required": false,
+      "default": 0
+     },
+     {
+      "key": "offset_y",
+      "letter": "Y",
+      "label": "Offset, depth axis",
+      "units": "in",
+      "required": false,
+      "default": 0
+     },
+     {
+      "key": "length",
+      "letter": "L",
+      "label": "Length",
+      "units": "in",
+      "required": true
+     }
+    ],
+    "constraints": [
+     {
+      "expr": "width > 0 and depth > 0 and length > 0",
+      "level": "error",
+      "message": "Width, depth and length must all be positive."
+     },
+     {
+      "expr": "(width2 == 0 or width2 > 0) and (depth2 == 0 or depth2 > 0)",
+      "level": "error",
+      "message": "End-B dimensions cannot be negative. Leave blank for 'same as end A'."
+     },
+     {
+      "expr": "length >= 1.0",
+      "level": "warn",
+      "message": "Very short transition \u2014 the end allowances and seam setbacks may not fit on the slant height. The engine will reject it outright if they do not."
+     },
+     {
+      "expr": "abs(width - max(width2, width)) + abs(depth - max(depth2, depth)) < 1e9",
+      "level": "warn",
+      "message": "VERIFY: steep tapers can bowtie \u2014 the strip-aware taper clamp is not implemented. Eyeball the first article."
+     }
+    ],
+    "connectors": {
+     "end_a": {
+      "key": "end_a",
+      "default": "s_and_drive",
+      "allowed": [
+       "s_and_drive",
+       "tdf",
+       "tdc",
+       "raw"
+      ]
+     },
+     "end_b": {
+      "key": "end_b",
+      "default": "s_and_drive",
+      "allowed": [
+       "s_and_drive",
+       "tdf",
+       "tdc",
+       "raw"
+      ]
+     }
+    },
+    "constructions": [
+     {
+      "id": "panels_cheeks",
+      "label": "Panels + cheeks \u2014 2 broke panels, 2 flat cheeks (offset)",
+      "pieces": 4,
+      "piece_names": [
+       "PANEL-TOP",
+       "PANEL-BTM",
+       "CHEEK-LFT",
+       "CHEEK-RGT"
+      ],
+      "piece_shapes": [
+       "flat",
+       "flat",
+       "flat",
+       "flat"
+      ],
+      "bends_per_piece": [
+       2,
+       2,
+       0,
+       0
+      ],
+      "seam": "none",
+      "seam_count": 0,
+      "applies_when": "(width2 == 0 or width2 == width) and (depth2 == 0 or depth2 == depth) and ((offset_x != 0) != (offset_y != 0)) and length > 6.5",
+      "applies_when_message": "Panels + cheeks is the single-axis OFFSET construction: end sizes equal, exactly one offset axis, and length over twice the 3.25\" brake landing.",
+      "default": false
+     },
+     {
+      "id": "four_piece",
+      "label": "4 piece \u2014 four flat panels, corner seams",
+      "pieces": 4,
+      "piece_names": [
+       "BTM",
+       "RGT",
+       "TOP",
+       "LFT"
+      ],
+      "piece_shapes": [
+       "flat",
+       "flat",
+       "flat",
+       "flat"
+      ],
+      "bends_per_piece": [
+       0,
+       0,
+       0,
+       0
+      ],
+      "seam": "pittsburgh",
+      "seam_count": 4,
+      "default": true
+     },
+     {
+      "id": "four_panel_pitts",
+      "label": "4 panel \u2014 four flat panels, Big Pitts tab pair + pocket pair, band corner chains",
+      "pieces": 4,
+      "piece_names": [
+       "BTM",
+       "RGT",
+       "TOP",
+       "LFT"
+      ],
+      "piece_shapes": [
+       "flat",
+       "flat",
+       "flat",
+       "flat"
+      ],
+      "bends_per_piece": [
+       0,
+       0,
+       0,
+       0
+      ],
+      "seam": "pittsburgh",
+      "seam_count": 4,
+      "default": false
+     },
+     {
+      "id": "wrap_breaks",
+      "label": "Wrap w/ breaks \u2014 2 combined-panel wraps, notched at the break",
+      "pieces": 2,
+      "piece_names": [
+       "WRAP-BTM-RGT",
+       "WRAP-TOP-LFT"
+      ],
+      "piece_shapes": [
+       "flat",
+       "flat"
+      ],
+      "bends_per_piece": [
+       1,
+       1
+      ],
+      "seam": "pittsburgh",
+      "seam_count": 2,
+      "default": false
+     }
+    ]
+   },
+   {
+    "schema_version": 1,
+    "id": "transition_rect",
+    "family": "transition",
+    "engine": {
+     "supported_type": "transition_rect"
+    },
+    "inputs": [
+     {
+      "key": "width",
+      "letter": "A",
+      "label": "Width, end A",
+      "units": "in",
+      "required": true
+     },
+     {
+      "key": "depth",
+      "letter": "B",
+      "label": "Depth, end A",
+      "units": "in",
+      "required": true
+     },
+     {
+      "key": "width2",
+      "letter": "C",
+      "label": "Width, end B",
+      "units": "in",
+      "required": false,
+      "default": 0
+     },
+     {
+      "key": "depth2",
+      "letter": "D",
+      "label": "Depth, end B",
+      "units": "in",
+      "required": false,
+      "default": 0
+     },
+     {
+      "key": "offset_x",
+      "letter": "X",
+      "label": "Offset, width axis",
+      "units": "in",
+      "required": false,
+      "default": 0
+     },
+     {
+      "key": "offset_y",
+      "letter": "Y",
+      "label": "Offset, depth axis",
+      "units": "in",
+      "required": false,
+      "default": 0
+     },
+     {
+      "key": "length",
+      "letter": "L",
+      "label": "Length",
+      "units": "in",
+      "required": true
+     },
+     {
+      "key": "width",
+      "letter": "Z",
+      "label": "again",
+      "units": "in"
+     }
+    ],
+    "constraints": [
+     {
+      "expr": "width > 0 and depth > 0 and length > 0",
+      "level": "error",
+      "message": "Width, depth and length must all be positive."
+     },
+     {
+      "expr": "(width2 == 0 or width2 > 0) and (depth2 == 0 or depth2 > 0)",
+      "level": "error",
+      "message": "End-B dimensions cannot be negative. Leave blank for 'same as end A'."
+     },
+     {
+      "expr": "length >= 1.0",
+      "level": "warn",
+      "message": "Very short transition \u2014 the end allowances and seam setbacks may not fit on the slant height. The engine will reject it outright if they do not."
+     },
+     {
+      "expr": "abs(width - max(width2, width)) + abs(depth - max(depth2, depth)) < 1e9",
+      "level": "warn",
+      "message": "VERIFY: steep tapers can bowtie \u2014 the strip-aware taper clamp is not implemented. Eyeball the first article."
+     }
+    ],
+    "connectors": {
+     "end_a": {
+      "key": "end_a",
+      "default": "s_and_drive",
+      "allowed": [
+       "s_and_drive",
+       "tdf",
+       "tdc",
+       "raw"
+      ]
+     },
+     "end_b": {
+      "key": "end_b",
+      "default": "s_and_drive",
+      "allowed": [
+       "s_and_drive",
+       "tdf",
+       "tdc",
+       "raw"
+      ]
+     }
+    },
+    "constructions": [
+     {
+      "id": "panels_cheeks",
+      "label": "Panels + cheeks \u2014 2 broke panels, 2 flat cheeks (offset)",
+      "pieces": 4,
+      "piece_names": [
+       "PANEL-TOP",
+       "PANEL-BTM",
+       "CHEEK-LFT",
+       "CHEEK-RGT"
+      ],
+      "piece_shapes": [
+       "flat",
+       "flat",
+       "flat",
+       "flat"
+      ],
+      "bends_per_piece": [
+       2,
+       2,
+       0,
+       0
+      ],
+      "seam": "none",
+      "seam_count": 0,
+      "applies_when": "(width2 == 0 or width2 == width) and (depth2 == 0 or depth2 == depth) and ((offset_x != 0) != (offset_y != 0)) and length > 6.5",
+      "applies_when_message": "Panels + cheeks is the single-axis OFFSET construction: end sizes equal, exactly one offset axis, and length over twice the 3.25\" brake landing.",
+      "default": false
+     },
+     {
+      "id": "four_piece",
+      "label": "4 piece \u2014 four flat panels, corner seams",
+      "pieces": 4,
+      "piece_names": [
+       "BTM",
+       "RGT",
+       "TOP",
+       "LFT"
+      ],
+      "piece_shapes": [
+       "flat",
+       "flat",
+       "flat",
+       "flat"
+      ],
+      "bends_per_piece": [
+       0,
+       0,
+       0,
+       0
+      ],
+      "seam": "pittsburgh",
+      "seam_count": 4,
+      "default": true
+     },
+     {
+      "id": "four_panel_pitts",
+      "label": "4 panel \u2014 four flat panels, Big Pitts tab pair + pocket pair, band corner chains",
+      "pieces": 4,
+      "piece_names": [
+       "BTM",
+       "RGT",
+       "TOP",
+       "LFT"
+      ],
+      "piece_shapes": [
+       "flat",
+       "flat",
+       "flat",
+       "flat"
+      ],
+      "bends_per_piece": [
+       0,
+       0,
+       0,
+       0
+      ],
+      "seam": "pittsburgh",
+      "seam_count": 4,
+      "default": false
+     },
+     {
+      "id": "wrap_breaks",
+      "label": "Wrap w/ breaks \u2014 2 combined-panel wraps, notched at the break",
+      "pieces": 2,
+      "piece_names": [
+       "WRAP-BTM-RGT",
+       "WRAP-TOP-LFT"
+      ],
+      "piece_shapes": [
+       "flat",
+       "flat"
+      ],
+      "bends_per_piece": [
+       1,
+       1
+      ],
+      "seam": "pittsburgh",
+      "seam_count": 2,
+      "default": false
+     }
+    ]
+   },
+   {
+    "schema_version": 1,
+    "id": "transition_rect",
+    "family": "transition",
+    "engine": {
+     "supported_type": "transition_rect"
+    },
+    "inputs": [
+     {
+      "key": "width",
+      "label": "W",
+      "units": "in"
+     }
+    ],
+    "constraints": [
+     {
+      "expr": "width > 0 and depth > 0 and length > 0",
+      "level": "error",
+      "message": "Width, depth and length must all be positive."
+     },
+     {
+      "expr": "(width2 == 0 or width2 > 0) and (depth2 == 0 or depth2 > 0)",
+      "level": "error",
+      "message": "End-B dimensions cannot be negative. Leave blank for 'same as end A'."
+     },
+     {
+      "expr": "length >= 1.0",
+      "level": "warn",
+      "message": "Very short transition \u2014 the end allowances and seam setbacks may not fit on the slant height. The engine will reject it outright if they do not."
+     },
+     {
+      "expr": "abs(width - max(width2, width)) + abs(depth - max(depth2, depth)) < 1e9",
+      "level": "warn",
+      "message": "VERIFY: steep tapers can bowtie \u2014 the strip-aware taper clamp is not implemented. Eyeball the first article."
+     }
+    ],
+    "connectors": {
+     "end_a": {
+      "key": "end_a",
+      "default": "s_and_drive",
+      "allowed": [
+       "s_and_drive",
+       "tdf",
+       "tdc",
+       "raw"
+      ]
+     },
+     "end_b": {
+      "key": "end_b",
+      "default": "s_and_drive",
+      "allowed": [
+       "s_and_drive",
+       "tdf",
+       "tdc",
+       "raw"
+      ]
+     }
+    },
+    "constructions": [
+     {
+      "id": "panels_cheeks",
+      "label": "Panels + cheeks \u2014 2 broke panels, 2 flat cheeks (offset)",
+      "pieces": 4,
+      "piece_names": [
+       "PANEL-TOP",
+       "PANEL-BTM",
+       "CHEEK-LFT",
+       "CHEEK-RGT"
+      ],
+      "piece_shapes": [
+       "flat",
+       "flat",
+       "flat",
+       "flat"
+      ],
+      "bends_per_piece": [
+       2,
+       2,
+       0,
+       0
+      ],
+      "seam": "none",
+      "seam_count": 0,
+      "applies_when": "(width2 == 0 or width2 == width) and (depth2 == 0 or depth2 == depth) and ((offset_x != 0) != (offset_y != 0)) and length > 6.5",
+      "applies_when_message": "Panels + cheeks is the single-axis OFFSET construction: end sizes equal, exactly one offset axis, and length over twice the 3.25\" brake landing.",
+      "default": false
+     },
+     {
+      "id": "four_piece",
+      "label": "4 piece \u2014 four flat panels, corner seams",
+      "pieces": 4,
+      "piece_names": [
+       "BTM",
+       "RGT",
+       "TOP",
+       "LFT"
+      ],
+      "piece_shapes": [
+       "flat",
+       "flat",
+       "flat",
+       "flat"
+      ],
+      "bends_per_piece": [
+       0,
+       0,
+       0,
+       0
+      ],
+      "seam": "pittsburgh",
+      "seam_count": 4,
+      "default": true
+     },
+     {
+      "id": "four_panel_pitts",
+      "label": "4 panel \u2014 four flat panels, Big Pitts tab pair + pocket pair, band corner chains",
+      "pieces": 4,
+      "piece_names": [
+       "BTM",
+       "RGT",
+       "TOP",
+       "LFT"
+      ],
+      "piece_shapes": [
+       "flat",
+       "flat",
+       "flat",
+       "flat"
+      ],
+      "bends_per_piece": [
+       0,
+       0,
+       0,
+       0
+      ],
+      "seam": "pittsburgh",
+      "seam_count": 4,
+      "default": false
+     },
+     {
+      "id": "wrap_breaks",
+      "label": "Wrap w/ breaks \u2014 2 combined-panel wraps, notched at the break",
+      "pieces": 2,
+      "piece_names": [
+       "WRAP-BTM-RGT",
+       "WRAP-TOP-LFT"
+      ],
+      "piece_shapes": [
+       "flat",
+       "flat"
+      ],
+      "bends_per_piece": [
+       1,
+       1
+      ],
+      "seam": "pittsburgh",
+      "seam_count": 2,
+      "default": false
+     }
+    ]
+   },
+   {
+    "schema_version": 1,
+    "id": "transition_rect",
+    "family": "transition",
+    "engine": {
+     "supported_type": "transition_rect"
+    },
+    "inputs": [
+     {
+      "key": "width",
+      "letter": "A",
+      "label": "Width, end A",
+      "units": "in",
+      "required": true
+     },
+     {
+      "key": "depth",
+      "letter": "B",
+      "label": "Depth, end A",
+      "units": "in",
+      "required": true
+     },
+     {
+      "key": "width2",
+      "letter": "C",
+      "label": "Width, end B",
+      "units": "in",
+      "required": false,
+      "default": 0
+     },
+     {
+      "key": "depth2",
+      "letter": "D",
+      "label": "Depth, end B",
+      "units": "in",
+      "required": false,
+      "default": 0
+     },
+     {
+      "key": "offset_x",
+      "letter": "X",
+      "label": "Offset, width axis",
+      "units": "in",
+      "required": false,
+      "default": 0
+     },
+     {
+      "key": "offset_y",
+      "letter": "Y",
+      "label": "Offset, depth axis",
+      "units": "in",
+      "required": false,
+      "default": 0
+     },
+     {
+      "key": "length",
+      "letter": "L",
+      "label": "Length",
+      "units": "in",
+      "required": true
+     }
+    ],
+    "constraints": [
+     {
+      "expr": "width > zed",
+      "message": "m"
+     }
+    ],
+    "connectors": {
+     "end_a": {
+      "key": "end_a",
+      "default": "s_and_drive",
+      "allowed": [
+       "s_and_drive",
+       "tdf",
+       "tdc",
+       "raw"
+      ]
+     },
+     "end_b": {
+      "key": "end_b",
+      "default": "s_and_drive",
+      "allowed": [
+       "s_and_drive",
+       "tdf",
+       "tdc",
+       "raw"
+      ]
+     }
+    },
+    "constructions": [
+     {
+      "id": "panels_cheeks",
+      "label": "Panels + cheeks \u2014 2 broke panels, 2 flat cheeks (offset)",
+      "pieces": 4,
+      "piece_names": [
+       "PANEL-TOP",
+       "PANEL-BTM",
+       "CHEEK-LFT",
+       "CHEEK-RGT"
+      ],
+      "piece_shapes": [
+       "flat",
+       "flat",
+       "flat",
+       "flat"
+      ],
+      "bends_per_piece": [
+       2,
+       2,
+       0,
+       0
+      ],
+      "seam": "none",
+      "seam_count": 0,
+      "applies_when": "(width2 == 0 or width2 == width) and (depth2 == 0 or depth2 == depth) and ((offset_x != 0) != (offset_y != 0)) and length > 6.5",
+      "applies_when_message": "Panels + cheeks is the single-axis OFFSET construction: end sizes equal, exactly one offset axis, and length over twice the 3.25\" brake landing.",
+      "default": false
+     },
+     {
+      "id": "four_piece",
+      "label": "4 piece \u2014 four flat panels, corner seams",
+      "pieces": 4,
+      "piece_names": [
+       "BTM",
+       "RGT",
+       "TOP",
+       "LFT"
+      ],
+      "piece_shapes": [
+       "flat",
+       "flat",
+       "flat",
+       "flat"
+      ],
+      "bends_per_piece": [
+       0,
+       0,
+       0,
+       0
+      ],
+      "seam": "pittsburgh",
+      "seam_count": 4,
+      "default": true
+     },
+     {
+      "id": "four_panel_pitts",
+      "label": "4 panel \u2014 four flat panels, Big Pitts tab pair + pocket pair, band corner chains",
+      "pieces": 4,
+      "piece_names": [
+       "BTM",
+       "RGT",
+       "TOP",
+       "LFT"
+      ],
+      "piece_shapes": [
+       "flat",
+       "flat",
+       "flat",
+       "flat"
+      ],
+      "bends_per_piece": [
+       0,
+       0,
+       0,
+       0
+      ],
+      "seam": "pittsburgh",
+      "seam_count": 4,
+      "default": false
+     },
+     {
+      "id": "wrap_breaks",
+      "label": "Wrap w/ breaks \u2014 2 combined-panel wraps, notched at the break",
+      "pieces": 2,
+      "piece_names": [
+       "WRAP-BTM-RGT",
+       "WRAP-TOP-LFT"
+      ],
+      "piece_shapes": [
+       "flat",
+       "flat"
+      ],
+      "bends_per_piece": [
+       1,
+       1
+      ],
+      "seam": "pittsburgh",
+      "seam_count": 2,
+      "default": false
+     }
+    ]
+   },
+   {
+    "schema_version": 1,
+    "id": "transition_rect",
+    "family": "transition",
+    "engine": {
+     "supported_type": "transition_rect"
+    },
+    "inputs": [
+     {
+      "key": "width",
+      "letter": "A",
+      "label": "Width, end A",
+      "units": "in",
+      "required": true
+     },
+     {
+      "key": "depth",
+      "letter": "B",
+      "label": "Depth, end A",
+      "units": "in",
+      "required": true
+     },
+     {
+      "key": "width2",
+      "letter": "C",
+      "label": "Width, end B",
+      "units": "in",
+      "required": false,
+      "default": 0
+     },
+     {
+      "key": "depth2",
+      "letter": "D",
+      "label": "Depth, end B",
+      "units": "in",
+      "required": false,
+      "default": 0
+     },
+     {
+      "key": "offset_x",
+      "letter": "X",
+      "label": "Offset, width axis",
+      "units": "in",
+      "required": false,
+      "default": 0
+     },
+     {
+      "key": "offset_y",
+      "letter": "Y",
+      "label": "Offset, depth axis",
+      "units": "in",
+      "required": false,
+      "default": 0
+     },
+     {
+      "key": "length",
+      "letter": "L",
+      "label": "Length",
+      "units": "in",
+      "required": true
+     }
+    ],
+    "constraints": [
+     {
+      "expr": "width > 0"
+     }
+    ],
+    "connectors": {
+     "end_a": {
+      "key": "end_a",
+      "default": "s_and_drive",
+      "allowed": [
+       "s_and_drive",
+       "tdf",
+       "tdc",
+       "raw"
+      ]
+     },
+     "end_b": {
+      "key": "end_b",
+      "default": "s_and_drive",
+      "allowed": [
+       "s_and_drive",
+       "tdf",
+       "tdc",
+       "raw"
+      ]
+     }
+    },
+    "constructions": [
+     {
+      "id": "panels_cheeks",
+      "label": "Panels + cheeks \u2014 2 broke panels, 2 flat cheeks (offset)",
+      "pieces": 4,
+      "piece_names": [
+       "PANEL-TOP",
+       "PANEL-BTM",
+       "CHEEK-LFT",
+       "CHEEK-RGT"
+      ],
+      "piece_shapes": [
+       "flat",
+       "flat",
+       "flat",
+       "flat"
+      ],
+      "bends_per_piece": [
+       2,
+       2,
+       0,
+       0
+      ],
+      "seam": "none",
+      "seam_count": 0,
+      "applies_when": "(width2 == 0 or width2 == width) and (depth2 == 0 or depth2 == depth) and ((offset_x != 0) != (offset_y != 0)) and length > 6.5",
+      "applies_when_message": "Panels + cheeks is the single-axis OFFSET construction: end sizes equal, exactly one offset axis, and length over twice the 3.25\" brake landing.",
+      "default": false
+     },
+     {
+      "id": "four_piece",
+      "label": "4 piece \u2014 four flat panels, corner seams",
+      "pieces": 4,
+      "piece_names": [
+       "BTM",
+       "RGT",
+       "TOP",
+       "LFT"
+      ],
+      "piece_shapes": [
+       "flat",
+       "flat",
+       "flat",
+       "flat"
+      ],
+      "bends_per_piece": [
+       0,
+       0,
+       0,
+       0
+      ],
+      "seam": "pittsburgh",
+      "seam_count": 4,
+      "default": true
+     },
+     {
+      "id": "four_panel_pitts",
+      "label": "4 panel \u2014 four flat panels, Big Pitts tab pair + pocket pair, band corner chains",
+      "pieces": 4,
+      "piece_names": [
+       "BTM",
+       "RGT",
+       "TOP",
+       "LFT"
+      ],
+      "piece_shapes": [
+       "flat",
+       "flat",
+       "flat",
+       "flat"
+      ],
+      "bends_per_piece": [
+       0,
+       0,
+       0,
+       0
+      ],
+      "seam": "pittsburgh",
+      "seam_count": 4,
+      "default": false
+     },
+     {
+      "id": "wrap_breaks",
+      "label": "Wrap w/ breaks \u2014 2 combined-panel wraps, notched at the break",
+      "pieces": 2,
+      "piece_names": [
+       "WRAP-BTM-RGT",
+       "WRAP-TOP-LFT"
+      ],
+      "piece_shapes": [
+       "flat",
+       "flat"
+      ],
+      "bends_per_piece": [
+       1,
+       1
+      ],
+      "seam": "pittsburgh",
+      "seam_count": 2,
+      "default": false
+     }
+    ]
+   },
+   {
+    "schema_version": 1,
+    "id": "transition_rect",
+    "family": "transition",
+    "engine": {
+     "supported_type": "transition_rect"
+    },
+    "inputs": [
+     {
+      "key": "width",
+      "letter": "A",
+      "label": "Width, end A",
+      "units": "in",
+      "required": true
+     },
+     {
+      "key": "depth",
+      "letter": "B",
+      "label": "Depth, end A",
+      "units": "in",
+      "required": true
+     },
+     {
+      "key": "width2",
+      "letter": "C",
+      "label": "Width, end B",
+      "units": "in",
+      "required": false,
+      "default": 0
+     },
+     {
+      "key": "depth2",
+      "letter": "D",
+      "label": "Depth, end B",
+      "units": "in",
+      "required": false,
+      "default": 0
+     },
+     {
+      "key": "offset_x",
+      "letter": "X",
+      "label": "Offset, width axis",
+      "units": "in",
+      "required": false,
+      "default": 0
+     },
+     {
+      "key": "offset_y",
+      "letter": "Y",
+      "label": "Offset, depth axis",
+      "units": "in",
+      "required": false,
+      "default": 0
+     },
+     {
+      "key": "length",
+      "letter": "L",
+      "label": "Length",
+      "units": "in",
+      "required": true
+     }
+    ],
+    "constraints": [
+     {
+      "expr": "width > 0 and depth > 0 and length > 0",
+      "level": "error",
+      "message": "Width, depth and length must all be positive."
+     },
+     {
+      "expr": "(width2 == 0 or width2 > 0) and (depth2 == 0 or depth2 > 0)",
+      "level": "error",
+      "message": "End-B dimensions cannot be negative. Leave blank for 'same as end A'."
+     },
+     {
+      "expr": "length >= 1.0",
+      "level": "warn",
+      "message": "Very short transition \u2014 the end allowances and seam setbacks may not fit on the slant height. The engine will reject it outright if they do not."
+     },
+     {
+      "expr": "abs(width - max(width2, width)) + abs(depth - max(depth2, depth)) < 1e9",
+      "level": "warn",
+      "message": "VERIFY: steep tapers can bowtie \u2014 the strip-aware taper clamp is not implemented. Eyeball the first article."
+     }
+    ],
+    "connectors": {
+     "end_a": {
+      "key": "end_a",
+      "default": "s_and_drive",
+      "allowed": [
+       "s_and_drive",
+       "tdf",
+       "tdc",
+       "raw"
+      ]
+     },
+     "end_b": {
+      "key": "end_b",
+      "default": "s_and_drive",
+      "allowed": [
+       "s_and_drive",
+       "tdf",
+       "tdc",
+       "raw"
+      ]
+     }
+    },
+    "constructions": [
+     {
+      "id": "panels_cheeks",
+      "label": "Panels + cheeks \u2014 2 broke panels, 2 flat cheeks (offset)",
+      "pieces": 4,
+      "piece_names": [
+       "PANEL-TOP",
+       "PANEL-BTM",
+       "CHEEK-LFT",
+       "CHEEK-RGT"
+      ],
+      "piece_shapes": [
+       "flat",
+       "flat",
+       "flat",
+       "flat"
+      ],
+      "bends_per_piece": [
+       2,
+       2,
+       0,
+       0
+      ],
+      "seam": "none",
+      "seam_count": 0,
+      "applies_when": "(width2 == 0 or width2 == width) and (depth2 == 0 or depth2 == depth) and ((offset_x != 0) != (offset_y != 0)) and length > 6.5",
+      "applies_when_message": "Panels + cheeks is the single-axis OFFSET construction: end sizes equal, exactly one offset axis, and length over twice the 3.25\" brake landing.",
+      "default": false
+     },
+     {
+      "id": "four_piece",
+      "label": "4 piece \u2014 four flat panels, corner seams",
+      "pieces": 4,
+      "piece_names": [
+       "BTM",
+       "RGT",
+       "TOP",
+       "LFT"
+      ],
+      "piece_shapes": [
+       "flat",
+       "flat",
+       "flat",
+       "flat"
+      ],
+      "bends_per_piece": [
+       0,
+       0,
+       0,
+       0
+      ],
+      "seam": "pittsburgh",
+      "seam_count": 4,
+      "default": true
+     },
+     {
+      "id": "four_panel_pitts",
+      "label": "4 panel \u2014 four flat panels, Big Pitts tab pair + pocket pair, band corner chains",
+      "pieces": 4,
+      "piece_names": [
+       "BTM",
+       "RGT",
+       "TOP",
+       "LFT"
+      ],
+      "piece_shapes": [
+       "flat",
+       "flat",
+       "flat",
+       "flat"
+      ],
+      "bends_per_piece": [
+       0,
+       0,
+       0,
+       0
+      ],
+      "seam": "pittsburgh",
+      "seam_count": 4,
+      "default": true
+     },
+     {
+      "id": "wrap_breaks",
+      "label": "Wrap w/ breaks \u2014 2 combined-panel wraps, notched at the break",
+      "pieces": 2,
+      "piece_names": [
+       "WRAP-BTM-RGT",
+       "WRAP-TOP-LFT"
+      ],
+      "piece_shapes": [
+       "flat",
+       "flat"
+      ],
+      "bends_per_piece": [
+       1,
+       1
+      ],
+      "seam": "pittsburgh",
+      "seam_count": 2,
+      "default": false
+     }
+    ]
+   },
+   {
+    "schema_version": 1,
+    "id": "transition_rect",
+    "family": "transition",
+    "engine": {
+     "supported_type": "transition_rect"
+    },
+    "inputs": [
+     {
+      "key": "width",
+      "letter": "A",
+      "label": "Width, end A",
+      "units": "in",
+      "required": true
+     },
+     {
+      "key": "depth",
+      "letter": "B",
+      "label": "Depth, end A",
+      "units": "in",
+      "required": true
+     },
+     {
+      "key": "width2",
+      "letter": "C",
+      "label": "Width, end B",
+      "units": "in",
+      "required": false,
+      "default": 0
+     },
+     {
+      "key": "depth2",
+      "letter": "D",
+      "label": "Depth, end B",
+      "units": "in",
+      "required": false,
+      "default": 0
+     },
+     {
+      "key": "offset_x",
+      "letter": "X",
+      "label": "Offset, width axis",
+      "units": "in",
+      "required": false,
+      "default": 0
+     },
+     {
+      "key": "offset_y",
+      "letter": "Y",
+      "label": "Offset, depth axis",
+      "units": "in",
+      "required": false,
+      "default": 0
+     },
+     {
+      "key": "length",
+      "letter": "L",
+      "label": "Length",
+      "units": "in",
+      "required": true
+     }
+    ],
+    "constraints": [
+     {
+      "expr": "width > 0 and depth > 0 and length > 0",
+      "level": "error",
+      "message": "Width, depth and length must all be positive."
+     },
+     {
+      "expr": "(width2 == 0 or width2 > 0) and (depth2 == 0 or depth2 > 0)",
+      "level": "error",
+      "message": "End-B dimensions cannot be negative. Leave blank for 'same as end A'."
+     },
+     {
+      "expr": "length >= 1.0",
+      "level": "warn",
+      "message": "Very short transition \u2014 the end allowances and seam setbacks may not fit on the slant height. The engine will reject it outright if they do not."
+     },
+     {
+      "expr": "abs(width - max(width2, width)) + abs(depth - max(depth2, depth)) < 1e9",
+      "level": "warn",
+      "message": "VERIFY: steep tapers can bowtie \u2014 the strip-aware taper clamp is not implemented. Eyeball the first article."
+     }
+    ],
+    "connectors": {
+     "end_a": {
+      "key": "end_a",
+      "default": "s_and_drive",
+      "allowed": [
+       "s_and_drive",
+       "tdf",
+       "tdc",
+       "raw"
+      ]
+     },
+     "end_b": {
+      "key": "end_b",
+      "default": "s_and_drive",
+      "allowed": [
+       "s_and_drive",
+       "tdf",
+       "tdc",
+       "raw"
+      ]
+     }
+    },
+    "constructions": [
+     {
+      "id": "panels_cheeks",
+      "label": "Panels + cheeks \u2014 2 broke panels, 2 flat cheeks (offset)",
+      "pieces": 4,
+      "piece_names": [
+       "PANEL-TOP",
+       "PANEL-BTM",
+       "CHEEK-LFT",
+       "CHEEK-RGT"
+      ],
+      "piece_shapes": [
+       "flat",
+       "flat",
+       "flat",
+       "flat"
+      ],
+      "bends_per_piece": [
+       2,
+       2,
+       0,
+       0
+      ],
+      "seam": "none",
+      "seam_count": 0,
+      "applies_when": "(width2 == 0 or width2 == width) and (depth2 == 0 or depth2 == depth) and ((offset_x != 0) != (offset_y != 0)) and length > 6.5",
+      "applies_when_message": "Panels + cheeks is the single-axis OFFSET construction: end sizes equal, exactly one offset axis, and length over twice the 3.25\" brake landing.",
+      "default": false
+     },
+     {
+      "id": "four_piece",
+      "label": "4 piece \u2014 four flat panels, corner seams",
+      "pieces": 4,
+      "piece_names": [
+       "BTM",
+       "RGT",
+       "TOP",
+       "LFT"
+      ],
+      "piece_shapes": [
+       "flat",
+       "flat",
+       "flat",
+       "flat"
+      ],
+      "bends_per_piece": [
+       0,
+       0,
+       0,
+       0
+      ],
+      "seam": "pittsburgh",
+      "seam_count": 4,
+      "default": false
+     },
+     {
+      "id": "four_panel_pitts",
+      "label": "4 panel \u2014 four flat panels, Big Pitts tab pair + pocket pair, band corner chains",
+      "pieces": 4,
+      "piece_names": [
+       "BTM",
+       "RGT",
+       "TOP",
+       "LFT"
+      ],
+      "piece_shapes": [
+       "flat",
+       "flat",
+       "flat",
+       "flat"
+      ],
+      "bends_per_piece": [
+       0,
+       0,
+       0,
+       0
+      ],
+      "seam": "pittsburgh",
+      "seam_count": 4,
+      "default": false
+     },
+     {
+      "id": "wrap_breaks",
+      "label": "Wrap w/ breaks \u2014 2 combined-panel wraps, notched at the break",
+      "pieces": 2,
+      "piece_names": [
+       "WRAP-BTM-RGT",
+       "WRAP-TOP-LFT"
+      ],
+      "piece_shapes": [
+       "flat",
+       "flat"
+      ],
+      "bends_per_piece": [
+       1,
+       1
+      ],
+      "seam": "pittsburgh",
+      "seam_count": 2,
+      "default": false
+     }
+    ]
+   },
+   {
+    "schema_version": 1,
+    "id": "transition_rect",
+    "family": "transition",
+    "engine": {
+     "supported_type": "transition_rect"
+    },
+    "inputs": [
+     {
+      "key": "width",
+      "letter": "A",
+      "label": "Width, end A",
+      "units": "in",
+      "required": true
+     },
+     {
+      "key": "depth",
+      "letter": "B",
+      "label": "Depth, end A",
+      "units": "in",
+      "required": true
+     },
+     {
+      "key": "width2",
+      "letter": "C",
+      "label": "Width, end B",
+      "units": "in",
+      "required": false,
+      "default": 0
+     },
+     {
+      "key": "depth2",
+      "letter": "D",
+      "label": "Depth, end B",
+      "units": "in",
+      "required": false,
+      "default": 0
+     },
+     {
+      "key": "offset_x",
+      "letter": "X",
+      "label": "Offset, width axis",
+      "units": "in",
+      "required": false,
+      "default": 0
+     },
+     {
+      "key": "offset_y",
+      "letter": "Y",
+      "label": "Offset, depth axis",
+      "units": "in",
+      "required": false,
+      "default": 0
+     },
+     {
+      "key": "length",
+      "letter": "L",
+      "label": "Length",
+      "units": "in",
+      "required": true
+     }
+    ],
+    "constraints": [
+     {
+      "expr": "width > 0 and depth > 0 and length > 0",
+      "level": "error",
+      "message": "Width, depth and length must all be positive."
+     },
+     {
+      "expr": "(width2 == 0 or width2 > 0) and (depth2 == 0 or depth2 > 0)",
+      "level": "error",
+      "message": "End-B dimensions cannot be negative. Leave blank for 'same as end A'."
+     },
+     {
+      "expr": "length >= 1.0",
+      "level": "warn",
+      "message": "Very short transition \u2014 the end allowances and seam setbacks may not fit on the slant height. The engine will reject it outright if they do not."
+     },
+     {
+      "expr": "abs(width - max(width2, width)) + abs(depth - max(depth2, depth)) < 1e9",
+      "level": "warn",
+      "message": "VERIFY: steep tapers can bowtie \u2014 the strip-aware taper clamp is not implemented. Eyeball the first article."
+     }
+    ],
+    "connectors": {
+     "end_a": {
+      "key": "end_a",
+      "default": "s_and_drive",
+      "allowed": [
+       "s_and_drive",
+       "tdf",
+       "tdc",
+       "raw"
+      ]
+     },
+     "end_b": {
+      "key": "end_b",
+      "default": "s_and_drive",
+      "allowed": [
+       "s_and_drive",
+       "tdf",
+       "tdc",
+       "raw"
+      ]
+     }
+    },
+    "constructions": [
+     {
+      "id": "panels_cheeks",
+      "label": "Panels + cheeks \u2014 2 broke panels, 2 flat cheeks (offset)",
+      "pieces": 3,
+      "piece_names": [
+       "PANEL-TOP",
+       "PANEL-BTM",
+       "CHEEK-LFT",
+       "CHEEK-RGT"
+      ],
+      "piece_shapes": [
+       "flat",
+       "flat",
+       "flat",
+       "flat"
+      ],
+      "bends_per_piece": [
+       2,
+       2,
+       0,
+       0
+      ],
+      "seam": "none",
+      "seam_count": 0,
+      "applies_when": "(width2 == 0 or width2 == width) and (depth2 == 0 or depth2 == depth) and ((offset_x != 0) != (offset_y != 0)) and length > 6.5",
+      "applies_when_message": "Panels + cheeks is the single-axis OFFSET construction: end sizes equal, exactly one offset axis, and length over twice the 3.25\" brake landing.",
+      "default": false
+     },
+     {
+      "id": "four_piece",
+      "label": "4 piece \u2014 four flat panels, corner seams",
+      "pieces": 4,
+      "piece_names": [
+       "BTM",
+       "RGT",
+       "TOP",
+       "LFT"
+      ],
+      "piece_shapes": [
+       "flat",
+       "flat",
+       "flat",
+       "flat"
+      ],
+      "bends_per_piece": [
+       0,
+       0,
+       0,
+       0
+      ],
+      "seam": "pittsburgh",
+      "seam_count": 4,
+      "default": true
+     },
+     {
+      "id": "four_panel_pitts",
+      "label": "4 panel \u2014 four flat panels, Big Pitts tab pair + pocket pair, band corner chains",
+      "pieces": 4,
+      "piece_names": [
+       "BTM",
+       "RGT",
+       "TOP",
+       "LFT"
+      ],
+      "piece_shapes": [
+       "flat",
+       "flat",
+       "flat",
+       "flat"
+      ],
+      "bends_per_piece": [
+       0,
+       0,
+       0,
+       0
+      ],
+      "seam": "pittsburgh",
+      "seam_count": 4,
+      "default": false
+     },
+     {
+      "id": "wrap_breaks",
+      "label": "Wrap w/ breaks \u2014 2 combined-panel wraps, notched at the break",
+      "pieces": 2,
+      "piece_names": [
+       "WRAP-BTM-RGT",
+       "WRAP-TOP-LFT"
+      ],
+      "piece_shapes": [
+       "flat",
+       "flat"
+      ],
+      "bends_per_piece": [
+       1,
+       1
+      ],
+      "seam": "pittsburgh",
+      "seam_count": 2,
+      "default": false
+     }
+    ]
+   },
+   {
+    "schema_version": 1,
+    "id": "transition_rect",
+    "family": "transition",
+    "engine": {
+     "supported_type": "transition_rect"
+    },
+    "inputs": [
+     {
+      "key": "width",
+      "letter": "A",
+      "label": "Width, end A",
+      "units": "in",
+      "required": true
+     },
+     {
+      "key": "depth",
+      "letter": "B",
+      "label": "Depth, end A",
+      "units": "in",
+      "required": true
+     },
+     {
+      "key": "width2",
+      "letter": "C",
+      "label": "Width, end B",
+      "units": "in",
+      "required": false,
+      "default": 0
+     },
+     {
+      "key": "depth2",
+      "letter": "D",
+      "label": "Depth, end B",
+      "units": "in",
+      "required": false,
+      "default": 0
+     },
+     {
+      "key": "offset_x",
+      "letter": "X",
+      "label": "Offset, width axis",
+      "units": "in",
+      "required": false,
+      "default": 0
+     },
+     {
+      "key": "offset_y",
+      "letter": "Y",
+      "label": "Offset, depth axis",
+      "units": "in",
+      "required": false,
+      "default": 0
+     },
+     {
+      "key": "length",
+      "letter": "L",
+      "label": "Length",
+      "units": "in",
+      "required": true
+     }
+    ],
+    "constraints": [
+     {
+      "expr": "width > 0 and depth > 0 and length > 0",
+      "level": "error",
+      "message": "Width, depth and length must all be positive."
+     },
+     {
+      "expr": "(width2 == 0 or width2 > 0) and (depth2 == 0 or depth2 > 0)",
+      "level": "error",
+      "message": "End-B dimensions cannot be negative. Leave blank for 'same as end A'."
+     },
+     {
+      "expr": "length >= 1.0",
+      "level": "warn",
+      "message": "Very short transition \u2014 the end allowances and seam setbacks may not fit on the slant height. The engine will reject it outright if they do not."
+     },
+     {
+      "expr": "abs(width - max(width2, width)) + abs(depth - max(depth2, depth)) < 1e9",
+      "level": "warn",
+      "message": "VERIFY: steep tapers can bowtie \u2014 the strip-aware taper clamp is not implemented. Eyeball the first article."
+     }
+    ],
+    "connectors": {
+     "end_a": {
+      "key": "end_a",
+      "default": "s_and_drive",
+      "allowed": [
+       "s_and_drive",
+       "tdf",
+       "tdc",
+       "raw"
+      ]
+     },
+     "end_b": {
+      "key": "end_b",
+      "default": "s_and_drive",
+      "allowed": [
+       "s_and_drive",
+       "tdf",
+       "tdc",
+       "raw"
+      ]
+     }
+    },
+    "constructions": [
+     {
+      "id": "panels_cheeks",
+      "label": "Panels + cheeks \u2014 2 broke panels, 2 flat cheeks (offset)",
+      "pieces": 4,
+      "piece_names": [
+       "PANEL-TOP",
+       "PANEL-BTM",
+       "CHEEK-LFT",
+       "CHEEK-RGT"
+      ],
+      "piece_shapes": [
+       "flat",
+       "flat",
+       "flat",
+       "flat"
+      ],
+      "bends_per_piece": [
+       2,
+       2,
+       0,
+       0
+      ],
+      "seam": "none",
+      "seam_count": 0,
+      "applies_when": "(width2 == 0 or width2 == width) and (depth2 == 0 or depth2 == depth) and ((offset_x != 0) != (offset_y != 0)) and length > 6.5",
+      "applies_when_message": "Panels + cheeks is the single-axis OFFSET construction: end sizes equal, exactly one offset axis, and length over twice the 3.25\" brake landing.",
+      "default": false
+     },
+     {
+      "id": "four_piece",
+      "label": "4 piece \u2014 four flat panels, corner seams",
+      "pieces": 4,
+      "piece_names": [
+       "BTM",
+       "RGT",
+       "TOP",
+       "LFT"
+      ],
+      "piece_shapes": [
+       "flat",
+       "flat",
+       "flat",
+       "flat"
+      ],
+      "bends_per_piece": [
+       0,
+       0,
+       0,
+       0
+      ],
+      "seam": "pittsburgh",
+      "seam_count": 4,
+      "default": true
+     },
+     {
+      "id": "four_piece",
+      "label": "4 panel \u2014 four flat panels, Big Pitts tab pair + pocket pair, band corner chains",
+      "pieces": 4,
+      "piece_names": [
+       "BTM",
+       "RGT",
+       "TOP",
+       "LFT"
+      ],
+      "piece_shapes": [
+       "flat",
+       "flat",
+       "flat",
+       "flat"
+      ],
+      "bends_per_piece": [
+       0,
+       0,
+       0,
+       0
+      ],
+      "seam": "pittsburgh",
+      "seam_count": 4,
+      "default": false
+     },
+     {
+      "id": "wrap_breaks",
+      "label": "Wrap w/ breaks \u2014 2 combined-panel wraps, notched at the break",
+      "pieces": 2,
+      "piece_names": [
+       "WRAP-BTM-RGT",
+       "WRAP-TOP-LFT"
+      ],
+      "piece_shapes": [
+       "flat",
+       "flat"
+      ],
+      "bends_per_piece": [
+       1,
+       1
+      ],
+      "seam": "pittsburgh",
+      "seam_count": 2,
+      "default": false
+     }
+    ]
+   },
+   {
+    "schema_version": 1,
+    "id": "transition_rect",
+    "family": "transition",
+    "engine": {
+     "supported_type": "transition_rect"
+    },
+    "inputs": [
+     {
+      "key": "width",
+      "letter": "A",
+      "label": "Width, end A",
+      "units": "in",
+      "required": true
+     },
+     {
+      "key": "depth",
+      "letter": "B",
+      "label": "Depth, end A",
+      "units": "in",
+      "required": true
+     },
+     {
+      "key": "width2",
+      "letter": "C",
+      "label": "Width, end B",
+      "units": "in",
+      "required": false,
+      "default": 0
+     },
+     {
+      "key": "depth2",
+      "letter": "D",
+      "label": "Depth, end B",
+      "units": "in",
+      "required": false,
+      "default": 0
+     },
+     {
+      "key": "offset_x",
+      "letter": "X",
+      "label": "Offset, width axis",
+      "units": "in",
+      "required": false,
+      "default": 0
+     },
+     {
+      "key": "offset_y",
+      "letter": "Y",
+      "label": "Offset, depth axis",
+      "units": "in",
+      "required": false,
+      "default": 0
+     },
+     {
+      "key": "length",
+      "letter": "L",
+      "label": "Length",
+      "units": "in",
+      "required": true
+     }
+    ],
+    "constraints": [
+     {
+      "expr": "width > 0 and depth > 0 and length > 0",
+      "level": "error",
+      "message": "Width, depth and length must all be positive."
+     },
+     {
+      "expr": "(width2 == 0 or width2 > 0) and (depth2 == 0 or depth2 > 0)",
+      "level": "error",
+      "message": "End-B dimensions cannot be negative. Leave blank for 'same as end A'."
+     },
+     {
+      "expr": "length >= 1.0",
+      "level": "warn",
+      "message": "Very short transition \u2014 the end allowances and seam setbacks may not fit on the slant height. The engine will reject it outright if they do not."
+     },
+     {
+      "expr": "abs(width - max(width2, width)) + abs(depth - max(depth2, depth)) < 1e9",
+      "level": "warn",
+      "message": "VERIFY: steep tapers can bowtie \u2014 the strip-aware taper clamp is not implemented. Eyeball the first article."
+     }
+    ],
+    "connectors": {
+     "end_a": {
+      "key": "end_a",
+      "default": "s_and_drive",
+      "allowed": [
+       "s_and_drive",
+       "tdf",
+       "tdc",
+       "raw"
+      ]
+     },
+     "end_b": {
+      "key": "end_b",
+      "default": "s_and_drive",
+      "allowed": [
+       "s_and_drive",
+       "tdf",
+       "tdc",
+       "raw"
+      ]
+     }
+    },
+    "constructions": [
+     {
+      "id": "panels_cheeks",
+      "label": "Panels + cheeks \u2014 2 broke panels, 2 flat cheeks (offset)",
+      "pieces": 4,
+      "piece_names": [
+       "PANEL-TOP",
+       "PANEL-BTM",
+       "CHEEK-LFT",
+       "CHEEK-RGT"
+      ],
+      "piece_shapes": [
+       "flat",
+       "flat",
+       "flat",
+       "flat"
+      ],
+      "bends_per_piece": [
+       2,
+       2,
+       0,
+       0
+      ],
+      "seam": "none",
+      "seam_count": 0,
+      "applies_when": "(width2 == 0 or width2 == width) and (depth2 == 0 or depth2 == depth) and ((offset_x != 0) != (offset_y != 0)) and length > 6.5",
+      "applies_when_message": "Panels + cheeks is the single-axis OFFSET construction: end sizes equal, exactly one offset axis, and length over twice the 3.25\" brake landing.",
+      "default": false
+     },
+     {
+      "id": "four_piece",
+      "label": "4 piece \u2014 four flat panels, corner seams",
+      "pieces": 4,
+      "piece_names": [
+       "BTM",
+       "RGT",
+       "TOP",
+       "LFT"
+      ],
+      "piece_shapes": [
+       "flat",
+       "flat",
+       "flat",
+       "flat"
+      ],
+      "bends_per_piece": [
+       0,
+       0,
+       0,
+       0
+      ],
+      "seam": "pittsburgh",
+      "seam_count": 4,
+      "default": true
+     },
+     {
+      "id": "four_panel_pitts",
+      "label": "4 panel \u2014 four flat panels, Big Pitts tab pair + pocket pair, band corner chains",
+      "pieces": 4,
+      "piece_names": [
+       "BTM",
+       "RGT",
+       "TOP",
+       "LFT"
+      ],
+      "piece_shapes": [
+       "flat",
+       "flat",
+       "flat",
+       "flat"
+      ],
+      "bends_per_piece": [
+       0,
+       0,
+       0,
+       0
+      ],
+      "seam": "pittsburgh",
+      "seam_count": 4,
+      "default": false
+     },
+     {
+      "id": "wrap_breaks",
+      "label": "Wrap w/ breaks \u2014 2 combined-panel wraps, notched at the break",
+      "pieces": 2,
+      "piece_names": [
+       "WRAP-BTM-RGT",
+       "WRAP-TOP-LFT"
+      ],
+      "piece_shapes": [
+       "flat",
+       "flat"
+      ],
+      "bends_per_piece": [
+       1,
+       1
+      ],
+      "seam_count": 2,
+      "default": false
+     }
+    ]
+   },
+   {
+    "schema_version": 1,
+    "id": "transition_rect",
+    "family": "transition",
+    "engine": {
+     "supported_type": "transition_rect"
+    },
+    "inputs": [
+     {
+      "key": "width",
+      "letter": "A",
+      "label": "Width, end A",
+      "units": "in",
+      "required": true
+     },
+     {
+      "key": "depth",
+      "letter": "B",
+      "label": "Depth, end A",
+      "units": "in",
+      "required": true
+     },
+     {
+      "key": "width2",
+      "letter": "C",
+      "label": "Width, end B",
+      "units": "in",
+      "required": false,
+      "default": 0
+     },
+     {
+      "key": "depth2",
+      "letter": "D",
+      "label": "Depth, end B",
+      "units": "in",
+      "required": false,
+      "default": 0
+     },
+     {
+      "key": "offset_x",
+      "letter": "X",
+      "label": "Offset, width axis",
+      "units": "in",
+      "required": false,
+      "default": 0
+     },
+     {
+      "key": "offset_y",
+      "letter": "Y",
+      "label": "Offset, depth axis",
+      "units": "in",
+      "required": false,
+      "default": 0
+     },
+     {
+      "key": "length",
+      "letter": "L",
+      "label": "Length",
+      "units": "in",
+      "required": true
+     }
+    ],
+    "constraints": [
+     {
+      "expr": "width > 0 and depth > 0 and length > 0",
+      "level": "error",
+      "message": "Width, depth and length must all be positive."
+     },
+     {
+      "expr": "(width2 == 0 or width2 > 0) and (depth2 == 0 or depth2 > 0)",
+      "level": "error",
+      "message": "End-B dimensions cannot be negative. Leave blank for 'same as end A'."
+     },
+     {
+      "expr": "length >= 1.0",
+      "level": "warn",
+      "message": "Very short transition \u2014 the end allowances and seam setbacks may not fit on the slant height. The engine will reject it outright if they do not."
+     },
+     {
+      "expr": "abs(width - max(width2, width)) + abs(depth - max(depth2, depth)) < 1e9",
+      "level": "warn",
+      "message": "VERIFY: steep tapers can bowtie \u2014 the strip-aware taper clamp is not implemented. Eyeball the first article."
+     }
+    ],
+    "connectors": {
+     "end_a": {
+      "key": "end_a",
+      "default": "s_and_drive",
+      "allowed": [
+       "s_and_drive",
+       "tdf",
+       "tdc",
+       "raw"
+      ]
+     },
+     "end_b": {
+      "key": "end_b",
+      "default": "s_and_drive",
+      "allowed": [
+       "s_and_drive",
+       "tdf",
+       "tdc",
+       "raw"
+      ]
+     }
+    },
+    "constructions": [
+     {
+      "id": "panels_cheeks",
+      "label": "Panels + cheeks \u2014 2 broke panels, 2 flat cheeks (offset)",
+      "pieces": 4,
+      "piece_names": [
+       "PANEL-TOP",
+       "PANEL-BTM",
+       "CHEEK-LFT",
+       "CHEEK-RGT"
+      ],
+      "piece_shapes": [
+       "flat",
+       "flat",
+       "flat",
+       "flat"
+      ],
+      "bends_per_piece": [
+       2,
+       2,
+       0,
+       0
+      ],
+      "seam": "none",
+      "seam_count": 0,
+      "applies_when": "width > 0 and sleeve",
+      "applies_when_message": "Panels + cheeks is the single-axis OFFSET construction: end sizes equal, exactly one offset axis, and length over twice the 3.25\" brake landing.",
+      "default": false
+     },
+     {
+      "id": "four_piece",
+      "label": "4 piece \u2014 four flat panels, corner seams",
+      "pieces": 4,
+      "piece_names": [
+       "BTM",
+       "RGT",
+       "TOP",
+       "LFT"
+      ],
+      "piece_shapes": [
+       "flat",
+       "flat",
+       "flat",
+       "flat"
+      ],
+      "bends_per_piece": [
+       0,
+       0,
+       0,
+       0
+      ],
+      "seam": "pittsburgh",
+      "seam_count": 4,
+      "default": true
+     },
+     {
+      "id": "four_panel_pitts",
+      "label": "4 panel \u2014 four flat panels, Big Pitts tab pair + pocket pair, band corner chains",
+      "pieces": 4,
+      "piece_names": [
+       "BTM",
+       "RGT",
+       "TOP",
+       "LFT"
+      ],
+      "piece_shapes": [
+       "flat",
+       "flat",
+       "flat",
+       "flat"
+      ],
+      "bends_per_piece": [
+       0,
+       0,
+       0,
+       0
+      ],
+      "seam": "pittsburgh",
+      "seam_count": 4,
+      "default": false
+     },
+     {
+      "id": "wrap_breaks",
+      "label": "Wrap w/ breaks \u2014 2 combined-panel wraps, notched at the break",
+      "pieces": 2,
+      "piece_names": [
+       "WRAP-BTM-RGT",
+       "WRAP-TOP-LFT"
+      ],
+      "piece_shapes": [
+       "flat",
+       "flat"
+      ],
+      "bends_per_piece": [
+       1,
+       1
+      ],
+      "seam": "pittsburgh",
+      "seam_count": 2,
+      "default": false
+     }
+    ]
+   }
+  ],
+  "items": [
+   [
+    "transition_rect",
+    {
+     "width": 20,
+     "depth": 12,
+     "width2": 14,
+     "depth2": 10,
+     "length": 16
+    },
+    null
+   ],
+   [
+    "transition_rect",
+    {
+     "width": 12,
+     "depth": 10,
+     "length": 24,
+     "offset_y": 4
+    },
+    null
+   ],
+   [
+    "transition_rect",
+    {
+     "width": 12,
+     "depth": 10,
+     "length": 6,
+     "offset_y": 4
+    },
+    null
+   ],
+   [
+    "transition_rect",
+    {
+     "width": 12,
+     "depth": 10,
+     "length": 24,
+     "offset_y": 4
+    },
+    "four_panel_pitts"
+   ],
+   [
+    "transition_rect",
+    {
+     "width": 12,
+     "depth": 10,
+     "length": 24,
+     "width2": 8
+    },
+    "panels_cheeks"
+   ],
+   [
+    "transition_rect",
+    {
+     "width": 12,
+     "depth": 10,
+     "length": 24
+    },
+    "spiral"
+   ],
+   [
+    "transition_rect",
+    {
+     "width": 12,
+     "depth": 10
+    },
+    null
+   ],
+   [
+    "transition_rect",
+    {
+     "width": 12,
+     "depth": 10,
+     "length": "24"
+    },
+    null
+   ],
+   [
+    "transition_rect",
+    {
+     "width": 12,
+     "depth": 10,
+     "length": "two feet"
+    },
+    null
+   ],
+   [
+    "transition_rect",
+    {
+     "width": 12,
+     "depth": -10,
+     "length": 24,
+     "depth2": -2
+    },
+    null
+   ],
+   [
+    "transition_rect",
+    {
+     "width": 12,
+     "depth": 10,
+     "length": 0.5,
+     "width2": ""
+    },
+    null
+   ],
+   [
+    "offset_boot_rect",
+    {
+     "width": 16,
+     "depth": 10,
+     "depth2": 6,
+     "length": 12,
+     "straight": 6,
+     "boot_blank_fits_stock": 1
+    },
+    null
+   ],
+   [
+    "offset_boot_rect",
+    {
+     "width": 16,
+     "depth": 10,
+     "depth2": 6,
+     "length": 12,
+     "boot_blank_fits_stock": 1
+    },
+    null
+   ],
+   [
+    "offset_boot_rect",
+    {
+     "width": 16,
+     "depth": 10,
+     "length": 12,
+     "boot_blank_fits_stock": 1
+    },
+    null
+   ],
+   [
+    "offset_boot_rect",
+    {
+     "width": 16,
+     "depth": 10,
+     "length": 12,
+     "offset_x": 40,
+     "boot_blank_fits_stock": 1
+    },
+    null
+   ],
+   [
+    "offset_boot_rect",
+    {
+     "width": 16,
+     "depth": 10,
+     "depth2": 6,
+     "length": 12
+    },
+    null
+   ],
+   [
+    "offset_boot_rect",
+    {
+     "width": 16,
+     "depth": 10,
+     "depth2": 6,
+     "length": 12,
+     "back_flat": 0,
+     "boot_blank_fits_stock": 1
+    },
+    "two_piece_u"
+   ],
+   [
+    "offset_boot_rect",
+    {
+     "width": 16,
+     "depth": 10,
+     "depth2": 6,
+     "length": 12,
+     "back_flat": true,
+     "boot_blank_fits_stock": 1
+    },
+    "two_piece_u_str"
+   ],
+   [
+    "../profiles/x",
+    {},
+    null
+   ],
+   [
+    "taxonomy",
+    {},
+    null
+   ],
+   [
+    "Transition_Rect",
+    {},
+    null
+   ]
+  ]
+ }
+}

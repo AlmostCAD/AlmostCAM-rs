@@ -1,0 +1,14 @@
+{"job": "G2-17", "dxf": true, "notes": true,
+ "items": [
+  {"type": "conical_tee", "name": "CT1", "fit_params": {"dia": 8, "dia_big": 10, "dia2": 16}},
+  {"type": "conical_tee", "name": "CT2", "length": 30, "end_a": "s_and_drive", "fit_params": {"dia": 6, "dia_big": 9, "dia2": 14, "style": "cross", "position": 14, "height": 12}},
+  {"type": "conical_tee", "name": "CT3", "qty": 2, "fit_params": {"dia": 6, "dia_big": 8, "dia2": 18, "style": "saddle_plate", "branch_seam": "heel"}},
+  {"type": "conical_tee", "name": "CT4", "fit_params": {"dia": 8, "dia2": 16, "angle": 60, "branch_offset": 1}},
+  {"type": "conical_tee", "name": "CT5", "fit_params": {"dia": 8, "dia_big": 16, "dia2": 16}},
+  {"type": "conical_tee", "name": "CT6", "fit_params": {"dia": 8, "dia_big": 6, "dia2": 16}},
+  {"type": "conical_tee", "name": "CT7", "fit_params": {"dia": 8, "dia_big": 10, "dia2": 16, "style": "wye"}},
+  {"type": "conical_tee", "name": "CT8", "length": 8, "fit_params": {"dia": 8, "dia_big": 10, "dia2": 16}},
+  {"type": "conical_tee", "name": "CT9", "length": 30, "fit_params": {"dia": 8, "dia_big": 10, "dia2": 16, "position": 3}},
+  {"type": "conical_tee", "name": "CT10", "fit_params": {"dia_big": 10, "dia2": 16}},
+  {"type": "conical_tee", "name": "CT11", "fit_params": {"dia": 8, "dia_big": 10, "dia2": 16, "attach": -1}}
+ ]}

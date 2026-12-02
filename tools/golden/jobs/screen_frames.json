@@ -1,0 +1,10 @@
+{"job": "SF-1", "dxf": true, "notes": true,
+ "items": [
+  {"type": "screen_frame", "name": "SF1", "width": 24, "depth": 18},
+  {"type": "screen_frame", "name": "SF2", "width": 30.5, "depth": 12, "fit_params": {"band": 1.5}, "qty": 2},
+  {"type": "screen_frame", "width": 10, "depth": 10, "fit_params": {"band": 0}},
+  {"type": "screen_frame", "name": "SF4", "width": 6, "depth": 10, "fit_params": {"band": 3.5}},
+  {"type": "screen_frame", "name": "SF5", "width": 12},
+  {"type": "screen_frame", "name": "SF6", "width": 12, "depth": 0},
+  {"type": "screen_frame", "name": "SF7", "width": 12, "depth": 8, "fit_params": {"band": -1}}
+ ]}

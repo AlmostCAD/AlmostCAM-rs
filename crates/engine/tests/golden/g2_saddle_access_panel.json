@@ -1,0 +1,1155 @@
+{
+ "job": "G2-9",
+ "items": [
+  {
+   "name": "AP1",
+   "blanks": [
+    {
+     "name": "AP1 #1 MAIN",
+     "closed": true,
+     "outline": [
+      {
+       "t": "L",
+       "a": [
+        -0.375,
+        0.0
+       ],
+       "b": [
+        63.20685307179586,
+        0.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        63.20685307179586,
+        0.0
+       ],
+       "b": [
+        63.20685307179586,
+        16.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        63.20685307179586,
+        16.0
+       ],
+       "b": [
+        -0.375,
+        16.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        -0.375,
+        16.0
+       ],
+       "b": [
+        -0.375,
+        0.0
+       ]
+      }
+     ],
+     "bend_lines": [],
+     "meta": {
+      "girth": 62.83185307179586,
+      "copy": 1,
+      "girth_class": "MAIN"
+     },
+     "item": {
+      "name": "AP1",
+      "width": 0.0,
+      "depth": 0.0,
+      "length": 0.0,
+      "diameter": 0.0,
+      "gauge": "24",
+      "gauge_table": "GALVANIZED",
+      "material": "galvanized",
+      "qty": 1,
+      "seam": "grooved",
+      "fitting": "Saddle access panel"
+     },
+     "holes": [
+      [
+       {
+        "t": "L",
+        "a": [
+         27.30075807522305,
+         2.0
+        ],
+        "b": [
+         35.53109499657281,
+         2.0
+        ]
+       },
+       {
+        "t": "L",
+        "a": [
+         35.53109499657281,
+         2.0
+        ],
+        "b": [
+         35.53109499657281,
+         14.0
+        ]
+       },
+       {
+        "t": "L",
+        "a": [
+         35.53109499657281,
+         14.0
+        ],
+        "b": [
+         27.30075807522305,
+         14.0
+        ]
+       },
+       {
+        "t": "L",
+        "a": [
+         27.30075807522305,
+         14.0
+        ],
+        "b": [
+         27.30075807522305,
+         2.0
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "name": "AP1 #1 PLATE",
+     "closed": true,
+     "outline": [
+      {
+       "t": "L",
+       "a": [
+        0.0,
+        0.0
+       ],
+       "b": [
+        10.23033692134976,
+        0.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        10.23033692134976,
+        0.0
+       ],
+       "b": [
+        10.23033692134976,
+        14.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        10.23033692134976,
+        14.0
+       ],
+       "b": [
+        0.0,
+        14.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        0.0,
+        14.0
+       ],
+       "b": [
+        0.0,
+        0.0
+       ]
+      }
+     ],
+     "bend_lines": [],
+     "meta": {
+      "copy": 1,
+      "girth_class": "BRANCH"
+     },
+     "item": {
+      "name": "AP1",
+      "width": 0.0,
+      "depth": 0.0,
+      "length": 0.0,
+      "diameter": 0.0,
+      "gauge": "24",
+      "gauge_table": "GALVANIZED",
+      "material": "galvanized",
+      "qty": 1,
+      "seam": "grooved",
+      "fitting": "Saddle access panel"
+     }
+    }
+   ],
+   "warnings": [
+    "FIRST ARTICLE / VERIFY: no reference cut part exists for this fitting. The saddle and the hole are exact (parallel-line development, checked against published ordinates and folded back into 3D); the 5/8\" swedged-out attach flange (round_branch.attach_allow), the 2\" straights and the grooved seams are the shop's existing round-tee numbers reused, not measured on this fitting - cut ONE and fit it before production."
+   ],
+   "notes": [
+    "Saddle access panel: 1 opening on a 20\" round x 16\" main; one MAIN blank carries every hole, main seam at the bottom.",
+    "Saddle access panel: 1 opening 12\" along x 8\" across (chord) in the 20\" round main, each covered by a saddle plate lapped 1\" on every side and rolled to the main's radius (a cylinder develops flat: the plate is a rectangle, arc width = the opening's developed width + 2 laps).",
+    "PLATE 1: saddle plate over a 12\"x8\" opening at station 8\", 0 deg round the main, lapped 1\" on every side, rolled to the main's 20\" diameter",
+    "Seams Grooved seam (round longitudinal) (0.375/0.375); main ends raw/raw, branch end raw."
+   ],
+   "dxf": "0\r\nSECTION\r\n2\r\nHEADER\r\n9\r\n$ACADVER\r\n1\r\nAC1009\r\n9\r\n$INSUNITS\r\n70\r\n1\r\n9\r\n$MEASUREMENT\r\n70\r\n0\r\n9\r\n$EXTMIN\r\n10\r\n0.000000\r\n20\r\n0.000000\r\n30\r\n0.0\r\n9\r\n$EXTMAX\r\n10\r\n75.812190\r\n20\r\n16.000000\r\n30\r\n0.0\r\n0\r\nENDSEC\r\n0\r\nSECTION\r\n2\r\nTABLES\r\n0\r\nTABLE\r\n2\r\nLAYER\r\n70\r\n3\r\n0\r\nLAYER\r\n2\r\nCUT\r\n70\r\n0\r\n62\r\n7\r\n6\r\nCONTINUOUS\r\n0\r\nLAYER\r\n2\r\nBEND\r\n70\r\n0\r\n62\r\n3\r\n6\r\nCONTINUOUS\r\n0\r\nLAYER\r\n2\r\nTEXT\r\n70\r\n0\r\n62\r\n2\r\n6\r\nCONTINUOUS\r\n0\r\nENDTAB\r\n0\r\nENDSEC\r\n0\r\nSECTION\r\n2\r\nENTITIES\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n0.000000\r\n20\r\n0.000000\r\n30\r\n0.0\r\n11\r\n63.581853\r\n21\r\n0.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n63.581853\r\n20\r\n0.000000\r\n30\r\n0.0\r\n11\r\n63.581853\r\n21\r\n16.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n63.581853\r\n20\r\n16.000000\r\n30\r\n0.0\r\n11\r\n0.000000\r\n21\r\n16.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n0.000000\r\n20\r\n16.000000\r\n30\r\n0.0\r\n11\r\n0.000000\r\n21\r\n0.000000\r\n31\r\n0.0\r\n0\r\nTEXT\r\n8\r\nTEXT\r\n10\r\n0.000000\r\n20\r\n-0.750000\r\n30\r\n0.0\r\n40\r\n0.250000\r\n1\r\nAP1 #1 MAIN\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n65.581853\r\n20\r\n0.000000\r\n30\r\n0.0\r\n11\r\n75.812190\r\n21\r\n0.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n75.812190\r\n20\r\n0.000000\r\n30\r\n0.0\r\n11\r\n75.812190\r\n21\r\n14.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n75.812190\r\n20\r\n14.000000\r\n30\r\n0.0\r\n11\r\n65.581853\r\n21\r\n14.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n65.581853\r\n20\r\n14.000000\r\n30\r\n0.0\r\n11\r\n65.581853\r\n21\r\n0.000000\r\n31\r\n0.0\r\n0\r\nTEXT\r\n8\r\nTEXT\r\n10\r\n65.581853\r\n20\r\n-0.750000\r\n30\r\n0.0\r\n40\r\n0.250000\r\n1\r\nAP1 #1 PLATE\r\n0\r\nENDSEC\r\n0\r\nEOF\r\n"
+  },
+  {
+   "name": "AP2",
+   "blanks": [
+    {
+     "name": "AP2 #1 MAIN",
+     "closed": true,
+     "outline": [
+      {
+       "t": "L",
+       "a": [
+        -0.375,
+        -0.5
+       ],
+       "b": [
+        75.77322368615503,
+        -0.5
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        75.77322368615503,
+        -0.5
+       ],
+       "b": [
+        75.77322368615503,
+        60.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        75.77322368615503,
+        60.0
+       ],
+       "b": [
+        -0.375,
+        60.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        -0.375,
+        60.0
+       ],
+       "b": [
+        -0.375,
+        -0.5
+       ]
+      }
+     ],
+     "bend_lines": [],
+     "meta": {
+      "girth": 75.39822368615503,
+      "copy": 1,
+      "girth_class": "MAIN"
+     },
+     "item": {
+      "name": "AP2",
+      "width": 0.0,
+      "depth": 0.0,
+      "length": 60.0,
+      "diameter": 0.0,
+      "gauge": "24",
+      "gauge_table": "GALVANIZED",
+      "material": "galvanized",
+      "qty": 1,
+      "seam": "grooved",
+      "end_a": "s_and_drive",
+      "fitting": "Saddle access panel"
+     },
+     "holes": [
+      [
+       {
+        "t": "L",
+        "a": [
+         14.771513008089293,
+         2.625
+        ],
+        "b": [
+         22.927598834988224,
+         2.625
+        ]
+       },
+       {
+        "t": "L",
+        "a": [
+         22.927598834988224,
+         2.625
+        ],
+        "b": [
+         22.927598834988224,
+         12.625
+        ]
+       },
+       {
+        "t": "L",
+        "a": [
+         22.927598834988224,
+         12.625
+        ],
+        "b": [
+         14.771513008089293,
+         12.625
+        ]
+       },
+       {
+        "t": "L",
+        "a": [
+         14.771513008089293,
+         12.625
+        ],
+        "b": [
+         14.771513008089293,
+         2.625
+        ]
+       }
+      ],
+      [
+       {
+        "t": "L",
+        "a": [
+         52.47062485116681,
+         2.625
+        ],
+        "b": [
+         60.62671067806574,
+         2.625
+        ]
+       },
+       {
+        "t": "L",
+        "a": [
+         60.62671067806574,
+         2.625
+        ],
+        "b": [
+         60.62671067806574,
+         12.625
+        ]
+       },
+       {
+        "t": "L",
+        "a": [
+         60.62671067806574,
+         12.625
+        ],
+        "b": [
+         52.47062485116681,
+         12.625
+        ]
+       },
+       {
+        "t": "L",
+        "a": [
+         52.47062485116681,
+         12.625
+        ],
+        "b": [
+         52.47062485116681,
+         2.625
+        ]
+       }
+      ],
+      [
+       {
+        "t": "L",
+        "a": [
+         14.771513008089293,
+         26.625
+        ],
+        "b": [
+         22.927598834988224,
+         26.625
+        ]
+       },
+       {
+        "t": "L",
+        "a": [
+         22.927598834988224,
+         26.625
+        ],
+        "b": [
+         22.927598834988224,
+         36.625
+        ]
+       },
+       {
+        "t": "L",
+        "a": [
+         22.927598834988224,
+         36.625
+        ],
+        "b": [
+         14.771513008089293,
+         36.625
+        ]
+       },
+       {
+        "t": "L",
+        "a": [
+         14.771513008089293,
+         36.625
+        ],
+        "b": [
+         14.771513008089293,
+         26.625
+        ]
+       }
+      ],
+      [
+       {
+        "t": "L",
+        "a": [
+         52.47062485116681,
+         26.625
+        ],
+        "b": [
+         60.62671067806574,
+         26.625
+        ]
+       },
+       {
+        "t": "L",
+        "a": [
+         60.62671067806574,
+         26.625
+        ],
+        "b": [
+         60.62671067806574,
+         36.625
+        ]
+       },
+       {
+        "t": "L",
+        "a": [
+         60.62671067806574,
+         36.625
+        ],
+        "b": [
+         52.47062485116681,
+         36.625
+        ]
+       },
+       {
+        "t": "L",
+        "a": [
+         52.47062485116681,
+         36.625
+        ],
+        "b": [
+         52.47062485116681,
+         26.625
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "name": "AP2 #1 PLATE 1",
+     "closed": true,
+     "outline": [
+      {
+       "t": "L",
+       "a": [
+        0.0,
+        0.0
+       ],
+       "b": [
+        11.156085826898927,
+        0.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        11.156085826898927,
+        0.0
+       ],
+       "b": [
+        11.156085826898927,
+        13.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        11.156085826898927,
+        13.0
+       ],
+       "b": [
+        0.0,
+        13.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        0.0,
+        13.0
+       ],
+       "b": [
+        0.0,
+        0.0
+       ]
+      }
+     ],
+     "bend_lines": [],
+     "meta": {
+      "copy": 1,
+      "girth_class": "BRANCH"
+     },
+     "item": {
+      "name": "AP2",
+      "width": 0.0,
+      "depth": 0.0,
+      "length": 60.0,
+      "diameter": 0.0,
+      "gauge": "24",
+      "gauge_table": "GALVANIZED",
+      "material": "galvanized",
+      "qty": 1,
+      "seam": "grooved",
+      "end_a": "s_and_drive",
+      "fitting": "Saddle access panel"
+     }
+    },
+    {
+     "name": "AP2 #1 PLATE 2",
+     "closed": true,
+     "outline": [
+      {
+       "t": "L",
+       "a": [
+        0.0,
+        0.0
+       ],
+       "b": [
+        11.156085826898927,
+        0.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        11.156085826898927,
+        0.0
+       ],
+       "b": [
+        11.156085826898927,
+        13.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        11.156085826898927,
+        13.0
+       ],
+       "b": [
+        0.0,
+        13.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        0.0,
+        13.0
+       ],
+       "b": [
+        0.0,
+        0.0
+       ]
+      }
+     ],
+     "bend_lines": [],
+     "meta": {
+      "copy": 1,
+      "girth_class": "BRANCH"
+     },
+     "item": {
+      "name": "AP2",
+      "width": 0.0,
+      "depth": 0.0,
+      "length": 60.0,
+      "diameter": 0.0,
+      "gauge": "24",
+      "gauge_table": "GALVANIZED",
+      "material": "galvanized",
+      "qty": 1,
+      "seam": "grooved",
+      "end_a": "s_and_drive",
+      "fitting": "Saddle access panel"
+     }
+    },
+    {
+     "name": "AP2 #1 PLATE 3",
+     "closed": true,
+     "outline": [
+      {
+       "t": "L",
+       "a": [
+        0.0,
+        0.0
+       ],
+       "b": [
+        11.156085826898927,
+        0.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        11.156085826898927,
+        0.0
+       ],
+       "b": [
+        11.156085826898927,
+        13.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        11.156085826898927,
+        13.0
+       ],
+       "b": [
+        0.0,
+        13.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        0.0,
+        13.0
+       ],
+       "b": [
+        0.0,
+        0.0
+       ]
+      }
+     ],
+     "bend_lines": [],
+     "meta": {
+      "copy": 1,
+      "girth_class": "BRANCH"
+     },
+     "item": {
+      "name": "AP2",
+      "width": 0.0,
+      "depth": 0.0,
+      "length": 60.0,
+      "diameter": 0.0,
+      "gauge": "24",
+      "gauge_table": "GALVANIZED",
+      "material": "galvanized",
+      "qty": 1,
+      "seam": "grooved",
+      "end_a": "s_and_drive",
+      "fitting": "Saddle access panel"
+     }
+    },
+    {
+     "name": "AP2 #1 PLATE 4",
+     "closed": true,
+     "outline": [
+      {
+       "t": "L",
+       "a": [
+        0.0,
+        0.0
+       ],
+       "b": [
+        11.156085826898927,
+        0.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        11.156085826898927,
+        0.0
+       ],
+       "b": [
+        11.156085826898927,
+        13.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        11.156085826898927,
+        13.0
+       ],
+       "b": [
+        0.0,
+        13.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        0.0,
+        13.0
+       ],
+       "b": [
+        0.0,
+        0.0
+       ]
+      }
+     ],
+     "bend_lines": [],
+     "meta": {
+      "copy": 1,
+      "girth_class": "BRANCH"
+     },
+     "item": {
+      "name": "AP2",
+      "width": 0.0,
+      "depth": 0.0,
+      "length": 60.0,
+      "diameter": 0.0,
+      "gauge": "24",
+      "gauge_table": "GALVANIZED",
+      "material": "galvanized",
+      "qty": 1,
+      "seam": "grooved",
+      "end_a": "s_and_drive",
+      "fitting": "Saddle access panel"
+     }
+    }
+   ],
+   "warnings": [
+    "FIRST ARTICLE / VERIFY: no reference cut part exists for this fitting. The saddle and the hole are exact (parallel-line development, checked against published ordinates and folded back into 3D); the 5/8\" swedged-out attach flange (round_branch.attach_allow), the 2\" straights and the grooved seams are the shop's existing round-tee numbers reused, not measured on this fitting - cut ONE and fit it before production."
+   ],
+   "notes": [
+    "Saddle access panel: 4 openings on a 24\" round x 60\" main; one MAIN blank carries every hole, main seam at the 270.0 deg round from the top.",
+    "Saddle access panel: 4 openings 10\" along x 8\" across (chord) in the 24\" round main, each covered by a saddle plate lapped 1-1/2\" on every side and rolled to the main's radius (a cylinder develops flat: the plate is a rectangle, arc width = the opening's developed width + 2 laps).",
+    "PLATE 1: saddle plate over a 10\"x8\" opening at station 7-5/8\", 0 deg round the main, lapped 1-1/2\" on every side, rolled to the main's 24\" diameter",
+    "PLATE 2: saddle plate over a 10\"x8\" opening at station 7-5/8\", 180 deg round the main, lapped 1-1/2\" on every side, rolled to the main's 24\" diameter",
+    "PLATE 3: saddle plate over a 10\"x8\" opening at station 31-5/8\", 0 deg round the main, lapped 1-1/2\" on every side, rolled to the main's 24\" diameter",
+    "PLATE 4: saddle plate over a 10\"x8\" opening at station 31-5/8\", 180 deg round the main, lapped 1-1/2\" on every side, rolled to the main's 24\" diameter",
+    "Seams Grooved seam (round longitudinal) (0.375/0.375); main ends s_and_drive/raw, branch end raw."
+   ],
+   "dxf": "0\r\nSECTION\r\n2\r\nHEADER\r\n9\r\n$ACADVER\r\n1\r\nAC1009\r\n9\r\n$INSUNITS\r\n70\r\n1\r\n9\r\n$MEASUREMENT\r\n70\r\n0\r\n9\r\n$EXTMIN\r\n10\r\n0.000000\r\n20\r\n0.000000\r\n30\r\n0.0\r\n9\r\n$EXTMAX\r\n10\r\n128.772567\r\n20\r\n60.500000\r\n30\r\n0.0\r\n0\r\nENDSEC\r\n0\r\nSECTION\r\n2\r\nTABLES\r\n0\r\nTABLE\r\n2\r\nLAYER\r\n70\r\n3\r\n0\r\nLAYER\r\n2\r\nCUT\r\n70\r\n0\r\n62\r\n7\r\n6\r\nCONTINUOUS\r\n0\r\nLAYER\r\n2\r\nBEND\r\n70\r\n0\r\n62\r\n3\r\n6\r\nCONTINUOUS\r\n0\r\nLAYER\r\n2\r\nTEXT\r\n70\r\n0\r\n62\r\n2\r\n6\r\nCONTINUOUS\r\n0\r\nENDTAB\r\n0\r\nENDSEC\r\n0\r\nSECTION\r\n2\r\nENTITIES\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n0.000000\r\n20\r\n0.000000\r\n30\r\n0.0\r\n11\r\n76.148224\r\n21\r\n0.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n76.148224\r\n20\r\n0.000000\r\n30\r\n0.0\r\n11\r\n76.148224\r\n21\r\n60.500000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n76.148224\r\n20\r\n60.500000\r\n30\r\n0.0\r\n11\r\n0.000000\r\n21\r\n60.500000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n0.000000\r\n20\r\n60.500000\r\n30\r\n0.0\r\n11\r\n0.000000\r\n21\r\n0.000000\r\n31\r\n0.0\r\n0\r\nTEXT\r\n8\r\nTEXT\r\n10\r\n0.000000\r\n20\r\n-0.750000\r\n30\r\n0.0\r\n40\r\n0.250000\r\n1\r\nAP2 #1 MAIN\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n78.148224\r\n20\r\n0.000000\r\n30\r\n0.0\r\n11\r\n89.304310\r\n21\r\n0.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n89.304310\r\n20\r\n0.000000\r\n30\r\n0.0\r\n11\r\n89.304310\r\n21\r\n13.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n89.304310\r\n20\r\n13.000000\r\n30\r\n0.0\r\n11\r\n78.148224\r\n21\r\n13.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n78.148224\r\n20\r\n13.000000\r\n30\r\n0.0\r\n11\r\n78.148224\r\n21\r\n0.000000\r\n31\r\n0.0\r\n0\r\nTEXT\r\n8\r\nTEXT\r\n10\r\n78.148224\r\n20\r\n-0.750000\r\n30\r\n0.0\r\n40\r\n0.250000\r\n1\r\nAP2 #1 PLATE 1\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n91.304310\r\n20\r\n0.000000\r\n30\r\n0.0\r\n11\r\n102.460395\r\n21\r\n0.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n102.460395\r\n20\r\n0.000000\r\n30\r\n0.0\r\n11\r\n102.460395\r\n21\r\n13.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n102.460395\r\n20\r\n13.000000\r\n30\r\n0.0\r\n11\r\n91.304310\r\n21\r\n13.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n91.304310\r\n20\r\n13.000000\r\n30\r\n0.0\r\n11\r\n91.304310\r\n21\r\n0.000000\r\n31\r\n0.0\r\n0\r\nTEXT\r\n8\r\nTEXT\r\n10\r\n91.304310\r\n20\r\n-0.750000\r\n30\r\n0.0\r\n40\r\n0.250000\r\n1\r\nAP2 #1 PLATE 2\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n104.460395\r\n20\r\n0.000000\r\n30\r\n0.0\r\n11\r\n115.616481\r\n21\r\n0.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n115.616481\r\n20\r\n0.000000\r\n30\r\n0.0\r\n11\r\n115.616481\r\n21\r\n13.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n115.616481\r\n20\r\n13.000000\r\n30\r\n0.0\r\n11\r\n104.460395\r\n21\r\n13.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n104.460395\r\n20\r\n13.000000\r\n30\r\n0.0\r\n11\r\n104.460395\r\n21\r\n0.000000\r\n31\r\n0.0\r\n0\r\nTEXT\r\n8\r\nTEXT\r\n10\r\n104.460395\r\n20\r\n-0.750000\r\n30\r\n0.0\r\n40\r\n0.250000\r\n1\r\nAP2 #1 PLATE 3\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n117.616481\r\n20\r\n0.000000\r\n30\r\n0.0\r\n11\r\n128.772567\r\n21\r\n0.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n128.772567\r\n20\r\n0.000000\r\n30\r\n0.0\r\n11\r\n128.772567\r\n21\r\n13.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n128.772567\r\n20\r\n13.000000\r\n30\r\n0.0\r\n11\r\n117.616481\r\n21\r\n13.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n117.616481\r\n20\r\n13.000000\r\n30\r\n0.0\r\n11\r\n117.616481\r\n21\r\n0.000000\r\n31\r\n0.0\r\n0\r\nTEXT\r\n8\r\nTEXT\r\n10\r\n117.616481\r\n20\r\n-0.750000\r\n30\r\n0.0\r\n40\r\n0.250000\r\n1\r\nAP2 #1 PLATE 4\r\n0\r\nENDSEC\r\n0\r\nEOF\r\n"
+  },
+  {
+   "name": "AP3",
+   "blanks": [
+    {
+     "name": "AP3 #1 MAIN",
+     "closed": true,
+     "outline": [
+      {
+       "t": "L",
+       "a": [
+        -0.375,
+        0.0
+       ],
+       "b": [
+        56.923667764616276,
+        0.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        56.923667764616276,
+        0.0
+       ],
+       "b": [
+        56.923667764616276,
+        16.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        56.923667764616276,
+        16.0
+       ],
+       "b": [
+        -0.375,
+        16.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        -0.375,
+        16.0
+       ],
+       "b": [
+        -0.375,
+        0.0
+       ]
+      }
+     ],
+     "bend_lines": [],
+     "meta": {
+      "girth": 56.548667764616276,
+      "copy": 1,
+      "girth_class": "MAIN"
+     },
+     "item": {
+      "name": "AP3",
+      "width": 0.0,
+      "depth": 0.0,
+      "length": 0.0,
+      "diameter": 0.0,
+      "gauge": "24",
+      "gauge_table": "GALVANIZED",
+      "material": "galvanized",
+      "qty": 2,
+      "seam": "grooved",
+      "fitting": "Saddle access panel"
+     },
+     "holes": [
+      [
+       {
+        "t": "L",
+        "a": [
+         39.35296863837511,
+         6.0
+        ],
+        "b": [
+         45.4700330085493,
+         6.0
+        ]
+       },
+       {
+        "t": "L",
+        "a": [
+         45.4700330085493,
+         6.0
+        ],
+        "b": [
+         45.4700330085493,
+         14.0
+        ]
+       },
+       {
+        "t": "L",
+        "a": [
+         45.4700330085493,
+         14.0
+        ],
+        "b": [
+         39.35296863837511,
+         14.0
+        ]
+       },
+       {
+        "t": "L",
+        "a": [
+         39.35296863837511,
+         14.0
+        ],
+        "b": [
+         39.35296863837511,
+         6.0
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "name": "AP3 #1 PLATE",
+     "closed": true,
+     "outline": [
+      {
+       "t": "L",
+       "a": [
+        0.0,
+        0.0
+       ],
+       "b": [
+        8.117064370174194,
+        0.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        8.117064370174194,
+        0.0
+       ],
+       "b": [
+        8.117064370174194,
+        10.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        8.117064370174194,
+        10.0
+       ],
+       "b": [
+        0.0,
+        10.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        0.0,
+        10.0
+       ],
+       "b": [
+        0.0,
+        0.0
+       ]
+      }
+     ],
+     "bend_lines": [],
+     "meta": {
+      "copy": 1,
+      "girth_class": "BRANCH"
+     },
+     "item": {
+      "name": "AP3",
+      "width": 0.0,
+      "depth": 0.0,
+      "length": 0.0,
+      "diameter": 0.0,
+      "gauge": "24",
+      "gauge_table": "GALVANIZED",
+      "material": "galvanized",
+      "qty": 2,
+      "seam": "grooved",
+      "fitting": "Saddle access panel"
+     }
+    },
+    {
+     "name": "AP3 #2 MAIN",
+     "closed": true,
+     "outline": [
+      {
+       "t": "L",
+       "a": [
+        -0.375,
+        0.0
+       ],
+       "b": [
+        56.923667764616276,
+        0.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        56.923667764616276,
+        0.0
+       ],
+       "b": [
+        56.923667764616276,
+        16.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        56.923667764616276,
+        16.0
+       ],
+       "b": [
+        -0.375,
+        16.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        -0.375,
+        16.0
+       ],
+       "b": [
+        -0.375,
+        0.0
+       ]
+      }
+     ],
+     "bend_lines": [],
+     "meta": {
+      "girth": 56.548667764616276,
+      "copy": 2,
+      "girth_class": "MAIN"
+     },
+     "item": {
+      "name": "AP3",
+      "width": 0.0,
+      "depth": 0.0,
+      "length": 0.0,
+      "diameter": 0.0,
+      "gauge": "24",
+      "gauge_table": "GALVANIZED",
+      "material": "galvanized",
+      "qty": 2,
+      "seam": "grooved",
+      "fitting": "Saddle access panel"
+     },
+     "holes": [
+      [
+       {
+        "t": "L",
+        "a": [
+         39.35296863837511,
+         6.0
+        ],
+        "b": [
+         45.4700330085493,
+         6.0
+        ]
+       },
+       {
+        "t": "L",
+        "a": [
+         45.4700330085493,
+         6.0
+        ],
+        "b": [
+         45.4700330085493,
+         14.0
+        ]
+       },
+       {
+        "t": "L",
+        "a": [
+         45.4700330085493,
+         14.0
+        ],
+        "b": [
+         39.35296863837511,
+         14.0
+        ]
+       },
+       {
+        "t": "L",
+        "a": [
+         39.35296863837511,
+         14.0
+        ],
+        "b": [
+         39.35296863837511,
+         6.0
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "name": "AP3 #2 PLATE",
+     "closed": true,
+     "outline": [
+      {
+       "t": "L",
+       "a": [
+        0.0,
+        0.0
+       ],
+       "b": [
+        8.117064370174194,
+        0.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        8.117064370174194,
+        0.0
+       ],
+       "b": [
+        8.117064370174194,
+        10.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        8.117064370174194,
+        10.0
+       ],
+       "b": [
+        0.0,
+        10.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        0.0,
+        10.0
+       ],
+       "b": [
+        0.0,
+        0.0
+       ]
+      }
+     ],
+     "bend_lines": [],
+     "meta": {
+      "copy": 2,
+      "girth_class": "BRANCH"
+     },
+     "item": {
+      "name": "AP3",
+      "width": 0.0,
+      "depth": 0.0,
+      "length": 0.0,
+      "diameter": 0.0,
+      "gauge": "24",
+      "gauge_table": "GALVANIZED",
+      "material": "galvanized",
+      "qty": 2,
+      "seam": "grooved",
+      "fitting": "Saddle access panel"
+     }
+    }
+   ],
+   "warnings": [
+    "FIRST ARTICLE / VERIFY: no reference cut part exists for this fitting. The saddle and the hole are exact (parallel-line development, checked against published ordinates and folded back into 3D); the 5/8\" swedged-out attach flange (round_branch.attach_allow), the 2\" straights and the grooved seams are the shop's existing round-tee numbers reused, not measured on this fitting - cut ONE and fit it before production."
+   ],
+   "notes": [
+    "Saddle access panel: 1 opening on a 18\" round x 16\" main; one MAIN blank carries every hole, main seam at the bottom.",
+    "Saddle access panel: 1 opening 8\" along x 6\" across (chord) in the 18\" round main, each covered by a saddle plate lapped 1\" on every side and rolled to the main's radius (a cylinder develops flat: the plate is a rectangle, arc width = the opening's developed width + 2 laps).",
+    "PLATE 1: saddle plate over a 8\"x6\" opening at station 10\", 90 deg round the main, lapped 1\" on every side, rolled to the main's 18\" diameter",
+    "Seams Grooved seam (round longitudinal) (0.375/0.375); main ends raw/raw, branch end raw."
+   ],
+   "dxf": "0\r\nSECTION\r\n2\r\nHEADER\r\n9\r\n$ACADVER\r\n1\r\nAC1009\r\n9\r\n$INSUNITS\r\n70\r\n1\r\n9\r\n$MEASUREMENT\r\n70\r\n0\r\n9\r\n$EXTMIN\r\n10\r\n0.000000\r\n20\r\n0.000000\r\n30\r\n0.0\r\n9\r\n$EXTMAX\r\n10\r\n136.831464\r\n20\r\n16.000000\r\n30\r\n0.0\r\n0\r\nENDSEC\r\n0\r\nSECTION\r\n2\r\nTABLES\r\n0\r\nTABLE\r\n2\r\nLAYER\r\n70\r\n3\r\n0\r\nLAYER\r\n2\r\nCUT\r\n70\r\n0\r\n62\r\n7\r\n6\r\nCONTINUOUS\r\n0\r\nLAYER\r\n2\r\nBEND\r\n70\r\n0\r\n62\r\n3\r\n6\r\nCONTINUOUS\r\n0\r\nLAYER\r\n2\r\nTEXT\r\n70\r\n0\r\n62\r\n2\r\n6\r\nCONTINUOUS\r\n0\r\nENDTAB\r\n0\r\nENDSEC\r\n0\r\nSECTION\r\n2\r\nENTITIES\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n0.000000\r\n20\r\n0.000000\r\n30\r\n0.0\r\n11\r\n57.298668\r\n21\r\n0.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n57.298668\r\n20\r\n0.000000\r\n30\r\n0.0\r\n11\r\n57.298668\r\n21\r\n16.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n57.298668\r\n20\r\n16.000000\r\n30\r\n0.0\r\n11\r\n0.000000\r\n21\r\n16.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n0.000000\r\n20\r\n16.000000\r\n30\r\n0.0\r\n11\r\n0.000000\r\n21\r\n0.000000\r\n31\r\n0.0\r\n0\r\nTEXT\r\n8\r\nTEXT\r\n10\r\n0.000000\r\n20\r\n-0.750000\r\n30\r\n0.0\r\n40\r\n0.250000\r\n1\r\nAP3 #1 MAIN\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n59.298668\r\n20\r\n0.000000\r\n30\r\n0.0\r\n11\r\n67.415732\r\n21\r\n0.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n67.415732\r\n20\r\n0.000000\r\n30\r\n0.0\r\n11\r\n67.415732\r\n21\r\n10.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n67.415732\r\n20\r\n10.000000\r\n30\r\n0.0\r\n11\r\n59.298668\r\n21\r\n10.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n59.298668\r\n20\r\n10.000000\r\n30\r\n0.0\r\n11\r\n59.298668\r\n21\r\n0.000000\r\n31\r\n0.0\r\n0\r\nTEXT\r\n8\r\nTEXT\r\n10\r\n59.298668\r\n20\r\n-0.750000\r\n30\r\n0.0\r\n40\r\n0.250000\r\n1\r\nAP3 #1 PLATE\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n69.415732\r\n20\r\n0.000000\r\n30\r\n0.0\r\n11\r\n126.714400\r\n21\r\n0.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n126.714400\r\n20\r\n0.000000\r\n30\r\n0.0\r\n11\r\n126.714400\r\n21\r\n16.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n126.714400\r\n20\r\n16.000000\r\n30\r\n0.0\r\n11\r\n69.415732\r\n21\r\n16.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n69.415732\r\n20\r\n16.000000\r\n30\r\n0.0\r\n11\r\n69.415732\r\n21\r\n0.000000\r\n31\r\n0.0\r\n0\r\nTEXT\r\n8\r\nTEXT\r\n10\r\n69.415732\r\n20\r\n-0.750000\r\n30\r\n0.0\r\n40\r\n0.250000\r\n1\r\nAP3 #2 MAIN\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n128.714400\r\n20\r\n0.000000\r\n30\r\n0.0\r\n11\r\n136.831464\r\n21\r\n0.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n136.831464\r\n20\r\n0.000000\r\n30\r\n0.0\r\n11\r\n136.831464\r\n21\r\n10.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n136.831464\r\n20\r\n10.000000\r\n30\r\n0.0\r\n11\r\n128.714400\r\n21\r\n10.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n128.714400\r\n20\r\n10.000000\r\n30\r\n0.0\r\n11\r\n128.714400\r\n21\r\n0.000000\r\n31\r\n0.0\r\n0\r\nTEXT\r\n8\r\nTEXT\r\n10\r\n128.714400\r\n20\r\n-0.750000\r\n30\r\n0.0\r\n40\r\n0.250000\r\n1\r\nAP3 #2 PLATE\r\n0\r\nENDSEC\r\n0\r\nEOF\r\n"
+  },
+  {
+   "name": "AP4",
+   "error": "JobError",
+   "message": "AP4: opening 1: the opening is 12\" across a 12\" main - it must be narrower than the main; make it smaller or use two openings"
+  },
+  {
+   "name": "AP5",
+   "error": "JobError",
+   "message": "AP5: opening 1 (8\"x10\" opening): its hole starts 2\" from end A - it needs 3\" (the swedged-out attach flange) of solid main; move it to station 7\" or more"
+  },
+  {
+   "name": "AP6",
+   "error": "JobError",
+   "message": "AP6: opening along the main (opening_w) is required - type it in inches"
+  }
+ ]
+}

@@ -1,0 +1,14 @@
+{"job": "G2-32", "dxf": true, "notes": true,
+ "standards": {"ends": {"s_and_drive": {"allow": 1.125}, "tdc": {"design_inset": 1.0}}},
+ "items": [
+  {"type": "rect_pants", "name": "P1", "width": 30, "depth": 12, "fit_params": {"trunk_straight": 6, "width_right": 12, "width_left": 12, "throat_radius": 4, "leg_length": 6}},
+  {"type": "rect_pants", "name": "P2", "width": 30, "depth": 12, "fit_params": {"bend": "twin", "trunk_straight": 6, "width_right": 10, "width_left": 12, "throat_radius": 3, "leg_angle": 60, "leg_length": 4}},
+  {"type": "rect_pants", "name": "P3", "width": 24, "depth": 10, "end_a": "tdc", "end_b": "raw", "fit_params": {"trunk_straight": 8, "width_right": 10, "width_left": 10, "leg_angle": 45}},
+  {"type": "rect_pants", "name": "P4", "width": 24, "depth": 10, "seam": "butt_weld", "qty": 2, "fit_params": {"bend": "twin", "trunk_straight": 5, "width_right": 9, "width_left": 9, "throat_radius": 2, "leg_length_right": 3, "leg_length_left": 5}},
+  {"type": "rect_pants", "name": "P5", "width": 24, "depth": 10, "fit_params": {"trunk_straight": 5, "width_right": 12, "width_left": 12}},
+  {"type": "rect_pants", "name": "P6", "width": 24, "depth": 10, "fit_params": {"bend": "sideways", "trunk_straight": 5, "width_right": 10, "width_left": 10}},
+  {"type": "rect_pants", "name": "P7", "width": 24, "depth": 10, "fit_params": {"trunk_straight": 5, "width_right": 10, "width_left": 10, "leg_angle": 95}},
+  {"type": "rect_pants", "name": "P8", "width": 24, "depth": 10, "fit_params": {"trunk_straight": 5, "width_right": 10}},
+  {"type": "rect_pants", "name": "P9", "width": 24, "depth": 10, "end_c": "tdc", "fit_params": {"trunk_straight": 5, "width_right": 10, "width_left": 10, "leg_length": 0.5}},
+  {"type": "rect_pants", "name": "P10", "width": 26, "depth": 10, "fit_params": {"trunk_straight": 1, "width_right": 8, "width_left": 8, "throat_radius": 1, "leg_angle": 30}}
+ ]}

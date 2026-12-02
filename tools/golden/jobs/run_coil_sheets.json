@@ -1,0 +1,7 @@
+{"job": "CS-1", "machine": "plasma-b", "stock": "line", "coil_files": true, "run": {},
+ "standards": {"company": {"name": "Sample Sheet Metal Co"}},
+ "items": [
+  {"type": "straight_rect", "name": "L-01", "width": 20, "depth": 12, "length": 48, "construction": "two_L", "gauge": "24", "qty": 3, "drawing": "M-10", "floor": "1"},
+  {"type": "radius_elbow", "name": "L-02", "width": 12, "depth": 8, "gauge": "24", "fit_params": {"throat": 4, "angle": 45}, "drawing": "M-9"},
+  {"type": "straight_rect", "name": "L-03", "width": 20, "depth": 12, "length": 60, "end_a": "raw", "end_b": "raw", "construction": "two_L", "route": "coil_line", "gauge": "24"}
+ ]}

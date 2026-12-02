@@ -1,0 +1,10 @@
+{"job": "PB-1", "machine": "plasma-b", "run": {"skip_failed": true},
+ "items": [
+  {"type": "straight_rect", "name": "B-01", "width": 14, "depth": 10, "length": 30, "construction": "two_L", "gauge": "24"},
+  {"type": "radius_elbow", "name": "B-02", "width": 10, "depth": 8, "gauge": "24", "fit_params": {"throat": 1, "angle": 90}},
+  {"type": "blank", "name": "B-03", "width": 20, "length": 30, "gauge": "24", "cutouts": [
+    {"shape": "circle", "x": 6, "y": 8, "dia": 4}, {"shape": "circle", "x": 14, "y": 8, "dia": 0.3},
+    {"shape": "rect", "x": 22, "y": 10, "w": 4, "h": 3}, {"shape": "obround", "x": 12, "y": 15, "w": 6, "h": 2}]},
+  {"type": "straight_rect", "name": "B-04", "width": 12, "depth": 8, "length": 24, "gauge": "22", "qty": 2},
+  {"type": "blank", "name": "B-05", "width": 10, "length": 12, "gauge": "20", "cutouts": [{"shape": "circle", "x": 5, "y": 6, "dia": 2}]}
+ ]}

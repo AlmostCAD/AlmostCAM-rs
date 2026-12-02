@@ -1,0 +1,706 @@
+{
+ "job": "K-1",
+ "items": [],
+ "stock_1d": [
+  {
+   "plan": {
+    "sticks": [
+     {
+      "stock": 120.0,
+      "cuts": [
+       {
+        "length": 40.0,
+        "label": "c"
+       },
+       {
+        "length": 30.0,
+        "label": "d"
+       },
+       {
+        "length": 30.0,
+        "label": "e"
+       }
+      ],
+      "used": 100.25,
+      "drop": 19.75,
+      "drop_kind": "remnant"
+     },
+     {
+      "stock": 120.0,
+      "cuts": [
+       {
+        "length": 50.0,
+        "label": "a"
+       },
+       {
+        "length": 50.0,
+        "label": "b"
+       }
+      ],
+      "used": 100.125,
+      "drop": 19.875,
+      "drop_kind": "remnant"
+     },
+     {
+      "stock": 100.0,
+      "cuts": [
+       {
+        "length": 20.0,
+        "label": "f"
+       },
+       {
+        "length": 20.0,
+        "label": "g"
+       }
+      ],
+      "used": 40.125,
+      "drop": 59.875,
+      "drop_kind": "remnant"
+     }
+    ],
+    "sticks_n": 3,
+    "stock_total": 340.0,
+    "cut_total": 240.0,
+    "waste_pct": 29.4,
+    "by_stock": {
+     "120": 2,
+     "100": 1
+    },
+    "method": "best-fit decreasing",
+    "settings": {
+     "stock_lengths": [
+      120.0,
+      100.0
+     ],
+     "kerf": 0.125,
+     "add": 0.0,
+     "end_trim": 0.0,
+     "min_drop": 0.0,
+     "overlap": 0.0
+    },
+    "lower_bound": 2
+   }
+  },
+  {
+   "plan": {
+    "sticks": [
+     {
+      "stock": 110.0,
+      "cuts": [
+       {
+        "length": 60.0,
+        "label": "p"
+       },
+       {
+        "length": 40.0,
+        "label": "r"
+       }
+      ],
+      "used": 100.0,
+      "drop": 10.0,
+      "drop_kind": "remnant"
+     },
+     {
+      "stock": 110.0,
+      "cuts": [
+       {
+        "length": 60.0,
+        "label": "q"
+       },
+       {
+        "length": 40.0,
+        "label": "s"
+       }
+      ],
+      "used": 100.0,
+      "drop": 10.0,
+      "drop_kind": "remnant"
+     },
+     {
+      "stock": 110.0,
+      "cuts": [
+       {
+        "length": 20.0,
+        "label": "t"
+       }
+      ],
+      "used": 20.0,
+      "drop": 90.0,
+      "drop_kind": "remnant"
+     }
+    ],
+    "sticks_n": 3,
+    "stock_total": 330.0,
+    "cut_total": 220.0,
+    "waste_pct": 33.3,
+    "by_stock": {
+     "110": 3
+    },
+    "method": "best-fit decreasing",
+    "settings": {
+     "stock_lengths": [
+      110.0
+     ],
+     "kerf": 0.0,
+     "add": 0.0,
+     "end_trim": 0.0,
+     "min_drop": 0.0,
+     "overlap": 0.0
+    },
+    "lower_bound": 2
+   }
+  },
+  {
+   "plan": {
+    "sticks": [
+     {
+      "stock": 100.0,
+      "cuts": [
+       {
+        "length": 45.0,
+        "label": "a"
+       },
+       {
+        "length": 45.0,
+        "label": "b"
+       }
+      ],
+      "used": 90.0,
+      "drop": 10.0,
+      "drop_kind": "remnant"
+     },
+     {
+      "stock": 100.0,
+      "cuts": [
+       {
+        "length": 40.0,
+        "label": "c"
+       },
+       {
+        "length": 35.0,
+        "label": "d"
+       }
+      ],
+      "used": 75.0,
+      "drop": 25.0,
+      "drop_kind": "remnant"
+     },
+     {
+      "stock": 100.0,
+      "cuts": [
+       {
+        "length": 35.0,
+        "label": "e"
+       }
+      ],
+      "used": 35.0,
+      "drop": 65.0,
+      "drop_kind": "remnant"
+     }
+    ],
+    "sticks_n": 3,
+    "stock_total": 300.0,
+    "cut_total": 200.0,
+    "waste_pct": 33.3,
+    "by_stock": {
+     "100": 3
+    },
+    "method": "best-fit decreasing",
+    "settings": {
+     "stock_lengths": [
+      100.0
+     ],
+     "kerf": 0.0,
+     "add": 0.0,
+     "end_trim": 0.0,
+     "min_drop": 0.0,
+     "overlap": 0.0
+    },
+    "lower_bound": 2
+   }
+  },
+  {
+   "plan": {
+    "sticks": [
+     {
+      "stock": 120.0,
+      "cuts": [
+       {
+        "length": 104.0,
+        "label": "long (SPLICE 1/3)"
+       }
+      ],
+      "used": 104.5,
+      "drop": 15.5,
+      "drop_kind": "remnant"
+     },
+     {
+      "stock": 120.0,
+      "cuts": [
+       {
+        "length": 104.0,
+        "label": "long (SPLICE 2/3)"
+       }
+      ],
+      "used": 104.5,
+      "drop": 15.5,
+      "drop_kind": "remnant"
+     },
+     {
+      "stock": 120.0,
+      "cuts": [
+       {
+        "length": 104.0,
+        "label": "long (SPLICE 3/3)"
+       }
+      ],
+      "used": 104.5,
+      "drop": 15.5,
+      "drop_kind": "remnant"
+     },
+     {
+      "stock": 120.0,
+      "cuts": [
+       {
+        "length": 20.0,
+        "label": "x"
+       }
+      ],
+      "used": 20.5,
+      "drop": 99.5,
+      "drop_kind": "remnant"
+     }
+    ],
+    "sticks_n": 4,
+    "stock_total": 480.0,
+    "cut_total": 332.0,
+    "waste_pct": 30.8,
+    "by_stock": {
+     "120": 4
+    },
+    "method": "best-fit decreasing",
+    "settings": {
+     "stock_lengths": [
+      120.0
+     ],
+     "kerf": 0.125,
+     "add": 0.0,
+     "end_trim": 0.5,
+     "min_drop": 12.0,
+     "overlap": 6.0
+    },
+    "lower_bound": 3
+   }
+  },
+  {
+   "error": "long: 300.000\" cannot be spliced from 10.000\" of usable stick with a 9.500\" overlap"
+  },
+  {
+   "error": "no stock length is set - add the stick length in Shop Standards > Accessory stock"
+  },
+  {
+   "error": "the end trim is as long as the stick"
+  },
+  {
+   "plan": {
+    "sticks": [
+     {
+      "stock": 48.0,
+      "cuts": [
+       {
+        "length": 2.0,
+        "label": "zero"
+       }
+      ],
+      "used": 2.0,
+      "drop": 46.0,
+      "drop_kind": "remnant"
+     }
+    ],
+    "sticks_n": 1,
+    "stock_total": 48.0,
+    "cut_total": 2.0,
+    "waste_pct": 95.8,
+    "by_stock": {
+     "48": 1
+    },
+    "method": "best-fit decreasing",
+    "settings": {
+     "stock_lengths": [
+      48.0
+     ],
+     "kerf": 0.0,
+     "add": 2.0,
+     "end_trim": 0.0,
+     "min_drop": 0.0,
+     "overlap": 0.0
+    },
+    "lower_bound": 1
+   }
+  },
+  {
+   "plan": {
+    "sticks": [
+     {
+      "stock": 60.5,
+      "cuts": [
+       {
+        "length": 30.125,
+        "label": "a"
+       },
+       {
+        "length": 30.125,
+        "label": "b"
+       }
+      ],
+      "used": 60.5,
+      "drop": 0.0,
+      "drop_kind": "none"
+     },
+     {
+      "stock": 60.5,
+      "cuts": [
+       {
+        "length": 30.125,
+        "label": "c"
+       },
+       {
+        "length": 30.125,
+        "label": "d"
+       }
+      ],
+      "used": 60.5,
+      "drop": 0.0,
+      "drop_kind": "none"
+     }
+    ],
+    "sticks_n": 2,
+    "stock_total": 121.0,
+    "cut_total": 120.5,
+    "waste_pct": 0.4,
+    "by_stock": {
+     "60.5": 2
+    },
+    "method": "best-fit decreasing",
+    "settings": {
+     "stock_lengths": [
+      60.5
+     ],
+     "kerf": 0.25,
+     "add": 0.125,
+     "end_trim": 0.0,
+     "min_drop": 1.0,
+     "overlap": 0.0
+    },
+    "lower_bound": 2
+   }
+  },
+  {
+   "plan": {
+    "sticks": [
+     {
+      "stock": 30.0,
+      "cuts": [
+       {
+        "length": 7.0,
+        "label": "3"
+       },
+       {
+        "length": 7.0,
+        "label": "4"
+       },
+       {
+        "length": 7.0,
+        "label": "5"
+       },
+       {
+        "length": 7.0,
+        "label": "6"
+       }
+      ],
+      "used": 28.3,
+      "drop": 1.7,
+      "drop_kind": "remnant"
+     },
+     {
+      "stock": 30.0,
+      "cuts": [
+       {
+        "length": 13.0,
+        "label": "m"
+       },
+       {
+        "length": 7.0,
+        "label": "1"
+       },
+       {
+        "length": 7.0,
+        "label": "2"
+       }
+      ],
+      "used": 27.2,
+      "drop": 2.8,
+      "drop_kind": "remnant"
+     },
+     {
+      "stock": 30.0,
+      "cuts": [
+       {
+        "length": 17.0,
+        "label": "n"
+       },
+       {
+        "length": 7.0,
+        "label": "0"
+       }
+      ],
+      "used": 24.1,
+      "drop": 5.9,
+      "drop_kind": "remnant"
+     },
+     {
+      "stock": 30.0,
+      "cuts": [
+       {
+        "length": 7.0,
+        "label": "7"
+       },
+       {
+        "length": 7.0,
+        "label": "8"
+       }
+      ],
+      "used": 14.1,
+      "drop": 15.9,
+      "drop_kind": "remnant"
+     }
+    ],
+    "sticks_n": 4,
+    "stock_total": 120.0,
+    "cut_total": 93.0,
+    "waste_pct": 22.5,
+    "by_stock": {
+     "30": 4
+    },
+    "method": "best-fit decreasing",
+    "settings": {
+     "stock_lengths": [
+      30.0
+     ],
+     "kerf": 0.1,
+     "add": 0.0,
+     "end_trim": 0.0,
+     "min_drop": 0.0,
+     "overlap": 0.0
+    },
+    "lower_bound": 4
+   }
+  },
+  {
+   "plan": {
+    "sticks": [
+     {
+      "stock": 10.0,
+      "cuts": [
+       {
+        "length": 5.0,
+        "label": "a"
+       },
+       {
+        "length": 3.0,
+        "label": "c"
+       },
+       {
+        "length": 2.0,
+        "label": "f"
+       }
+      ],
+      "used": 10.0,
+      "drop": 0.0,
+      "drop_kind": "none"
+     },
+     {
+      "stock": 10.0,
+      "cuts": [
+       {
+        "length": 4.0,
+        "label": "b"
+       },
+       {
+        "length": 3.0,
+        "label": "d"
+       },
+       {
+        "length": 3.0,
+        "label": "e"
+       }
+      ],
+      "used": 10.0,
+      "drop": 0.0,
+      "drop_kind": "none"
+     }
+    ],
+    "sticks_n": 2,
+    "stock_total": 20.0,
+    "cut_total": 20.0,
+    "waste_pct": 0.0,
+    "by_stock": {
+     "10": 2
+    },
+    "method": "exact (fewer sticks than best-fit)",
+    "settings": {
+     "stock_lengths": [
+      10.0,
+      8.0
+     ],
+     "kerf": 0.0,
+     "add": 0.0,
+     "end_trim": 0.0,
+     "min_drop": 0.0,
+     "overlap": 0.0
+    },
+    "lower_bound": 2
+   }
+  },
+  {
+   "plan": {
+    "sticks": [
+     {
+      "stock": 10.0,
+      "cuts": [
+       {
+        "length": 5.0,
+        "label": "a"
+       },
+       {
+        "length": 4.0,
+        "label": "b"
+       }
+      ],
+      "used": 9.0,
+      "drop": 1.0,
+      "drop_kind": "remnant"
+     },
+     {
+      "stock": 10.0,
+      "cuts": [
+       {
+        "length": 3.0,
+        "label": "c"
+       },
+       {
+        "length": 3.0,
+        "label": "d"
+       },
+       {
+        "length": 3.0,
+        "label": "e"
+       }
+      ],
+      "used": 9.0,
+      "drop": 1.0,
+      "drop_kind": "remnant"
+     },
+     {
+      "stock": 10.0,
+      "cuts": [
+       {
+        "length": 2.0,
+        "label": "f"
+       }
+      ],
+      "used": 2.0,
+      "drop": 8.0,
+      "drop_kind": "remnant"
+     }
+    ],
+    "sticks_n": 3,
+    "stock_total": 30.0,
+    "cut_total": 20.0,
+    "waste_pct": 33.3,
+    "by_stock": {
+     "10": 3
+    },
+    "method": "best-fit decreasing",
+    "settings": {
+     "stock_lengths": [
+      10.0
+     ],
+     "kerf": 0.0,
+     "add": 0.0,
+     "end_trim": 0.0,
+     "min_drop": 0.0,
+     "overlap": 0.0
+    },
+    "lower_bound": 2
+   }
+  },
+  {
+   "plan": {
+    "sticks": [
+     {
+      "stock": 120.0,
+      "cuts": [
+       {
+        "length": 30.0,
+        "label": "c"
+       },
+       {
+        "length": 30.0,
+        "label": "d"
+       },
+       {
+        "length": 30.0,
+        "label": "e"
+       },
+       {
+        "length": 20.0,
+        "label": "f"
+       }
+      ],
+      "used": 110.75,
+      "drop": 9.25,
+      "drop_kind": "remnant"
+     },
+     {
+      "stock": 100.5,
+      "cuts": [
+       {
+        "length": 50.0,
+        "label": "a"
+       },
+       {
+        "length": 40.0,
+        "label": "b"
+       }
+      ],
+      "used": 90.25,
+      "drop": 10.25,
+      "drop_kind": "remnant"
+     }
+    ],
+    "sticks_n": 2,
+    "stock_total": 220.5,
+    "cut_total": 200.0,
+    "waste_pct": 9.3,
+    "by_stock": {
+     "120": 1,
+     "100.5": 1
+    },
+    "method": "best-fit decreasing",
+    "settings": {
+     "stock_lengths": [
+      120.0,
+      100.5
+     ],
+     "kerf": 0.25,
+     "add": 0.0,
+     "end_trim": 0.0,
+     "min_drop": 5.0,
+     "overlap": 0.0
+    },
+    "lower_bound": 2
+   }
+  }
+ ]
+}

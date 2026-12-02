@@ -1,0 +1,11 @@
+{"job": "T-400", "items": [
+ {"type": "straight_rect", "name": "S1", "width": 20, "depth": 12, "length": 48},
+ {"type": "radius_elbow", "name": "E1", "width": 16, "depth": 10, "fit_params": {"throat": 6, "angle": 90}},
+ {"type": "transition_rect", "name": "T1", "width": 24, "depth": 12, "width2": 16, "depth2": 10, "length": 18, "end_a": "tdc", "end_b": "tdf"},
+ {"type": "radius_elbow", "name": "E2", "width": 20, "depth": 14, "fit_params": {"throat": 10, "angle": 60}, "seam": "butt_weld", "end_a": "hem_half", "end_b": "raw"}
+],
+ "post": {"sheets": [
+  {"gauge": "24", "separation_x": 70.125, "pieces": [[0, 0, 0.125, 0.125], [0, 1, 33.625, 0.125], [1, 0, 0.125, 50.0]]},
+  {"gauge": "22", "separation_x": 96.5, "pieces": [[1, 2, 0.125, 0.125], [1, 3, 13.0, 0.125], [2, 0, 40.0, 0.125], [2, 1, 70.0, 0.125], [3, 0, 40.0, 30.0], [3, 3, 70.0, 30.0]]},
+  {"gauge": "20", "material": "stainless", "separation_x": 30.0, "pieces": [[3, 2, 0.125, 0.125]]}
+ ]}}

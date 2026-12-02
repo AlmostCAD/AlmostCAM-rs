@@ -1,0 +1,1976 @@
+{
+ "job": "T-1100",
+ "items": [
+  {
+   "name": "C1",
+   "blanks": [
+    {
+     "name": "C1 #1 C1 COLLAR",
+     "closed": true,
+     "outline": [
+      {
+       "t": "L",
+       "a": [
+        0.125,
+        0.0
+       ],
+       "b": [
+        0.0,
+        0.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        0.0,
+        0.0
+       ],
+       "b": [
+        0.0,
+        31.41592653589793
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        0.0,
+        31.41592653589793
+       ],
+       "b": [
+        0.125,
+        31.41592653589793
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        0.125,
+        31.41592653589793
+       ],
+       "b": [
+        0.14246038474587386,
+        31.91592653589793
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        0.14246038474587386,
+        31.91592653589793
+       ],
+       "b": [
+        2.501,
+        31.91592653589793
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        2.501,
+        31.91592653589793
+       ],
+       "b": [
+        2.501,
+        31.41592653589793
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        2.501,
+        31.41592653589793
+       ],
+       "b": [
+        2.501,
+        0.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        2.501,
+        0.0
+       ],
+       "b": [
+        0.125,
+        0.0
+       ]
+      }
+     ],
+     "bend_lines": [],
+     "meta": {
+      "copy": 1,
+      "girth_class": "COLLAR"
+     },
+     "item": {
+      "name": "C1",
+      "diameter": 10.0,
+      "material": "galvanized",
+      "fitting": "Round collar",
+      "gauge": "24",
+      "gauge_table": "GALVANIZED",
+      "qty": 1
+     }
+    }
+   ],
+   "warnings": [
+    "first-article VERIFY: no reference cut part exists for a STANDALONE round collar item (the measured collar geometry itself is checked via square_to_round; only the standalone-item wiring is new)"
+   ]
+  },
+  {
+   "name": "C2",
+   "blanks": [
+    {
+     "name": "C2 #1 C2 COLLAR",
+     "closed": true,
+     "outline": [
+      {
+       "t": "L",
+       "a": [
+        0.125,
+        0.0
+       ],
+       "b": [
+        0.0,
+        0.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        0.0,
+        0.0
+       ],
+       "b": [
+        0.0,
+        43.982297150257104
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        0.0,
+        43.982297150257104
+       ],
+       "b": [
+        0.125,
+        43.982297150257104
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        0.125,
+        43.982297150257104
+       ],
+       "b": [
+        0.14246038474587386,
+        44.482297150257104
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        0.14246038474587386,
+        44.482297150257104
+       ],
+       "b": [
+        4.0,
+        44.482297150257104
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        4.0,
+        44.482297150257104
+       ],
+       "b": [
+        4.0,
+        43.982297150257104
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        4.0,
+        43.982297150257104
+       ],
+       "b": [
+        4.0,
+        0.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        4.0,
+        0.0
+       ],
+       "b": [
+        0.125,
+        0.0
+       ]
+      }
+     ],
+     "bend_lines": [],
+     "meta": {
+      "copy": 1,
+      "girth_class": "COLLAR"
+     },
+     "item": {
+      "name": "C2",
+      "diameter": 14.0,
+      "material": "galvanized",
+      "fitting": "Round collar",
+      "gauge": "22",
+      "gauge_table": "GALVANIZED",
+      "qty": 2
+     }
+    },
+    {
+     "name": "C2 #2 C2 COLLAR",
+     "closed": true,
+     "outline": [
+      {
+       "t": "L",
+       "a": [
+        0.125,
+        0.0
+       ],
+       "b": [
+        0.0,
+        0.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        0.0,
+        0.0
+       ],
+       "b": [
+        0.0,
+        43.982297150257104
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        0.0,
+        43.982297150257104
+       ],
+       "b": [
+        0.125,
+        43.982297150257104
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        0.125,
+        43.982297150257104
+       ],
+       "b": [
+        0.14246038474587386,
+        44.482297150257104
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        0.14246038474587386,
+        44.482297150257104
+       ],
+       "b": [
+        4.0,
+        44.482297150257104
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        4.0,
+        44.482297150257104
+       ],
+       "b": [
+        4.0,
+        43.982297150257104
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        4.0,
+        43.982297150257104
+       ],
+       "b": [
+        4.0,
+        0.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        4.0,
+        0.0
+       ],
+       "b": [
+        0.125,
+        0.0
+       ]
+      }
+     ],
+     "bend_lines": [],
+     "meta": {
+      "copy": 2,
+      "girth_class": "COLLAR"
+     },
+     "item": {
+      "name": "C2",
+      "diameter": 14.0,
+      "material": "galvanized",
+      "fitting": "Round collar",
+      "gauge": "22",
+      "gauge_table": "GALVANIZED",
+      "qty": 2
+     }
+    }
+   ],
+   "warnings": [
+    "first-article VERIFY: no reference cut part exists for a STANDALONE round collar item (the measured collar geometry itself is checked via square_to_round; only the standalone-item wiring is new)"
+   ]
+  },
+  {
+   "name": "C3",
+   "blanks": [
+    {
+     "name": "C3 #1 C3 COLLAR",
+     "closed": true,
+     "outline": [
+      {
+       "t": "L",
+       "a": [
+        0.125,
+        0.0
+       ],
+       "b": [
+        0.0,
+        0.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        0.0,
+        0.0
+       ],
+       "b": [
+        0.0,
+        25.132741228718345
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        0.0,
+        25.132741228718345
+       ],
+       "b": [
+        0.125,
+        25.132741228718345
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        0.125,
+        25.132741228718345
+       ],
+       "b": [
+        0.1773811542376216,
+        26.632741228718345
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        0.1773811542376216,
+        26.632741228718345
+       ],
+       "b": [
+        8.0,
+        26.632741228718345
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        8.0,
+        26.632741228718345
+       ],
+       "b": [
+        8.0,
+        25.132741228718345
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        8.0,
+        25.132741228718345
+       ],
+       "b": [
+        8.0,
+        0.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        8.0,
+        0.0
+       ],
+       "b": [
+        0.125,
+        0.0
+       ]
+      }
+     ],
+     "bend_lines": [],
+     "meta": {
+      "copy": 1,
+      "girth_class": "COLLAR"
+     },
+     "item": {
+      "name": "C3",
+      "diameter": 8.0,
+      "material": "galvanized",
+      "fitting": "Round collar",
+      "gauge": "24",
+      "gauge_table": "GALVANIZED",
+      "qty": 1
+     }
+    }
+   ],
+   "warnings": [
+    "first-article VERIFY: no reference cut part exists for a STANDALONE round collar item (the measured collar geometry itself is checked via square_to_round; only the standalone-item wiring is new)"
+   ]
+  },
+  {
+   "name": "C4",
+   "blanks": [
+    {
+     "name": "C4 #1 C4 COLLAR PC 1/2",
+     "closed": true,
+     "outline": [
+      {
+       "t": "L",
+       "a": [
+        0.125,
+        0.0
+       ],
+       "b": [
+        0.0,
+        0.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        0.0,
+        0.0
+       ],
+       "b": [
+        0.0,
+        69.11503837897544
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        0.0,
+        69.11503837897544
+       ],
+       "b": [
+        0.125,
+        69.11503837897544
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        0.125,
+        69.11503837897544
+       ],
+       "b": [
+        0.14246038474587386,
+        69.61503837897544
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        0.14246038474587386,
+        69.61503837897544
+       ],
+       "b": [
+        2.501,
+        69.61503837897544
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        2.501,
+        69.61503837897544
+       ],
+       "b": [
+        2.501,
+        69.11503837897544
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        2.501,
+        69.11503837897544
+       ],
+       "b": [
+        2.501,
+        0.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        2.501,
+        0.0
+       ],
+       "b": [
+        0.125,
+        0.0
+       ]
+      }
+     ],
+     "bend_lines": [],
+     "meta": {
+      "copy": 1,
+      "girth_class": "COLLAR",
+      "girth_piece": 1,
+      "girth_pieces": 2,
+      "girth_net": 69.115038379,
+      "girth_total": 138.230076758
+     },
+     "item": {
+      "name": "C4",
+      "diameter": 44.0,
+      "material": "galvanized",
+      "fitting": "Round collar",
+      "piece": "C4 PC 1/2",
+      "special": "GIRTH PC 1 OF 2 - 2-PC WRAP",
+      "gauge": "24",
+      "gauge_table": "GALVANIZED",
+      "qty": 1
+     }
+    },
+    {
+     "name": "C4 #1 C4 COLLAR PC 2/2",
+     "closed": true,
+     "outline": [
+      {
+       "t": "L",
+       "a": [
+        0.125,
+        0.0
+       ],
+       "b": [
+        0.0,
+        0.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        0.0,
+        0.0
+       ],
+       "b": [
+        0.0,
+        69.11503837897544
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        0.0,
+        69.11503837897544
+       ],
+       "b": [
+        0.125,
+        69.11503837897544
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        0.125,
+        69.11503837897544
+       ],
+       "b": [
+        0.14246038474587386,
+        69.61503837897544
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        0.14246038474587386,
+        69.61503837897544
+       ],
+       "b": [
+        2.501,
+        69.61503837897544
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        2.501,
+        69.61503837897544
+       ],
+       "b": [
+        2.501,
+        69.11503837897544
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        2.501,
+        69.11503837897544
+       ],
+       "b": [
+        2.501,
+        0.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        2.501,
+        0.0
+       ],
+       "b": [
+        0.125,
+        0.0
+       ]
+      }
+     ],
+     "bend_lines": [],
+     "meta": {
+      "copy": 1,
+      "girth_class": "COLLAR",
+      "girth_piece": 2,
+      "girth_pieces": 2,
+      "girth_net": 69.115038379,
+      "girth_total": 138.230076758
+     },
+     "item": {
+      "name": "C4",
+      "diameter": 44.0,
+      "material": "galvanized",
+      "fitting": "Round collar",
+      "piece": "C4 PC 2/2",
+      "special": "GIRTH PC 2 OF 2 - 2-PC WRAP",
+      "gauge": "24",
+      "gauge_table": "GALVANIZED",
+      "qty": 1
+     }
+    }
+   ],
+   "warnings": [
+    "first-article VERIFY: no reference cut part exists for a STANDALONE round collar item (the measured collar geometry itself is checked via square_to_round; only the standalone-item wiring is new)",
+    "FIRST ARTICLE: 2-piece wrap - the girth is split into 2 pieces joined by 2 collar lap seams (one allowance pair per joint). No reference cut part exists for a multi-piece round / oval wrap - VERIFY the seam positions and the fit on the first article.",
+    "girth split into pieces (COLLAR 2 pieces): the single development C4 COLLAR is 138-3/4\" x 2-1/2\" - the table cuts parts up to 117-7/8\" long and 59-3/4\" across the coil - VERIFY / FIRST ARTICLE"
+   ]
+  },
+  {
+   "name": "C5",
+   "blanks": [
+    {
+     "name": "C5 #1 C5 COLLAR PC 1/3",
+     "closed": true,
+     "outline": [
+      {
+       "t": "L",
+       "a": [
+        0.125,
+        0.0
+       ],
+       "b": [
+        0.0,
+        0.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        0.0,
+        0.0
+       ],
+       "b": [
+        0.0,
+        20.943951023931955
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        0.0,
+        20.943951023931955
+       ],
+       "b": [
+        0.125,
+        20.943951023931955
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        0.125,
+        20.943951023931955
+       ],
+       "b": [
+        0.14246038474587386,
+        21.443951023931955
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        0.14246038474587386,
+        21.443951023931955
+       ],
+       "b": [
+        2.501,
+        21.443951023931955
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        2.501,
+        21.443951023931955
+       ],
+       "b": [
+        2.501,
+        20.943951023931955
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        2.501,
+        20.943951023931955
+       ],
+       "b": [
+        2.501,
+        0.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        2.501,
+        0.0
+       ],
+       "b": [
+        0.125,
+        0.0
+       ]
+      }
+     ],
+     "bend_lines": [],
+     "meta": {
+      "copy": 1,
+      "girth_class": "COLLAR",
+      "girth_piece": 1,
+      "girth_pieces": 3,
+      "girth_net": 20.943951024,
+      "girth_total": 62.831853072
+     },
+     "item": {
+      "name": "C5",
+      "diameter": 20.0,
+      "material": "galvanized",
+      "fitting": "Round collar",
+      "piece": "C5 PC 1/3",
+      "special": "GIRTH PC 1 OF 3 - 3-PC WRAP",
+      "gauge": "24",
+      "gauge_table": "GALVANIZED",
+      "qty": 1
+     }
+    },
+    {
+     "name": "C5 #1 C5 COLLAR PC 2/3",
+     "closed": true,
+     "outline": [
+      {
+       "t": "L",
+       "a": [
+        0.125,
+        0.0
+       ],
+       "b": [
+        0.0,
+        0.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        0.0,
+        0.0
+       ],
+       "b": [
+        0.0,
+        20.943951023931955
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        0.0,
+        20.943951023931955
+       ],
+       "b": [
+        0.125,
+        20.943951023931955
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        0.125,
+        20.943951023931955
+       ],
+       "b": [
+        0.14246038474587386,
+        21.443951023931955
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        0.14246038474587386,
+        21.443951023931955
+       ],
+       "b": [
+        2.501,
+        21.443951023931955
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        2.501,
+        21.443951023931955
+       ],
+       "b": [
+        2.501,
+        20.943951023931955
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        2.501,
+        20.943951023931955
+       ],
+       "b": [
+        2.501,
+        0.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        2.501,
+        0.0
+       ],
+       "b": [
+        0.125,
+        0.0
+       ]
+      }
+     ],
+     "bend_lines": [],
+     "meta": {
+      "copy": 1,
+      "girth_class": "COLLAR",
+      "girth_piece": 2,
+      "girth_pieces": 3,
+      "girth_net": 20.943951024,
+      "girth_total": 62.831853072
+     },
+     "item": {
+      "name": "C5",
+      "diameter": 20.0,
+      "material": "galvanized",
+      "fitting": "Round collar",
+      "piece": "C5 PC 2/3",
+      "special": "GIRTH PC 2 OF 3 - 3-PC WRAP",
+      "gauge": "24",
+      "gauge_table": "GALVANIZED",
+      "qty": 1
+     }
+    },
+    {
+     "name": "C5 #1 C5 COLLAR PC 3/3",
+     "closed": true,
+     "outline": [
+      {
+       "t": "L",
+       "a": [
+        0.125,
+        0.0
+       ],
+       "b": [
+        0.0,
+        0.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        0.0,
+        0.0
+       ],
+       "b": [
+        0.0,
+        20.943951023931955
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        0.0,
+        20.943951023931955
+       ],
+       "b": [
+        0.125,
+        20.943951023931955
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        0.125,
+        20.943951023931955
+       ],
+       "b": [
+        0.14246038474587386,
+        21.443951023931955
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        0.14246038474587386,
+        21.443951023931955
+       ],
+       "b": [
+        2.501,
+        21.443951023931955
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        2.501,
+        21.443951023931955
+       ],
+       "b": [
+        2.501,
+        20.943951023931955
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        2.501,
+        20.943951023931955
+       ],
+       "b": [
+        2.501,
+        0.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        2.501,
+        0.0
+       ],
+       "b": [
+        0.125,
+        0.0
+       ]
+      }
+     ],
+     "bend_lines": [],
+     "meta": {
+      "copy": 1,
+      "girth_class": "COLLAR",
+      "girth_piece": 3,
+      "girth_pieces": 3,
+      "girth_net": 20.943951024,
+      "girth_total": 62.831853072
+     },
+     "item": {
+      "name": "C5",
+      "diameter": 20.0,
+      "material": "galvanized",
+      "fitting": "Round collar",
+      "piece": "C5 PC 3/3",
+      "special": "GIRTH PC 3 OF 3 - 3-PC WRAP",
+      "gauge": "24",
+      "gauge_table": "GALVANIZED",
+      "qty": 1
+     }
+    }
+   ],
+   "warnings": [
+    "first-article VERIFY: no reference cut part exists for a STANDALONE round collar item (the measured collar geometry itself is checked via square_to_round; only the standalone-item wiring is new)",
+    "FIRST ARTICLE: 3-piece wrap - the girth is split into 3 pieces joined by 3 collar lap seams (one allowance pair per joint). No reference cut part exists for a multi-piece round / oval wrap - VERIFY the seam positions and the fit on the first article.",
+    "girth split into pieces (COLLAR 3 pieces): piece count set on the item - VERIFY / FIRST ARTICLE"
+   ]
+  },
+  {
+   "name": "C6",
+   "error": "JobError",
+   "message": "C6: round_collar needs a positive diameter"
+  },
+  {
+   "name": "",
+   "blanks": [
+    {
+     "name": "COLLAR #1 COLLAR COLLAR",
+     "closed": true,
+     "outline": [
+      {
+       "t": "L",
+       "a": [
+        0.125,
+        0.0
+       ],
+       "b": [
+        0.0,
+        0.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        0.0,
+        0.0
+       ],
+       "b": [
+        0.0,
+        37.69911184307752
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        0.0,
+        37.69911184307752
+       ],
+       "b": [
+        0.125,
+        37.69911184307752
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        0.125,
+        37.69911184307752
+       ],
+       "b": [
+        0.14246038474587386,
+        38.19911184307752
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        0.14246038474587386,
+        38.19911184307752
+       ],
+       "b": [
+        2.501,
+        38.19911184307752
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        2.501,
+        38.19911184307752
+       ],
+       "b": [
+        2.501,
+        37.69911184307752
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        2.501,
+        37.69911184307752
+       ],
+       "b": [
+        2.501,
+        0.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        2.501,
+        0.0
+       ],
+       "b": [
+        0.125,
+        0.0
+       ]
+      }
+     ],
+     "bend_lines": [],
+     "meta": {
+      "copy": 1,
+      "girth_class": "COLLAR"
+     },
+     "item": {
+      "name": "",
+      "diameter": 12.0,
+      "material": "galvanized",
+      "fitting": "Round collar",
+      "gauge": "24",
+      "gauge_table": "GALVANIZED",
+      "qty": 1
+     }
+    }
+   ],
+   "warnings": [
+    "first-article VERIFY: no reference cut part exists for a STANDALONE round collar item (the measured collar geometry itself is checked via square_to_round; only the standalone-item wiring is new)"
+   ]
+  },
+  {
+   "name": "S1",
+   "blanks": [
+    {
+     "name": "S1 #1 S1",
+     "closed": true,
+     "outline": [
+      {
+       "t": "L",
+       "a": [
+        0.0,
+        0.0
+       ],
+       "b": [
+        38.785819800316595,
+        0.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        38.785819800316595,
+        0.0
+       ],
+       "b": [
+        38.785819800316595,
+        6.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        38.785819800316595,
+        6.0
+       ],
+       "b": [
+        0.0,
+        6.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        0.0,
+        6.0
+       ],
+       "b": [
+        0.0,
+        0.0
+       ]
+      }
+     ],
+     "bend_lines": [],
+     "meta": {
+      "girth": 37.785819800316595,
+      "height": 6.0,
+      "copy": 1,
+      "girth_class": "BODY"
+     },
+     "item": {
+      "name": "S1",
+      "diameter": 12.0,
+      "length": 6.0,
+      "material": "galvanized",
+      "seam": "lap_weld",
+      "fitting": "Round coupling",
+      "gauge": "24",
+      "gauge_table": "GALVANIZED",
+      "qty": 1
+     }
+    }
+   ],
+   "warnings": [
+    "unverified shop standard: seams.lap_weld (Lap seam (spot welded))",
+    "unverified shop standard: ends.lap_weld (1 in lap edge (spot welded))",
+    "unverified shop standard: ends.raw (Raw edge)",
+    "unverified shop standard: ends.raw (Raw edge)",
+    "first-article VERIFY: no reference cut part for the round coupling/sleeve item; the underlying girth/seam math is the same straight_round construction."
+   ]
+  },
+  {
+   "name": "S2",
+   "blanks": [
+    {
+     "name": "S2 #1 S2",
+     "closed": true,
+     "outline": [
+      {
+       "t": "L",
+       "a": [
+        0.0,
+        0.0
+       ],
+       "b": [
+        30.71293993361265,
+        0.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        30.71293993361265,
+        0.0
+       ],
+       "b": [
+        30.71293993361265,
+        4.5
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        30.71293993361265,
+        4.5
+       ],
+       "b": [
+        0.0,
+        4.5
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        0.0,
+        4.5
+       ],
+       "b": [
+        0.0,
+        0.0
+       ]
+      }
+     ],
+     "bend_lines": [],
+     "meta": {
+      "girth": 29.96293993361265,
+      "height": 4.5,
+      "copy": 1,
+      "girth_class": "BODY"
+     },
+     "item": {
+      "name": "S2",
+      "diameter": 9.5,
+      "length": 4.5,
+      "material": "stainless",
+      "seam": "grooved",
+      "fitting": "Round coupling",
+      "gauge": "20",
+      "gauge_table": "STAINLESS",
+      "qty": 1
+     }
+    }
+   ],
+   "warnings": [
+    "unverified shop standard: seams.grooved (Grooved seam (round longitudinal))",
+    "unverified shop standard: ends.raw (Raw edge)",
+    "unverified shop standard: ends.raw (Raw edge)",
+    "first-article VERIFY: no reference cut part for the round coupling/sleeve item; the underlying girth/seam math is the same straight_round construction."
+   ]
+  },
+  {
+   "name": "S3",
+   "blanks": [
+    {
+     "name": "S3 #1 S3 PC 1/2",
+     "closed": true,
+     "outline": [
+      {
+       "t": "L",
+       "a": [
+        0.0,
+        0.0
+       ],
+       "b": [
+        63.8752070504154,
+        0.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        63.8752070504154,
+        0.0
+       ],
+       "b": [
+        63.8752070504154,
+        8.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        63.8752070504154,
+        8.0
+       ],
+       "b": [
+        0.0,
+        8.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        0.0,
+        8.0
+       ],
+       "b": [
+        0.0,
+        0.0
+       ]
+      }
+     ],
+     "bend_lines": [],
+     "meta": {
+      "girth": 125.7504141008308,
+      "height": 8.0,
+      "copy": 1,
+      "girth_class": "BODY",
+      "girth_piece": 1,
+      "girth_pieces": 2,
+      "girth_net": 62.87520705,
+      "girth_total": 125.750414101
+     },
+     "item": {
+      "name": "S3",
+      "diameter": 40.0,
+      "length": 8.0,
+      "material": "galvanized",
+      "seam": "lap_weld",
+      "fitting": "Round coupling",
+      "piece": "S3 PC 1/2",
+      "special": "GIRTH PC 1 OF 2 - 2-PC WRAP",
+      "gauge": "24",
+      "gauge_table": "GALVANIZED",
+      "qty": 1
+     }
+    },
+    {
+     "name": "S3 #1 S3 PC 2/2",
+     "closed": true,
+     "outline": [
+      {
+       "t": "L",
+       "a": [
+        0.0,
+        0.0
+       ],
+       "b": [
+        63.8752070504154,
+        0.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        63.8752070504154,
+        0.0
+       ],
+       "b": [
+        63.8752070504154,
+        8.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        63.8752070504154,
+        8.0
+       ],
+       "b": [
+        0.0,
+        8.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        0.0,
+        8.0
+       ],
+       "b": [
+        0.0,
+        0.0
+       ]
+      }
+     ],
+     "bend_lines": [],
+     "meta": {
+      "girth": 125.7504141008308,
+      "height": 8.0,
+      "copy": 1,
+      "girth_class": "BODY",
+      "girth_piece": 2,
+      "girth_pieces": 2,
+      "girth_net": 62.87520705,
+      "girth_total": 125.750414101
+     },
+     "item": {
+      "name": "S3",
+      "diameter": 40.0,
+      "length": 8.0,
+      "material": "galvanized",
+      "seam": "lap_weld",
+      "fitting": "Round coupling",
+      "piece": "S3 PC 2/2",
+      "special": "GIRTH PC 2 OF 2 - 2-PC WRAP",
+      "gauge": "24",
+      "gauge_table": "GALVANIZED",
+      "qty": 1
+     }
+    }
+   ],
+   "warnings": [
+    "unverified shop standard: seams.lap_weld (Lap seam (spot welded))",
+    "unverified shop standard: ends.lap_weld (1 in lap edge (spot welded))",
+    "unverified shop standard: ends.raw (Raw edge)",
+    "unverified shop standard: ends.raw (Raw edge)",
+    "FIRST ARTICLE: 2-piece wrap - the girth is split into 2 pieces joined by 2 Lap seam (spot welded) seams (one allowance pair per joint). No reference cut part exists for a multi-piece round / oval wrap - VERIFY the seam positions and the fit on the first article.",
+    "first-article VERIFY: no reference cut part for the round coupling/sleeve item; the underlying girth/seam math is the same straight_round construction.",
+    "girth split into pieces (BODY 2 pieces): the single development S3 is 126-3/4\" x 8\" - the table cuts parts up to 117-7/8\" long and 59-3/4\" across the coil - VERIFY / FIRST ARTICLE"
+   ]
+  },
+  {
+   "name": "S4",
+   "blanks": [
+    {
+     "name": "S4 #1 S4 PC 1/2",
+     "closed": true,
+     "outline": [
+      {
+       "t": "L",
+       "a": [
+        0.0,
+        0.0
+       ],
+       "b": [
+        38.74246582169705,
+        0.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        38.74246582169705,
+        0.0
+       ],
+       "b": [
+        38.74246582169705,
+        10.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        38.74246582169705,
+        10.0
+       ],
+       "b": [
+        0.0,
+        10.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        0.0,
+        10.0
+       ],
+       "b": [
+        0.0,
+        0.0
+       ]
+      }
+     ],
+     "bend_lines": [],
+     "meta": {
+      "girth": 75.4849316433941,
+      "height": 10.0,
+      "copy": 1,
+      "girth_class": "BODY",
+      "girth_piece": 1,
+      "girth_pieces": 2,
+      "girth_net": 37.742465822,
+      "girth_total": 75.484931643
+     },
+     "item": {
+      "name": "S4",
+      "diameter": 24.0,
+      "length": 10.0,
+      "material": "galvanized",
+      "seam": "lap_weld",
+      "fitting": "Round coupling",
+      "piece": "S4 PC 1/2",
+      "special": "GIRTH PC 1 OF 2 - 2-PC WRAP",
+      "gauge": "24",
+      "gauge_table": "GALVANIZED",
+      "qty": 1
+     }
+    },
+    {
+     "name": "S4 #1 S4 PC 2/2",
+     "closed": true,
+     "outline": [
+      {
+       "t": "L",
+       "a": [
+        0.0,
+        0.0
+       ],
+       "b": [
+        38.74246582169705,
+        0.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        38.74246582169705,
+        0.0
+       ],
+       "b": [
+        38.74246582169705,
+        10.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        38.74246582169705,
+        10.0
+       ],
+       "b": [
+        0.0,
+        10.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        0.0,
+        10.0
+       ],
+       "b": [
+        0.0,
+        0.0
+       ]
+      }
+     ],
+     "bend_lines": [],
+     "meta": {
+      "girth": 75.4849316433941,
+      "height": 10.0,
+      "copy": 1,
+      "girth_class": "BODY",
+      "girth_piece": 2,
+      "girth_pieces": 2,
+      "girth_net": 37.742465822,
+      "girth_total": 75.484931643
+     },
+     "item": {
+      "name": "S4",
+      "diameter": 24.0,
+      "length": 10.0,
+      "material": "galvanized",
+      "seam": "lap_weld",
+      "fitting": "Round coupling",
+      "piece": "S4 PC 2/2",
+      "special": "GIRTH PC 2 OF 2 - 2-PC WRAP",
+      "gauge": "24",
+      "gauge_table": "GALVANIZED",
+      "qty": 1
+     }
+    }
+   ],
+   "warnings": [
+    "unverified shop standard: seams.lap_weld (Lap seam (spot welded))",
+    "unverified shop standard: ends.lap_weld (1 in lap edge (spot welded))",
+    "unverified shop standard: ends.raw (Raw edge)",
+    "unverified shop standard: ends.raw (Raw edge)",
+    "FIRST ARTICLE: 2-piece wrap - the girth is split into 2 pieces joined by 2 Lap seam (spot welded) seams (one allowance pair per joint). No reference cut part exists for a multi-piece round / oval wrap - VERIFY the seam positions and the fit on the first article.",
+    "first-article VERIFY: no reference cut part for the round coupling/sleeve item; the underlying girth/seam math is the same straight_round construction.",
+    "girth split into pieces (BODY 2 pieces): piece count set on the item - VERIFY / FIRST ARTICLE"
+   ]
+  },
+  {
+   "name": "",
+   "blanks": [
+    {
+     "name": "SLEEVE #1 SLEEVE",
+     "closed": true,
+     "outline": [
+      {
+       "t": "L",
+       "a": [
+        0.0,
+        0.0
+       ],
+       "b": [
+        19.936263878777837,
+        0.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        19.936263878777837,
+        0.0
+       ],
+       "b": [
+        19.936263878777837,
+        5.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        19.936263878777837,
+        5.0
+       ],
+       "b": [
+        0.0,
+        5.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        0.0,
+        5.0
+       ],
+       "b": [
+        0.0,
+        0.0
+       ]
+      }
+     ],
+     "bend_lines": [],
+     "meta": {
+      "girth": 18.936263878777837,
+      "height": 5.0,
+      "copy": 1,
+      "girth_class": "BODY"
+     },
+     "item": {
+      "name": "",
+      "diameter": 6.0,
+      "length": 5.0,
+      "material": "galvanized",
+      "seam": "lap_weld",
+      "fitting": "Round coupling",
+      "gauge": "24",
+      "gauge_table": "GALVANIZED",
+      "qty": 1
+     }
+    }
+   ],
+   "warnings": [
+    "unverified shop standard: seams.lap_weld (Lap seam (spot welded))",
+    "unverified shop standard: ends.lap_weld (1 in lap edge (spot welded))",
+    "unverified shop standard: ends.raw (Raw edge)",
+    "unverified shop standard: ends.raw (Raw edge)",
+    "first-article VERIFY: no reference cut part for the round coupling/sleeve item; the underlying girth/seam math is the same straight_round construction."
+   ]
+  },
+  {
+   "name": "S6",
+   "error": "JobError",
+   "message": "S6: no length was given - this fitting needs its length (in inches)"
+  },
+  {
+   "name": "K1",
+   "blanks": [
+    {
+     "name": "K1 #1 K1 DISC",
+     "closed": true,
+     "outline": [
+      {
+       "t": "A",
+       "c": [
+        0.0,
+        0.0
+       ],
+       "r": 6.0,
+       "s": 0.0,
+       "e": 360.0
+      }
+     ],
+     "bend_lines": [],
+     "meta": {
+      "copy": 1
+     },
+     "item": {
+      "name": "K1",
+      "diameter": 12.0,
+      "material": "galvanized",
+      "fitting": "Round end cap",
+      "gauge": "24",
+      "gauge_table": "GALVANIZED",
+      "qty": 1
+     }
+    }
+   ],
+   "warnings": [
+    "first-article VERIFY: no reference cut part exists for a standalone round end cap disc or flange ring."
+   ]
+  },
+  {
+   "name": "K2",
+   "blanks": [
+    {
+     "name": "K2 #1 K2 DISC",
+     "closed": true,
+     "outline": [
+      {
+       "t": "A",
+       "c": [
+        0.0,
+        0.0
+       ],
+       "r": 8.0,
+       "s": 0.0,
+       "e": 360.0
+      }
+     ],
+     "bend_lines": [],
+     "meta": {
+      "copy": 1
+     },
+     "item": {
+      "name": "K2",
+      "diameter": 16.0,
+      "material": "galvanized",
+      "fitting": "Round end cap",
+      "gauge": "24",
+      "gauge_table": "GALVANIZED",
+      "qty": 2
+     }
+    },
+    {
+     "name": "K2 #1 K2 FLANGE RING",
+     "closed": true,
+     "outline": [
+      {
+       "t": "A",
+       "c": [
+        0.0,
+        0.0
+       ],
+       "r": 9.5,
+       "s": 0.0,
+       "e": 360.0
+      }
+     ],
+     "bend_lines": [],
+     "meta": {
+      "copy": 1
+     },
+     "item": {
+      "name": "K2",
+      "diameter": 16.0,
+      "material": "galvanized",
+      "fitting": "Round end cap",
+      "gauge": "24",
+      "gauge_table": "GALVANIZED",
+      "qty": 2
+     },
+     "holes": [
+      [
+       {
+        "t": "A",
+        "c": [
+         0.0,
+         0.0
+        ],
+        "r": 8.0,
+        "s": 0.0,
+        "e": 360.0
+       }
+      ]
+     ]
+    },
+    {
+     "name": "K2 #2 K2 DISC",
+     "closed": true,
+     "outline": [
+      {
+       "t": "A",
+       "c": [
+        0.0,
+        0.0
+       ],
+       "r": 8.0,
+       "s": 0.0,
+       "e": 360.0
+      }
+     ],
+     "bend_lines": [],
+     "meta": {
+      "copy": 2
+     },
+     "item": {
+      "name": "K2",
+      "diameter": 16.0,
+      "material": "galvanized",
+      "fitting": "Round end cap",
+      "gauge": "24",
+      "gauge_table": "GALVANIZED",
+      "qty": 2
+     }
+    },
+    {
+     "name": "K2 #2 K2 FLANGE RING",
+     "closed": true,
+     "outline": [
+      {
+       "t": "A",
+       "c": [
+        0.0,
+        0.0
+       ],
+       "r": 9.5,
+       "s": 0.0,
+       "e": 360.0
+      }
+     ],
+     "bend_lines": [],
+     "meta": {
+      "copy": 2
+     },
+     "item": {
+      "name": "K2",
+      "diameter": 16.0,
+      "material": "galvanized",
+      "fitting": "Round end cap",
+      "gauge": "24",
+      "gauge_table": "GALVANIZED",
+      "qty": 2
+     },
+     "holes": [
+      [
+       {
+        "t": "A",
+        "c": [
+         0.0,
+         0.0
+        ],
+        "r": 8.0,
+        "s": 0.0,
+        "e": 360.0
+       }
+      ]
+     ]
+    }
+   ],
+   "warnings": [
+    "first-article VERIFY: no reference cut part exists for a standalone round end cap disc or flange ring."
+   ]
+  },
+  {
+   "name": "K3",
+   "error": "StockError",
+   "message": "K3: cannot be cut - the largest plate this table cuts is 59-3/4\" across; a cap this size needs a pieced plate, which is not built. K3 DISC is 70\" x 70\" - the table cuts parts up to 117-7/8\" long and 59-3/4\" across the coil."
+  },
+  {
+   "name": "",
+   "blanks": [
+    {
+     "name": "CAP #1 CAP DISC",
+     "closed": true,
+     "outline": [
+      {
+       "t": "A",
+       "c": [
+        0.0,
+        0.0
+       ],
+       "r": 4.0,
+       "s": 0.0,
+       "e": 360.0
+      }
+     ],
+     "bend_lines": [],
+     "meta": {
+      "copy": 1
+     },
+     "item": {
+      "name": "",
+      "diameter": 8.0,
+      "material": "galvanized",
+      "fitting": "Round end cap",
+      "gauge": "24",
+      "gauge_table": "GALVANIZED",
+      "qty": 1
+     }
+    }
+   ],
+   "warnings": [
+    "first-article VERIFY: no reference cut part exists for a standalone round end cap disc or flange ring."
+   ]
+  },
+  {
+   "name": "K5",
+   "error": "StockError",
+   "message": "K5: cannot be cut - the largest plate this table cuts is 59-3/4\" across; a cap this size needs a pieced plate, which is not built. K5 FLANGE RING is 62\" x 62\" - the table cuts parts up to 117-7/8\" long and 59-3/4\" across the coil."
+  }
+ ]
+}

@@ -1,0 +1,11 @@
+{"job": "G2-28", "dxf": true, "notes": true,
+ "items": [
+  {"type": "slotted_plenum", "name": "SP1", "width": 48, "depth": 10, "length": 8, "fit_params": {"slot_w": 2, "slot_l": 40, "collars": [{"face": "top", "dia": 6}]}},
+  {"type": "slotted_plenum", "name": "SP2", "width": 36, "depth": 12, "length": 10, "fit_params": {"slot_face": "front", "slot_w": 1.5, "slot_l": 30, "slot_y": 3, "collars": [{"face": "back", "shape": "rect", "w": 10, "h": 5}]}},
+  {"type": "slotted_plenum", "name": "SP3", "width": 30, "depth": 8, "length": 6, "qty": 2, "fit_params": {"slot_face": "left", "slot_w": 1, "slot_l": 5}},
+  {"type": "slotted_plenum", "name": "SP4", "width": 30, "depth": 8, "length": 6, "fit_params": {"slot_face": "side", "slot_w": 1, "slot_l": 5}},
+  {"type": "slotted_plenum", "name": "SP5", "width": 30, "depth": 8, "length": 6, "fit_params": {"slot_w": 1, "slot_l": 29}},
+  {"type": "slotted_plenum", "name": "SP6", "width": 30, "depth": 8, "length": 6, "fit_params": {"slot_w": 2, "slot_l": 20, "collars": [{"face": "bottom", "dia": 4, "x": 6}]}},
+  {"type": "slotted_plenum", "name": "SP7", "width": 30, "depth": 8, "length": 6, "fit_params": {"slot_l": 20}},
+  {"type": "slotted_plenum", "name": "SP8", "width": 30, "depth": 8, "length": 6, "fit_params": {"slot_w": 2, "slot_l": 20, "slot_x": "mid"}}
+ ]}

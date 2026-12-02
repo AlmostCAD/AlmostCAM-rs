@@ -1,0 +1,20 @@
+{"job": "CB-1", "dxf": true, "notes": true,
+ "items": [
+  {"type": "curb", "name": "CB1", "width": 40, "depth": 30},
+  {"type": "curb", "name": "CB2", "width": 32, "depth": 24, "qty": 2, "fit_params": {"wall": 10, "base_flange": 2, "top_flange": 1.5, "return": 0}},
+  {"type": "curb", "width": 36, "depth": 20, "fit_params": {"wall": 8, "base_flange": 0, "top_flange": 1, "return": 0.75}},
+  {"type": "curb", "name": "CB4", "width": 36, "depth": 22, "fit_params": {"corner": "end_flange", "wall": 9, "top_flange": 1, "base_flange": 0, "return": 0}},
+  {"type": "curb", "name": "CB5", "width": 30, "depth": 26, "fit_params": {"corner": "End_Flange", "wall": 7, "top_flange": 1.25, "base_flange": 0, "return": 0, "hem": 0.75, "end_flange": 1.5, "end_flange_on": "width"}},
+  {"type": "curb", "name": "CB6", "width": 30, "depth": 26, "fit_params": {"corner": "end_flange", "wall": 7, "top_flange": 1, "base_flange": 0, "return": 0, "hem": 0}},
+  {"type": "curb", "name": "CB7", "width": 30, "depth": 26, "fit_params": {"corner": "lapped"}},
+  {"type": "curb", "name": "CB8", "width": 30, "depth": 26, "fit_params": {"hem": 0.5}},
+  {"type": "curb", "name": "CB9", "width": 30, "depth": 26, "fit_params": {"top_flange": 0, "return": 1}},
+  {"type": "curb", "name": "CB10", "width": 30, "depth": 3, "fit_params": {"top_flange": 2}},
+  {"type": "curb", "name": "CB11", "width": 30, "depth": 26, "fit_params": {"corner": "end_flange", "base_flange": 2, "return": 0}},
+  {"type": "curb", "name": "CB12", "width": 30, "depth": 26, "fit_params": {"corner": "end_flange", "base_flange": 0, "return": 0, "end_flange": 0.1}},
+  {"type": "curb", "name": "CB13", "width": 30, "depth": 26, "fit_params": {"corner": "end_flange", "base_flange": 0, "return": 0, "end_flange_on": "top"}},
+  {"type": "curb", "name": "CB14", "width": 30, "depth": 26, "fit_params": {"wall": 0}},
+  {"type": "curb", "name": "CB15", "width": 30, "depth": 26, "fit_params": {"base_flange": -1}},
+  {"type": "curb", "name": "CB16", "width": 30, "depth": 26, "fit_params": {"corner": "end_flange", "base_flange": 0, "return": 0, "hem": 4, "wall": 3}},
+  {"type": "curb", "name": "CB17", "width": 30, "depth": 26, "fit_params": {"corner": "end_flange", "base_flange": 0, "return": 0, "end_flange": 9, "wall": 2}}
+ ]}

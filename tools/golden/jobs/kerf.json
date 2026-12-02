@@ -1,0 +1,13 @@
+{"job": "KF-1", "kerf": [0.03, 0.3],
+ "items": [
+  {"type": "straight_rect", "name": "KF-01", "width": 20, "depth": 12, "length": 48, "construction": "two_L", "gauge": "24"},
+  {"type": "radius_elbow", "name": "KF-02", "width": 16, "depth": 10, "gauge": "24", "fit_params": {"throat": 6, "angle": 90}},
+  {"type": "blank", "name": "KF-03", "width": 24, "length": 36, "cutouts": [
+    {"shape": "circle", "x": 6, "y": 8, "dia": 4}, {"shape": "rect", "x": 14, "y": 8, "w": 6, "h": 3},
+    {"shape": "obround", "x": 12, "y": 20, "w": 8, "h": 2}]},
+  {"type": "rect_tap", "name": "KF-04", "fit_params": {"tap_width": 12, "tap_depth": 8, "insertion_depth": 2}},
+  {"type": "boot_rect", "name": "KF-05", "width": 16, "depth": 10, "depth2": 6, "length": 12},
+  {"type": "end_cap", "name": "KF-06", "width": 20, "depth": 12},
+  {"type": "round_cap", "name": "KF-07", "diameter": 10},
+  {"type": "straight_rect", "name": "KF-08", "width": 10, "depth": 6, "length": 24, "construction": "four_panel", "gauge": "24"}
+ ]}

@@ -1,0 +1,8 @@
+{"job": "SG-4", "segmenting": "manual", "run": {"skip_failed": true},
+ "items": [
+  {"type": "blank", "name": "H-01", "width": 70, "length": 150, "gauge": "24", "fit_params": {"segment_cuts": {"BLANK": [{"axis": "x", "at": 75}, {"axis": "y", "at": 35}]}}},
+  {"type": "blank", "name": "H-02", "width": 30, "length": 150, "gauge": "24"},
+  {"type": "blank", "name": "H-03", "width": 30, "length": 150, "gauge": "24", "fit_params": {"segment_cuts": {"BLANK": [{"axis": "x", "at": 20}]}}},
+  {"type": "blank", "name": "H-04", "width": 30, "length": 150, "gauge": "24", "cutouts": [{"shape": "circle", "x": 75, "y": 15, "dia": 6}], "fit_params": {"segment_cuts": {"BLANK": [{"axis": "x", "at": 75}]}}},
+  {"type": "radius_elbow", "name": "H-05", "width": 54, "depth": 10, "gauge": "24", "fit_params": {"throat": 27, "angle": 90, "segment_cuts": {"CHK1": [{"axis": "x", "at": 41}], "CHK2": [{"axis": "vertical", "at": 41}], "HEEL": [{"axis": "y", "at": 64}]}}}
+ ]}

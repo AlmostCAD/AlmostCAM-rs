@@ -1,0 +1,13 @@
+{"job": 4401.0, "port_standards": true, "color": "#2b7bd9",
+ "write_job": {"skip_failed": false, "date": "01/02/2027", "generated": "2027-01-02T23:59:59.000001+00:00"},
+ "label_template": {"name": "Made-up job label", "series": {"width": 4, "height": 2, "rows": 3, "columns": 2, "job_color": "band"},
+   "fields": [{"kind": "field", "key": "num", "x": 0.1, "y": 0.2, "w": 1, "h": 0.4, "size": 24},
+              {"kind": "field", "key": "piece", "x": 1.2, "y": 0.2, "w": 2.6, "h": 0.3, "size": 11},
+              {"kind": "code39", "x": 0.1, "y": 0.8, "w": 2.4, "h": 0.5, "human": true},
+              {"kind": "qr", "x": 3.0, "y": 1.0, "w": 0.8, "h": 0.8},
+              {"kind": "picture", "x": 2.6, "y": 0.6, "w": 1.2, "h": 0.4}]},
+ "items": [
+  {"type": "straight_rect", "name": "T-01", "width": 14, "depth": 8, "length": 36, "gauge": "26", "location": "3 / EA-2"},
+  {"type": "straight_round", "name": "T-02", "diameter": 8, "length": 24, "gauge": "26"},
+  {"type": "square_to_round", "name": "T-03", "width": 16, "depth": 12, "length": 14, "gauge": "24", "fit_params": {"dia": 10}}
+ ]}

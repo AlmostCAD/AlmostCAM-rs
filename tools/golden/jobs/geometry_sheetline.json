@@ -1,0 +1,6 @@
+{"job": "GS-1", "machine": "plasma-b", "stock": "line",
+ "geometry": {"skip_failed": false},
+ "items": [
+  {"type": "straight_rect", "name": "N-01", "width": 14, "depth": 10, "length": 30, "construction": "two_L", "gauge": "24", "system": "RF-1"},
+  {"type": "blank", "name": "N-02", "width": 10, "length": 12, "gauge": "24"}
+ ]}

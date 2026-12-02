@@ -1,0 +1,8 @@
+{"job": "T-971", "run": {}, "items": [
+ {"type": "straight_rect", "width": 20, "depth": 12, "length": 48, "qty": 2},
+ {"type": "radius_elbow", "width": 16, "depth": 10, "fit_params": {"throat": 6, "angle": 45}},
+ {"type": "offset_pinwheel", "name": "P3", "width": 12, "depth": 10, "length": 24, "fit_params": {"offset": 4}},
+ {"type": "cross_rect", "name": "P4", "width": 16, "depth": 10, "length": 24, "fit_params": {"branch_width": 8, "branch_depth": 6, "branch_length": 6}},
+ {"type": "shoe_tap", "name": "P5", "fit_params": {"dia": 8, "angle_deg": 45, "straight_extra": 3}},
+ {"type": "ogee_offset", "name": "P6", "width": 12, "depth": 8, "length": 30, "offset_y": 6}
+]}

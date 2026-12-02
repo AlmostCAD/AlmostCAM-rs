@@ -1,0 +1,19 @@
+{"job": "T-530", "dxf": true,
+ "standards": {"ends": {
+   "s_and_drive": {"corner_designer": {
+     "female": {"cut_depth": 1.0, "seam": [{"angle": 12, "pct": 60}, {"angle": 0, "pct": 40}], "lines": [{"angle": 20, "length": 0.4}, {"angle": -10, "length": 0.3}]},
+     "male": {"cut_depth": 0.75, "seam": [{"angle": 30, "pct": 100}], "lines": [{"angle": 0, "length": 0}]},
+     "plain": {"cut_depth": 0.5, "lines": [{"angle": 45, "length": 0.2}]}}},
+   "pocket_2": {"corner_designer": {
+     "female": {"cut_depth": 2.25, "seam": [{"angle": 10, "pct": 100}], "lines": [{"angle": 0, "length": 1.0}, {"angle": 60, "length": 5}]}}}
+ }},
+ "items": [
+ {"type": "straight_rect", "name": "D1", "width": 20, "depth": 12, "length": 48},
+ {"type": "straight_rect", "name": "D2", "width": 14, "depth": 14, "length": 36, "construction": "one_piece", "qty": 2},
+ {"type": "straight_rect", "name": "D3", "width": 40, "depth": 20, "length": 48, "construction": "four_panel"},
+ {"type": "straight_rect", "name": "D4", "width": 24, "depth": 10, "length": 40, "end_a": "pocket_2", "end_b": "s_and_drive"},
+ {"type": "straight_rect", "name": "D5", "width": 18, "depth": 12, "length": 59},
+ {"type": "straight_rect", "name": "D6", "width": 24, "depth": 12, "length": 40, "end_a": "pocket_2", "end_b": "raw", "seam": "button_punch"},
+ {"type": "straight_rect", "name": "D7", "width": 150, "depth": 20, "length": 48, "construction": "four_panel", "fit_params": {"face_split": {"width": {"mode": "equal"}}}},
+ {"type": "straight_rect", "name": "D8", "width": 70, "depth": 20, "length": 48, "split": true}
+]}

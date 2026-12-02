@@ -1,0 +1,2 @@
+{"job": "SG-6", "segmenting": "zigzag", "run": {"message": true},
+ "items": [{"type": "blank", "name": "Z-01", "width": 10, "length": 10, "gauge": "24"}]}

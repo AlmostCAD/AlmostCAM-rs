@@ -1,0 +1,7 @@
+{"job": "T-1021", "standards": {"ends": {"s_and_drive": {"design_inset": 0.625, "allow": 1.125}}, "sq2r": {"brake_apex_overshoot": 0.0625, "split_chord_extra": 0.01, "min_chord": 0.9, "collar_markers": true, "chords_min": 30}},
+ "items": [
+ {"type": "square_to_round", "name": "QS1", "width": 20, "depth": 12, "length": 18, "end_a": "s_and_drive", "fit_params": {"dia": 12}},
+ {"type": "square_to_round", "name": "QS2", "width": 14, "depth": 14, "length": 1, "end_a": "s_and_drive", "fit_params": {"dia": 12}},
+ {"type": "ecc_square_to_round", "name": "QS3", "width": 16, "depth": 15, "length": 12, "end_a": "s_and_drive", "fit_params": {"dia": 12, "offset_y": 1.5625}},
+ {"type": "square_to_round", "name": "QS4", "width": 14, "depth": 12, "length": 8, "end_a": "s_and_drive", "fit_params": {"dia": 18, "offset_x": 4}}
+]}

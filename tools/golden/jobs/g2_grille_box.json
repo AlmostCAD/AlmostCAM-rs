@@ -1,0 +1,16 @@
+{"job": "G2-26", "dxf": true, "notes": true,
+ "items": [
+  {"type": "grille_box", "name": "GB1", "width": 24, "depth": 16, "length": 8, "fit_params": {"collars": [{"face": "top", "dia": 8}]}},
+  {"type": "grille_box", "name": "GB2", "width": 30, "depth": 10, "length": 12, "fit_params": {"open_face": "front", "flange": 2, "collars": [{"face": "back", "shape": "rect", "w": 12, "h": 6}]}},
+  {"type": "grille_box", "name": "GB3", "width": 24, "depth": 12, "length": 8, "fit_params": {"slope_deg": 20}},
+  {"type": "grille_box", "name": "GB4", "width": 24, "depth": 12, "length": 8, "fit_params": {"slope_deg": 20, "collars": [{"dia": 6, "x": 6}, {"shape": "rect", "w": 6, "h": 4, "x": 18, "length": 2}]}},
+  {"type": "grille_box", "name": "GB5", "width": 20, "depth": 14, "length": 10, "qty": 2, "fit_params": {"slope_deg": 15, "pocket_on": "width"}},
+  {"type": "grille_box", "name": "GB6", "width": 20, "depth": 14, "length": 10, "fit_params": {"open_face": "none"}},
+  {"type": "grille_box", "name": "GB7", "width": 20, "depth": 14, "length": 10, "fit_params": {"slope_deg": 50}},
+  {"type": "grille_box", "name": "GB8", "width": 20, "depth": 14, "length": 10, "fit_params": {"slope_deg": 10, "collars": [{"face": "front", "dia": 4}]}},
+  {"type": "grille_box", "name": "GB9", "width": 20, "depth": 14, "length": 10, "fit_params": {"slope_deg": 10, "collars": [{"dia": 13}]}},
+  {"type": "grille_box", "name": "GB10", "width": 20, "depth": 14, "length": 0.5, "fit_params": {"slope_deg": 30}},
+  {"type": "grille_box", "name": "GB11", "width": 120, "depth": 14, "length": 10, "fit_params": {"slope_deg": 10}},
+  {"type": "grille_box", "name": "GB12", "width": 18, "depth": 18, "length": 6, "seam": "pittsburgh", "end_b": "tdc", "fit_params": {"slope_deg": 25}},
+  {"type": "grille_box", "name": "GB13", "width": 18, "depth": 12, "length": 6, "fit_params": {"open_face": "left", "collars": [{"face": "left", "dia": 4}]}}
+ ]}

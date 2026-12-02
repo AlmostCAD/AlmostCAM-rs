@@ -1,0 +1,7 @@
+{"job": "G2-57", "dxf": true, "notes": true,
+ "items": [
+  {"type": "offset_two_way", "name": "OW1", "width": 20, "depth": 12, "length": 24, "offset_x": 4, "offset_y": 3},
+  {"type": "offset_two_way", "name": "OW2", "width": 16, "depth": 10, "length": 18, "offset_x": -5, "qty": 2, "end_a": "tdc", "end_b": "raw"},
+  {"type": "offset_two_way", "name": "OW3", "width": 16, "depth": 10, "length": 18},
+  {"type": "offset_two_way", "name": "OW4", "width": 16, "depth": 10, "length": 2, "offset_x": 12, "offset_y": 10}
+ ]}

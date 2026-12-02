@@ -1,0 +1,998 @@
+{
+ "job": "SF-1",
+ "items": [
+  {
+   "name": "SF1",
+   "blanks": [
+    {
+     "name": "SF1 #1 FRAME",
+     "closed": true,
+     "outline": [
+      {
+       "t": "L",
+       "a": [
+        2.0,
+        0.0
+       ],
+       "b": [
+        26.0,
+        0.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        26.0,
+        0.0
+       ],
+       "b": [
+        27.0,
+        1.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        27.0,
+        1.0
+       ],
+       "b": [
+        28.0,
+        2.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        28.0,
+        2.0
+       ],
+       "b": [
+        28.0,
+        20.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        28.0,
+        20.0
+       ],
+       "b": [
+        27.0,
+        21.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        27.0,
+        21.0
+       ],
+       "b": [
+        26.0,
+        22.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        26.0,
+        22.0
+       ],
+       "b": [
+        2.0,
+        22.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        2.0,
+        22.0
+       ],
+       "b": [
+        1.0,
+        21.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        1.0,
+        21.0
+       ],
+       "b": [
+        0.0,
+        20.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        0.0,
+        20.0
+       ],
+       "b": [
+        0.0,
+        2.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        0.0,
+        2.0
+       ],
+       "b": [
+        1.0,
+        1.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        1.0,
+        1.0
+       ],
+       "b": [
+        2.0,
+        0.0
+       ]
+      }
+     ],
+     "bend_lines": [
+      [
+       1.0,
+       1.0,
+       27.0,
+       1.0
+      ],
+      [
+       27.0,
+       1.0,
+       27.0,
+       21.0
+      ],
+      [
+       27.0,
+       21.0,
+       1.0,
+       21.0
+      ],
+      [
+       1.0,
+       21.0,
+       1.0,
+       1.0
+      ]
+     ],
+     "meta": {
+      "drive_on": "depth",
+      "conn_side": "both",
+      "conn_role": "both",
+      "copy": 1
+     },
+     "item": {
+      "name": "SF1",
+      "width": 24.0,
+      "depth": 18.0,
+      "length": 0.0,
+      "gauge": "24",
+      "gauge_table": "GALVANIZED",
+      "material": "galvanized",
+      "seam": "butt_weld",
+      "qty": 1,
+      "end_a": "raw",
+      "end_b": "raw",
+      "fitting": "Wire-mesh screen frame"
+     },
+     "holes": [
+      [
+       {
+        "t": "L",
+        "a": [
+         2.0,
+         2.0
+        ],
+        "b": [
+         26.0,
+         2.0
+        ]
+       },
+       {
+        "t": "L",
+        "a": [
+         26.0,
+         2.0
+        ],
+        "b": [
+         26.0,
+         20.0
+        ]
+       },
+       {
+        "t": "L",
+        "a": [
+         26.0,
+         20.0
+        ],
+        "b": [
+         2.0,
+         20.0
+        ]
+       },
+       {
+        "t": "L",
+        "a": [
+         2.0,
+         20.0
+        ],
+        "b": [
+         2.0,
+         2.0
+        ]
+       }
+      ]
+     ]
+    }
+   ],
+   "warnings": [
+    "unverified shop standard: frame.band_width",
+    "FIRST ARTICLE: screen_frame is new geometry \u2014 checked against a real cut part, but verify the first cut piece on any other combination before production."
+   ],
+   "notes": [
+    "Screen frame: opening 24 x 18, band 2\" all sides, outer 28 x 22, 45-deg miters (leg = band)",
+    "180-deg HEM on the band centreline (1\" in from the outer edge): finished frame is a double-thickness 1\" border, outer 26 x 20, opening 24 x 18, mesh clamped inside the fold.",
+    "Shop build sequence: fold the two SIDE (left/right) hems first, lay the wire mesh in, then close the top and bottom hems last to lock the screen in."
+   ],
+   "dxf": "0\r\nSECTION\r\n2\r\nHEADER\r\n9\r\n$ACADVER\r\n1\r\nAC1009\r\n9\r\n$INSUNITS\r\n70\r\n1\r\n9\r\n$MEASUREMENT\r\n70\r\n0\r\n9\r\n$EXTMIN\r\n10\r\n0.000000\r\n20\r\n0.000000\r\n30\r\n0.0\r\n9\r\n$EXTMAX\r\n10\r\n28.000000\r\n20\r\n22.000000\r\n30\r\n0.0\r\n0\r\nENDSEC\r\n0\r\nSECTION\r\n2\r\nTABLES\r\n0\r\nTABLE\r\n2\r\nLAYER\r\n70\r\n3\r\n0\r\nLAYER\r\n2\r\nCUT\r\n70\r\n0\r\n62\r\n7\r\n6\r\nCONTINUOUS\r\n0\r\nLAYER\r\n2\r\nBEND\r\n70\r\n0\r\n62\r\n3\r\n6\r\nCONTINUOUS\r\n0\r\nLAYER\r\n2\r\nTEXT\r\n70\r\n0\r\n62\r\n2\r\n6\r\nCONTINUOUS\r\n0\r\nENDTAB\r\n0\r\nENDSEC\r\n0\r\nSECTION\r\n2\r\nENTITIES\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n2.000000\r\n20\r\n0.000000\r\n30\r\n0.0\r\n11\r\n26.000000\r\n21\r\n0.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n26.000000\r\n20\r\n0.000000\r\n30\r\n0.0\r\n11\r\n27.000000\r\n21\r\n1.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n27.000000\r\n20\r\n1.000000\r\n30\r\n0.0\r\n11\r\n28.000000\r\n21\r\n2.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n28.000000\r\n20\r\n2.000000\r\n30\r\n0.0\r\n11\r\n28.000000\r\n21\r\n20.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n28.000000\r\n20\r\n20.000000\r\n30\r\n0.0\r\n11\r\n27.000000\r\n21\r\n21.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n27.000000\r\n20\r\n21.000000\r\n30\r\n0.0\r\n11\r\n26.000000\r\n21\r\n22.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n26.000000\r\n20\r\n22.000000\r\n30\r\n0.0\r\n11\r\n2.000000\r\n21\r\n22.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n2.000000\r\n20\r\n22.000000\r\n30\r\n0.0\r\n11\r\n1.000000\r\n21\r\n21.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n1.000000\r\n20\r\n21.000000\r\n30\r\n0.0\r\n11\r\n0.000000\r\n21\r\n20.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n0.000000\r\n20\r\n20.000000\r\n30\r\n0.0\r\n11\r\n0.000000\r\n21\r\n2.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n0.000000\r\n20\r\n2.000000\r\n30\r\n0.0\r\n11\r\n1.000000\r\n21\r\n1.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n1.000000\r\n20\r\n1.000000\r\n30\r\n0.0\r\n11\r\n2.000000\r\n21\r\n0.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nBEND\r\n10\r\n1.000000\r\n20\r\n1.000000\r\n30\r\n0.0\r\n11\r\n27.000000\r\n21\r\n1.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nBEND\r\n10\r\n27.000000\r\n20\r\n1.000000\r\n30\r\n0.0\r\n11\r\n27.000000\r\n21\r\n21.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nBEND\r\n10\r\n27.000000\r\n20\r\n21.000000\r\n30\r\n0.0\r\n11\r\n1.000000\r\n21\r\n21.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nBEND\r\n10\r\n1.000000\r\n20\r\n21.000000\r\n30\r\n0.0\r\n11\r\n1.000000\r\n21\r\n1.000000\r\n31\r\n0.0\r\n0\r\nTEXT\r\n8\r\nTEXT\r\n10\r\n0.000000\r\n20\r\n-0.750000\r\n30\r\n0.0\r\n40\r\n0.250000\r\n1\r\nSF1 #1 FRAME\r\n0\r\nENDSEC\r\n0\r\nEOF\r\n"
+  },
+  {
+   "name": "SF2",
+   "blanks": [
+    {
+     "name": "SF2 #1 FRAME",
+     "closed": true,
+     "outline": [
+      {
+       "t": "L",
+       "a": [
+        1.5,
+        0.0
+       ],
+       "b": [
+        32.0,
+        0.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        32.0,
+        0.0
+       ],
+       "b": [
+        32.75,
+        0.75
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        32.75,
+        0.75
+       ],
+       "b": [
+        33.5,
+        1.5
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        33.5,
+        1.5
+       ],
+       "b": [
+        33.5,
+        13.5
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        33.5,
+        13.5
+       ],
+       "b": [
+        32.75,
+        14.25
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        32.75,
+        14.25
+       ],
+       "b": [
+        32.0,
+        15.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        32.0,
+        15.0
+       ],
+       "b": [
+        1.5,
+        15.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        1.5,
+        15.0
+       ],
+       "b": [
+        0.75,
+        14.25
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        0.75,
+        14.25
+       ],
+       "b": [
+        0.0,
+        13.5
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        0.0,
+        13.5
+       ],
+       "b": [
+        0.0,
+        1.5
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        0.0,
+        1.5
+       ],
+       "b": [
+        0.75,
+        0.75
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        0.75,
+        0.75
+       ],
+       "b": [
+        1.5,
+        0.0
+       ]
+      }
+     ],
+     "bend_lines": [
+      [
+       0.75,
+       0.75,
+       32.75,
+       0.75
+      ],
+      [
+       32.75,
+       0.75,
+       32.75,
+       14.25
+      ],
+      [
+       32.75,
+       14.25,
+       0.75,
+       14.25
+      ],
+      [
+       0.75,
+       14.25,
+       0.75,
+       0.75
+      ]
+     ],
+     "meta": {
+      "drive_on": "depth",
+      "conn_side": "both",
+      "conn_role": "both",
+      "copy": 1
+     },
+     "item": {
+      "name": "SF2",
+      "width": 30.5,
+      "depth": 12.0,
+      "length": 0.0,
+      "gauge": "24",
+      "gauge_table": "GALVANIZED",
+      "material": "galvanized",
+      "seam": "butt_weld",
+      "qty": 2,
+      "end_a": "raw",
+      "end_b": "raw",
+      "fitting": "Wire-mesh screen frame"
+     },
+     "holes": [
+      [
+       {
+        "t": "L",
+        "a": [
+         1.5,
+         1.5
+        ],
+        "b": [
+         32.0,
+         1.5
+        ]
+       },
+       {
+        "t": "L",
+        "a": [
+         32.0,
+         1.5
+        ],
+        "b": [
+         32.0,
+         13.5
+        ]
+       },
+       {
+        "t": "L",
+        "a": [
+         32.0,
+         13.5
+        ],
+        "b": [
+         1.5,
+         13.5
+        ]
+       },
+       {
+        "t": "L",
+        "a": [
+         1.5,
+         13.5
+        ],
+        "b": [
+         1.5,
+         1.5
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "name": "SF2 #2 FRAME",
+     "closed": true,
+     "outline": [
+      {
+       "t": "L",
+       "a": [
+        1.5,
+        0.0
+       ],
+       "b": [
+        32.0,
+        0.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        32.0,
+        0.0
+       ],
+       "b": [
+        32.75,
+        0.75
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        32.75,
+        0.75
+       ],
+       "b": [
+        33.5,
+        1.5
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        33.5,
+        1.5
+       ],
+       "b": [
+        33.5,
+        13.5
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        33.5,
+        13.5
+       ],
+       "b": [
+        32.75,
+        14.25
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        32.75,
+        14.25
+       ],
+       "b": [
+        32.0,
+        15.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        32.0,
+        15.0
+       ],
+       "b": [
+        1.5,
+        15.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        1.5,
+        15.0
+       ],
+       "b": [
+        0.75,
+        14.25
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        0.75,
+        14.25
+       ],
+       "b": [
+        0.0,
+        13.5
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        0.0,
+        13.5
+       ],
+       "b": [
+        0.0,
+        1.5
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        0.0,
+        1.5
+       ],
+       "b": [
+        0.75,
+        0.75
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        0.75,
+        0.75
+       ],
+       "b": [
+        1.5,
+        0.0
+       ]
+      }
+     ],
+     "bend_lines": [
+      [
+       0.75,
+       0.75,
+       32.75,
+       0.75
+      ],
+      [
+       32.75,
+       0.75,
+       32.75,
+       14.25
+      ],
+      [
+       32.75,
+       14.25,
+       0.75,
+       14.25
+      ],
+      [
+       0.75,
+       14.25,
+       0.75,
+       0.75
+      ]
+     ],
+     "meta": {
+      "drive_on": "depth",
+      "conn_side": "both",
+      "conn_role": "both",
+      "copy": 2
+     },
+     "item": {
+      "name": "SF2",
+      "width": 30.5,
+      "depth": 12.0,
+      "length": 0.0,
+      "gauge": "24",
+      "gauge_table": "GALVANIZED",
+      "material": "galvanized",
+      "seam": "butt_weld",
+      "qty": 2,
+      "end_a": "raw",
+      "end_b": "raw",
+      "fitting": "Wire-mesh screen frame"
+     },
+     "holes": [
+      [
+       {
+        "t": "L",
+        "a": [
+         1.5,
+         1.5
+        ],
+        "b": [
+         32.0,
+         1.5
+        ]
+       },
+       {
+        "t": "L",
+        "a": [
+         32.0,
+         1.5
+        ],
+        "b": [
+         32.0,
+         13.5
+        ]
+       },
+       {
+        "t": "L",
+        "a": [
+         32.0,
+         13.5
+        ],
+        "b": [
+         1.5,
+         13.5
+        ]
+       },
+       {
+        "t": "L",
+        "a": [
+         1.5,
+         13.5
+        ],
+        "b": [
+         1.5,
+         1.5
+        ]
+       }
+      ]
+     ]
+    }
+   ],
+   "warnings": [
+    "unverified shop standard: frame.band_width",
+    "FIRST ARTICLE: screen_frame is new geometry \u2014 checked against a real cut part, but verify the first cut piece on any other combination before production."
+   ],
+   "notes": [
+    "Screen frame: opening 30.5 x 12, band 1.5\" all sides, outer 33.5 x 15, 45-deg miters (leg = band)",
+    "180-deg HEM on the band centreline (0.75\" in from the outer edge): finished frame is a double-thickness 0.75\" border, outer 32 x 13.5, opening 30.5 x 12, mesh clamped inside the fold.",
+    "Shop build sequence: fold the two SIDE (left/right) hems first, lay the wire mesh in, then close the top and bottom hems last to lock the screen in."
+   ],
+   "dxf": "0\r\nSECTION\r\n2\r\nHEADER\r\n9\r\n$ACADVER\r\n1\r\nAC1009\r\n9\r\n$INSUNITS\r\n70\r\n1\r\n9\r\n$MEASUREMENT\r\n70\r\n0\r\n9\r\n$EXTMIN\r\n10\r\n0.000000\r\n20\r\n0.000000\r\n30\r\n0.0\r\n9\r\n$EXTMAX\r\n10\r\n69.000000\r\n20\r\n15.000000\r\n30\r\n0.0\r\n0\r\nENDSEC\r\n0\r\nSECTION\r\n2\r\nTABLES\r\n0\r\nTABLE\r\n2\r\nLAYER\r\n70\r\n3\r\n0\r\nLAYER\r\n2\r\nCUT\r\n70\r\n0\r\n62\r\n7\r\n6\r\nCONTINUOUS\r\n0\r\nLAYER\r\n2\r\nBEND\r\n70\r\n0\r\n62\r\n3\r\n6\r\nCONTINUOUS\r\n0\r\nLAYER\r\n2\r\nTEXT\r\n70\r\n0\r\n62\r\n2\r\n6\r\nCONTINUOUS\r\n0\r\nENDTAB\r\n0\r\nENDSEC\r\n0\r\nSECTION\r\n2\r\nENTITIES\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n1.500000\r\n20\r\n0.000000\r\n30\r\n0.0\r\n11\r\n32.000000\r\n21\r\n0.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n32.000000\r\n20\r\n0.000000\r\n30\r\n0.0\r\n11\r\n32.750000\r\n21\r\n0.750000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n32.750000\r\n20\r\n0.750000\r\n30\r\n0.0\r\n11\r\n33.500000\r\n21\r\n1.500000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n33.500000\r\n20\r\n1.500000\r\n30\r\n0.0\r\n11\r\n33.500000\r\n21\r\n13.500000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n33.500000\r\n20\r\n13.500000\r\n30\r\n0.0\r\n11\r\n32.750000\r\n21\r\n14.250000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n32.750000\r\n20\r\n14.250000\r\n30\r\n0.0\r\n11\r\n32.000000\r\n21\r\n15.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n32.000000\r\n20\r\n15.000000\r\n30\r\n0.0\r\n11\r\n1.500000\r\n21\r\n15.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n1.500000\r\n20\r\n15.000000\r\n30\r\n0.0\r\n11\r\n0.750000\r\n21\r\n14.250000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n0.750000\r\n20\r\n14.250000\r\n30\r\n0.0\r\n11\r\n0.000000\r\n21\r\n13.500000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n0.000000\r\n20\r\n13.500000\r\n30\r\n0.0\r\n11\r\n0.000000\r\n21\r\n1.500000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n0.000000\r\n20\r\n1.500000\r\n30\r\n0.0\r\n11\r\n0.750000\r\n21\r\n0.750000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n0.750000\r\n20\r\n0.750000\r\n30\r\n0.0\r\n11\r\n1.500000\r\n21\r\n0.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nBEND\r\n10\r\n0.750000\r\n20\r\n0.750000\r\n30\r\n0.0\r\n11\r\n32.750000\r\n21\r\n0.750000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nBEND\r\n10\r\n32.750000\r\n20\r\n0.750000\r\n30\r\n0.0\r\n11\r\n32.750000\r\n21\r\n14.250000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nBEND\r\n10\r\n32.750000\r\n20\r\n14.250000\r\n30\r\n0.0\r\n11\r\n0.750000\r\n21\r\n14.250000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nBEND\r\n10\r\n0.750000\r\n20\r\n14.250000\r\n30\r\n0.0\r\n11\r\n0.750000\r\n21\r\n0.750000\r\n31\r\n0.0\r\n0\r\nTEXT\r\n8\r\nTEXT\r\n10\r\n0.000000\r\n20\r\n-0.750000\r\n30\r\n0.0\r\n40\r\n0.250000\r\n1\r\nSF2 #1 FRAME\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n37.000000\r\n20\r\n0.000000\r\n30\r\n0.0\r\n11\r\n67.500000\r\n21\r\n0.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n67.500000\r\n20\r\n0.000000\r\n30\r\n0.0\r\n11\r\n68.250000\r\n21\r\n0.750000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n68.250000\r\n20\r\n0.750000\r\n30\r\n0.0\r\n11\r\n69.000000\r\n21\r\n1.500000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n69.000000\r\n20\r\n1.500000\r\n30\r\n0.0\r\n11\r\n69.000000\r\n21\r\n13.500000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n69.000000\r\n20\r\n13.500000\r\n30\r\n0.0\r\n11\r\n68.250000\r\n21\r\n14.250000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n68.250000\r\n20\r\n14.250000\r\n30\r\n0.0\r\n11\r\n67.500000\r\n21\r\n15.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n67.500000\r\n20\r\n15.000000\r\n30\r\n0.0\r\n11\r\n37.000000\r\n21\r\n15.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n37.000000\r\n20\r\n15.000000\r\n30\r\n0.0\r\n11\r\n36.250000\r\n21\r\n14.250000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n36.250000\r\n20\r\n14.250000\r\n30\r\n0.0\r\n11\r\n35.500000\r\n21\r\n13.500000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n35.500000\r\n20\r\n13.500000\r\n30\r\n0.0\r\n11\r\n35.500000\r\n21\r\n1.500000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n35.500000\r\n20\r\n1.500000\r\n30\r\n0.0\r\n11\r\n36.250000\r\n21\r\n0.750000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n36.250000\r\n20\r\n0.750000\r\n30\r\n0.0\r\n11\r\n37.000000\r\n21\r\n0.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nBEND\r\n10\r\n36.250000\r\n20\r\n0.750000\r\n30\r\n0.0\r\n11\r\n68.250000\r\n21\r\n0.750000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nBEND\r\n10\r\n68.250000\r\n20\r\n0.750000\r\n30\r\n0.0\r\n11\r\n68.250000\r\n21\r\n14.250000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nBEND\r\n10\r\n68.250000\r\n20\r\n14.250000\r\n30\r\n0.0\r\n11\r\n36.250000\r\n21\r\n14.250000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nBEND\r\n10\r\n36.250000\r\n20\r\n14.250000\r\n30\r\n0.0\r\n11\r\n36.250000\r\n21\r\n0.750000\r\n31\r\n0.0\r\n0\r\nTEXT\r\n8\r\nTEXT\r\n10\r\n35.500000\r\n20\r\n-0.750000\r\n30\r\n0.0\r\n40\r\n0.250000\r\n1\r\nSF2 #2 FRAME\r\n0\r\nENDSEC\r\n0\r\nEOF\r\n"
+  },
+  {
+   "name": "",
+   "blanks": [
+    {
+     "name": "FRAME #1 FRAME",
+     "closed": true,
+     "outline": [
+      {
+       "t": "L",
+       "a": [
+        2.0,
+        0.0
+       ],
+       "b": [
+        12.0,
+        0.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        12.0,
+        0.0
+       ],
+       "b": [
+        13.0,
+        1.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        13.0,
+        1.0
+       ],
+       "b": [
+        14.0,
+        2.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        14.0,
+        2.0
+       ],
+       "b": [
+        14.0,
+        12.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        14.0,
+        12.0
+       ],
+       "b": [
+        13.0,
+        13.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        13.0,
+        13.0
+       ],
+       "b": [
+        12.0,
+        14.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        12.0,
+        14.0
+       ],
+       "b": [
+        2.0,
+        14.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        2.0,
+        14.0
+       ],
+       "b": [
+        1.0,
+        13.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        1.0,
+        13.0
+       ],
+       "b": [
+        0.0,
+        12.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        0.0,
+        12.0
+       ],
+       "b": [
+        0.0,
+        2.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        0.0,
+        2.0
+       ],
+       "b": [
+        1.0,
+        1.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        1.0,
+        1.0
+       ],
+       "b": [
+        2.0,
+        0.0
+       ]
+      }
+     ],
+     "bend_lines": [
+      [
+       1.0,
+       1.0,
+       13.0,
+       1.0
+      ],
+      [
+       13.0,
+       1.0,
+       13.0,
+       13.0
+      ],
+      [
+       13.0,
+       13.0,
+       1.0,
+       13.0
+      ],
+      [
+       1.0,
+       13.0,
+       1.0,
+       1.0
+      ]
+     ],
+     "meta": {
+      "drive_on": "depth",
+      "conn_side": "both",
+      "conn_role": "both",
+      "copy": 1
+     },
+     "item": {
+      "name": "",
+      "width": 10.0,
+      "depth": 10.0,
+      "length": 0.0,
+      "gauge": "24",
+      "gauge_table": "GALVANIZED",
+      "material": "galvanized",
+      "seam": "butt_weld",
+      "qty": 1,
+      "end_a": "raw",
+      "end_b": "raw",
+      "fitting": "Wire-mesh screen frame"
+     },
+     "holes": [
+      [
+       {
+        "t": "L",
+        "a": [
+         2.0,
+         2.0
+        ],
+        "b": [
+         12.0,
+         2.0
+        ]
+       },
+       {
+        "t": "L",
+        "a": [
+         12.0,
+         2.0
+        ],
+        "b": [
+         12.0,
+         12.0
+        ]
+       },
+       {
+        "t": "L",
+        "a": [
+         12.0,
+         12.0
+        ],
+        "b": [
+         2.0,
+         12.0
+        ]
+       },
+       {
+        "t": "L",
+        "a": [
+         2.0,
+         12.0
+        ],
+        "b": [
+         2.0,
+         2.0
+        ]
+       }
+      ]
+     ]
+    }
+   ],
+   "warnings": [
+    "unverified shop standard: frame.band_width",
+    "FIRST ARTICLE: screen_frame is new geometry \u2014 checked against a real cut part, but verify the first cut piece on any other combination before production."
+   ],
+   "notes": [
+    "Screen frame: opening 10 x 10, band 2\" all sides, outer 14 x 14, 45-deg miters (leg = band)",
+    "180-deg HEM on the band centreline (1\" in from the outer edge): finished frame is a double-thickness 1\" border, outer 12 x 12, opening 10 x 10, mesh clamped inside the fold.",
+    "Shop build sequence: fold the two SIDE (left/right) hems first, lay the wire mesh in, then close the top and bottom hems last to lock the screen in."
+   ],
+   "dxf": "0\r\nSECTION\r\n2\r\nHEADER\r\n9\r\n$ACADVER\r\n1\r\nAC1009\r\n9\r\n$INSUNITS\r\n70\r\n1\r\n9\r\n$MEASUREMENT\r\n70\r\n0\r\n9\r\n$EXTMIN\r\n10\r\n0.000000\r\n20\r\n0.000000\r\n30\r\n0.0\r\n9\r\n$EXTMAX\r\n10\r\n14.000000\r\n20\r\n14.000000\r\n30\r\n0.0\r\n0\r\nENDSEC\r\n0\r\nSECTION\r\n2\r\nTABLES\r\n0\r\nTABLE\r\n2\r\nLAYER\r\n70\r\n3\r\n0\r\nLAYER\r\n2\r\nCUT\r\n70\r\n0\r\n62\r\n7\r\n6\r\nCONTINUOUS\r\n0\r\nLAYER\r\n2\r\nBEND\r\n70\r\n0\r\n62\r\n3\r\n6\r\nCONTINUOUS\r\n0\r\nLAYER\r\n2\r\nTEXT\r\n70\r\n0\r\n62\r\n2\r\n6\r\nCONTINUOUS\r\n0\r\nENDTAB\r\n0\r\nENDSEC\r\n0\r\nSECTION\r\n2\r\nENTITIES\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n2.000000\r\n20\r\n0.000000\r\n30\r\n0.0\r\n11\r\n12.000000\r\n21\r\n0.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n12.000000\r\n20\r\n0.000000\r\n30\r\n0.0\r\n11\r\n13.000000\r\n21\r\n1.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n13.000000\r\n20\r\n1.000000\r\n30\r\n0.0\r\n11\r\n14.000000\r\n21\r\n2.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n14.000000\r\n20\r\n2.000000\r\n30\r\n0.0\r\n11\r\n14.000000\r\n21\r\n12.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n14.000000\r\n20\r\n12.000000\r\n30\r\n0.0\r\n11\r\n13.000000\r\n21\r\n13.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n13.000000\r\n20\r\n13.000000\r\n30\r\n0.0\r\n11\r\n12.000000\r\n21\r\n14.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n12.000000\r\n20\r\n14.000000\r\n30\r\n0.0\r\n11\r\n2.000000\r\n21\r\n14.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n2.000000\r\n20\r\n14.000000\r\n30\r\n0.0\r\n11\r\n1.000000\r\n21\r\n13.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n1.000000\r\n20\r\n13.000000\r\n30\r\n0.0\r\n11\r\n0.000000\r\n21\r\n12.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n0.000000\r\n20\r\n12.000000\r\n30\r\n0.0\r\n11\r\n0.000000\r\n21\r\n2.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n0.000000\r\n20\r\n2.000000\r\n30\r\n0.0\r\n11\r\n1.000000\r\n21\r\n1.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n1.000000\r\n20\r\n1.000000\r\n30\r\n0.0\r\n11\r\n2.000000\r\n21\r\n0.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nBEND\r\n10\r\n1.000000\r\n20\r\n1.000000\r\n30\r\n0.0\r\n11\r\n13.000000\r\n21\r\n1.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nBEND\r\n10\r\n13.000000\r\n20\r\n1.000000\r\n30\r\n0.0\r\n11\r\n13.000000\r\n21\r\n13.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nBEND\r\n10\r\n13.000000\r\n20\r\n13.000000\r\n30\r\n0.0\r\n11\r\n1.000000\r\n21\r\n13.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nBEND\r\n10\r\n1.000000\r\n20\r\n13.000000\r\n30\r\n0.0\r\n11\r\n1.000000\r\n21\r\n1.000000\r\n31\r\n0.0\r\n0\r\nTEXT\r\n8\r\nTEXT\r\n10\r\n0.000000\r\n20\r\n-0.750000\r\n30\r\n0.0\r\n40\r\n0.250000\r\n1\r\nFRAME #1 FRAME\r\n0\r\nENDSEC\r\n0\r\nEOF\r\n"
+  },
+  {
+   "name": "SF4",
+   "error": "JobError",
+   "message": "SF4: screen_frame: band 3.5\" too wide for opening 6 x 10\" (miters would overlap)"
+  },
+  {
+   "name": "SF5",
+   "error": "JobError",
+   "message": "SF5: no depth was given - this fitting needs its depth (in inches)"
+  },
+  {
+   "name": "SF6",
+   "error": "JobError",
+   "message": "SF6: screen_frame needs a positive width and depth"
+  },
+  {
+   "name": "SF7",
+   "error": "JobError",
+   "message": "SF7: screen_frame band width must be positive"
+  }
+ ]
+}

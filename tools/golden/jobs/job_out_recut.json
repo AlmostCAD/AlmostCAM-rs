@@ -1,0 +1,10 @@
+{"job": "RC/7", "proj": "Made-up Recut", "port_standards": true,
+ "write_job": {"skip_failed": true, "date": "12/01/2026", "generated": "2026-12-01T08:00:00+00:00",
+  "existing": ["RC_7-001.cnc", "RC_7-RC1-001.cnc", "RC_7-RC2.pdf", "RC_7-RC9x.cnc", "RC_7-RC-3.cnc"]},
+ "standards": {"company": {"name": "Sample Sheet Metal Co"}},
+ "items": [
+  {"type": "straight_rect", "name": "A", "width": 20, "depth": 10, "length": 48, "gauge": "24", "qty": 2},
+  {"type": "radius_elbow", "name": "B", "width": 16, "depth": 10, "gauge": "24", "fit_params": {"throat": 6, "angle": 90}},
+  {"type": "straight_rect", "name": "C", "width": 20, "depth": 10, "length": 48, "spec": "nope"},
+  {"type": "straight_rect", "name": "D", "width": 30, "depth": 14, "length": 60, "gauge": "22", "construction": "four_panel", "qty": 3}],
+ "only": [{"item": "A", "piece": "A #2 L-PIECE 1", "copies": 2}, {"item": "B", "piece": null}, {"item": "D", "piece": "D #3 W-PANEL 1"}]}

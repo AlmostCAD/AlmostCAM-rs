@@ -1,0 +1,1 @@
+{"job": "CL-3", "standards": {"coil_line": {"round_up": 0.5, "max_length": 100, "min_length": 20}}, "items": [{"type": "straight_rect", "name": "K-03", "width": 20, "depth": 10, "length": 48, "gauge": "24"}, {"type": "straight_rect", "name": "K-02", "width": 16, "depth": 8, "length": 48, "route": "coil_line", "gauge": "24"}], "run": {"message": true}}

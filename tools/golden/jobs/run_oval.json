@@ -1,0 +1,6 @@
+{"job": "T-1031", "run": {}, "items": [
+ {"type": "oval_straight", "name": "V1", "width": 24, "depth": 12, "length": 48},
+ {"type": "oval_elbow", "name": "V2", "width": 20, "depth": 10, "fit_params": {"angle": 90, "throat": 6}},
+ {"type": "oval_cap", "name": "V3", "width": 12, "depth": 20, "qty": 2, "fit_params": {"collar": 2}},
+ {"type": "square_to_round", "name": "V4", "width": 20, "depth": 12, "length": 18, "fit_params": {"dia": 12}}
+]}

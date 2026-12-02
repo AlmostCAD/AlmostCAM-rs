@@ -1,0 +1,15 @@
+{"job": "G2-40", "dxf": true, "notes": true,
+ "items": [
+  {"type": "reducing_elbow", "name": "RE1", "width": 20, "depth": 12, "fit_params": {"width_b": 14, "throat": 6}},
+  {"type": "reducing_elbow", "name": "RE2", "width": 12, "depth": 10, "fit_params": {"width_b": 18, "throat": 4, "angle": 60}},
+  {"type": "reducing_elbow", "name": "RE3", "width": 16, "depth": 10, "seam": "butt_weld", "end_a": "flange_out", "fit_params": {"width_b": 10, "throat": 0}},
+  {"type": "reducing_elbow", "name": "RE4", "width": 20, "depth": 12, "qty": 2, "fit_params": {"construction": "square", "width_b": 14, "throat_vertical": 6, "throat_horizontal": 8}},
+  {"type": "reducing_elbow", "name": "RE5", "width": 18, "depth": 10, "end_a": "tdc", "end_b": "raw", "fit_params": {"construction": "square", "upper_width": 12, "throat_vertical": 5, "throat_horizontal": 5, "angle_deg": 45}},
+  {"type": "reducing_elbow", "name": "RE6", "width": 18, "depth": 10, "fit_params": {"construction": "mitre", "width_b": 12}},
+  {"type": "reducing_elbow", "name": "RE7", "width": 18, "depth": 10, "fit_params": {"throat": 4}},
+  {"type": "reducing_elbow", "name": "RE8", "width": 18, "depth": 10, "fit_params": {"width_b": 12, "throat": 0.1}},
+  {"type": "reducing_elbow", "name": "RE9", "width": 18, "depth": 10, "fit_params": {"construction": "square", "width_b": 12, "throat_vertical": 5}},
+  {"type": "reducing_elbow", "name": "RE10", "width": 18, "depth": 10, "fit_params": {"width_b": 12, "throat": 4, "angle": 185}},
+  {"type": "reducing_elbow", "name": "RE11", "width": 30, "depth": 10, "fit_params": {"construction": "square", "width_b": 6, "throat_vertical": 1, "throat_horizontal": 1, "angle_deg": 20}},
+  {"type": "reducing_elbow", "name": "RE12", "width": 14, "depth": 10, "fit_params": {"width_b": 14, "throat": 5, "angle": 30}}
+ ]}

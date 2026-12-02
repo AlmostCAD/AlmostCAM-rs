@@ -1,0 +1,11 @@
+{"job": "BR-1", "dxf": true, "notes": true,
+ "items": [
+  {"type": "box_on_round", "name": "BR1", "width": 24, "depth": 28, "fit_params": {"dia": 16}},
+  {"type": "box_on_round", "name": "BR2", "width": 30, "depth": 20, "qty": 2, "fit_params": {"dia": 10, "offset_x": 6, "offset_y": -2.5}},
+  {"type": "box_on_round", "width": 18, "depth": 18, "fit_params": {"dia": 12, "collar": false}},
+  {"type": "box_on_round", "name": "BR4", "width": 20, "depth": 12, "fit_params": {"dia": 12}},
+  {"type": "box_on_round", "name": "BR5", "width": 20, "depth": 12},
+  {"type": "box_on_round", "name": "BR6", "width": 20, "depth": 16, "fit_params": {"dia": 8, "offset_x": 7}},
+  {"type": "box_on_round", "name": "BR7", "width": 20, "depth": 16, "fit_params": {"dia": -8}},
+  {"type": "box_on_round", "name": "BR8", "width": 20, "fit_params": {"dia": 8}}
+ ]}

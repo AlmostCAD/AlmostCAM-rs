@@ -1,0 +1,3 @@
+{"job": "RP-5", "port_standards": true,
+ "write_job": {"reprint": true, "date": "12/02/2026", "generated": "2026-12-02T08:00:00+00:00"},
+ "items": [{"type": "straight_rect", "name": "A", "width": 20, "depth": 10, "length": 48}]}

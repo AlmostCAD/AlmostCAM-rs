@@ -1,0 +1,12 @@
+{"job": "T-201", "standards": {
+  "ends": {"s_and_drive": {"allow": 1.0, "design_inset": 0.5,
+            "corner_relief": {"cutback": 0.33, "diag_h": 0.55, "diag_deg": 30.0, "wall_h": 1.0, "taper_deg": 14.0}},
+           "tdc": {"seam_setback_pocket": 2.6, "seam_setback_tab": 2.2}},
+  "elbow": {"seam_tab_net_overhang": 0.04, "cheek_end_relief": {"wall_len": 0.55, "wall_lean_deg": 2.5, "diag_len": 0.6, "diag_deg": 30.0, "taper_deg": 14.0}},
+  "seams": {"pittsburgh": {"allow_a": 1.2, "allow_b": 0.3}}},
+ "items": [
+ {"type": "radius_elbow", "name": "F1", "width": 16, "depth": 10, "fit_params": {"throat": 6, "angle": 90}},
+ {"type": "radius_elbow", "name": "F2", "width": 12, "depth": 12, "fit_params": {"throat": 6, "angle": 45, "cheek_tab_return": "seam", "wrapper_ends": "none"}},
+ {"type": "radius_elbow", "name": "F3", "width": 20, "depth": 10, "fit_params": {"throat": 8, "angle": 90}, "end_a": "tdc", "end_b": "s_and_drive"},
+ {"type": "radius_elbow", "name": "F4", "width": 16, "depth": 10, "fit_params": {"throat": 1, "angle": 20}}
+]}

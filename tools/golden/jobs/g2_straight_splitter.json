@@ -1,0 +1,10 @@
+{"job": "G2-51", "dxf": true, "notes": true,
+ "items": [
+  {"type": "straight_splitter", "name": "SS1", "width": 24, "depth": 12, "length": 36},
+  {"type": "straight_splitter", "name": "SS2", "width": 30, "depth": 14, "length": 48, "fit_params": {"split_pos": 10, "vane_len": 40, "tabs": 3, "tab_w": 1.5, "tab_len": 1, "slot_t": 0.1875}},
+  {"type": "straight_splitter", "name": "SS3", "width": 20, "depth": 10, "length": 30, "qty": 2, "end_a": "tdc", "end_b": "raw", "fit_params": {"split_pos": 12, "tabs": 1}},
+  {"type": "straight_splitter", "name": "SS4", "width": 20, "depth": 10, "length": 30, "fit_params": {"split_pos": 22}},
+  {"type": "straight_splitter", "name": "SS5", "width": 20, "depth": 10, "length": 30, "fit_params": {"vane_len": 29.5}},
+  {"type": "straight_splitter", "name": "SS6", "width": 20, "depth": 10, "length": 30, "fit_params": {"tabs": 12, "tab_w": 3}},
+  {"type": "straight_splitter", "name": "SS7", "width": 20, "depth": 10, "length": 30, "fit_params": {"split_pos": 0.5}}
+ ]}

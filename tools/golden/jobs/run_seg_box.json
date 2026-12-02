@@ -1,0 +1,6 @@
+{"job": "SG-9", "segmenting": "half", "run": {"skip_failed": true},
+ "items": [
+  {"type": "plenum_box", "name": "SB-01", "width": 40, "depth": 28, "length": 16, "gauge": "24"},
+  {"type": "plenum_box", "name": "SB-02", "width": 40, "depth": 28, "length": 16, "gauge": "24", "fit_params": {"segmenting": "off"}},
+  {"type": "plenum_box", "name": "SB-03", "width": 16, "depth": 12, "length": 10, "gauge": "24", "fit_params": {"collars": [{"face": "top", "dia": 6}]}}
+ ]}

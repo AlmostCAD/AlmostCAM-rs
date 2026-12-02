@@ -1,0 +1,20 @@
+{"job": "T-1100", "items": [
+ {"type": "round_collar", "name": "C1", "diameter": 10},
+ {"type": "round_collar", "name": "C2", "dia": 14, "length": 4, "qty": 2, "gauge": 22},
+ {"type": "round_collar", "name": "C3", "diameter": 8, "length": 8, "fit_params": {"collar_lap": 1.5}},
+ {"type": "round_collar", "name": "C4", "diameter": 44},
+ {"type": "round_collar", "name": "C5", "diameter": 20, "fit_params": {"girth_pieces": 3}},
+ {"type": "round_collar", "name": "C6", "diameter": 0},
+ {"type": "round_collar", "diameter": 12},
+ {"type": "round_coupling", "name": "S1", "diameter": 12, "length": 6},
+ {"type": "round_coupling", "name": "S2", "dia": 9.5, "length": "4-1/2", "seam": "grooved", "material": "stainless", "gauge": "20"},
+ {"type": "round_coupling", "name": "S3", "diameter": 40, "length": 8},
+ {"type": "round_coupling", "name": "S4", "diameter": 24, "length": 10, "fit_params": {"girth_pieces": 2}},
+ {"type": "round_coupling", "diameter": 6, "length": 5},
+ {"type": "round_coupling", "name": "S6", "diameter": 6},
+ {"type": "round_cap", "name": "K1", "diameter": 12},
+ {"type": "round_cap", "name": "K2", "dia": 16, "fit_params": {"ring_width": 1.5}, "qty": 2},
+ {"type": "round_cap", "name": "K3", "diameter": 70},
+ {"type": "round_cap", "diameter": 8},
+ {"type": "round_cap", "name": "K5", "diameter": 50, "fit_params": {"ring_width": 6}}
+]}

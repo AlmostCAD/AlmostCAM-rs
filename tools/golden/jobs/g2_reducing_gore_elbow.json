@@ -1,0 +1,15 @@
+{"job": "G2-18", "dxf": true, "notes": true,
+ "items": [
+  {"type": "reducing_gore_elbow", "name": "RG1", "fit_params": {"dia_a": 12, "dia_b": 8}},
+  {"type": "reducing_gore_elbow", "name": "RG2", "end_a": "raw", "end_b": "raw", "fit_params": {"dia": 14, "dia2": 10, "angle": 60, "pieces": 4, "radius": 20, "lap": 0.5}},
+  {"type": "reducing_gore_elbow", "name": "RG3", "qty": 2, "end_a": "s_slip", "end_b": "raw", "fit_params": {"dia_a": 10, "dia_b": 16, "angle": 45, "throat": 6}},
+  {"type": "reducing_gore_elbow", "name": "RG4", "end_a": "raw", "end_b": "raw", "fit_params": {"dia_a": 8, "dia_b": 6, "angle": 90, "pieces": 2, "radius": 10}},
+  {"type": "reducing_gore_elbow", "name": "RG5", "end_a": "raw", "end_b": "raw", "fit_params": {"dia_a": 20, "dia_b": 6, "angle": 90, "pieces": 3, "radius": 12}},
+  {"type": "reducing_gore_elbow", "name": "RG6", "fit_params": {"dia_a": 12, "dia_b": 12}},
+  {"type": "reducing_gore_elbow", "name": "RG7", "fit_params": {"dia_a": 12, "dia_b": 8, "angle": 200}},
+  {"type": "reducing_gore_elbow", "name": "RG8", "fit_params": {"dia_a": 12, "dia_b": 8, "pieces": 2.5}},
+  {"type": "reducing_gore_elbow", "name": "RG9", "fit_params": {"dia_a": 12, "dia_b": 8, "radius": 5}},
+  {"type": "reducing_gore_elbow", "name": "RG10", "fit_params": {"dia_b": 8}},
+  {"type": "reducing_gore_elbow", "name": "RG11", "fit_params": {"dia_a": 12, "dia_b": 8, "lap": -1}},
+  {"type": "reducing_gore_elbow", "name": "RG12", "fit_params": {"dia_a": 12, "dia_b": "x"}}
+ ]}

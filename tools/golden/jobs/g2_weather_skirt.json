@@ -1,0 +1,9 @@
+{"job": "G2-43", "dxf": true, "notes": true,
+ "items": [
+  {"type": "weather_skirt", "name": "WS1", "width": 20, "depth": 12, "length": 6, "fit_params": {"apron_run": 4}},
+  {"type": "weather_skirt", "name": "WS2", "width": 24, "depth": 16, "length": 8, "fit_params": {"apron_run": 5, "apron_drop": 3, "clearance": 0.25, "corner": "pittsburgh"}},
+  {"type": "weather_skirt", "name": "WS3", "width": 18, "depth": 18, "length": 5, "qty": 2, "end_a": "flange_out", "fit_params": {"apron_run": 3, "apron_slope_deg": 45}},
+  {"type": "weather_skirt", "name": "WS4", "width": 18, "depth": 18, "length": 5, "fit_params": {"apron_run": 3, "corner": "lap"}},
+  {"type": "weather_skirt", "name": "WS5", "width": 18, "depth": 18, "length": 5},
+  {"type": "weather_skirt", "name": "WS6", "width": 18, "depth": 18, "length": 5, "fit_params": {"apron_run": 3, "apron_slope_deg": 85}}
+ ]}

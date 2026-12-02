@@ -1,0 +1,10 @@
+{"job": "G2-4", "dxf": true, "notes": true,
+ "items": [
+  {"type": "oval_cross", "name": "OX1", "fit_params": {"main_w": 24, "main_d": 12, "dia": 6}},
+  {"type": "oval_cross", "name": "OX2", "length": 30, "fit_params": {"main_w": 30, "main_d": 14, "dia": 8, "dia_b": 5, "angle": 60, "position": 12}},
+  {"type": "oval_cross", "name": "OX3", "width": 26, "depth": 10, "fit_params": {"branch_shape": "oval", "branch_width": 9, "branch_depth": 5, "branch_shape_b": "round", "dia_b": 6, "branch_offset": 2}},
+  {"type": "oval_cross", "name": "OX4", "fit_params": {"main_w": 24, "main_d": 12, "branch_shape": "rect", "dia": 6}},
+  {"type": "oval_cross", "name": "OX5", "fit_params": {"main_w": 12, "main_d": 12, "dia": 6}},
+  {"type": "oval_cross", "name": "OX6", "fit_params": {"main_w": 24, "main_d": 12}},
+  {"type": "oval_cross", "name": "OX7", "qty": 2, "seam": "grooved", "fit_params": {"main_w": 28, "main_d": 12, "dia": 6, "girth_pieces": 2, "branch_length": 12}}
+ ]}

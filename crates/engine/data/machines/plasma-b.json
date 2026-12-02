@@ -1,0 +1,60 @@
+{
+ "id": "plasma-b",
+ "label": "Plasma table B (sheets)",
+ "process": "plasma",
+ "_verify": true,
+ "_note": "A stand-in sheet table: every word and number here is made up. Check each against the controller's manual before cutting.",
+ "output": "gcode",
+ "file_ext": ".tap",
+ "units": "inch",
+ "decimals": 4,
+ "positioning": "absolute",
+ "arc_centers": "incremental",
+ "full_circle": "two_halves",
+ "line_numbers": {"on": true, "prefix": "N", "start": 5, "step": 5, "sep": ""},
+ "comments": {"on": true},
+ "codes": {
+  "header": ["%", "G90", "G20", "F{feed}"],
+  "footer": ["{park}", "M02", "%"],
+  "sheet_start": ["(STOCK {stock} - SHEET {sheet})"],
+  "sheet_end": ["M09"],
+  "rapid": "G00 X{x} Y{y}",
+  "line": "G01 X{x} Y{y}",
+  "arc_cw": "G02 X{x} Y{y} I{i} J{j}",
+  "arc_ccw": "G03 X{x} Y{y} I{i} J{j}",
+  "beam_on": "M07",
+  "beam_off": "M08",
+  "kerf_left": "G41",
+  "kerf_right": "G42",
+  "kerf_off": "G40",
+  "feed": "F{feed}",
+  "dwell": "G04 P{sec}",
+  "comment": "({text})"
+ },
+ "park": {"x": 2.0, "y": 3.0},
+ "feeds": {"galvanized": {"24": 140, "22": 120}, "default": 100},
+ "stock": {
+  "default": "sheet_48x96",
+  "margin": 0.375,
+  "part_gap": 0.3,
+  "options": [
+   {"id": "sheet_48x96", "mode": "sheet", "width": 48, "length": 96, "label": "48 x 96 sheet (4' x 8')",
+    "sizes": [{"materials": ["stainless"], "width": 36, "length": 72},
+              {"gauges": ["16", "14"], "width": 40}]},
+   {"id": "sheet_48x144", "mode": "sheet", "width": 48, "length": 144},
+   {"id": "line", "mode": "coil_sheet", "width": 48, "max_length": 150, "round_up": 0.5, "trim": 0.375,
+    "label": "Coil line - each sheet cut to the nest's length (max 150)"}
+  ]
+ },
+ "shear": {"mode": "conditional", "min_remaining": 12},
+ "cut": {
+  "order": "holes_first",
+  "lead_in": {"type": "line", "length": 0.2, "angle_deg": 60},
+  "lead_out": {"type": "arc", "length": 0.15, "angle_deg": 45},
+  "lead_placement": {"start": "mid_longest", "clearance": 0.05},
+  "hole_speed_factor": 0.6,
+  "pierce_dwell_s": 0.4,
+  "segment_speed": [{"arc_radius_below": 1.5, "factor": 0.7}, {"shorter_than": 0.5, "factor": 0.8}]
+ },
+ "kerf": {"mode": "controller", "side": "left", "width": 0.06}
+}

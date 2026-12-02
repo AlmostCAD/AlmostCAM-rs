@@ -1,0 +1,9 @@
+{"job": "GM-1", "machine": "plasma-b", "stock": "sheet_48x96",
+ "geometry": {"skip_failed": true},
+ "items": [
+  {"type": "straight_rect", "name": "M-01", "width": 14, "depth": 10, "length": 30, "construction": "two_L", "gauge": "24"},
+  {"type": "radius_elbow", "name": "M-02", "width": 12, "depth": 8, "gauge": "24", "fit_params": {"throat": 4, "angle": 45}},
+  {"type": "blank", "name": "M-03", "width": 16, "length": 20, "gauge": "22", "cutouts": [
+    {"shape": "circle", "x": 5, "y": 6, "dia": 3}]},
+  {"type": "straight_rect", "name": "M-04", "width": 30, "depth": 30, "length": 120, "construction": "two_L", "gauge": "24"}
+ ]}

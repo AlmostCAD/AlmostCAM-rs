@@ -1,0 +1,6 @@
+{"job": "CA-2", "dxf": true, "notes": true,
+ "standards": {"curb_adapter": {"flange_allowance": 0.01, "flange_allowance_gauge": "14", "shelf_allowance": 0.02, "verify": false}},
+ "items": [
+  {"type": "curb_adapter", "name": "CS1", "width": 40, "depth": 30, "gauge": "18", "fit_params": {"w2": 26, "d2": 20, "rise": 0.5}},
+  {"type": "curb_adapter", "name": "CS2", "width": 40, "depth": 30, "gauge": "14", "fit_params": {"w2": 26, "d2": 20}}
+ ]}

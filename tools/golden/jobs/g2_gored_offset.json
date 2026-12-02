@@ -1,0 +1,16 @@
+{"job": "G2-19", "dxf": true, "notes": true,
+ "items": [
+  {"type": "gored_offset", "name": "GO1", "fit_params": {"dia": 10, "offset": 12}},
+  {"type": "gored_offset", "name": "GO2", "end_a": "s_slip", "end_b": "raw", "fit_params": {"dia": 8, "offset": 10, "angle": 30, "straight": 6, "lap": 0.375}},
+  {"type": "gored_offset", "name": "GO3", "qty": 2, "fit_params": {"dia": 12, "radius": 18, "angle": 45, "pieces": 2}},
+  {"type": "gored_offset", "name": "GO4", "end_a": "raw", "end_b": "raw", "fit_params": {"dia": 10, "offset": 14, "run": 30, "straight": 4}},
+  {"type": "gored_offset", "name": "GO5", "end_a": "raw", "end_b": "raw", "fit_params": {"dia": 16, "offset": 20, "girth_pieces": 2}},
+  {"type": "gored_offset", "name": "GO6", "fit_params": {"dia": 10, "offset": 12, "radius": 10}},
+  {"type": "gored_offset", "name": "GO7", "fit_params": {"dia": 10, "angle": 30, "run": 20, "offset": 5}},
+  {"type": "gored_offset", "name": "GO8", "fit_params": {"dia": 10, "run": 20}},
+  {"type": "gored_offset", "name": "GO9", "fit_params": {"dia": 10}},
+  {"type": "gored_offset", "name": "GO10", "fit_params": {"dia": 10, "offset": 2}},
+  {"type": "gored_offset", "name": "GO11", "fit_params": {"dia": 10, "offset": 12, "run": 8}},
+  {"type": "gored_offset", "name": "GO12", "fit_params": {"dia": 10, "offset": 4, "straight": 10, "angle": 30}},
+  {"type": "gored_offset", "name": "GO13", "fit_params": {"offset": 12}}
+ ]}

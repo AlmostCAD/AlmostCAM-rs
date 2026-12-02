@@ -1,0 +1,8 @@
+{"job": "PG-2", "port_standards": true, "page": {"options": true}, "items": [],
+ "standards": {"specs": {"_default": "low", "low": {"label": "Low pressure", "pressure": 1, "material": "galvanized", "verify": true}, "neg": {"label": "Negative", "pressure": -2}, "plain": {"label": "No class"}, "hi": {"label": "High", "pressure": 4, "material": "stainless"}},
+  "dxf": {"layers": {"cut_outer": "CUT_OUT", "etch": "MARK"}},
+  "seams": {"standing_seam": {"joins": "face", "allow_a": 1, "allow_b": 1}, "hidden_one": {"label": "Old", "hidden": true, "allow_a": 1}},
+  "ends": {"old_end": {"label": "Old end", "hidden": true, "allow": 1}},
+  "materials": {"galvanized": {"gauges": {"24": {"lb_sqft": 1.156}}}},
+  "estimating": {"labor_rate": 65, "_note": "x", "markup": {"pct": 10, "_n": 1}},
+  "cam": {"machine": "plasma-a", "coil_width": 48}}}

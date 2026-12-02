@@ -1,0 +1,811 @@
+{
+ "job": "G2-8",
+ "items": [
+  {
+   "name": "CH1",
+   "blanks": [
+    {
+     "name": "CH1 #1 CAP PLATE",
+     "closed": true,
+     "outline": [
+      {
+       "t": "A",
+       "c": [
+        0.0,
+        0.0
+       ],
+       "r": 7.0,
+       "s": 0.0,
+       "e": 360.0
+      }
+     ],
+     "bend_lines": [],
+     "meta": {
+      "copy": 1
+     },
+     "item": {
+      "name": "CH1",
+      "width": 0.0,
+      "depth": 0.0,
+      "length": 0.0,
+      "diameter": 14.0,
+      "gauge": "24",
+      "gauge_table": "GALVANIZED",
+      "material": "galvanized",
+      "qty": 1,
+      "seam": "grooved",
+      "fitting": "End cap with a hole"
+     },
+     "holes": [
+      [
+       {
+        "t": "A",
+        "c": [
+         0.0,
+         0.0
+        ],
+        "r": 3.0,
+        "s": 0.0,
+        "e": 360.0
+       }
+      ]
+     ]
+    }
+   ],
+   "warnings": [
+    "FIRST ARTICLE / VERIFY: no reference cut part exists for this fitting. The saddle and the hole are exact (parallel-line development, checked against published ordinates and folded back into 3D); the 5/8\" swedged-out attach flange (round_branch.attach_allow), the 2\" straights and the grooved seams are the shop's existing round-tee numbers reused, not measured on this fitting - cut ONE and fit it before production."
+   ],
+   "notes": [
+    "End cap with a hole: 14\" round plate, 6\" round hole at (0, 0) from the centre, 1/2\" or more of solid plate round it."
+   ],
+   "dxf": "0\r\nSECTION\r\n2\r\nHEADER\r\n9\r\n$ACADVER\r\n1\r\nAC1009\r\n9\r\n$INSUNITS\r\n70\r\n1\r\n9\r\n$MEASUREMENT\r\n70\r\n0\r\n9\r\n$EXTMIN\r\n10\r\n0.000000\r\n20\r\n0.000000\r\n30\r\n0.0\r\n9\r\n$EXTMAX\r\n10\r\n14.000000\r\n20\r\n14.000000\r\n30\r\n0.0\r\n0\r\nENDSEC\r\n0\r\nSECTION\r\n2\r\nTABLES\r\n0\r\nTABLE\r\n2\r\nLAYER\r\n70\r\n3\r\n0\r\nLAYER\r\n2\r\nCUT\r\n70\r\n0\r\n62\r\n7\r\n6\r\nCONTINUOUS\r\n0\r\nLAYER\r\n2\r\nBEND\r\n70\r\n0\r\n62\r\n3\r\n6\r\nCONTINUOUS\r\n0\r\nLAYER\r\n2\r\nTEXT\r\n70\r\n0\r\n62\r\n2\r\n6\r\nCONTINUOUS\r\n0\r\nENDTAB\r\n0\r\nENDSEC\r\n0\r\nSECTION\r\n2\r\nENTITIES\r\n0\r\nCIRCLE\r\n8\r\nCUT\r\n10\r\n7.000000\r\n20\r\n7.000000\r\n30\r\n0.0\r\n40\r\n7.000000\r\n0\r\nTEXT\r\n8\r\nTEXT\r\n10\r\n0.000000\r\n20\r\n-0.750000\r\n30\r\n0.0\r\n40\r\n0.250000\r\n1\r\nCH1 #1 CAP PLATE\r\n0\r\nENDSEC\r\n0\r\nEOF\r\n"
+  },
+  {
+   "name": "CH2",
+   "blanks": [
+    {
+     "name": "CH2 #1 CAP PLATE",
+     "closed": true,
+     "outline": [
+      {
+       "t": "A",
+       "c": [
+        0.0,
+        0.0
+       ],
+       "r": 8.0,
+       "s": 0.0,
+       "e": 360.0
+      }
+     ],
+     "bend_lines": [],
+     "meta": {
+      "copy": 1
+     },
+     "item": {
+      "name": "CH2",
+      "width": 0.0,
+      "depth": 0.0,
+      "length": 0.0,
+      "diameter": 16.0,
+      "gauge": "24",
+      "gauge_table": "GALVANIZED",
+      "material": "galvanized",
+      "qty": 1,
+      "seam": "grooved",
+      "fitting": "End cap with a hole"
+     },
+     "holes": [
+      [
+       {
+        "t": "A",
+        "c": [
+         3.0,
+         -2.0
+        ],
+        "r": 2.5,
+        "s": 0.0,
+        "e": 360.0
+       }
+      ]
+     ]
+    },
+    {
+     "name": "CH2 #1 COLLAR",
+     "closed": true,
+     "outline": [
+      {
+       "t": "L",
+       "a": [
+        0.125,
+        0.0
+       ],
+       "b": [
+        0.0,
+        0.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        0.0,
+        0.0
+       ],
+       "b": [
+        0.0,
+        15.707963267948966
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        0.0,
+        15.707963267948966
+       ],
+       "b": [
+        0.125,
+        15.707963267948966
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        0.125,
+        15.707963267948966
+       ],
+       "b": [
+        0.14246038474587386,
+        16.207963267948966
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        0.14246038474587386,
+        16.207963267948966
+       ],
+       "b": [
+        2.501,
+        16.207963267948966
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        2.501,
+        16.207963267948966
+       ],
+       "b": [
+        2.501,
+        15.707963267948966
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        2.501,
+        15.707963267948966
+       ],
+       "b": [
+        2.501,
+        0.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        2.501,
+        0.0
+       ],
+       "b": [
+        0.125,
+        0.0
+       ]
+      }
+     ],
+     "bend_lines": [],
+     "meta": {
+      "copy": 1,
+      "girth_class": "COLLAR"
+     },
+     "item": {
+      "name": "CH2",
+      "width": 0.0,
+      "depth": 0.0,
+      "length": 0.0,
+      "diameter": 16.0,
+      "gauge": "24",
+      "gauge_table": "GALVANIZED",
+      "material": "galvanized",
+      "qty": 1,
+      "seam": "grooved",
+      "fitting": "End cap with a hole"
+     }
+    }
+   ],
+   "warnings": [
+    "FIRST ARTICLE / VERIFY: no reference cut part exists for this fitting. The saddle and the hole are exact (parallel-line development, checked against published ordinates and folded back into 3D); the 5/8\" swedged-out attach flange (round_branch.attach_allow), the 2\" straights and the grooved seams are the shop's existing round-tee numbers reused, not measured on this fitting - cut ONE and fit it before production."
+   ],
+   "notes": [
+    "End cap with a hole: 16\" round plate, 5\" round hole at (3, -2) from the centre, 1/2\" or more of solid plate round it.",
+    "COLLAR: 5\" collar strip, 2.501\" wide, lap 0.5\" (the shop's round collar, sq2r.collar_*), swedged into the hole."
+   ],
+   "dxf": "0\r\nSECTION\r\n2\r\nHEADER\r\n9\r\n$ACADVER\r\n1\r\nAC1009\r\n9\r\n$INSUNITS\r\n70\r\n1\r\n9\r\n$MEASUREMENT\r\n70\r\n0\r\n9\r\n$EXTMIN\r\n10\r\n0.000000\r\n20\r\n0.000000\r\n30\r\n0.0\r\n9\r\n$EXTMAX\r\n10\r\n20.501000\r\n20\r\n16.207963\r\n30\r\n0.0\r\n0\r\nENDSEC\r\n0\r\nSECTION\r\n2\r\nTABLES\r\n0\r\nTABLE\r\n2\r\nLAYER\r\n70\r\n3\r\n0\r\nLAYER\r\n2\r\nCUT\r\n70\r\n0\r\n62\r\n7\r\n6\r\nCONTINUOUS\r\n0\r\nLAYER\r\n2\r\nBEND\r\n70\r\n0\r\n62\r\n3\r\n6\r\nCONTINUOUS\r\n0\r\nLAYER\r\n2\r\nTEXT\r\n70\r\n0\r\n62\r\n2\r\n6\r\nCONTINUOUS\r\n0\r\nENDTAB\r\n0\r\nENDSEC\r\n0\r\nSECTION\r\n2\r\nENTITIES\r\n0\r\nCIRCLE\r\n8\r\nCUT\r\n10\r\n8.000000\r\n20\r\n8.000000\r\n30\r\n0.0\r\n40\r\n8.000000\r\n0\r\nTEXT\r\n8\r\nTEXT\r\n10\r\n0.000000\r\n20\r\n-0.750000\r\n30\r\n0.0\r\n40\r\n0.250000\r\n1\r\nCH2 #1 CAP PLATE\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n18.125000\r\n20\r\n0.000000\r\n30\r\n0.0\r\n11\r\n18.000000\r\n21\r\n0.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n18.000000\r\n20\r\n0.000000\r\n30\r\n0.0\r\n11\r\n18.000000\r\n21\r\n15.707963\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n18.000000\r\n20\r\n15.707963\r\n30\r\n0.0\r\n11\r\n18.125000\r\n21\r\n15.707963\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n18.125000\r\n20\r\n15.707963\r\n30\r\n0.0\r\n11\r\n18.142460\r\n21\r\n16.207963\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n18.142460\r\n20\r\n16.207963\r\n30\r\n0.0\r\n11\r\n20.501000\r\n21\r\n16.207963\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n20.501000\r\n20\r\n16.207963\r\n30\r\n0.0\r\n11\r\n20.501000\r\n21\r\n15.707963\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n20.501000\r\n20\r\n15.707963\r\n30\r\n0.0\r\n11\r\n20.501000\r\n21\r\n0.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n20.501000\r\n20\r\n0.000000\r\n30\r\n0.0\r\n11\r\n18.125000\r\n21\r\n0.000000\r\n31\r\n0.0\r\n0\r\nTEXT\r\n8\r\nTEXT\r\n10\r\n18.000000\r\n20\r\n-0.750000\r\n30\r\n0.0\r\n40\r\n0.250000\r\n1\r\nCH2 #1 COLLAR\r\n0\r\nENDSEC\r\n0\r\nEOF\r\n"
+  },
+  {
+   "name": "CH3",
+   "blanks": [
+    {
+     "name": "CH3 #1 CAP PLATE",
+     "closed": true,
+     "outline": [
+      {
+       "t": "L",
+       "a": [
+        -6.0,
+        -6.0
+       ],
+       "b": [
+        6.0,
+        -6.0
+       ]
+      },
+      {
+       "t": "A",
+       "c": [
+        6.0,
+        0.0
+       ],
+       "r": 6.0,
+       "s": -90.0,
+       "e": 90.0
+      },
+      {
+       "t": "L",
+       "a": [
+        6.0,
+        6.0
+       ],
+       "b": [
+        -6.0,
+        6.0
+       ]
+      },
+      {
+       "t": "A",
+       "c": [
+        -6.0,
+        0.0
+       ],
+       "r": 6.0,
+       "s": 90.0,
+       "e": 270.0
+      }
+     ],
+     "bend_lines": [],
+     "meta": {
+      "drive_on": "depth",
+      "conn_side": "both",
+      "conn_role": "both",
+      "copy": 1
+     },
+     "item": {
+      "name": "CH3",
+      "width": 24.0,
+      "depth": 12.0,
+      "length": 0.0,
+      "diameter": 0.0,
+      "gauge": "24",
+      "gauge_table": "GALVANIZED",
+      "material": "galvanized",
+      "qty": 2,
+      "seam": "grooved",
+      "fitting": "End cap with a hole"
+     },
+     "holes": [
+      [
+       {
+        "t": "A",
+        "c": [
+         5.0,
+         0.0
+        ],
+        "r": 3.0,
+        "s": 0.0,
+        "e": 360.0
+       }
+      ]
+     ]
+    },
+    {
+     "name": "CH3 #1 COLLAR",
+     "closed": true,
+     "outline": [
+      {
+       "t": "L",
+       "a": [
+        0.125,
+        0.0
+       ],
+       "b": [
+        0.0,
+        0.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        0.0,
+        0.0
+       ],
+       "b": [
+        0.0,
+        18.84955592153876
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        0.0,
+        18.84955592153876
+       ],
+       "b": [
+        0.125,
+        18.84955592153876
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        0.125,
+        18.84955592153876
+       ],
+       "b": [
+        0.1511905771188108,
+        19.59955592153876
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        0.1511905771188108,
+        19.59955592153876
+       ],
+       "b": [
+        2.0,
+        19.59955592153876
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        2.0,
+        19.59955592153876
+       ],
+       "b": [
+        2.0,
+        18.84955592153876
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        2.0,
+        18.84955592153876
+       ],
+       "b": [
+        2.0,
+        0.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        2.0,
+        0.0
+       ],
+       "b": [
+        0.125,
+        0.0
+       ]
+      }
+     ],
+     "bend_lines": [],
+     "meta": {
+      "drive_on": "depth",
+      "conn_side": "both",
+      "conn_role": "both",
+      "copy": 1,
+      "girth_class": "COLLAR"
+     },
+     "item": {
+      "name": "CH3",
+      "width": 24.0,
+      "depth": 12.0,
+      "length": 0.0,
+      "diameter": 0.0,
+      "gauge": "24",
+      "gauge_table": "GALVANIZED",
+      "material": "galvanized",
+      "qty": 2,
+      "seam": "grooved",
+      "fitting": "End cap with a hole"
+     }
+    },
+    {
+     "name": "CH3 #2 CAP PLATE",
+     "closed": true,
+     "outline": [
+      {
+       "t": "L",
+       "a": [
+        -6.0,
+        -6.0
+       ],
+       "b": [
+        6.0,
+        -6.0
+       ]
+      },
+      {
+       "t": "A",
+       "c": [
+        6.0,
+        0.0
+       ],
+       "r": 6.0,
+       "s": -90.0,
+       "e": 90.0
+      },
+      {
+       "t": "L",
+       "a": [
+        6.0,
+        6.0
+       ],
+       "b": [
+        -6.0,
+        6.0
+       ]
+      },
+      {
+       "t": "A",
+       "c": [
+        -6.0,
+        0.0
+       ],
+       "r": 6.0,
+       "s": 90.0,
+       "e": 270.0
+      }
+     ],
+     "bend_lines": [],
+     "meta": {
+      "drive_on": "depth",
+      "conn_side": "both",
+      "conn_role": "both",
+      "copy": 2
+     },
+     "item": {
+      "name": "CH3",
+      "width": 24.0,
+      "depth": 12.0,
+      "length": 0.0,
+      "diameter": 0.0,
+      "gauge": "24",
+      "gauge_table": "GALVANIZED",
+      "material": "galvanized",
+      "qty": 2,
+      "seam": "grooved",
+      "fitting": "End cap with a hole"
+     },
+     "holes": [
+      [
+       {
+        "t": "A",
+        "c": [
+         5.0,
+         0.0
+        ],
+        "r": 3.0,
+        "s": 0.0,
+        "e": 360.0
+       }
+      ]
+     ]
+    },
+    {
+     "name": "CH3 #2 COLLAR",
+     "closed": true,
+     "outline": [
+      {
+       "t": "L",
+       "a": [
+        0.125,
+        0.0
+       ],
+       "b": [
+        0.0,
+        0.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        0.0,
+        0.0
+       ],
+       "b": [
+        0.0,
+        18.84955592153876
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        0.0,
+        18.84955592153876
+       ],
+       "b": [
+        0.125,
+        18.84955592153876
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        0.125,
+        18.84955592153876
+       ],
+       "b": [
+        0.1511905771188108,
+        19.59955592153876
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        0.1511905771188108,
+        19.59955592153876
+       ],
+       "b": [
+        2.0,
+        19.59955592153876
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        2.0,
+        19.59955592153876
+       ],
+       "b": [
+        2.0,
+        18.84955592153876
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        2.0,
+        18.84955592153876
+       ],
+       "b": [
+        2.0,
+        0.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        2.0,
+        0.0
+       ],
+       "b": [
+        0.125,
+        0.0
+       ]
+      }
+     ],
+     "bend_lines": [],
+     "meta": {
+      "drive_on": "depth",
+      "conn_side": "both",
+      "conn_role": "both",
+      "copy": 2,
+      "girth_class": "COLLAR"
+     },
+     "item": {
+      "name": "CH3",
+      "width": 24.0,
+      "depth": 12.0,
+      "length": 0.0,
+      "diameter": 0.0,
+      "gauge": "24",
+      "gauge_table": "GALVANIZED",
+      "material": "galvanized",
+      "qty": 2,
+      "seam": "grooved",
+      "fitting": "End cap with a hole"
+     }
+    }
+   ],
+   "warnings": [
+    "FIRST ARTICLE / VERIFY: no reference cut part exists for this fitting. The saddle and the hole are exact (parallel-line development, checked against published ordinates and folded back into 3D); the 5/8\" swedged-out attach flange (round_branch.attach_allow), the 2\" straights and the grooved seams are the shop's existing round-tee numbers reused, not measured on this fitting - cut ONE and fit it before production."
+   ],
+   "notes": [
+    "End cap with a hole: 24\"x12\" flat oval plate, 6\" round hole at (5, 0) from the centre, 1/2\" or more of solid plate round it.",
+    "COLLAR: 6\" collar strip, 2\" wide, lap 0.75\" (the shop's round collar, sq2r.collar_*), swedged into the hole."
+   ],
+   "dxf": "0\r\nSECTION\r\n2\r\nHEADER\r\n9\r\n$ACADVER\r\n1\r\nAC1009\r\n9\r\n$INSUNITS\r\n70\r\n1\r\n9\r\n$MEASUREMENT\r\n70\r\n0\r\n9\r\n$EXTMIN\r\n10\r\n0.000000\r\n20\r\n0.000000\r\n30\r\n0.0\r\n9\r\n$EXTMAX\r\n10\r\n58.000000\r\n20\r\n19.599556\r\n30\r\n0.0\r\n0\r\nENDSEC\r\n0\r\nSECTION\r\n2\r\nTABLES\r\n0\r\nTABLE\r\n2\r\nLAYER\r\n70\r\n3\r\n0\r\nLAYER\r\n2\r\nCUT\r\n70\r\n0\r\n62\r\n7\r\n6\r\nCONTINUOUS\r\n0\r\nLAYER\r\n2\r\nBEND\r\n70\r\n0\r\n62\r\n3\r\n6\r\nCONTINUOUS\r\n0\r\nLAYER\r\n2\r\nTEXT\r\n70\r\n0\r\n62\r\n2\r\n6\r\nCONTINUOUS\r\n0\r\nENDTAB\r\n0\r\nENDSEC\r\n0\r\nSECTION\r\n2\r\nENTITIES\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n6.000000\r\n20\r\n0.000000\r\n30\r\n0.0\r\n11\r\n18.000000\r\n21\r\n0.000000\r\n31\r\n0.0\r\n0\r\nARC\r\n8\r\nCUT\r\n10\r\n18.000000\r\n20\r\n6.000000\r\n30\r\n0.0\r\n40\r\n6.000000\r\n50\r\n270.000000\r\n51\r\n90.000000\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n18.000000\r\n20\r\n12.000000\r\n30\r\n0.0\r\n11\r\n6.000000\r\n21\r\n12.000000\r\n31\r\n0.0\r\n0\r\nARC\r\n8\r\nCUT\r\n10\r\n6.000000\r\n20\r\n6.000000\r\n30\r\n0.0\r\n40\r\n6.000000\r\n50\r\n90.000000\r\n51\r\n270.000000\r\n0\r\nTEXT\r\n8\r\nTEXT\r\n10\r\n0.000000\r\n20\r\n-0.750000\r\n30\r\n0.0\r\n40\r\n0.250000\r\n1\r\nCH3 #1 CAP PLATE\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n26.125000\r\n20\r\n0.000000\r\n30\r\n0.0\r\n11\r\n26.000000\r\n21\r\n0.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n26.000000\r\n20\r\n0.000000\r\n30\r\n0.0\r\n11\r\n26.000000\r\n21\r\n18.849556\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n26.000000\r\n20\r\n18.849556\r\n30\r\n0.0\r\n11\r\n26.125000\r\n21\r\n18.849556\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n26.125000\r\n20\r\n18.849556\r\n30\r\n0.0\r\n11\r\n26.151191\r\n21\r\n19.599556\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n26.151191\r\n20\r\n19.599556\r\n30\r\n0.0\r\n11\r\n28.000000\r\n21\r\n19.599556\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n28.000000\r\n20\r\n19.599556\r\n30\r\n0.0\r\n11\r\n28.000000\r\n21\r\n18.849556\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n28.000000\r\n20\r\n18.849556\r\n30\r\n0.0\r\n11\r\n28.000000\r\n21\r\n0.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n28.000000\r\n20\r\n0.000000\r\n30\r\n0.0\r\n11\r\n26.125000\r\n21\r\n0.000000\r\n31\r\n0.0\r\n0\r\nTEXT\r\n8\r\nTEXT\r\n10\r\n26.000000\r\n20\r\n-0.750000\r\n30\r\n0.0\r\n40\r\n0.250000\r\n1\r\nCH3 #1 COLLAR\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n36.000000\r\n20\r\n0.000000\r\n30\r\n0.0\r\n11\r\n48.000000\r\n21\r\n0.000000\r\n31\r\n0.0\r\n0\r\nARC\r\n8\r\nCUT\r\n10\r\n48.000000\r\n20\r\n6.000000\r\n30\r\n0.0\r\n40\r\n6.000000\r\n50\r\n270.000000\r\n51\r\n90.000000\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n48.000000\r\n20\r\n12.000000\r\n30\r\n0.0\r\n11\r\n36.000000\r\n21\r\n12.000000\r\n31\r\n0.0\r\n0\r\nARC\r\n8\r\nCUT\r\n10\r\n36.000000\r\n20\r\n6.000000\r\n30\r\n0.0\r\n40\r\n6.000000\r\n50\r\n90.000000\r\n51\r\n270.000000\r\n0\r\nTEXT\r\n8\r\nTEXT\r\n10\r\n30.000000\r\n20\r\n-0.750000\r\n30\r\n0.0\r\n40\r\n0.250000\r\n1\r\nCH3 #2 CAP PLATE\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n56.125000\r\n20\r\n0.000000\r\n30\r\n0.0\r\n11\r\n56.000000\r\n21\r\n0.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n56.000000\r\n20\r\n0.000000\r\n30\r\n0.0\r\n11\r\n56.000000\r\n21\r\n18.849556\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n56.000000\r\n20\r\n18.849556\r\n30\r\n0.0\r\n11\r\n56.125000\r\n21\r\n18.849556\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n56.125000\r\n20\r\n18.849556\r\n30\r\n0.0\r\n11\r\n56.151191\r\n21\r\n19.599556\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n56.151191\r\n20\r\n19.599556\r\n30\r\n0.0\r\n11\r\n58.000000\r\n21\r\n19.599556\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n58.000000\r\n20\r\n19.599556\r\n30\r\n0.0\r\n11\r\n58.000000\r\n21\r\n18.849556\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n58.000000\r\n20\r\n18.849556\r\n30\r\n0.0\r\n11\r\n58.000000\r\n21\r\n0.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n58.000000\r\n20\r\n0.000000\r\n30\r\n0.0\r\n11\r\n56.125000\r\n21\r\n0.000000\r\n31\r\n0.0\r\n0\r\nTEXT\r\n8\r\nTEXT\r\n10\r\n56.000000\r\n20\r\n-0.750000\r\n30\r\n0.0\r\n40\r\n0.250000\r\n1\r\nCH3 #2 COLLAR\r\n0\r\nENDSEC\r\n0\r\nEOF\r\n"
+  },
+  {
+   "name": "CH4",
+   "blanks": [
+    {
+     "name": "CH4 #1 CAP PLATE",
+     "closed": true,
+     "outline": [
+      {
+       "t": "L",
+       "a": [
+        6.0,
+        -4.0
+       ],
+       "b": [
+        6.0,
+        4.0
+       ]
+      },
+      {
+       "t": "A",
+       "c": [
+        0.0,
+        4.0
+       ],
+       "r": 6.0,
+       "s": 0.0,
+       "e": 180.0
+      },
+      {
+       "t": "L",
+       "a": [
+        -6.0,
+        4.0
+       ],
+       "b": [
+        -6.0,
+        -4.0
+       ]
+      },
+      {
+       "t": "A",
+       "c": [
+        0.0,
+        -4.0
+       ],
+       "r": 6.0,
+       "s": 180.0,
+       "e": 360.0
+      }
+     ],
+     "bend_lines": [],
+     "meta": {
+      "drive_on": "width",
+      "conn_side": "both",
+      "conn_role": "both",
+      "copy": 1
+     },
+     "item": {
+      "name": "CH4",
+      "width": 12.0,
+      "depth": 20.0,
+      "length": 0.0,
+      "diameter": 0.0,
+      "gauge": "24",
+      "gauge_table": "GALVANIZED",
+      "material": "galvanized",
+      "qty": 1,
+      "seam": "grooved",
+      "fitting": "End cap with a hole"
+     },
+     "holes": [
+      [
+       {
+        "t": "A",
+        "c": [
+         0.0,
+         -5.0
+        ],
+        "r": 2.0,
+        "s": 0.0,
+        "e": 360.0
+       }
+      ]
+     ]
+    }
+   ],
+   "warnings": [
+    "FIRST ARTICLE / VERIFY: no reference cut part exists for this fitting. The saddle and the hole are exact (parallel-line development, checked against published ordinates and folded back into 3D); the 5/8\" swedged-out attach flange (round_branch.attach_allow), the 2\" straights and the grooved seams are the shop's existing round-tee numbers reused, not measured on this fitting - cut ONE and fit it before production."
+   ],
+   "notes": [
+    "End cap with a hole: 12\"x20\" flat oval plate, 4\" round hole at (0, -5) from the centre, 1/2\" or more of solid plate round it."
+   ],
+   "dxf": "0\r\nSECTION\r\n2\r\nHEADER\r\n9\r\n$ACADVER\r\n1\r\nAC1009\r\n9\r\n$INSUNITS\r\n70\r\n1\r\n9\r\n$MEASUREMENT\r\n70\r\n0\r\n9\r\n$EXTMIN\r\n10\r\n0.000000\r\n20\r\n0.000000\r\n30\r\n0.0\r\n9\r\n$EXTMAX\r\n10\r\n12.000000\r\n20\r\n20.000000\r\n30\r\n0.0\r\n0\r\nENDSEC\r\n0\r\nSECTION\r\n2\r\nTABLES\r\n0\r\nTABLE\r\n2\r\nLAYER\r\n70\r\n3\r\n0\r\nLAYER\r\n2\r\nCUT\r\n70\r\n0\r\n62\r\n7\r\n6\r\nCONTINUOUS\r\n0\r\nLAYER\r\n2\r\nBEND\r\n70\r\n0\r\n62\r\n3\r\n6\r\nCONTINUOUS\r\n0\r\nLAYER\r\n2\r\nTEXT\r\n70\r\n0\r\n62\r\n2\r\n6\r\nCONTINUOUS\r\n0\r\nENDTAB\r\n0\r\nENDSEC\r\n0\r\nSECTION\r\n2\r\nENTITIES\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n12.000000\r\n20\r\n6.000000\r\n30\r\n0.0\r\n11\r\n12.000000\r\n21\r\n14.000000\r\n31\r\n0.0\r\n0\r\nARC\r\n8\r\nCUT\r\n10\r\n6.000000\r\n20\r\n14.000000\r\n30\r\n0.0\r\n40\r\n6.000000\r\n50\r\n0.000000\r\n51\r\n180.000000\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n0.000000\r\n20\r\n14.000000\r\n30\r\n0.0\r\n11\r\n0.000000\r\n21\r\n6.000000\r\n31\r\n0.0\r\n0\r\nARC\r\n8\r\nCUT\r\n10\r\n6.000000\r\n20\r\n6.000000\r\n30\r\n0.0\r\n40\r\n6.000000\r\n50\r\n180.000000\r\n51\r\n0.000000\r\n0\r\nTEXT\r\n8\r\nTEXT\r\n10\r\n0.000000\r\n20\r\n-0.750000\r\n30\r\n0.0\r\n40\r\n0.250000\r\n1\r\nCH4 #1 CAP PLATE\r\n0\r\nENDSEC\r\n0\r\nEOF\r\n"
+  },
+  {
+   "name": "CH5",
+   "blanks": [
+    {
+     "name": "CH5 #1 CAP PLATE",
+     "closed": true,
+     "outline": [
+      {
+       "t": "A",
+       "c": [
+        0.0,
+        0.0
+       ],
+       "r": 5.0,
+       "s": 0.0,
+       "e": 360.0
+      }
+     ],
+     "bend_lines": [],
+     "meta": {
+      "copy": 1
+     },
+     "item": {
+      "name": "CH5",
+      "width": 0.0,
+      "depth": 0.0,
+      "length": 0.0,
+      "diameter": 10.0,
+      "gauge": "24",
+      "gauge_table": "GALVANIZED",
+      "material": "galvanized",
+      "qty": 1,
+      "seam": "grooved",
+      "fitting": "End cap with a hole"
+     },
+     "holes": [
+      [
+       {
+        "t": "A",
+        "c": [
+         0.0,
+         0.0
+        ],
+        "r": 4.0,
+        "s": 0.0,
+        "e": 360.0
+       }
+      ]
+     ]
+    }
+   ],
+   "warnings": [
+    "FIRST ARTICLE / VERIFY: no reference cut part exists for this fitting. The saddle and the hole are exact (parallel-line development, checked against published ordinates and folded back into 3D); the 5/8\" swedged-out attach flange (round_branch.attach_allow), the 2\" straights and the grooved seams are the shop's existing round-tee numbers reused, not measured on this fitting - cut ONE and fit it before production."
+   ],
+   "notes": [
+    "End cap with a hole: 10\" round plate, 8\" round hole at (0, 0) from the centre, 1/2\" or more of solid plate round it."
+   ],
+   "dxf": "0\r\nSECTION\r\n2\r\nHEADER\r\n9\r\n$ACADVER\r\n1\r\nAC1009\r\n9\r\n$INSUNITS\r\n70\r\n1\r\n9\r\n$MEASUREMENT\r\n70\r\n0\r\n9\r\n$EXTMIN\r\n10\r\n0.000000\r\n20\r\n0.000000\r\n30\r\n0.0\r\n9\r\n$EXTMAX\r\n10\r\n10.000000\r\n20\r\n10.000000\r\n30\r\n0.0\r\n0\r\nENDSEC\r\n0\r\nSECTION\r\n2\r\nTABLES\r\n0\r\nTABLE\r\n2\r\nLAYER\r\n70\r\n3\r\n0\r\nLAYER\r\n2\r\nCUT\r\n70\r\n0\r\n62\r\n7\r\n6\r\nCONTINUOUS\r\n0\r\nLAYER\r\n2\r\nBEND\r\n70\r\n0\r\n62\r\n3\r\n6\r\nCONTINUOUS\r\n0\r\nLAYER\r\n2\r\nTEXT\r\n70\r\n0\r\n62\r\n2\r\n6\r\nCONTINUOUS\r\n0\r\nENDTAB\r\n0\r\nENDSEC\r\n0\r\nSECTION\r\n2\r\nENTITIES\r\n0\r\nCIRCLE\r\n8\r\nCUT\r\n10\r\n5.000000\r\n20\r\n5.000000\r\n30\r\n0.0\r\n40\r\n5.000000\r\n0\r\nTEXT\r\n8\r\nTEXT\r\n10\r\n0.000000\r\n20\r\n-0.750000\r\n30\r\n0.0\r\n40\r\n0.250000\r\n1\r\nCH5 #1 CAP PLATE\r\n0\r\nENDSEC\r\n0\r\nEOF\r\n"
+  },
+  {
+   "name": "CH6",
+   "error": "JobError",
+   "message": "CH6: cap_shape 'rect' is not one of round, oval"
+  },
+  {
+   "name": "CH7",
+   "error": "JobError",
+   "message": "CH7: a flat oval plate needs two different sizes (got 12 x 12) - use round"
+  },
+  {
+   "name": "CH8",
+   "error": "JobError",
+   "message": "CH8: hole diameter (hole_dia) is required - type it in inches"
+  }
+ ]
+}

@@ -1,0 +1,1776 @@
+{
+ "job": "G2-72",
+ "items": [
+  {
+   "name": "OD1",
+   "blanks": [
+    {
+     "name": "OD1 #1 SLEEVE",
+     "closed": true,
+     "outline": [
+      {
+       "t": "L",
+       "a": [
+        -0.375,
+        0.0
+       ],
+       "b": [
+        0.0,
+        0.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        0.0,
+        0.0
+       ],
+       "b": [
+        8.968,
+        0.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        8.968,
+        0.0
+       ],
+       "b": [
+        9.0,
+        0.064
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        9.0,
+        0.064
+       ],
+       "b": [
+        9.032,
+        0.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        9.032,
+        0.0
+       ],
+       "b": [
+        27.81755592153876,
+        0.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        27.81755592153876,
+        0.0
+       ],
+       "b": [
+        27.84955592153876,
+        0.064
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        27.84955592153876,
+        0.064
+       ],
+       "b": [
+        27.88155592153876,
+        0.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        27.88155592153876,
+        0.0
+       ],
+       "b": [
+        39.81755592153876,
+        0.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        39.81755592153876,
+        0.0
+       ],
+       "b": [
+        39.84955592153876,
+        0.064
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        39.84955592153876,
+        0.064
+       ],
+       "b": [
+        39.881555921538755,
+        0.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        39.881555921538755,
+        0.0
+       ],
+       "b": [
+        58.66711184307752,
+        0.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        58.66711184307752,
+        0.0
+       ],
+       "b": [
+        58.69911184307752,
+        0.064
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        58.69911184307752,
+        0.064
+       ],
+       "b": [
+        58.731111843077514,
+        0.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        58.731111843077514,
+        0.0
+       ],
+       "b": [
+        61.69911184307752,
+        0.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        61.69911184307752,
+        0.0
+       ],
+       "b": [
+        62.07411184307752,
+        0.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        62.07411184307752,
+        0.0
+       ],
+       "b": [
+        62.07411184307752,
+        14.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        62.07411184307752,
+        14.0
+       ],
+       "b": [
+        61.69911184307752,
+        14.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        61.69911184307752,
+        14.0
+       ],
+       "b": [
+        58.731111843077514,
+        14.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        58.731111843077514,
+        14.0
+       ],
+       "b": [
+        58.69911184307752,
+        13.936
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        58.69911184307752,
+        13.936
+       ],
+       "b": [
+        58.66711184307752,
+        14.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        58.66711184307752,
+        14.0
+       ],
+       "b": [
+        39.881555921538755,
+        14.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        39.881555921538755,
+        14.0
+       ],
+       "b": [
+        39.84955592153876,
+        13.936
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        39.84955592153876,
+        13.936
+       ],
+       "b": [
+        39.81755592153876,
+        14.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        39.81755592153876,
+        14.0
+       ],
+       "b": [
+        27.88155592153876,
+        14.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        27.88155592153876,
+        14.0
+       ],
+       "b": [
+        27.84955592153876,
+        13.936
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        27.84955592153876,
+        13.936
+       ],
+       "b": [
+        27.81755592153876,
+        14.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        27.81755592153876,
+        14.0
+       ],
+       "b": [
+        9.032,
+        14.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        9.032,
+        14.0
+       ],
+       "b": [
+        9.0,
+        13.936
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        9.0,
+        13.936
+       ],
+       "b": [
+        8.968,
+        14.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        8.968,
+        14.0
+       ],
+       "b": [
+        0.0,
+        14.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        0.0,
+        14.0
+       ],
+       "b": [
+        -0.375,
+        14.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        -0.375,
+        14.0
+       ],
+       "b": [
+        -0.375,
+        0.0
+       ]
+      }
+     ],
+     "bend_lines": [],
+     "meta": {
+      "girth": 61.69911184307752,
+      "drive_on": "depth",
+      "conn_side": "both",
+      "conn_role": "both",
+      "copy": 1,
+      "girth_class": "BODY"
+     },
+     "item": {
+      "name": "OD1",
+      "width": 24.0,
+      "depth": 12.0,
+      "length": 14.0,
+      "diameter": 0.0,
+      "gauge": "24",
+      "gauge_table": "GALVANIZED",
+      "material": "galvanized",
+      "qty": 1,
+      "seam": "grooved",
+      "fitting": "Oval damper"
+     },
+     "holes": [
+      [
+       {
+        "t": "A",
+        "c": [
+         33.84955592153876,
+         7.0
+        ],
+        "r": 0.25,
+        "s": 0.0,
+        "e": 360.0
+       }
+      ],
+      [
+       {
+        "t": "A",
+        "c": [
+         3.0,
+         7.0
+        ],
+        "r": 0.25,
+        "s": 0.0,
+        "e": 360.0
+       }
+      ]
+     ]
+    },
+    {
+     "name": "OD1 #1 BLADE",
+     "closed": true,
+     "outline": [
+      {
+       "t": "L",
+       "a": [
+        -6.0,
+        -5.9375
+       ],
+       "b": [
+        6.0,
+        -5.9375
+       ]
+      },
+      {
+       "t": "A",
+       "c": [
+        6.0,
+        0.0
+       ],
+       "r": 5.9375,
+       "s": -90.0,
+       "e": 90.0
+      },
+      {
+       "t": "L",
+       "a": [
+        6.0,
+        5.9375
+       ],
+       "b": [
+        -6.0,
+        5.9375
+       ]
+      },
+      {
+       "t": "A",
+       "c": [
+        -6.0,
+        0.0
+       ],
+       "r": 5.9375,
+       "s": 90.0,
+       "e": 270.0
+      }
+     ],
+     "bend_lines": [],
+     "meta": {
+      "drive_on": "depth",
+      "conn_side": "both",
+      "conn_role": "both",
+      "copy": 1
+     },
+     "item": {
+      "name": "OD1",
+      "width": 24.0,
+      "depth": 12.0,
+      "length": 14.0,
+      "diameter": 0.0,
+      "gauge": "24",
+      "gauge_table": "GALVANIZED",
+      "material": "galvanized",
+      "qty": 1,
+      "seam": "grooved",
+      "fitting": "Oval damper"
+     }
+    }
+   ],
+   "warnings": [
+    "FIRST ARTICLE / SCOPE: oval_damper cuts the sleeve with its shaft holes and the flat blade. No quadrant / operator hardware and no blade-to-shaft fastening are cut (none observed on any measured round damper blade); the shaft hole size and the minor-axis reading are placeholders to confirm on the first article.",
+    "VERIFY: the sleeve is 14\" long and the blade swings 23-7/8\" across the shaft - the open blade will stand out of the sleeve"
+   ],
+   "notes": [
+    "Oval damper 24x12: sleeve 14\" long (girth 61.6991\", seam Grooved seam (round longitudinal) a quarter of the way along a flat so the shaft holes clear it)",
+    "Blade 23.875\" x 11.875\" oval plate (the oval less the 0.125\" blade clearance); shaft 0.5\" holes on the minor axis at the middle of the sleeve (7\" from each end)."
+   ],
+   "dxf": "0\r\nSECTION\r\n2\r\nHEADER\r\n9\r\n$ACADVER\r\n1\r\nAC1009\r\n9\r\n$INSUNITS\r\n70\r\n1\r\n9\r\n$MEASUREMENT\r\n70\r\n0\r\n9\r\n$EXTMIN\r\n10\r\n0.000000\r\n20\r\n0.000000\r\n30\r\n0.0\r\n9\r\n$EXTMAX\r\n10\r\n88.324112\r\n20\r\n14.000000\r\n30\r\n0.0\r\n0\r\nENDSEC\r\n0\r\nSECTION\r\n2\r\nTABLES\r\n0\r\nTABLE\r\n2\r\nLAYER\r\n70\r\n3\r\n0\r\nLAYER\r\n2\r\nCUT\r\n70\r\n0\r\n62\r\n7\r\n6\r\nCONTINUOUS\r\n0\r\nLAYER\r\n2\r\nBEND\r\n70\r\n0\r\n62\r\n3\r\n6\r\nCONTINUOUS\r\n0\r\nLAYER\r\n2\r\nTEXT\r\n70\r\n0\r\n62\r\n2\r\n6\r\nCONTINUOUS\r\n0\r\nENDTAB\r\n0\r\nENDSEC\r\n0\r\nSECTION\r\n2\r\nENTITIES\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n0.000000\r\n20\r\n0.000000\r\n30\r\n0.0\r\n11\r\n0.375000\r\n21\r\n0.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n0.375000\r\n20\r\n0.000000\r\n30\r\n0.0\r\n11\r\n9.343000\r\n21\r\n0.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n9.343000\r\n20\r\n0.000000\r\n30\r\n0.0\r\n11\r\n9.375000\r\n21\r\n0.064000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n9.375000\r\n20\r\n0.064000\r\n30\r\n0.0\r\n11\r\n9.407000\r\n21\r\n0.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n9.407000\r\n20\r\n0.000000\r\n30\r\n0.0\r\n11\r\n28.192556\r\n21\r\n0.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n28.192556\r\n20\r\n0.000000\r\n30\r\n0.0\r\n11\r\n28.224556\r\n21\r\n0.064000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n28.224556\r\n20\r\n0.064000\r\n30\r\n0.0\r\n11\r\n28.256556\r\n21\r\n0.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n28.256556\r\n20\r\n0.000000\r\n30\r\n0.0\r\n11\r\n40.192556\r\n21\r\n0.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n40.192556\r\n20\r\n0.000000\r\n30\r\n0.0\r\n11\r\n40.224556\r\n21\r\n0.064000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n40.224556\r\n20\r\n0.064000\r\n30\r\n0.0\r\n11\r\n40.256556\r\n21\r\n0.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n40.256556\r\n20\r\n0.000000\r\n30\r\n0.0\r\n11\r\n59.042112\r\n21\r\n0.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n59.042112\r\n20\r\n0.000000\r\n30\r\n0.0\r\n11\r\n59.074112\r\n21\r\n0.064000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n59.074112\r\n20\r\n0.064000\r\n30\r\n0.0\r\n11\r\n59.106112\r\n21\r\n0.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n59.106112\r\n20\r\n0.000000\r\n30\r\n0.0\r\n11\r\n62.074112\r\n21\r\n0.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n62.074112\r\n20\r\n0.000000\r\n30\r\n0.0\r\n11\r\n62.449112\r\n21\r\n0.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n62.449112\r\n20\r\n0.000000\r\n30\r\n0.0\r\n11\r\n62.449112\r\n21\r\n14.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n62.449112\r\n20\r\n14.000000\r\n30\r\n0.0\r\n11\r\n62.074112\r\n21\r\n14.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n62.074112\r\n20\r\n14.000000\r\n30\r\n0.0\r\n11\r\n59.106112\r\n21\r\n14.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n59.106112\r\n20\r\n14.000000\r\n30\r\n0.0\r\n11\r\n59.074112\r\n21\r\n13.936000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n59.074112\r\n20\r\n13.936000\r\n30\r\n0.0\r\n11\r\n59.042112\r\n21\r\n14.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n59.042112\r\n20\r\n14.000000\r\n30\r\n0.0\r\n11\r\n40.256556\r\n21\r\n14.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n40.256556\r\n20\r\n14.000000\r\n30\r\n0.0\r\n11\r\n40.224556\r\n21\r\n13.936000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n40.224556\r\n20\r\n13.936000\r\n30\r\n0.0\r\n11\r\n40.192556\r\n21\r\n14.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n40.192556\r\n20\r\n14.000000\r\n30\r\n0.0\r\n11\r\n28.256556\r\n21\r\n14.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n28.256556\r\n20\r\n14.000000\r\n30\r\n0.0\r\n11\r\n28.224556\r\n21\r\n13.936000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n28.224556\r\n20\r\n13.936000\r\n30\r\n0.0\r\n11\r\n28.192556\r\n21\r\n14.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n28.192556\r\n20\r\n14.000000\r\n30\r\n0.0\r\n11\r\n9.407000\r\n21\r\n14.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n9.407000\r\n20\r\n14.000000\r\n30\r\n0.0\r\n11\r\n9.375000\r\n21\r\n13.936000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n9.375000\r\n20\r\n13.936000\r\n30\r\n0.0\r\n11\r\n9.343000\r\n21\r\n14.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n9.343000\r\n20\r\n14.000000\r\n30\r\n0.0\r\n11\r\n0.375000\r\n21\r\n14.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n0.375000\r\n20\r\n14.000000\r\n30\r\n0.0\r\n11\r\n0.000000\r\n21\r\n14.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n0.000000\r\n20\r\n14.000000\r\n30\r\n0.0\r\n11\r\n0.000000\r\n21\r\n0.000000\r\n31\r\n0.0\r\n0\r\nTEXT\r\n8\r\nTEXT\r\n10\r\n0.000000\r\n20\r\n-0.750000\r\n30\r\n0.0\r\n40\r\n0.250000\r\n1\r\nOD1 #1 SLEEVE\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n70.386612\r\n20\r\n0.000000\r\n30\r\n0.0\r\n11\r\n82.386612\r\n21\r\n0.000000\r\n31\r\n0.0\r\n0\r\nARC\r\n8\r\nCUT\r\n10\r\n82.386612\r\n20\r\n5.937500\r\n30\r\n0.0\r\n40\r\n5.937500\r\n50\r\n270.000000\r\n51\r\n90.000000\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n82.386612\r\n20\r\n11.875000\r\n30\r\n0.0\r\n11\r\n70.386612\r\n21\r\n11.875000\r\n31\r\n0.0\r\n0\r\nARC\r\n8\r\nCUT\r\n10\r\n70.386612\r\n20\r\n5.937500\r\n30\r\n0.0\r\n40\r\n5.937500\r\n50\r\n90.000000\r\n51\r\n270.000000\r\n0\r\nTEXT\r\n8\r\nTEXT\r\n10\r\n64.449112\r\n20\r\n-0.750000\r\n30\r\n0.0\r\n40\r\n0.250000\r\n1\r\nOD1 #1 BLADE\r\n0\r\nENDSEC\r\n0\r\nEOF\r\n"
+  },
+  {
+   "name": "OD2",
+   "blanks": [
+    {
+     "name": "OD2 #1 SLEEVE",
+     "closed": true,
+     "outline": [
+      {
+       "t": "L",
+       "a": [
+        -1.0,
+        0.0
+       ],
+       "b": [
+        0.0,
+        0.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        0.0,
+        0.0
+       ],
+       "b": [
+        55.41592653589794,
+        0.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        55.41592653589794,
+        0.0
+       ],
+       "b": [
+        55.66592653589794,
+        0.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        55.66592653589794,
+        0.0
+       ],
+       "b": [
+        55.66592653589794,
+        8.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        55.66592653589794,
+        8.0
+       ],
+       "b": [
+        55.41592653589794,
+        8.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        55.41592653589794,
+        8.0
+       ],
+       "b": [
+        49.447926535897935,
+        8.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        49.447926535897935,
+        8.0
+       ],
+       "b": [
+        49.41592653589794,
+        7.936
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        49.41592653589794,
+        7.936
+       ],
+       "b": [
+        49.38392653589794,
+        8.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        49.38392653589794,
+        8.0
+       ],
+       "b": [
+        33.739963267948966,
+        8.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        33.739963267948966,
+        8.0
+       ],
+       "b": [
+        33.70796326794897,
+        7.936
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        33.70796326794897,
+        7.936
+       ],
+       "b": [
+        33.67596326794897,
+        8.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        33.67596326794897,
+        8.0
+       ],
+       "b": [
+        21.739963267948966,
+        8.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        21.739963267948966,
+        8.0
+       ],
+       "b": [
+        21.707963267948966,
+        7.936
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        21.707963267948966,
+        7.936
+       ],
+       "b": [
+        21.675963267948966,
+        8.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        21.675963267948966,
+        8.0
+       ],
+       "b": [
+        6.032,
+        8.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        6.032,
+        8.0
+       ],
+       "b": [
+        6.0,
+        7.936
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        6.0,
+        7.936
+       ],
+       "b": [
+        5.968,
+        8.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        5.968,
+        8.0
+       ],
+       "b": [
+        0.0,
+        8.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        0.0,
+        8.0
+       ],
+       "b": [
+        -1.0,
+        8.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        -1.0,
+        8.0
+       ],
+       "b": [
+        -1.0,
+        0.0
+       ]
+      }
+     ],
+     "bend_lines": [],
+     "meta": {
+      "girth": 55.41592653589794,
+      "drive_on": "width",
+      "conn_side": "both",
+      "conn_role": "both",
+      "copy": 1,
+      "girth_class": "BODY"
+     },
+     "item": {
+      "name": "OD2",
+      "width": 10.0,
+      "depth": 22.0,
+      "length": 8.0,
+      "diameter": 0.0,
+      "gauge": "24",
+      "gauge_table": "GALVANIZED",
+      "material": "galvanized",
+      "qty": 1,
+      "seam": "pittsburgh",
+      "end_a": "crimp",
+      "fitting": "Oval damper"
+     },
+     "holes": [
+      [
+       {
+        "t": "A",
+        "c": [
+         41.561944901923454,
+         4.0
+        ],
+        "r": 0.3125,
+        "s": 0.0,
+        "e": 360.0
+       }
+      ],
+      [
+       {
+        "t": "A",
+        "c": [
+         13.853981633974483,
+         4.0
+        ],
+        "r": 0.3125,
+        "s": 0.0,
+        "e": 360.0
+       }
+      ]
+     ]
+    },
+    {
+     "name": "OD2 #1 BLADE",
+     "closed": true,
+     "outline": [
+      {
+       "t": "L",
+       "a": [
+        4.9375,
+        -6.0
+       ],
+       "b": [
+        4.9375,
+        6.0
+       ]
+      },
+      {
+       "t": "A",
+       "c": [
+        0.0,
+        6.0
+       ],
+       "r": 4.9375,
+       "s": 0.0,
+       "e": 180.0
+      },
+      {
+       "t": "L",
+       "a": [
+        -4.9375,
+        6.0
+       ],
+       "b": [
+        -4.9375,
+        -6.0
+       ]
+      },
+      {
+       "t": "A",
+       "c": [
+        0.0,
+        -6.0
+       ],
+       "r": 4.9375,
+       "s": 180.0,
+       "e": 360.0
+      }
+     ],
+     "bend_lines": [],
+     "meta": {
+      "drive_on": "width",
+      "conn_side": "both",
+      "conn_role": "both",
+      "copy": 1
+     },
+     "item": {
+      "name": "OD2",
+      "width": 10.0,
+      "depth": 22.0,
+      "length": 8.0,
+      "diameter": 0.0,
+      "gauge": "24",
+      "gauge_table": "GALVANIZED",
+      "material": "galvanized",
+      "qty": 1,
+      "seam": "pittsburgh",
+      "end_a": "crimp",
+      "fitting": "Oval damper"
+     }
+    }
+   ],
+   "warnings": [
+    "FIRST ARTICLE / SCOPE: oval_damper cuts the sleeve with its shaft holes and the flat blade. No quadrant / operator hardware and no blade-to-shaft fastening are cut (none observed on any measured round damper blade); the shaft hole size and the minor-axis reading are placeholders to confirm on the first article.",
+    "VERIFY: the sleeve is 8\" long and the blade swings 9-7/8\" across the shaft - the open blade will stand out of the sleeve"
+   ],
+   "notes": [
+    "Oval damper 10x22: sleeve 8\" long (girth 55.4159\", seam Pittsburgh lock mid-flat)",
+    "Blade 9.875\" x 21.875\" oval plate (the oval less the 0.125\" blade clearance); shaft 0.625\" holes on the major axis at the middle of the sleeve (4\" from each end)."
+   ],
+   "dxf": "0\r\nSECTION\r\n2\r\nHEADER\r\n9\r\n$ACADVER\r\n1\r\nAC1009\r\n9\r\n$INSUNITS\r\n70\r\n1\r\n9\r\n$MEASUREMENT\r\n70\r\n0\r\n9\r\n$EXTMIN\r\n10\r\n0.000000\r\n20\r\n0.000000\r\n30\r\n0.0\r\n9\r\n$EXTMAX\r\n10\r\n68.540927\r\n20\r\n21.875000\r\n30\r\n0.0\r\n0\r\nENDSEC\r\n0\r\nSECTION\r\n2\r\nTABLES\r\n0\r\nTABLE\r\n2\r\nLAYER\r\n70\r\n3\r\n0\r\nLAYER\r\n2\r\nCUT\r\n70\r\n0\r\n62\r\n7\r\n6\r\nCONTINUOUS\r\n0\r\nLAYER\r\n2\r\nBEND\r\n70\r\n0\r\n62\r\n3\r\n6\r\nCONTINUOUS\r\n0\r\nLAYER\r\n2\r\nTEXT\r\n70\r\n0\r\n62\r\n2\r\n6\r\nCONTINUOUS\r\n0\r\nENDTAB\r\n0\r\nENDSEC\r\n0\r\nSECTION\r\n2\r\nENTITIES\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n0.000000\r\n20\r\n0.000000\r\n30\r\n0.0\r\n11\r\n1.000000\r\n21\r\n0.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n1.000000\r\n20\r\n0.000000\r\n30\r\n0.0\r\n11\r\n56.415927\r\n21\r\n0.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n56.415927\r\n20\r\n0.000000\r\n30\r\n0.0\r\n11\r\n56.665927\r\n21\r\n0.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n56.665927\r\n20\r\n0.000000\r\n30\r\n0.0\r\n11\r\n56.665927\r\n21\r\n8.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n56.665927\r\n20\r\n8.000000\r\n30\r\n0.0\r\n11\r\n56.415927\r\n21\r\n8.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n56.415927\r\n20\r\n8.000000\r\n30\r\n0.0\r\n11\r\n50.447927\r\n21\r\n8.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n50.447927\r\n20\r\n8.000000\r\n30\r\n0.0\r\n11\r\n50.415927\r\n21\r\n7.936000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n50.415927\r\n20\r\n7.936000\r\n30\r\n0.0\r\n11\r\n50.383927\r\n21\r\n8.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n50.383927\r\n20\r\n8.000000\r\n30\r\n0.0\r\n11\r\n34.739963\r\n21\r\n8.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n34.739963\r\n20\r\n8.000000\r\n30\r\n0.0\r\n11\r\n34.707963\r\n21\r\n7.936000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n34.707963\r\n20\r\n7.936000\r\n30\r\n0.0\r\n11\r\n34.675963\r\n21\r\n8.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n34.675963\r\n20\r\n8.000000\r\n30\r\n0.0\r\n11\r\n22.739963\r\n21\r\n8.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n22.739963\r\n20\r\n8.000000\r\n30\r\n0.0\r\n11\r\n22.707963\r\n21\r\n7.936000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n22.707963\r\n20\r\n7.936000\r\n30\r\n0.0\r\n11\r\n22.675963\r\n21\r\n8.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n22.675963\r\n20\r\n8.000000\r\n30\r\n0.0\r\n11\r\n7.032000\r\n21\r\n8.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n7.032000\r\n20\r\n8.000000\r\n30\r\n0.0\r\n11\r\n7.000000\r\n21\r\n7.936000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n7.000000\r\n20\r\n7.936000\r\n30\r\n0.0\r\n11\r\n6.968000\r\n21\r\n8.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n6.968000\r\n20\r\n8.000000\r\n30\r\n0.0\r\n11\r\n1.000000\r\n21\r\n8.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n1.000000\r\n20\r\n8.000000\r\n30\r\n0.0\r\n11\r\n0.000000\r\n21\r\n8.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n0.000000\r\n20\r\n8.000000\r\n30\r\n0.0\r\n11\r\n0.000000\r\n21\r\n0.000000\r\n31\r\n0.0\r\n0\r\nTEXT\r\n8\r\nTEXT\r\n10\r\n0.000000\r\n20\r\n-0.750000\r\n30\r\n0.0\r\n40\r\n0.250000\r\n1\r\nOD2 #1 SLEEVE\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n68.540927\r\n20\r\n4.937500\r\n30\r\n0.0\r\n11\r\n68.540927\r\n21\r\n16.937500\r\n31\r\n0.0\r\n0\r\nARC\r\n8\r\nCUT\r\n10\r\n63.603427\r\n20\r\n16.937500\r\n30\r\n0.0\r\n40\r\n4.937500\r\n50\r\n0.000000\r\n51\r\n180.000000\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n58.665927\r\n20\r\n16.937500\r\n30\r\n0.0\r\n11\r\n58.665927\r\n21\r\n4.937500\r\n31\r\n0.0\r\n0\r\nARC\r\n8\r\nCUT\r\n10\r\n63.603427\r\n20\r\n4.937500\r\n30\r\n0.0\r\n40\r\n4.937500\r\n50\r\n180.000000\r\n51\r\n0.000000\r\n0\r\nTEXT\r\n8\r\nTEXT\r\n10\r\n58.665927\r\n20\r\n-0.750000\r\n30\r\n0.0\r\n40\r\n0.250000\r\n1\r\nOD2 #1 BLADE\r\n0\r\nENDSEC\r\n0\r\nEOF\r\n"
+  },
+  {
+   "name": "OD3",
+   "blanks": [
+    {
+     "name": "OD3 #1 SLEEVE",
+     "closed": true,
+     "outline": [
+      {
+       "t": "L",
+       "a": [
+        -0.375,
+        -0.5
+       ],
+       "b": [
+        0.0,
+        -0.5
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        0.0,
+        -0.5
+       ],
+       "b": [
+        75.9822971502571,
+        -0.5
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        75.9822971502571,
+        -0.5
+       ],
+       "b": [
+        76.3572971502571,
+        -0.5
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        76.3572971502571,
+        -0.5
+       ],
+       "b": [
+        76.3572971502571,
+        17.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        76.3572971502571,
+        17.0
+       ],
+       "b": [
+        75.9822971502571,
+        17.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        75.9822971502571,
+        17.0
+       ],
+       "b": [
+        0.0,
+        17.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        0.0,
+        17.0
+       ],
+       "b": [
+        -0.375,
+        17.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        -0.375,
+        17.0
+       ],
+       "b": [
+        -0.375,
+        -0.5
+       ]
+      }
+     ],
+     "bend_lines": [],
+     "meta": {
+      "girth": 75.9822971502571,
+      "drive_on": "depth",
+      "conn_side": "both",
+      "conn_role": "both",
+      "copy": 1,
+      "girth_class": "BODY"
+     },
+     "item": {
+      "name": "OD3",
+      "width": 30.0,
+      "depth": 14.0,
+      "length": 16.0,
+      "diameter": 0.0,
+      "gauge": "24",
+      "gauge_table": "GALVANIZED",
+      "material": "galvanized",
+      "qty": 2,
+      "seam": "grooved",
+      "end_a": "hem_half",
+      "end_b": "flange_out",
+      "fitting": "Oval damper"
+     },
+     "holes": [
+      [
+       {
+        "t": "A",
+        "c": [
+         41.99114857512855,
+         8.0
+        ],
+        "r": 0.1875,
+        "s": 0.0,
+        "e": 360.0
+       }
+      ],
+      [
+       {
+        "t": "A",
+        "c": [
+         4.0,
+         8.0
+        ],
+        "r": 0.1875,
+        "s": 0.0,
+        "e": 360.0
+       }
+      ]
+     ]
+    },
+    {
+     "name": "OD3 #1 BLADE",
+     "closed": true,
+     "outline": [
+      {
+       "t": "L",
+       "a": [
+        -8.0,
+        -6.9375
+       ],
+       "b": [
+        8.0,
+        -6.9375
+       ]
+      },
+      {
+       "t": "A",
+       "c": [
+        8.0,
+        0.0
+       ],
+       "r": 6.9375,
+       "s": -90.0,
+       "e": 90.0
+      },
+      {
+       "t": "L",
+       "a": [
+        8.0,
+        6.9375
+       ],
+       "b": [
+        -8.0,
+        6.9375
+       ]
+      },
+      {
+       "t": "A",
+       "c": [
+        -8.0,
+        0.0
+       ],
+       "r": 6.9375,
+       "s": 90.0,
+       "e": 270.0
+      }
+     ],
+     "bend_lines": [],
+     "meta": {
+      "drive_on": "depth",
+      "conn_side": "both",
+      "conn_role": "both",
+      "copy": 1
+     },
+     "item": {
+      "name": "OD3",
+      "width": 30.0,
+      "depth": 14.0,
+      "length": 16.0,
+      "diameter": 0.0,
+      "gauge": "24",
+      "gauge_table": "GALVANIZED",
+      "material": "galvanized",
+      "qty": 2,
+      "seam": "grooved",
+      "end_a": "hem_half",
+      "end_b": "flange_out",
+      "fitting": "Oval damper"
+     }
+    },
+    {
+     "name": "OD3 #2 SLEEVE",
+     "closed": true,
+     "outline": [
+      {
+       "t": "L",
+       "a": [
+        -0.375,
+        -0.5
+       ],
+       "b": [
+        0.0,
+        -0.5
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        0.0,
+        -0.5
+       ],
+       "b": [
+        75.9822971502571,
+        -0.5
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        75.9822971502571,
+        -0.5
+       ],
+       "b": [
+        76.3572971502571,
+        -0.5
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        76.3572971502571,
+        -0.5
+       ],
+       "b": [
+        76.3572971502571,
+        17.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        76.3572971502571,
+        17.0
+       ],
+       "b": [
+        75.9822971502571,
+        17.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        75.9822971502571,
+        17.0
+       ],
+       "b": [
+        0.0,
+        17.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        0.0,
+        17.0
+       ],
+       "b": [
+        -0.375,
+        17.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        -0.375,
+        17.0
+       ],
+       "b": [
+        -0.375,
+        -0.5
+       ]
+      }
+     ],
+     "bend_lines": [],
+     "meta": {
+      "girth": 75.9822971502571,
+      "drive_on": "depth",
+      "conn_side": "both",
+      "conn_role": "both",
+      "copy": 2,
+      "girth_class": "BODY"
+     },
+     "item": {
+      "name": "OD3",
+      "width": 30.0,
+      "depth": 14.0,
+      "length": 16.0,
+      "diameter": 0.0,
+      "gauge": "24",
+      "gauge_table": "GALVANIZED",
+      "material": "galvanized",
+      "qty": 2,
+      "seam": "grooved",
+      "end_a": "hem_half",
+      "end_b": "flange_out",
+      "fitting": "Oval damper"
+     },
+     "holes": [
+      [
+       {
+        "t": "A",
+        "c": [
+         41.99114857512855,
+         8.0
+        ],
+        "r": 0.1875,
+        "s": 0.0,
+        "e": 360.0
+       }
+      ],
+      [
+       {
+        "t": "A",
+        "c": [
+         4.0,
+         8.0
+        ],
+        "r": 0.1875,
+        "s": 0.0,
+        "e": 360.0
+       }
+      ]
+     ]
+    },
+    {
+     "name": "OD3 #2 BLADE",
+     "closed": true,
+     "outline": [
+      {
+       "t": "L",
+       "a": [
+        -8.0,
+        -6.9375
+       ],
+       "b": [
+        8.0,
+        -6.9375
+       ]
+      },
+      {
+       "t": "A",
+       "c": [
+        8.0,
+        0.0
+       ],
+       "r": 6.9375,
+       "s": -90.0,
+       "e": 90.0
+      },
+      {
+       "t": "L",
+       "a": [
+        8.0,
+        6.9375
+       ],
+       "b": [
+        -8.0,
+        6.9375
+       ]
+      },
+      {
+       "t": "A",
+       "c": [
+        -8.0,
+        0.0
+       ],
+       "r": 6.9375,
+       "s": 90.0,
+       "e": 270.0
+      }
+     ],
+     "bend_lines": [],
+     "meta": {
+      "drive_on": "depth",
+      "conn_side": "both",
+      "conn_role": "both",
+      "copy": 2
+     },
+     "item": {
+      "name": "OD3",
+      "width": 30.0,
+      "depth": 14.0,
+      "length": 16.0,
+      "diameter": 0.0,
+      "gauge": "24",
+      "gauge_table": "GALVANIZED",
+      "material": "galvanized",
+      "qty": 2,
+      "seam": "grooved",
+      "end_a": "hem_half",
+      "end_b": "flange_out",
+      "fitting": "Oval damper"
+     }
+    }
+   ],
+   "warnings": [
+    "FIRST ARTICLE / SCOPE: oval_damper cuts the sleeve with its shaft holes and the flat blade. No quadrant / operator hardware and no blade-to-shaft fastening are cut (none observed on any measured round damper blade); the shaft hole size and the minor-axis reading are placeholders to confirm on the first article.",
+    "VERIFY: the sleeve is 16\" long and the blade swings 29-7/8\" across the shaft - the open blade will stand out of the sleeve"
+   ],
+   "notes": [
+    "Oval damper 30x14: sleeve 16\" long (girth 75.9823\", seam Grooved seam (round longitudinal) a quarter of the way along a flat so the shaft holes clear it)",
+    "Blade 29.875\" x 13.875\" oval plate (the oval less the 0.125\" blade clearance); shaft 0.375\" holes on the minor axis at the middle of the sleeve (8\" from each end)."
+   ],
+   "dxf": "0\r\nSECTION\r\n2\r\nHEADER\r\n9\r\n$ACADVER\r\n1\r\nAC1009\r\n9\r\n$INSUNITS\r\n70\r\n1\r\n9\r\n$MEASUREMENT\r\n70\r\n0\r\n9\r\n$EXTMIN\r\n10\r\n0.000000\r\n20\r\n0.000000\r\n30\r\n0.0\r\n9\r\n$EXTMAX\r\n10\r\n219.214594\r\n20\r\n17.500000\r\n30\r\n0.0\r\n0\r\nENDSEC\r\n0\r\nSECTION\r\n2\r\nTABLES\r\n0\r\nTABLE\r\n2\r\nLAYER\r\n70\r\n3\r\n0\r\nLAYER\r\n2\r\nCUT\r\n70\r\n0\r\n62\r\n7\r\n6\r\nCONTINUOUS\r\n0\r\nLAYER\r\n2\r\nBEND\r\n70\r\n0\r\n62\r\n3\r\n6\r\nCONTINUOUS\r\n0\r\nLAYER\r\n2\r\nTEXT\r\n70\r\n0\r\n62\r\n2\r\n6\r\nCONTINUOUS\r\n0\r\nENDTAB\r\n0\r\nENDSEC\r\n0\r\nSECTION\r\n2\r\nENTITIES\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n0.000000\r\n20\r\n0.000000\r\n30\r\n0.0\r\n11\r\n0.375000\r\n21\r\n0.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n0.375000\r\n20\r\n0.000000\r\n30\r\n0.0\r\n11\r\n76.357297\r\n21\r\n0.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n76.357297\r\n20\r\n0.000000\r\n30\r\n0.0\r\n11\r\n76.732297\r\n21\r\n0.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n76.732297\r\n20\r\n0.000000\r\n30\r\n0.0\r\n11\r\n76.732297\r\n21\r\n17.500000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n76.732297\r\n20\r\n17.500000\r\n30\r\n0.0\r\n11\r\n76.357297\r\n21\r\n17.500000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n76.357297\r\n20\r\n17.500000\r\n30\r\n0.0\r\n11\r\n0.375000\r\n21\r\n17.500000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n0.375000\r\n20\r\n17.500000\r\n30\r\n0.0\r\n11\r\n0.000000\r\n21\r\n17.500000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n0.000000\r\n20\r\n17.500000\r\n30\r\n0.0\r\n11\r\n0.000000\r\n21\r\n0.000000\r\n31\r\n0.0\r\n0\r\nTEXT\r\n8\r\nTEXT\r\n10\r\n0.000000\r\n20\r\n-0.750000\r\n30\r\n0.0\r\n40\r\n0.250000\r\n1\r\nOD3 #1 SLEEVE\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n85.669797\r\n20\r\n0.000000\r\n30\r\n0.0\r\n11\r\n101.669797\r\n21\r\n0.000000\r\n31\r\n0.0\r\n0\r\nARC\r\n8\r\nCUT\r\n10\r\n101.669797\r\n20\r\n6.937500\r\n30\r\n0.0\r\n40\r\n6.937500\r\n50\r\n270.000000\r\n51\r\n90.000000\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n101.669797\r\n20\r\n13.875000\r\n30\r\n0.0\r\n11\r\n85.669797\r\n21\r\n13.875000\r\n31\r\n0.0\r\n0\r\nARC\r\n8\r\nCUT\r\n10\r\n85.669797\r\n20\r\n6.937500\r\n30\r\n0.0\r\n40\r\n6.937500\r\n50\r\n90.000000\r\n51\r\n270.000000\r\n0\r\nTEXT\r\n8\r\nTEXT\r\n10\r\n78.732297\r\n20\r\n-0.750000\r\n30\r\n0.0\r\n40\r\n0.250000\r\n1\r\nOD3 #1 BLADE\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n110.607297\r\n20\r\n0.000000\r\n30\r\n0.0\r\n11\r\n110.982297\r\n21\r\n0.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n110.982297\r\n20\r\n0.000000\r\n30\r\n0.0\r\n11\r\n186.964594\r\n21\r\n0.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n186.964594\r\n20\r\n0.000000\r\n30\r\n0.0\r\n11\r\n187.339594\r\n21\r\n0.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n187.339594\r\n20\r\n0.000000\r\n30\r\n0.0\r\n11\r\n187.339594\r\n21\r\n17.500000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n187.339594\r\n20\r\n17.500000\r\n30\r\n0.0\r\n11\r\n186.964594\r\n21\r\n17.500000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n186.964594\r\n20\r\n17.500000\r\n30\r\n0.0\r\n11\r\n110.982297\r\n21\r\n17.500000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n110.982297\r\n20\r\n17.500000\r\n30\r\n0.0\r\n11\r\n110.607297\r\n21\r\n17.500000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n110.607297\r\n20\r\n17.500000\r\n30\r\n0.0\r\n11\r\n110.607297\r\n21\r\n0.000000\r\n31\r\n0.0\r\n0\r\nTEXT\r\n8\r\nTEXT\r\n10\r\n110.607297\r\n20\r\n-0.750000\r\n30\r\n0.0\r\n40\r\n0.250000\r\n1\r\nOD3 #2 SLEEVE\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n196.277094\r\n20\r\n0.000000\r\n30\r\n0.0\r\n11\r\n212.277094\r\n21\r\n0.000000\r\n31\r\n0.0\r\n0\r\nARC\r\n8\r\nCUT\r\n10\r\n212.277094\r\n20\r\n6.937500\r\n30\r\n0.0\r\n40\r\n6.937500\r\n50\r\n270.000000\r\n51\r\n90.000000\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n212.277094\r\n20\r\n13.875000\r\n30\r\n0.0\r\n11\r\n196.277094\r\n21\r\n13.875000\r\n31\r\n0.0\r\n0\r\nARC\r\n8\r\nCUT\r\n10\r\n196.277094\r\n20\r\n6.937500\r\n30\r\n0.0\r\n40\r\n6.937500\r\n50\r\n90.000000\r\n51\r\n270.000000\r\n0\r\nTEXT\r\n8\r\nTEXT\r\n10\r\n189.339594\r\n20\r\n-0.750000\r\n30\r\n0.0\r\n40\r\n0.250000\r\n1\r\nOD3 #2 BLADE\r\n0\r\nENDSEC\r\n0\r\nEOF\r\n"
+  },
+  {
+   "name": "OD4",
+   "blanks": [
+    {
+     "name": "OD4 #1 SLEEVE",
+     "closed": true,
+     "outline": [
+      {
+       "t": "L",
+       "a": [
+        0.0,
+        0.0
+       ],
+       "b": [
+        11.968,
+        0.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        11.968,
+        0.0
+       ],
+       "b": [
+        12.0,
+        0.064
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        12.0,
+        0.064
+       ],
+       "b": [
+        12.032,
+        0.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        12.032,
+        0.0
+       ],
+       "b": [
+        33.95914857512855,
+        0.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        33.95914857512855,
+        0.0
+       ],
+       "b": [
+        33.99114857512855,
+        0.064
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        33.99114857512855,
+        0.064
+       ],
+       "b": [
+        34.023148575128545,
+        0.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        34.023148575128545,
+        0.0
+       ],
+       "b": [
+        49.95914857512855,
+        0.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        49.95914857512855,
+        0.0
+       ],
+       "b": [
+        49.99114857512855,
+        0.064
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        49.99114857512855,
+        0.064
+       ],
+       "b": [
+        50.023148575128545,
+        0.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        50.023148575128545,
+        0.0
+       ],
+       "b": [
+        71.9502971502571,
+        0.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        71.9502971502571,
+        0.0
+       ],
+       "b": [
+        71.9822971502571,
+        0.064
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        71.9822971502571,
+        0.064
+       ],
+       "b": [
+        72.0142971502571,
+        0.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        72.0142971502571,
+        0.0
+       ],
+       "b": [
+        75.9822971502571,
+        0.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        75.9822971502571,
+        0.0
+       ],
+       "b": [
+        75.9822971502571,
+        32.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        75.9822971502571,
+        32.0
+       ],
+       "b": [
+        72.0142971502571,
+        32.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        72.0142971502571,
+        32.0
+       ],
+       "b": [
+        71.9822971502571,
+        31.936
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        71.9822971502571,
+        31.936
+       ],
+       "b": [
+        71.9502971502571,
+        32.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        71.9502971502571,
+        32.0
+       ],
+       "b": [
+        50.023148575128545,
+        32.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        50.023148575128545,
+        32.0
+       ],
+       "b": [
+        49.99114857512855,
+        31.936
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        49.99114857512855,
+        31.936
+       ],
+       "b": [
+        49.95914857512855,
+        32.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        49.95914857512855,
+        32.0
+       ],
+       "b": [
+        34.023148575128545,
+        32.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        34.023148575128545,
+        32.0
+       ],
+       "b": [
+        33.99114857512855,
+        31.936
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        33.99114857512855,
+        31.936
+       ],
+       "b": [
+        33.95914857512855,
+        32.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        33.95914857512855,
+        32.0
+       ],
+       "b": [
+        12.032,
+        32.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        12.032,
+        32.0
+       ],
+       "b": [
+        12.0,
+        31.936
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        12.0,
+        31.936
+       ],
+       "b": [
+        11.968,
+        32.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        11.968,
+        32.0
+       ],
+       "b": [
+        0.0,
+        32.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        0.0,
+        32.0
+       ],
+       "b": [
+        0.0,
+        0.0
+       ]
+      }
+     ],
+     "bend_lines": [],
+     "meta": {
+      "girth": 75.9822971502571,
+      "drive_on": "width",
+      "conn_side": "both",
+      "conn_role": "both",
+      "copy": 1,
+      "girth_class": "BODY"
+     },
+     "item": {
+      "name": "OD4",
+      "width": 14.0,
+      "depth": 30.0,
+      "length": 32.0,
+      "diameter": 0.0,
+      "gauge": "24",
+      "gauge_table": "GALVANIZED",
+      "material": "galvanized",
+      "qty": 1,
+      "seam": "butt_weld",
+      "fitting": "Oval damper"
+     },
+     "holes": [
+      [
+       {
+        "t": "A",
+        "c": [
+         41.99114857512855,
+         16.0
+        ],
+        "r": 0.25,
+        "s": 0.0,
+        "e": 360.0
+       }
+      ],
+      [
+       {
+        "t": "A",
+        "c": [
+         4.0,
+         16.0
+        ],
+        "r": 0.25,
+        "s": 0.0,
+        "e": 360.0
+       }
+      ]
+     ]
+    },
+    {
+     "name": "OD4 #1 BLADE",
+     "closed": true,
+     "outline": [
+      {
+       "t": "L",
+       "a": [
+        6.9375,
+        -8.0
+       ],
+       "b": [
+        6.9375,
+        8.0
+       ]
+      },
+      {
+       "t": "A",
+       "c": [
+        0.0,
+        8.0
+       ],
+       "r": 6.9375,
+       "s": 0.0,
+       "e": 180.0
+      },
+      {
+       "t": "L",
+       "a": [
+        -6.9375,
+        8.0
+       ],
+       "b": [
+        -6.9375,
+        -8.0
+       ]
+      },
+      {
+       "t": "A",
+       "c": [
+        0.0,
+        -8.0
+       ],
+       "r": 6.9375,
+       "s": 180.0,
+       "e": 360.0
+      }
+     ],
+     "bend_lines": [],
+     "meta": {
+      "drive_on": "width",
+      "conn_side": "both",
+      "conn_role": "both",
+      "copy": 1
+     },
+     "item": {
+      "name": "OD4",
+      "width": 14.0,
+      "depth": 30.0,
+      "length": 32.0,
+      "diameter": 0.0,
+      "gauge": "24",
+      "gauge_table": "GALVANIZED",
+      "material": "galvanized",
+      "qty": 1,
+      "seam": "butt_weld",
+      "fitting": "Oval damper"
+     }
+    }
+   ],
+   "warnings": [
+    "FIRST ARTICLE / SCOPE: oval_damper cuts the sleeve with its shaft holes and the flat blade. No quadrant / operator hardware and no blade-to-shaft fastening are cut (none observed on any measured round damper blade); the shaft hole size and the minor-axis reading are placeholders to confirm on the first article."
+   ],
+   "notes": [
+    "Oval damper 14x30: sleeve 32\" long (girth 75.9823\", seam Butt weld a quarter of the way along a flat so the shaft holes clear it)",
+    "Blade 13.875\" x 29.875\" oval plate (the oval less the 0.125\" blade clearance); shaft 0.5\" holes on the minor axis at the middle of the sleeve (16\" from each end)."
+   ],
+   "dxf": "0\r\nSECTION\r\n2\r\nHEADER\r\n9\r\n$ACADVER\r\n1\r\nAC1009\r\n9\r\n$INSUNITS\r\n70\r\n1\r\n9\r\n$MEASUREMENT\r\n70\r\n0\r\n9\r\n$EXTMIN\r\n10\r\n0.000000\r\n20\r\n0.000000\r\n30\r\n0.0\r\n9\r\n$EXTMAX\r\n10\r\n91.857297\r\n20\r\n32.000000\r\n30\r\n0.0\r\n0\r\nENDSEC\r\n0\r\nSECTION\r\n2\r\nTABLES\r\n0\r\nTABLE\r\n2\r\nLAYER\r\n70\r\n3\r\n0\r\nLAYER\r\n2\r\nCUT\r\n70\r\n0\r\n62\r\n7\r\n6\r\nCONTINUOUS\r\n0\r\nLAYER\r\n2\r\nBEND\r\n70\r\n0\r\n62\r\n3\r\n6\r\nCONTINUOUS\r\n0\r\nLAYER\r\n2\r\nTEXT\r\n70\r\n0\r\n62\r\n2\r\n6\r\nCONTINUOUS\r\n0\r\nENDTAB\r\n0\r\nENDSEC\r\n0\r\nSECTION\r\n2\r\nENTITIES\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n0.000000\r\n20\r\n0.000000\r\n30\r\n0.0\r\n11\r\n11.968000\r\n21\r\n0.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n11.968000\r\n20\r\n0.000000\r\n30\r\n0.0\r\n11\r\n12.000000\r\n21\r\n0.064000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n12.000000\r\n20\r\n0.064000\r\n30\r\n0.0\r\n11\r\n12.032000\r\n21\r\n0.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n12.032000\r\n20\r\n0.000000\r\n30\r\n0.0\r\n11\r\n33.959149\r\n21\r\n0.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n33.959149\r\n20\r\n0.000000\r\n30\r\n0.0\r\n11\r\n33.991149\r\n21\r\n0.064000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n33.991149\r\n20\r\n0.064000\r\n30\r\n0.0\r\n11\r\n34.023149\r\n21\r\n0.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n34.023149\r\n20\r\n0.000000\r\n30\r\n0.0\r\n11\r\n49.959149\r\n21\r\n0.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n49.959149\r\n20\r\n0.000000\r\n30\r\n0.0\r\n11\r\n49.991149\r\n21\r\n0.064000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n49.991149\r\n20\r\n0.064000\r\n30\r\n0.0\r\n11\r\n50.023149\r\n21\r\n0.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n50.023149\r\n20\r\n0.000000\r\n30\r\n0.0\r\n11\r\n71.950297\r\n21\r\n0.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n71.950297\r\n20\r\n0.000000\r\n30\r\n0.0\r\n11\r\n71.982297\r\n21\r\n0.064000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n71.982297\r\n20\r\n0.064000\r\n30\r\n0.0\r\n11\r\n72.014297\r\n21\r\n0.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n72.014297\r\n20\r\n0.000000\r\n30\r\n0.0\r\n11\r\n75.982297\r\n21\r\n0.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n75.982297\r\n20\r\n0.000000\r\n30\r\n0.0\r\n11\r\n75.982297\r\n21\r\n32.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n75.982297\r\n20\r\n32.000000\r\n30\r\n0.0\r\n11\r\n72.014297\r\n21\r\n32.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n72.014297\r\n20\r\n32.000000\r\n30\r\n0.0\r\n11\r\n71.982297\r\n21\r\n31.936000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n71.982297\r\n20\r\n31.936000\r\n30\r\n0.0\r\n11\r\n71.950297\r\n21\r\n32.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n71.950297\r\n20\r\n32.000000\r\n30\r\n0.0\r\n11\r\n50.023149\r\n21\r\n32.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n50.023149\r\n20\r\n32.000000\r\n30\r\n0.0\r\n11\r\n49.991149\r\n21\r\n31.936000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n49.991149\r\n20\r\n31.936000\r\n30\r\n0.0\r\n11\r\n49.959149\r\n21\r\n32.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n49.959149\r\n20\r\n32.000000\r\n30\r\n0.0\r\n11\r\n34.023149\r\n21\r\n32.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n34.023149\r\n20\r\n32.000000\r\n30\r\n0.0\r\n11\r\n33.991149\r\n21\r\n31.936000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n33.991149\r\n20\r\n31.936000\r\n30\r\n0.0\r\n11\r\n33.959149\r\n21\r\n32.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n33.959149\r\n20\r\n32.000000\r\n30\r\n0.0\r\n11\r\n12.032000\r\n21\r\n32.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n12.032000\r\n20\r\n32.000000\r\n30\r\n0.0\r\n11\r\n12.000000\r\n21\r\n31.936000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n12.000000\r\n20\r\n31.936000\r\n30\r\n0.0\r\n11\r\n11.968000\r\n21\r\n32.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n11.968000\r\n20\r\n32.000000\r\n30\r\n0.0\r\n11\r\n0.000000\r\n21\r\n32.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n0.000000\r\n20\r\n32.000000\r\n30\r\n0.0\r\n11\r\n0.000000\r\n21\r\n0.000000\r\n31\r\n0.0\r\n0\r\nTEXT\r\n8\r\nTEXT\r\n10\r\n0.000000\r\n20\r\n-0.750000\r\n30\r\n0.0\r\n40\r\n0.250000\r\n1\r\nOD4 #1 SLEEVE\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n91.857297\r\n20\r\n6.937500\r\n30\r\n0.0\r\n11\r\n91.857297\r\n21\r\n22.937500\r\n31\r\n0.0\r\n0\r\nARC\r\n8\r\nCUT\r\n10\r\n84.919797\r\n20\r\n22.937500\r\n30\r\n0.0\r\n40\r\n6.937500\r\n50\r\n0.000000\r\n51\r\n180.000000\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n77.982297\r\n20\r\n22.937500\r\n30\r\n0.0\r\n11\r\n77.982297\r\n21\r\n6.937500\r\n31\r\n0.0\r\n0\r\nARC\r\n8\r\nCUT\r\n10\r\n84.919797\r\n20\r\n6.937500\r\n30\r\n0.0\r\n40\r\n6.937500\r\n50\r\n180.000000\r\n51\r\n0.000000\r\n0\r\nTEXT\r\n8\r\nTEXT\r\n10\r\n77.982297\r\n20\r\n-0.750000\r\n30\r\n0.0\r\n40\r\n0.250000\r\n1\r\nOD4 #1 BLADE\r\n0\r\nENDSEC\r\n0\r\nEOF\r\n"
+  },
+  {
+   "name": "OD5",
+   "error": "JobError",
+   "message": "OD5: width 14\" and depth 14\" are equal - that is a round: use the round damper"
+  },
+  {
+   "name": "OD6",
+   "error": "JobError",
+   "message": "OD6: shaft_dia 1/2\": the shaft hole sits 1/4\" from the sleeve seam (it needs 1/2\") - the flat is too short to keep the seam clear of a minor-axis hole; use a smaller shaft, shaft_axis major, or a larger oval"
+  },
+  {
+   "name": "OD7",
+   "error": "JobError",
+   "message": "OD7: length 1/2\" is too short for a 1/2\" shaft hole at its middle (needs 1\") - make the sleeve longer or the shaft smaller"
+  },
+  {
+   "name": "OD8",
+   "error": "JobError",
+   "message": "OD8: shaft_axis 'diagonal': say minor (the shaft across the short dimension) or major"
+  },
+  {
+   "name": "OD9",
+   "error": "JobError",
+   "message": "OD9: shaft_dia 0\" must be more than 0\""
+  },
+  {
+   "name": "OD10",
+   "error": "JobError",
+   "message": "OD10: the blade (oval less the 1/8\" blade clearance) would be 0\" x 1/16\" - make the oval bigger than the clearance"
+  },
+  {
+   "name": "OD11",
+   "error": "JobError",
+   "message": "OD11: length is needed - length is the sleeve; the blade is cut to the oval"
+  },
+  {
+   "name": "OD12",
+   "error": "JobError",
+   "message": "OD12: shaft_dia 'thick' is not a number"
+  }
+ ]
+}

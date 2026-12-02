@@ -1,0 +1,83 @@
+{
+ "job": "SG-5",
+ "items": [
+  {
+   "name": "R-01",
+   "blanks": [
+    {
+     "name": "R-01 #1 BLANK",
+     "closed": true,
+     "outline": [
+      {
+       "t": "L",
+       "a": [
+        0,
+        0
+       ],
+       "b": [
+        300.0,
+        0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        300.0,
+        0
+       ],
+       "b": [
+        300.0,
+        70.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        300.0,
+        70.0
+       ],
+       "b": [
+        0,
+        70.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        0,
+        70.0
+       ],
+       "b": [
+        0,
+        0
+       ]
+      }
+     ],
+     "bend_lines": [],
+     "meta": {
+      "copy": 1
+     },
+     "item": {
+      "name": "R-01",
+      "width": 70.0,
+      "depth": 0.0,
+      "length": 300.0,
+      "gauge": "24",
+      "gauge_table": "GALVANIZED",
+      "material": "galvanized",
+      "seam": "none",
+      "qty": 1,
+      "end_a": "raw",
+      "end_b": "raw",
+      "fitting": "Blank"
+     }
+    }
+   ],
+   "warnings": []
+  }
+ ],
+ "run": {
+  "error": "StockError",
+  "message": "R-01: a piece is bigger than the stock and segmenting (cut in half) cannot cut it - cut in half still does not fit - choose MULTIPLE SHEETS"
+ }
+}

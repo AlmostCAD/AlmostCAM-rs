@@ -1,0 +1,11 @@
+{"job": "T-1500", "run": {"skip_failed": true}, "items": [
+ {"type": "round_collar", "name": "RC1", "diameter": 10, "qty": 2},
+ {"type": "round_coupling", "name": "RC2", "diameter": 12, "length": 6},
+ {"type": "round_cap", "name": "RC3", "diameter": 14, "fit_params": {"ring_width": 1.5}},
+ {"type": "cone_reducer", "name": "RC4", "length": 10, "fit_params": {"dia": 14, "dia2": 10}},
+ {"type": "rect_to_oval", "name": "RC5", "width": 20, "depth": 10, "width2": 18, "depth2": 8, "length": 10},
+ {"type": "round_tee", "name": "RC6", "fit_params": {"dia": 6, "dia2": 10}},
+ {"type": "oval_tap", "name": "RC7", "width": 24, "depth": 12, "fit_params": {"dia": 8}},
+ {"type": "shoe_tap", "name": "RC8", "fit_params": {"dia": 6, "trunk_dia": 14, "straight_extra": 3}},
+ {"type": "cone_reducer", "name": "RC9", "length": 2, "fit_params": {"dia": 24, "dia2": 4}}
+]}

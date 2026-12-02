@@ -1,0 +1,12 @@
+{"job": "G2-35", "dxf": true, "notes": true,
+ "standards": {"ends": {"s_and_drive": {"allow": 1.125}, "tdc": {"design_inset": 1.0}}},
+ "items": [
+  {"type": "radius_elbow_angled_front", "name": "AF1", "width": 16, "depth": 10, "fit_params": {"throat": 6, "end_angle_deg": 20}},
+  {"type": "radius_elbow_angled_front", "name": "AF2", "width": 20, "depth": 12, "fit_params": {"throat": 4, "end_angle_deg": -15, "angle": 60, "throat_leg": 3}},
+  {"type": "radius_elbow_angled_front", "name": "AF3", "width": 14, "depth": 10, "end_a": "tdc", "end_b": "raw", "fit_params": {"throat": 0, "heel_radius": 16, "end_angle_deg": 30, "throat_leg": 4}},
+  {"type": "radius_elbow_angled_front", "name": "AF4", "width": 14, "depth": 8, "seam": "butt_weld", "qty": 2, "fit_params": {"throat": 5, "end_angle_deg": 10}},
+  {"type": "radius_elbow_angled_front", "name": "AF5", "width": 14, "depth": 8, "fit_params": {"throat": 5, "end_angle_deg": 70}},
+  {"type": "radius_elbow_angled_front", "name": "AF6", "width": 14, "depth": 8, "fit_params": {"throat": 5}},
+  {"type": "radius_elbow_angled_front", "name": "AF7", "width": 14, "depth": 8, "fit_params": {"throat": 5, "heel_radius": 4, "end_angle_deg": 5}},
+  {"type": "radius_elbow_angled_front", "name": "AF8", "width": 14, "depth": 8, "fit_params": {"throat": 5, "heel_radius": 22, "end_angle_deg": 5}}
+ ]}

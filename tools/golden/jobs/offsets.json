@@ -1,0 +1,23 @@
+{"job": "T-500", "dxf": true, "items": [
+ {"type": "transition_rect", "name": "O1", "width": 20, "depth": 12, "length": 16, "offset_y": 3},
+ {"type": "transition_rect", "name": "O2", "width": 24, "depth": 10, "length": 14, "offset_x": 4, "qty": 2},
+ {"type": "transition_rect", "name": "O3", "width": 18, "depth": 14, "length": 12, "offset_y": -2.5, "gauge": "20"},
+ {"type": "transition_rect", "name": "O4", "width": 20, "depth": 12, "length": 8, "offset_y": 60},
+ {"type": "transition_rect", "name": "O5", "width": 20, "depth": 12, "length": 6, "offset_y": 3},
+ {"type": "transition_rect", "name": "O6", "width": 20, "depth": 12, "length": 16, "offset_y": 3, "piece_construction": "four_piece"},
+ {"type": "transition_rect", "name": "O7", "width": 20, "depth": 12, "width2": 16, "length": 16, "offset_y": 3, "piece_construction": "panels_cheeks"},
+ {"type": "transition_rect", "name": "O8", "width": 16, "depth": 16, "length": 20, "offset_x": -6, "end_a": "tdf", "end_b": "s_and_drive"},
+ {"type": "transition_rect", "name": "O9", "width": 20, "depth": 12, "length": 10, "offset_y": 12},
+ {"type": "ogee_offset", "name": "G1", "width": 16, "depth": 10, "length": 24, "offset_y": 6},
+ {"type": "ogee_offset", "name": "G2", "width": 14, "depth": 20, "length": 30, "offset_x": -5, "seam": "butt_weld", "qty": 2},
+ {"type": "ogee_offset", "name": "G3", "width": 16, "depth": 10, "length": 24, "offset_y": 6, "seam": "butt_weld", "end_a": "flange_out", "end_b": "flange_in", "end_a_flange": 0.75},
+ {"type": "ogee_offset", "name": "G4", "width": 16, "depth": 10, "length": 20, "offset_y": 4, "seam": "lg_pittsburgh", "end_a": "tdc", "end_b": "tdf"},
+ {"type": "ogee_offset", "name": "G5", "width": 16, "depth": 30, "length": 10, "offset_y": 2},
+ {"type": "ogee_offset", "name": "G6", "width": 16, "depth": 10, "length": 24, "offset_y": 6, "offset_x": 2},
+ {"type": "ogee_offset", "name": "G7", "width": 16, "depth": 10, "length": 24, "offset": 5, "end_a": "raw", "end_b": "hem_half"},
+ {"type": "offset_pinwheel", "name": "P1", "width": 20, "depth": 12, "length": 30, "fit_params": {"offset": 4}},
+ {"type": "offset_pinwheel", "name": "P2", "width": 20, "depth": 12, "length": 30, "fit_params": {"offset": 15, "offset_axis": "y"}, "end_a": "tdc"},
+ {"type": "offset_pinwheel", "name": "P3", "width": 20, "depth": 12, "length": 30, "fit_params": {"offset": 4}, "end_a": "s_and_drive"},
+ {"type": "offset_pinwheel", "name": "P4", "width": 20, "depth": 12, "length": 30, "fit_params": {"offset": 0}},
+ {"type": "offset_pinwheel", "name": "P5", "width": 24, "depth": 24, "length": 18, "fit_params": {"offset": 2.5}, "qty": 2}
+]}

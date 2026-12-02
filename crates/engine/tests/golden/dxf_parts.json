@@ -1,0 +1,779 @@
+{
+ "job": "T-550",
+ "items": [
+  {
+   "name": "X1",
+   "blanks": [
+    {
+     "name": "X1 #1 CUSTOM PART",
+     "closed": true,
+     "outline": [
+      {
+       "t": "L",
+       "a": [
+        0.0,
+        0.0
+       ],
+       "b": [
+        0.0,
+        12.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        0.0,
+        12.0
+       ],
+       "b": [
+        20.0,
+        12.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        20.0,
+        12.0
+       ],
+       "b": [
+        20.0,
+        0.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        20.0,
+        0.0
+       ],
+       "b": [
+        0.0,
+        0.0
+       ]
+      }
+     ],
+     "bend_lines": [],
+     "meta": {
+      "copy": 1
+     },
+     "item": {
+      "name": "X1",
+      "width": 20.0,
+      "depth": 12.0,
+      "length": 0.0,
+      "gauge": "24",
+      "gauge_table": "GALVANIZED",
+      "material": "galvanized",
+      "seam": "none",
+      "qty": 1,
+      "end_a": "raw",
+      "end_b": "raw",
+      "fitting": "CUSTOM PART"
+     }
+    }
+   ],
+   "warnings": [
+    "FIRST ARTICLE: a custom part is cut exactly as drawn in the DXF - no allowances, notches or bend deductions are added; check the size of the first piece against the drawing"
+   ],
+   "dxf": "0\r\nSECTION\r\n2\r\nHEADER\r\n9\r\n$ACADVER\r\n1\r\nAC1009\r\n9\r\n$INSUNITS\r\n70\r\n1\r\n9\r\n$MEASUREMENT\r\n70\r\n0\r\n9\r\n$EXTMIN\r\n10\r\n0.000000\r\n20\r\n0.000000\r\n30\r\n0.0\r\n9\r\n$EXTMAX\r\n10\r\n20.000000\r\n20\r\n12.000000\r\n30\r\n0.0\r\n0\r\nENDSEC\r\n0\r\nSECTION\r\n2\r\nTABLES\r\n0\r\nTABLE\r\n2\r\nLAYER\r\n70\r\n3\r\n0\r\nLAYER\r\n2\r\nCUT\r\n70\r\n0\r\n62\r\n7\r\n6\r\nCONTINUOUS\r\n0\r\nLAYER\r\n2\r\nBEND\r\n70\r\n0\r\n62\r\n3\r\n6\r\nCONTINUOUS\r\n0\r\nLAYER\r\n2\r\nTEXT\r\n70\r\n0\r\n62\r\n2\r\n6\r\nCONTINUOUS\r\n0\r\nENDTAB\r\n0\r\nENDSEC\r\n0\r\nSECTION\r\n2\r\nENTITIES\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n0.000000\r\n20\r\n0.000000\r\n30\r\n0.0\r\n11\r\n0.000000\r\n21\r\n12.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n0.000000\r\n20\r\n12.000000\r\n30\r\n0.0\r\n11\r\n20.000000\r\n21\r\n12.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n20.000000\r\n20\r\n12.000000\r\n30\r\n0.0\r\n11\r\n20.000000\r\n21\r\n0.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n20.000000\r\n20\r\n0.000000\r\n30\r\n0.0\r\n11\r\n0.000000\r\n21\r\n0.000000\r\n31\r\n0.0\r\n0\r\nTEXT\r\n8\r\nTEXT\r\n10\r\n0.000000\r\n20\r\n-0.750000\r\n30\r\n0.0\r\n40\r\n0.250000\r\n1\r\nX1 #1 CUSTOM PART\r\n0\r\nENDSEC\r\n0\r\nEOF\r\n"
+  },
+  {
+   "name": "X2",
+   "blanks": [
+    {
+     "name": "BRACKET #1 CUSTOM PART",
+     "closed": true,
+     "outline": [
+      {
+       "t": "L",
+       "a": [
+        0.0,
+        0.0
+       ],
+       "b": [
+        0.0,
+        8.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        0.0,
+        8.0
+       ],
+       "b": [
+        10.0,
+        8.0
+       ]
+      },
+      {
+       "t": "A",
+       "c": [
+        10.0,
+        4.0
+       ],
+       "r": 4.0,
+       "s": 90.0,
+       "e": -90.0
+      },
+      {
+       "t": "L",
+       "a": [
+        10.0,
+        0.0
+       ],
+       "b": [
+        0.0,
+        0.0
+       ]
+      }
+     ],
+     "bend_lines": [],
+     "meta": {
+      "copy": 1
+     },
+     "item": {
+      "name": "X2",
+      "width": 14.0,
+      "depth": 8.0,
+      "length": 0.0,
+      "gauge": "24",
+      "gauge_table": "GALVANIZED",
+      "material": "galvanized",
+      "seam": "none",
+      "qty": 2,
+      "end_a": "raw",
+      "end_b": "raw",
+      "fitting": "CUSTOM PART"
+     },
+     "holes": [
+      [
+       {
+        "t": "A",
+        "c": [
+         4.0,
+         4.0
+        ],
+        "r": 1.5,
+        "s": 0.0,
+        "e": 360.0
+       }
+      ],
+      [
+       {
+        "t": "L",
+        "a": [
+         9.0,
+         3.0
+        ],
+        "b": [
+         11.0,
+         3.0
+        ]
+       },
+       {
+        "t": "L",
+        "a": [
+         11.0,
+         3.0
+        ],
+        "b": [
+         11.0,
+         5.0
+        ]
+       },
+       {
+        "t": "L",
+        "a": [
+         11.0,
+         5.0
+        ],
+        "b": [
+         9.0,
+         5.0
+        ]
+       },
+       {
+        "t": "L",
+        "a": [
+         9.0,
+         5.0
+        ],
+        "b": [
+         9.0,
+         3.0
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "name": "BRACKET #2 CUSTOM PART",
+     "closed": true,
+     "outline": [
+      {
+       "t": "L",
+       "a": [
+        0.0,
+        0.0
+       ],
+       "b": [
+        0.0,
+        8.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        0.0,
+        8.0
+       ],
+       "b": [
+        10.0,
+        8.0
+       ]
+      },
+      {
+       "t": "A",
+       "c": [
+        10.0,
+        4.0
+       ],
+       "r": 4.0,
+       "s": 90.0,
+       "e": -90.0
+      },
+      {
+       "t": "L",
+       "a": [
+        10.0,
+        0.0
+       ],
+       "b": [
+        0.0,
+        0.0
+       ]
+      }
+     ],
+     "bend_lines": [],
+     "meta": {
+      "copy": 2
+     },
+     "item": {
+      "name": "X2",
+      "width": 14.0,
+      "depth": 8.0,
+      "length": 0.0,
+      "gauge": "24",
+      "gauge_table": "GALVANIZED",
+      "material": "galvanized",
+      "seam": "none",
+      "qty": 2,
+      "end_a": "raw",
+      "end_b": "raw",
+      "fitting": "CUSTOM PART"
+     },
+     "holes": [
+      [
+       {
+        "t": "A",
+        "c": [
+         4.0,
+         4.0
+        ],
+        "r": 1.5,
+        "s": 0.0,
+        "e": 360.0
+       }
+      ],
+      [
+       {
+        "t": "L",
+        "a": [
+         9.0,
+         3.0
+        ],
+        "b": [
+         11.0,
+         3.0
+        ]
+       },
+       {
+        "t": "L",
+        "a": [
+         11.0,
+         3.0
+        ],
+        "b": [
+         11.0,
+         5.0
+        ]
+       },
+       {
+        "t": "L",
+        "a": [
+         11.0,
+         5.0
+        ],
+        "b": [
+         9.0,
+         5.0
+        ]
+       },
+       {
+        "t": "L",
+        "a": [
+         9.0,
+         5.0
+        ],
+        "b": [
+         9.0,
+         3.0
+        ]
+       }
+      ]
+     ]
+    }
+   ],
+   "warnings": [
+    "FIRST ARTICLE: a custom part is cut exactly as drawn in the DXF - no allowances, notches or bend deductions are added; check the size of the first piece against the drawing"
+   ],
+   "dxf": "0\r\nSECTION\r\n2\r\nHEADER\r\n9\r\n$ACADVER\r\n1\r\nAC1009\r\n9\r\n$INSUNITS\r\n70\r\n1\r\n9\r\n$MEASUREMENT\r\n70\r\n0\r\n9\r\n$EXTMIN\r\n10\r\n0.000000\r\n20\r\n0.000000\r\n30\r\n0.0\r\n9\r\n$EXTMAX\r\n10\r\n30.000000\r\n20\r\n8.000000\r\n30\r\n0.0\r\n0\r\nENDSEC\r\n0\r\nSECTION\r\n2\r\nTABLES\r\n0\r\nTABLE\r\n2\r\nLAYER\r\n70\r\n3\r\n0\r\nLAYER\r\n2\r\nCUT\r\n70\r\n0\r\n62\r\n7\r\n6\r\nCONTINUOUS\r\n0\r\nLAYER\r\n2\r\nBEND\r\n70\r\n0\r\n62\r\n3\r\n6\r\nCONTINUOUS\r\n0\r\nLAYER\r\n2\r\nTEXT\r\n70\r\n0\r\n62\r\n2\r\n6\r\nCONTINUOUS\r\n0\r\nENDTAB\r\n0\r\nENDSEC\r\n0\r\nSECTION\r\n2\r\nENTITIES\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n0.000000\r\n20\r\n0.000000\r\n30\r\n0.0\r\n11\r\n0.000000\r\n21\r\n8.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n0.000000\r\n20\r\n8.000000\r\n30\r\n0.0\r\n11\r\n10.000000\r\n21\r\n8.000000\r\n31\r\n0.0\r\n0\r\nARC\r\n8\r\nCUT\r\n10\r\n10.000000\r\n20\r\n4.000000\r\n30\r\n0.0\r\n40\r\n4.000000\r\n50\r\n270.000000\r\n51\r\n90.000000\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n10.000000\r\n20\r\n0.000000\r\n30\r\n0.0\r\n11\r\n0.000000\r\n21\r\n0.000000\r\n31\r\n0.0\r\n0\r\nTEXT\r\n8\r\nTEXT\r\n10\r\n0.000000\r\n20\r\n-0.750000\r\n30\r\n0.0\r\n40\r\n0.250000\r\n1\r\nBRACKET #1 CUSTOM PART\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n16.000000\r\n20\r\n0.000000\r\n30\r\n0.0\r\n11\r\n16.000000\r\n21\r\n8.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n16.000000\r\n20\r\n8.000000\r\n30\r\n0.0\r\n11\r\n26.000000\r\n21\r\n8.000000\r\n31\r\n0.0\r\n0\r\nARC\r\n8\r\nCUT\r\n10\r\n26.000000\r\n20\r\n4.000000\r\n30\r\n0.0\r\n40\r\n4.000000\r\n50\r\n270.000000\r\n51\r\n90.000000\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n26.000000\r\n20\r\n0.000000\r\n30\r\n0.0\r\n11\r\n16.000000\r\n21\r\n0.000000\r\n31\r\n0.0\r\n0\r\nTEXT\r\n8\r\nTEXT\r\n10\r\n16.000000\r\n20\r\n-0.750000\r\n30\r\n0.0\r\n40\r\n0.250000\r\n1\r\nBRACKET #2 CUSTOM PART\r\n0\r\nENDSEC\r\n0\r\nEOF\r\n"
+  },
+  {
+   "name": "X3",
+   "blanks": [
+    {
+     "name": "X3 #1 CUSTOM PART",
+     "closed": true,
+     "outline": [
+      {
+       "t": "L",
+       "a": [
+        12.0,
+        0.0
+       ],
+       "b": [
+        0.0,
+        0.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        0.0,
+        0.0
+       ],
+       "b": [
+        0.0,
+        6.0
+       ]
+      },
+      {
+       "t": "A",
+       "c": [
+        6.0,
+        6.0
+       ],
+       "r": 6.0,
+       "s": 180.0,
+       "e": 0.0
+      },
+      {
+       "t": "L",
+       "a": [
+        12.0,
+        6.0
+       ],
+       "b": [
+        12.0,
+        0.0
+       ]
+      }
+     ],
+     "bend_lines": [],
+     "meta": {
+      "copy": 1
+     },
+     "item": {
+      "name": "X3",
+      "width": 12.0,
+      "depth": 12.0,
+      "length": 0.0,
+      "gauge": "24",
+      "gauge_table": "GALVANIZED",
+      "material": "galvanized",
+      "seam": "none",
+      "qty": 1,
+      "end_a": "raw",
+      "end_b": "raw",
+      "fitting": "CUSTOM PART"
+     },
+     "holes": [
+      [
+       {
+        "t": "A",
+        "c": [
+         6.0,
+         5.0
+        ],
+        "r": 2.0,
+        "s": -180.0,
+        "e": 180.0
+       }
+      ]
+     ]
+    }
+   ],
+   "warnings": [
+    "FIRST ARTICLE: a custom part is cut exactly as drawn in the DXF - no allowances, notches or bend deductions are added; check the size of the first piece against the drawing"
+   ],
+   "dxf": "0\r\nSECTION\r\n2\r\nHEADER\r\n9\r\n$ACADVER\r\n1\r\nAC1009\r\n9\r\n$INSUNITS\r\n70\r\n1\r\n9\r\n$MEASUREMENT\r\n70\r\n0\r\n9\r\n$EXTMIN\r\n10\r\n0.000000\r\n20\r\n0.000000\r\n30\r\n0.0\r\n9\r\n$EXTMAX\r\n10\r\n12.000000\r\n20\r\n12.000000\r\n30\r\n0.0\r\n0\r\nENDSEC\r\n0\r\nSECTION\r\n2\r\nTABLES\r\n0\r\nTABLE\r\n2\r\nLAYER\r\n70\r\n3\r\n0\r\nLAYER\r\n2\r\nCUT\r\n70\r\n0\r\n62\r\n7\r\n6\r\nCONTINUOUS\r\n0\r\nLAYER\r\n2\r\nBEND\r\n70\r\n0\r\n62\r\n3\r\n6\r\nCONTINUOUS\r\n0\r\nLAYER\r\n2\r\nTEXT\r\n70\r\n0\r\n62\r\n2\r\n6\r\nCONTINUOUS\r\n0\r\nENDTAB\r\n0\r\nENDSEC\r\n0\r\nSECTION\r\n2\r\nENTITIES\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n12.000000\r\n20\r\n0.000000\r\n30\r\n0.0\r\n11\r\n0.000000\r\n21\r\n0.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n0.000000\r\n20\r\n0.000000\r\n30\r\n0.0\r\n11\r\n0.000000\r\n21\r\n6.000000\r\n31\r\n0.0\r\n0\r\nARC\r\n8\r\nCUT\r\n10\r\n6.000000\r\n20\r\n6.000000\r\n30\r\n0.0\r\n40\r\n6.000000\r\n50\r\n0.000000\r\n51\r\n180.000000\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n12.000000\r\n20\r\n6.000000\r\n30\r\n0.0\r\n11\r\n12.000000\r\n21\r\n0.000000\r\n31\r\n0.0\r\n0\r\nTEXT\r\n8\r\nTEXT\r\n10\r\n0.000000\r\n20\r\n-0.750000\r\n30\r\n0.0\r\n40\r\n0.250000\r\n1\r\nX3 #1 CUSTOM PART\r\n0\r\nENDSEC\r\n0\r\nEOF\r\n"
+  },
+  {
+   "name": "X4",
+   "blanks": [
+    {
+     "name": "X4 #1 CUSTOM PART",
+     "closed": true,
+     "outline": [
+      {
+       "t": "A",
+       "c": [
+        5.0,
+        5.0
+       ],
+       "r": 5.0,
+       "s": 360.0,
+       "e": 0.0
+      }
+     ],
+     "bend_lines": [],
+     "meta": {
+      "copy": 1
+     },
+     "item": {
+      "name": "X4",
+      "width": 10.0,
+      "depth": 10.0,
+      "length": 0.0,
+      "gauge": "24",
+      "gauge_table": "GALVANIZED",
+      "material": "galvanized",
+      "seam": "none",
+      "qty": 1,
+      "end_a": "raw",
+      "end_b": "raw",
+      "fitting": "CUSTOM PART"
+     },
+     "holes": [
+      [
+       {
+        "t": "A",
+        "c": [
+         5.0,
+         5.0
+        ],
+        "r": 1.5,
+        "s": 0.0,
+        "e": 360.0
+       }
+      ]
+     ]
+    }
+   ],
+   "warnings": [
+    "FIRST ARTICLE: a custom part is cut exactly as drawn in the DXF - no allowances, notches or bend deductions are added; check the size of the first piece against the drawing"
+   ],
+   "dxf": "0\r\nSECTION\r\n2\r\nHEADER\r\n9\r\n$ACADVER\r\n1\r\nAC1009\r\n9\r\n$INSUNITS\r\n70\r\n1\r\n9\r\n$MEASUREMENT\r\n70\r\n0\r\n9\r\n$EXTMIN\r\n10\r\n0.000000\r\n20\r\n0.000000\r\n30\r\n0.0\r\n9\r\n$EXTMAX\r\n10\r\n10.000000\r\n20\r\n10.000000\r\n30\r\n0.0\r\n0\r\nENDSEC\r\n0\r\nSECTION\r\n2\r\nTABLES\r\n0\r\nTABLE\r\n2\r\nLAYER\r\n70\r\n3\r\n0\r\nLAYER\r\n2\r\nCUT\r\n70\r\n0\r\n62\r\n7\r\n6\r\nCONTINUOUS\r\n0\r\nLAYER\r\n2\r\nBEND\r\n70\r\n0\r\n62\r\n3\r\n6\r\nCONTINUOUS\r\n0\r\nLAYER\r\n2\r\nTEXT\r\n70\r\n0\r\n62\r\n2\r\n6\r\nCONTINUOUS\r\n0\r\nENDTAB\r\n0\r\nENDSEC\r\n0\r\nSECTION\r\n2\r\nENTITIES\r\n0\r\nCIRCLE\r\n8\r\nCUT\r\n10\r\n5.000000\r\n20\r\n5.000000\r\n30\r\n0.0\r\n40\r\n5.000000\r\n0\r\nTEXT\r\n8\r\nTEXT\r\n10\r\n0.000000\r\n20\r\n-0.750000\r\n30\r\n0.0\r\n40\r\n0.250000\r\n1\r\nX4 #1 CUSTOM PART\r\n0\r\nENDSEC\r\n0\r\nEOF\r\n"
+  },
+  {
+   "name": "X5",
+   "blanks": [
+    {
+     "name": "X5 #1 CUSTOM PART",
+     "closed": true,
+     "outline": [
+      {
+       "t": "L",
+       "a": [
+        7.347880794884119e-16,
+        6.0
+       ],
+       "b": [
+        0.0,
+        6.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        0.0,
+        6.0
+       ],
+       "b": [
+        12.0,
+        12.0
+       ]
+      },
+      {
+       "t": "A",
+       "c": [
+        12.0,
+        6.0
+       ],
+       "r": 6.0,
+       "s": -270.0,
+       "e": -90.0
+      },
+      {
+       "t": "L",
+       "a": [
+        12.0,
+        0.0
+       ],
+       "b": [
+        7.347880794884119e-16,
+        6.0
+       ]
+      }
+     ],
+     "bend_lines": [],
+     "meta": {
+      "copy": 1
+     },
+     "item": {
+      "name": "X5",
+      "width": 12.0,
+      "depth": 12.0,
+      "length": 0.0,
+      "gauge": "24",
+      "gauge_table": "GALVANIZED",
+      "material": "galvanized",
+      "seam": "none",
+      "qty": 1,
+      "end_a": "raw",
+      "end_b": "raw",
+      "fitting": "CUSTOM PART"
+     }
+    }
+   ],
+   "warnings": [
+    "FIRST ARTICLE: a custom part is cut exactly as drawn in the DXF - no allowances, notches or bend deductions are added; check the size of the first piece against the drawing",
+    "VERIFY: at these sizes the CUSTOM PART cut crosses itself (near x 7.20, y 9.60 on the flat) - the torch will cut through the crossing; check the part before cutting, or change the sizes or the connectors and seams"
+   ],
+   "dxf": "0\r\nSECTION\r\n2\r\nHEADER\r\n9\r\n$ACADVER\r\n1\r\nAC1009\r\n9\r\n$INSUNITS\r\n70\r\n1\r\n9\r\n$MEASUREMENT\r\n70\r\n0\r\n9\r\n$EXTMIN\r\n10\r\n0.000000\r\n20\r\n0.000000\r\n30\r\n0.0\r\n9\r\n$EXTMAX\r\n10\r\n12.000000\r\n20\r\n12.000000\r\n30\r\n0.0\r\n0\r\nENDSEC\r\n0\r\nSECTION\r\n2\r\nTABLES\r\n0\r\nTABLE\r\n2\r\nLAYER\r\n70\r\n3\r\n0\r\nLAYER\r\n2\r\nCUT\r\n70\r\n0\r\n62\r\n7\r\n6\r\nCONTINUOUS\r\n0\r\nLAYER\r\n2\r\nBEND\r\n70\r\n0\r\n62\r\n3\r\n6\r\nCONTINUOUS\r\n0\r\nLAYER\r\n2\r\nTEXT\r\n70\r\n0\r\n62\r\n2\r\n6\r\nCONTINUOUS\r\n0\r\nENDTAB\r\n0\r\nENDSEC\r\n0\r\nSECTION\r\n2\r\nENTITIES\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n0.000000\r\n20\r\n6.000000\r\n30\r\n0.0\r\n11\r\n0.000000\r\n21\r\n6.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n0.000000\r\n20\r\n6.000000\r\n30\r\n0.0\r\n11\r\n12.000000\r\n21\r\n12.000000\r\n31\r\n0.0\r\n0\r\nARC\r\n8\r\nCUT\r\n10\r\n12.000000\r\n20\r\n6.000000\r\n30\r\n0.0\r\n40\r\n6.000000\r\n50\r\n90.000000\r\n51\r\n270.000000\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n12.000000\r\n20\r\n0.000000\r\n30\r\n0.0\r\n11\r\n0.000000\r\n21\r\n6.000000\r\n31\r\n0.0\r\n0\r\nTEXT\r\n8\r\nTEXT\r\n10\r\n0.000000\r\n20\r\n-0.750000\r\n30\r\n0.0\r\n40\r\n0.250000\r\n1\r\nX5 #1 CUSTOM PART\r\n0\r\nENDSEC\r\n0\r\nEOF\r\n"
+  },
+  {
+   "name": "X6",
+   "blanks": [
+    {
+     "name": "X6 #1 CUSTOM PART",
+     "closed": true,
+     "outline": [
+      {
+       "t": "L",
+       "a": [
+        0.0,
+        0.0
+       ],
+       "b": [
+        0.0,
+        5.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        0.0,
+        5.0
+       ],
+       "b": [
+        10.0,
+        5.1
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        10.0,
+        5.1
+       ],
+       "b": [
+        10.0,
+        0.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        10.0,
+        0.0
+       ],
+       "b": [
+        0.0,
+        0.0
+       ]
+      }
+     ],
+     "bend_lines": [],
+     "meta": {
+      "copy": 1
+     },
+     "item": {
+      "name": "X6",
+      "width": 10.0,
+      "depth": 5.1,
+      "length": 0.0,
+      "gauge": "24",
+      "gauge_table": "GALVANIZED",
+      "material": "galvanized",
+      "seam": "none",
+      "qty": 1,
+      "end_a": "raw",
+      "end_b": "raw",
+      "fitting": "CUSTOM PART"
+     }
+    }
+   ],
+   "warnings": [
+    "FIRST ARTICLE: a custom part is cut exactly as drawn in the DXF - no allowances, notches or bend deductions are added; check the size of the first piece against the drawing"
+   ],
+   "dxf": "0\r\nSECTION\r\n2\r\nHEADER\r\n9\r\n$ACADVER\r\n1\r\nAC1009\r\n9\r\n$INSUNITS\r\n70\r\n1\r\n9\r\n$MEASUREMENT\r\n70\r\n0\r\n9\r\n$EXTMIN\r\n10\r\n0.000000\r\n20\r\n0.000000\r\n30\r\n0.0\r\n9\r\n$EXTMAX\r\n10\r\n10.000000\r\n20\r\n5.100000\r\n30\r\n0.0\r\n0\r\nENDSEC\r\n0\r\nSECTION\r\n2\r\nTABLES\r\n0\r\nTABLE\r\n2\r\nLAYER\r\n70\r\n3\r\n0\r\nLAYER\r\n2\r\nCUT\r\n70\r\n0\r\n62\r\n7\r\n6\r\nCONTINUOUS\r\n0\r\nLAYER\r\n2\r\nBEND\r\n70\r\n0\r\n62\r\n3\r\n6\r\nCONTINUOUS\r\n0\r\nLAYER\r\n2\r\nTEXT\r\n70\r\n0\r\n62\r\n2\r\n6\r\nCONTINUOUS\r\n0\r\nENDTAB\r\n0\r\nENDSEC\r\n0\r\nSECTION\r\n2\r\nENTITIES\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n0.000000\r\n20\r\n0.000000\r\n30\r\n0.0\r\n11\r\n0.000000\r\n21\r\n5.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n0.000000\r\n20\r\n5.000000\r\n30\r\n0.0\r\n11\r\n10.000000\r\n21\r\n5.100000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n10.000000\r\n20\r\n5.100000\r\n30\r\n0.0\r\n11\r\n10.000000\r\n21\r\n0.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n10.000000\r\n20\r\n0.000000\r\n30\r\n0.0\r\n11\r\n0.000000\r\n21\r\n0.000000\r\n31\r\n0.0\r\n0\r\nTEXT\r\n8\r\nTEXT\r\n10\r\n0.000000\r\n20\r\n-0.750000\r\n30\r\n0.0\r\n40\r\n0.250000\r\n1\r\nX6 #1 CUSTOM PART\r\n0\r\nENDSEC\r\n0\r\nEOF\r\n"
+  },
+  {
+   "name": "X7",
+   "error": "JobError",
+   "message": "X7: the custom part has no outline - load a DXF file that holds one closed shape"
+  },
+  {
+   "name": "X8",
+   "error": "JobError",
+   "message": "X8: the outline carries a piece that is not a line, an arc or a circle: ['Q', 0, 0]"
+  },
+  {
+   "name": "X9",
+   "blanks": [
+    {
+     "name": "X9 #1 CUSTOM PART",
+     "closed": true,
+     "outline": [
+      {
+       "t": "L",
+       "a": [
+        0.0,
+        0.0
+       ],
+       "b": [
+        0.0,
+        10.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        0.0,
+        10.0
+       ],
+       "b": [
+        20.0,
+        10.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        20.0,
+        10.0
+       ],
+       "b": [
+        20.0,
+        0.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        20.0,
+        0.0
+       ],
+       "b": [
+        0.0,
+        0.0
+       ]
+      }
+     ],
+     "bend_lines": [],
+     "meta": {
+      "copy": 1
+     },
+     "item": {
+      "name": "X9",
+      "width": 20.0,
+      "depth": 10.0,
+      "length": 0.0,
+      "gauge": "24",
+      "gauge_table": "GALVANIZED",
+      "material": "galvanized",
+      "seam": "none",
+      "qty": 1,
+      "end_a": "raw",
+      "end_b": "raw",
+      "fitting": "CUSTOM PART"
+     },
+     "holes": [
+      [
+       {
+        "t": "L",
+        "a": [
+         7.5,
+         3.5
+        ],
+        "b": [
+         12.5,
+         3.5
+        ]
+       },
+       {
+        "t": "A",
+        "c": [
+         12.5,
+         5.0
+        ],
+        "r": 1.5,
+        "s": -90.0,
+        "e": 90.0
+       },
+       {
+        "t": "L",
+        "a": [
+         12.5,
+         6.5
+        ],
+        "b": [
+         7.5,
+         6.5
+        ]
+       },
+       {
+        "t": "A",
+        "c": [
+         7.5,
+         5.0
+        ],
+        "r": 1.5,
+        "s": 90.0,
+        "e": 270.0
+       }
+      ]
+     ]
+    }
+   ],
+   "warnings": [
+    "FIRST ARTICLE: a custom part is cut exactly as drawn in the DXF - no allowances, notches or bend deductions are added; check the size of the first piece against the drawing"
+   ],
+   "dxf": "0\r\nSECTION\r\n2\r\nHEADER\r\n9\r\n$ACADVER\r\n1\r\nAC1009\r\n9\r\n$INSUNITS\r\n70\r\n1\r\n9\r\n$MEASUREMENT\r\n70\r\n0\r\n9\r\n$EXTMIN\r\n10\r\n0.000000\r\n20\r\n0.000000\r\n30\r\n0.0\r\n9\r\n$EXTMAX\r\n10\r\n20.000000\r\n20\r\n10.000000\r\n30\r\n0.0\r\n0\r\nENDSEC\r\n0\r\nSECTION\r\n2\r\nTABLES\r\n0\r\nTABLE\r\n2\r\nLAYER\r\n70\r\n3\r\n0\r\nLAYER\r\n2\r\nCUT\r\n70\r\n0\r\n62\r\n7\r\n6\r\nCONTINUOUS\r\n0\r\nLAYER\r\n2\r\nBEND\r\n70\r\n0\r\n62\r\n3\r\n6\r\nCONTINUOUS\r\n0\r\nLAYER\r\n2\r\nTEXT\r\n70\r\n0\r\n62\r\n2\r\n6\r\nCONTINUOUS\r\n0\r\nENDTAB\r\n0\r\nENDSEC\r\n0\r\nSECTION\r\n2\r\nENTITIES\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n0.000000\r\n20\r\n0.000000\r\n30\r\n0.0\r\n11\r\n0.000000\r\n21\r\n10.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n0.000000\r\n20\r\n10.000000\r\n30\r\n0.0\r\n11\r\n20.000000\r\n21\r\n10.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n20.000000\r\n20\r\n10.000000\r\n30\r\n0.0\r\n11\r\n20.000000\r\n21\r\n0.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n20.000000\r\n20\r\n0.000000\r\n30\r\n0.0\r\n11\r\n0.000000\r\n21\r\n0.000000\r\n31\r\n0.0\r\n0\r\nTEXT\r\n8\r\nTEXT\r\n10\r\n0.000000\r\n20\r\n-0.750000\r\n30\r\n0.0\r\n40\r\n0.250000\r\n1\r\nX9 #1 CUSTOM PART\r\n0\r\nENDSEC\r\n0\r\nEOF\r\n"
+  }
+ ]
+}

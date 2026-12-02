@@ -1,0 +1,7 @@
+{"job": "SG-2", "segmenting": {"method": "multi"}, "run": {"skip_failed": true},
+ "standards": {"segmenting": {"size": {"22": [40, 80]}, "max_cuts": 4}},
+ "items": [
+  {"type": "blank", "name": "M-01", "width": 100, "length": 200, "gauge": "24"},
+  {"type": "blank", "name": "M-02", "width": 50, "length": 150, "gauge": "22"},
+  {"type": "blank", "name": "M-03", "width": 30, "length": 900, "gauge": "24"}
+ ]}

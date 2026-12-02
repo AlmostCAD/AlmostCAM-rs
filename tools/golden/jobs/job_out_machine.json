@@ -1,0 +1,7 @@
+{"job": "ML-2", "proj": "Made-up Line", "machine": "plasma-b", "stock": "line", "port_standards": true,
+ "write_job": {"skip_failed": true, "date": "11/30/2026", "generated": "2026-11-30T17:05:09.500000+00:00"},
+ "standards": {"company": {"name": "Sample Sheet Metal Co"}},
+ "items": [
+  {"type": "straight_rect", "name": "L-01", "width": 20, "depth": 12, "length": 48, "construction": "two_L", "gauge": "24", "qty": 3},
+  {"type": "radius_elbow", "name": "L-02", "width": 12, "depth": 8, "gauge": "24", "fit_params": {"throat": 4, "angle": 45}}
+ ]}

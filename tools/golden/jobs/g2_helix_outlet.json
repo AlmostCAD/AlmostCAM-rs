@@ -1,0 +1,8 @@
+{"job": "G2-11", "dxf": true, "notes": true,
+ "items": [
+  {"type": "helix_outlet", "name": "HX1", "fit_params": {"main_dia": 20, "dia": 8}},
+  {"type": "helix_outlet", "name": "HX2", "length": 40, "fit_params": {"main_dia": 18, "dia": 6, "angle": 60, "side": "right", "position": 16}},
+  {"type": "helix_outlet", "name": "HX3", "qty": 2, "fit_params": {"main_dia": 24, "branch_shape": "box", "branch_width": 10, "branch_depth": 6}},
+  {"type": "helix_outlet", "name": "HX4", "fit_params": {"main_shape": "oval", "main_dia": 20, "dia": 8}},
+  {"type": "helix_outlet", "name": "HX5", "fit_params": {"main_dia": 12, "dia": 6, "angle": 3}}
+ ]}

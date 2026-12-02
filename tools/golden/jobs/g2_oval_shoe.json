@@ -1,0 +1,8 @@
+{"job": "G2-5", "dxf": true, "notes": true,
+ "items": [
+  {"type": "oval_shoe", "name": "OS1", "fit_params": {"main_w": 30, "main_d": 12, "dia": 8}},
+  {"type": "oval_shoe", "name": "OS2", "length": 36, "fit_params": {"main_w": 28, "main_d": 10, "dia": 6, "double": "yes", "position": 14, "shoe_lead": 2.5, "shoe_height": 3, "straight": 3}},
+  {"type": "oval_shoe", "name": "OS3", "width": 32, "depth": 14, "qty": 2, "fit_params": {"dia": 10, "branch_end": "s_and_drive"}},
+  {"type": "oval_shoe", "name": "OS4", "fit_params": {"main_w": 16, "main_d": 12, "dia": 8}},
+  {"type": "oval_shoe", "name": "OS5", "fit_params": {"main_w": 30, "main_d": 12}}
+ ]}

@@ -1,0 +1,7 @@
+{"job": "PA-1", "machine": "plasma-a", "run": {},
+ "items": [
+  {"type": "straight_rect", "name": "A-01", "width": 20, "depth": 12, "length": 48, "construction": "two_L", "gauge": "24"},
+  {"type": "radius_elbow", "name": "A-02", "width": 16, "depth": 10, "gauge": "24", "fit_params": {"throat": 6, "angle": 90}},
+  {"type": "blank", "name": "A-03", "width": 20, "length": 30, "gauge": "22", "cutouts": [
+    {"shape": "circle", "x": 6, "y": 8, "dia": 4}, {"shape": "obround", "x": 18, "y": 10, "w": 8, "h": 2}]}
+ ]}

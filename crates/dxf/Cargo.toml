@@ -1,0 +1,18 @@
+[package]
+name = "almostcam-dxf"
+description = "DXF R12 out of AlmostCAM's flat patterns: plain LINE / ARC / CIRCLE entities, true arcs, inches"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+rust-version.workspace = true
+publish.workspace = true
+
+[lints]
+workspace = true
+
+[dependencies]
+almostcam-engine = { workspace = true }
+serde_json = { workspace = true }
+
+[dev-dependencies]
+almostcam-golden = { workspace = true }

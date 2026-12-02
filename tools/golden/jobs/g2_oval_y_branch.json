@@ -1,0 +1,14 @@
+{"job": "G2-14", "dxf": true, "notes": true,
+ "items": [
+  {"type": "oval_y_branch", "name": "OY1", "width": 24, "depth": 10, "fit_params": {"angle_left": 30}},
+  {"type": "oval_y_branch", "name": "OY2", "width": 28, "depth": 12, "length": 22, "end_b": "s_and_drive", "fit_params": {"width_left": 14, "depth_left": 10, "dia_right": 10, "angle_left": 30, "angle_right": 35}},
+  {"type": "oval_y_branch", "name": "OY3", "width": 24, "depth": 10, "qty": 2, "fit_params": {"angle_left": 30, "construction": "straight", "trunk": 2}},
+  {"type": "oval_y_branch", "name": "OY4", "width": 24, "depth": 10, "fit_params": {"width_left": 10, "depth_left": 10, "angle_left": 30}},
+  {"type": "oval_y_branch", "name": "OY5", "width": 10, "depth": 10, "fit_params": {"angle_left": 30}},
+  {"type": "oval_y_branch", "name": "OY6", "width": 24, "depth": 10, "fit_params": {"angle_left": 30, "construction": "gusset"}},
+  {"type": "oval_y_branch", "name": "OY7", "width": 24, "depth": 10, "fit_params": {"width_left": 6, "depth_left": 8, "angle_left": 30}},
+  {"type": "oval_y_branch", "name": "OY8", "width": 24, "depth": 10, "fit_params": {"width_left": 0, "angle_left": 30}},
+  {"type": "oval_y_branch", "name": "OY9", "depth": 10, "fit_params": {"angle_left": 30}},
+  {"type": "oval_y_branch", "name": "OY10", "width": 24, "depth": 10, "fit_params": {"dia_left": -4, "angle_left": 30}},
+  {"type": "oval_y_branch", "name": "OY11", "width": 24, "depth": 10, "fit_params": {"angle_left": "x"}}
+ ]}

@@ -1,0 +1,11 @@
+{"job": "GC-1", "proj": "Made-up Depot", "gauge": "24",
+ "geometry": {"skip_failed": true},
+ "fillers": {"on": true, "parts": [{"name": "TAB", "item": {"type": "blank", "width": 2, "length": 3}, "max": 4}]},
+ "items": [
+  {"type": "straight_rect", "name": "G-01", "width": 18, "depth": 10, "length": 48, "construction": "two_L", "drawing": "M-101", "floor": "2", "qty": 2},
+  {"type": "radius_elbow", "name": "G-02", "width": 14, "depth": 8, "fit_params": {"throat": 5, "angle": 60}, "system": "AHU-1", "change_order": "CO-3"},
+  {"type": "blank", "name": "G-03", "width": 16, "length": 20, "drawing": "M-102", "cutouts": [
+    {"shape": "circle", "x": 5, "y": 6, "dia": 3}, {"shape": "rect", "x": 12, "y": 8, "w": 4, "h": 3}]},
+  {"type": "cone", "name": "G-04", "width": 10},
+  {"type": "round_collar", "name": "G-05", "diameter": 8, "location": "3 / EF-2"}
+ ]}

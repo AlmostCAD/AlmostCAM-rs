@@ -1,0 +1,6 @@
+{"job": "T-953", "gauge": "20", "nest": true, "standards": {"cam": {"nest_true_shape": 0}}, "items": [
+ {"type": "straight_rect", "name": "P1", "width": 18, "depth": 10, "length": 40, "qty": 3},
+ {"type": "radius_elbow", "name": "P2", "width": 14, "depth": 10, "fit_params": {"throat": 6, "angle": 90}},
+ {"type": "transition_rect", "name": "P3", "width": 30, "depth": 14, "width2": 20, "depth2": 14, "length": 16, "end_a": "tdc", "end_b": "tdf"},
+ {"type": "cross_rect", "name": "P4", "width": 24, "depth": 14, "length": 30, "fit_params": {"branch_width": 10, "branch_depth": 8, "branch_length": 8}}
+]}

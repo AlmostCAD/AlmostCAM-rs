@@ -1,0 +1,1214 @@
+{
+ "job": "T-992",
+ "items": [
+  {
+   "name": "D1",
+   "blanks": [
+    {
+     "name": "D1 #1 BODY",
+     "closed": true,
+     "outline": [
+      {
+       "t": "L",
+       "a": [
+        0.0,
+        0.0
+       ],
+       "b": [
+        49.25,
+        0.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        49.25,
+        0.0
+       ],
+       "b": [
+        49.25,
+        21.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        49.25,
+        21.0
+       ],
+       "b": [
+        0.0,
+        21.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        0.0,
+        21.0
+       ],
+       "b": [
+        0.0,
+        0.0
+       ]
+      }
+     ],
+     "bend_lines": [
+      [
+       11.0,
+       0.0,
+       11.0,
+       21.0
+      ],
+      [
+       25.0,
+       0.0,
+       25.0,
+       21.0
+      ],
+      [
+       35.0,
+       0.0,
+       35.0,
+       21.0
+      ]
+     ],
+     "meta": {
+      "girth": 49.25,
+      "height": 21.0,
+      "drive_on": "depth",
+      "conn_side": "both",
+      "conn_role": "both",
+      "copy": 1,
+      "seam_gender": "female+male"
+     },
+     "item": {
+      "name": "D1",
+      "width": 14.0,
+      "depth": 10.0,
+      "length": 20.0,
+      "gauge": "24",
+      "gauge_table": "GALVANIZED",
+      "material": "galvanized",
+      "seam": "pittsburgh",
+      "qty": 1,
+      "end_a": "s_and_drive",
+      "end_b": "s_and_drive",
+      "fitting": "Rect tee"
+     },
+     "seam_kinds": [
+      "plain",
+      "pocket",
+      "tab"
+     ],
+     "holes": [
+      [
+       {
+        "t": "L",
+        "a": [
+         14.0,
+         7.5
+        ],
+        "b": [
+         22.0,
+         7.5
+        ]
+       },
+       {
+        "t": "L",
+        "a": [
+         22.0,
+         7.5
+        ],
+        "b": [
+         22.0,
+         13.5
+        ]
+       },
+       {
+        "t": "L",
+        "a": [
+         22.0,
+         13.5
+        ],
+        "b": [
+         14.0,
+         13.5
+        ]
+       },
+       {
+        "t": "L",
+        "a": [
+         14.0,
+         13.5
+        ],
+        "b": [
+         14.0,
+         7.5
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "name": "D1 #1 BRANCH",
+     "closed": true,
+     "outline": [
+      {
+       "t": "L",
+       "a": [
+        0.0,
+        0.0
+       ],
+       "b": [
+        29.25,
+        0.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        29.25,
+        0.0
+       ],
+       "b": [
+        29.25,
+        6.75
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        29.25,
+        6.75
+       ],
+       "b": [
+        0.0,
+        6.75
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        0.0,
+        6.75
+       ],
+       "b": [
+        0.0,
+        0.0
+       ]
+      }
+     ],
+     "bend_lines": [
+      [
+       9.0,
+       0.0,
+       9.0,
+       6.75
+      ],
+      [
+       15.0,
+       0.0,
+       15.0,
+       6.75
+      ],
+      [
+       23.0,
+       0.0,
+       23.0,
+       6.75
+      ]
+     ],
+     "meta": {
+      "girth": 29.25,
+      "height": 6.75,
+      "drive_on": "depth",
+      "conn_side": "both",
+      "conn_role": "both",
+      "copy": 1,
+      "seam_gender": "female+male"
+     },
+     "item": {
+      "name": "D1",
+      "width": 14.0,
+      "depth": 10.0,
+      "length": 20.0,
+      "gauge": "24",
+      "gauge_table": "GALVANIZED",
+      "material": "galvanized",
+      "seam": "pittsburgh",
+      "qty": 1,
+      "end_a": "s_and_drive",
+      "end_b": "s_and_drive",
+      "fitting": "Rect tee"
+     },
+     "seam_kinds": [
+      "pocket",
+      "tab"
+     ]
+    }
+   ],
+   "warnings": [
+    "unverified shop standard: seams.pittsburgh (Pittsburgh lock)",
+    "unverified shop standard: ends.s_and_drive (Slip & Drive)",
+    "unverified shop standard: ends.s_and_drive (Slip & Drive)",
+    "VERIFY: limited reference data. There is no reference cut-metal geometry for any tee/cross/wye/pants. The branch-to-body male-tab/female-pocket convention is INFERRED by analogy to the radius elbow's construction-standard sect.4.2 cheek/wrapper rule \u2014 not measured. First-article this fitting before cutting."
+   ]
+  },
+  {
+   "name": "D2",
+   "blanks": [
+    {
+     "name": "D2 #1 CHK1",
+     "closed": true,
+     "outline": [
+      {
+       "t": "L",
+       "a": [
+        23.169155597835243,
+        1.1250738526581265
+       ],
+       "b": [
+        23.149524630940086,
+        0.5629165124598852
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        23.149524630940086,
+        0.5629165124598852
+       ],
+       "b": [
+        22.824524630940086,
+        0.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        22.824524630940086,
+        0.0
+       ],
+       "b": [
+        7.5137865647304,
+        0.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        7.5137865647304,
+        0.0
+       ],
+       "b": [
+        7.1887865647304,
+        0.5629165124598852
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        7.1887865647304,
+        0.5629165124598852
+       ],
+       "b": [
+        7.169155597835243,
+        1.1250738526581265
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        7.169155597835243,
+        1.1250738526581265
+       ],
+       "b": [
+        6.919109974908179,
+        1.1920610901851
+       ]
+      },
+      {
+       "t": "A",
+       "c": [
+        1.1691555978352424,
+        1.1691555978352428
+       ],
+       "r": 5.75,
+       "s": 0.22824200179836276,
+       "e": 89.77175799820164
+      },
+      {
+       "t": "L",
+       "a": [
+        1.1920610901851005,
+        6.919109974908179
+       ],
+       "b": [
+        1.1250738526581265,
+        7.169155597835243
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        1.1250738526581265,
+        7.169155597835243
+       ],
+       "b": [
+        0.562916512459885,
+        7.1887865647304
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        0.562916512459885,
+        7.1887865647304
+       ],
+       "b": [
+        0.0,
+        7.5137865647304
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        0.0,
+        7.5137865647304
+       ],
+       "b": [
+        8.881784197001252e-16,
+        22.824524630940086
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        8.881784197001252e-16,
+        22.824524630940086
+       ],
+       "b": [
+        0.562916512459886,
+        23.149524630940086
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        0.562916512459886,
+        23.149524630940086
+       ],
+       "b": [
+        1.1250738526581274,
+        23.169155597835243
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        1.1250738526581274,
+        23.169155597835243
+       ],
+       "b": [
+        1.1920611467200426,
+        23.419143807626057
+       ]
+      },
+      {
+       "t": "A",
+       "c": [
+        1.1691555978352424,
+        1.1691555978352428
+       ],
+       "r": 22.25,
+       "s": 89.94101611189481,
+       "e": 0.058983888105194865
+      },
+      {
+       "t": "L",
+       "a": [
+        23.419143807626057,
+        1.1920611467200455
+       ],
+       "b": [
+        23.169155597835243,
+        1.1250738526581265
+       ]
+      }
+     ],
+     "bend_lines": [],
+     "meta": {
+      "drive_on": "depth",
+      "conn_side": "width",
+      "conn_role": "slip",
+      "copy": 1,
+      "throat_r": 6.0,
+      "heel_r": 22.0,
+      "sweep_deg": 90.0,
+      "seam_gender": "male"
+     },
+     "item": {
+      "name": "D2",
+      "width": 16.0,
+      "depth": 10.0,
+      "length": 0.0,
+      "gauge": "22",
+      "gauge_table": "GALVANIZED",
+      "material": "galvanized",
+      "seam": "pittsburgh",
+      "qty": 1,
+      "end_a": "s_and_drive",
+      "end_b": "s_and_drive",
+      "fitting": "Radius elbow"
+     },
+     "seam_kinds": [
+      "tab"
+     ]
+    },
+    {
+     "name": "D2 #1 CHK2",
+     "closed": true,
+     "outline": [
+      {
+       "t": "L",
+       "a": [
+        23.169155597835243,
+        1.1250738526581265
+       ],
+       "b": [
+        23.149524630940086,
+        0.5629165124598852
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        23.149524630940086,
+        0.5629165124598852
+       ],
+       "b": [
+        22.824524630940086,
+        0.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        22.824524630940086,
+        0.0
+       ],
+       "b": [
+        7.5137865647304,
+        0.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        7.5137865647304,
+        0.0
+       ],
+       "b": [
+        7.1887865647304,
+        0.5629165124598852
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        7.1887865647304,
+        0.5629165124598852
+       ],
+       "b": [
+        7.169155597835243,
+        1.1250738526581265
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        7.169155597835243,
+        1.1250738526581265
+       ],
+       "b": [
+        6.919109974908179,
+        1.1920610901851
+       ]
+      },
+      {
+       "t": "A",
+       "c": [
+        1.1691555978352424,
+        1.1691555978352428
+       ],
+       "r": 5.75,
+       "s": 0.22824200179836276,
+       "e": 89.77175799820164
+      },
+      {
+       "t": "L",
+       "a": [
+        1.1920610901851005,
+        6.919109974908179
+       ],
+       "b": [
+        1.1250738526581265,
+        7.169155597835243
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        1.1250738526581265,
+        7.169155597835243
+       ],
+       "b": [
+        0.562916512459885,
+        7.1887865647304
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        0.562916512459885,
+        7.1887865647304
+       ],
+       "b": [
+        0.0,
+        7.5137865647304
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        0.0,
+        7.5137865647304
+       ],
+       "b": [
+        8.881784197001252e-16,
+        22.824524630940086
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        8.881784197001252e-16,
+        22.824524630940086
+       ],
+       "b": [
+        0.562916512459886,
+        23.149524630940086
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        0.562916512459886,
+        23.149524630940086
+       ],
+       "b": [
+        1.1250738526581274,
+        23.169155597835243
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        1.1250738526581274,
+        23.169155597835243
+       ],
+       "b": [
+        1.1920611467200426,
+        23.419143807626057
+       ]
+      },
+      {
+       "t": "A",
+       "c": [
+        1.1691555978352424,
+        1.1691555978352428
+       ],
+       "r": 22.25,
+       "s": 89.94101611189481,
+       "e": 0.058983888105194865
+      },
+      {
+       "t": "L",
+       "a": [
+        23.419143807626057,
+        1.1920611467200455
+       ],
+       "b": [
+        23.169155597835243,
+        1.1250738526581265
+       ]
+      }
+     ],
+     "bend_lines": [],
+     "meta": {
+      "drive_on": "depth",
+      "conn_side": "width",
+      "conn_role": "slip",
+      "copy": 1,
+      "throat_r": 6.0,
+      "heel_r": 22.0,
+      "sweep_deg": 90.0,
+      "seam_gender": "male"
+     },
+     "item": {
+      "name": "D2",
+      "width": 16.0,
+      "depth": 10.0,
+      "length": 0.0,
+      "gauge": "22",
+      "gauge_table": "GALVANIZED",
+      "material": "galvanized",
+      "seam": "pittsburgh",
+      "qty": 1,
+      "end_a": "s_and_drive",
+      "end_b": "s_and_drive",
+      "fitting": "Radius elbow"
+     },
+     "seam_kinds": [
+      "tab"
+     ]
+    },
+    {
+     "name": "D2 #1 THRT",
+     "closed": true,
+     "outline": [
+      {
+       "t": "L",
+       "a": [
+        1.3,
+        0.0
+       ],
+       "b": [
+        1.0113248654051872,
+        0.5
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        1.0113248654051872,
+        0.5
+       ],
+       "b": [
+        1.0,
+        1.125
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        1.0,
+        1.125
+       ],
+       "b": [
+        0.0,
+        1.3929491924311228
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        0.0,
+        1.3929491924311228
+       ],
+       "b": [
+        0.0,
+        9.11999225869249
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        0.0,
+        9.11999225869249
+       ],
+       "b": [
+        1.0,
+        9.387941451123613
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        1.0,
+        9.387941451123613
+       ],
+       "b": [
+        1.0113248654051872,
+        10.012941451123613
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        1.0113248654051872,
+        10.012941451123613
+       ],
+       "b": [
+        1.3,
+        10.512941451123613
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        1.3,
+        10.512941451123613
+       ],
+       "b": [
+        10.7,
+        10.512941451123613
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        10.7,
+        10.512941451123613
+       ],
+       "b": [
+        10.988675134594812,
+        10.012941451123613
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        10.988675134594812,
+        10.012941451123613
+       ],
+       "b": [
+        11.0,
+        9.387941451123613
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        11.0,
+        9.387941451123613
+       ],
+       "b": [
+        12.0,
+        9.11999225869249
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        12.0,
+        9.11999225869249
+       ],
+       "b": [
+        12.0,
+        1.3929491924311228
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        12.0,
+        1.3929491924311228
+       ],
+       "b": [
+        11.0,
+        1.125
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        11.0,
+        1.125
+       ],
+       "b": [
+        10.988675134594812,
+        0.5
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        10.988675134594812,
+        0.5
+       ],
+       "b": [
+        10.7,
+        0.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        10.7,
+        0.0
+       ],
+       "b": [
+        1.3,
+        0.0
+       ]
+      }
+     ],
+     "bend_lines": [],
+     "meta": {
+      "drive_on": "depth",
+      "conn_side": "depth",
+      "conn_role": "drive",
+      "copy": 1,
+      "arc_len": 9.42477796076938,
+      "radius": 6.0,
+      "pocket": 1.0,
+      "depth_net": 10.0,
+      "seam_gender": "female"
+     },
+     "item": {
+      "name": "D2",
+      "width": 16.0,
+      "depth": 10.0,
+      "length": 0.0,
+      "gauge": "22",
+      "gauge_table": "GALVANIZED",
+      "material": "galvanized",
+      "seam": "pittsburgh",
+      "qty": 1,
+      "end_a": "s_and_drive",
+      "end_b": "s_and_drive",
+      "fitting": "Radius elbow"
+     },
+     "seam_kinds": [
+      "pocket"
+     ]
+    },
+    {
+     "name": "D2 #1 HEEL",
+     "closed": true,
+     "outline": [
+      {
+       "t": "L",
+       "a": [
+        1.3,
+        0.0
+       ],
+       "b": [
+        1.0113248654051872,
+        0.5
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        1.0113248654051872,
+        0.5
+       ],
+       "b": [
+        1.0,
+        1.125
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        1.0,
+        1.125
+       ],
+       "b": [
+        0.0,
+        1.3929491924311228
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        0.0,
+        1.3929491924311228
+       ],
+       "b": [
+        0.0,
+        34.25273348741083
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        0.0,
+        34.25273348741083
+       ],
+       "b": [
+        1.0,
+        34.520682679841954
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        1.0,
+        34.520682679841954
+       ],
+       "b": [
+        1.0113248654051872,
+        35.145682679841954
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        1.0113248654051872,
+        35.145682679841954
+       ],
+       "b": [
+        1.3,
+        35.645682679841954
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        1.3,
+        35.645682679841954
+       ],
+       "b": [
+        10.7,
+        35.645682679841954
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        10.7,
+        35.645682679841954
+       ],
+       "b": [
+        10.988675134594812,
+        35.145682679841954
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        10.988675134594812,
+        35.145682679841954
+       ],
+       "b": [
+        11.0,
+        34.520682679841954
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        11.0,
+        34.520682679841954
+       ],
+       "b": [
+        12.0,
+        34.25273348741083
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        12.0,
+        34.25273348741083
+       ],
+       "b": [
+        12.0,
+        1.3929491924311228
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        12.0,
+        1.3929491924311228
+       ],
+       "b": [
+        11.0,
+        1.125
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        11.0,
+        1.125
+       ],
+       "b": [
+        10.988675134594812,
+        0.5
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        10.988675134594812,
+        0.5
+       ],
+       "b": [
+        10.7,
+        0.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        10.7,
+        0.0
+       ],
+       "b": [
+        1.3,
+        0.0
+       ]
+      }
+     ],
+     "bend_lines": [],
+     "meta": {
+      "drive_on": "depth",
+      "conn_side": "depth",
+      "conn_role": "drive",
+      "copy": 1,
+      "arc_len": 34.55751918948772,
+      "radius": 22.0,
+      "pocket": 1.0,
+      "depth_net": 10.0,
+      "seam_gender": "female"
+     },
+     "item": {
+      "name": "D2",
+      "width": 16.0,
+      "depth": 10.0,
+      "length": 0.0,
+      "gauge": "22",
+      "gauge_table": "GALVANIZED",
+      "material": "galvanized",
+      "seam": "pittsburgh",
+      "qty": 1,
+      "end_a": "s_and_drive",
+      "end_b": "s_and_drive",
+      "fitting": "Radius elbow"
+     },
+     "seam_kinds": [
+      "pocket"
+     ]
+    }
+   ],
+   "warnings": [
+    "Pittsburgh lock elbow construction - male-on-cheek / pocket-on-wrapper applied to curved edges is INFERRED (shop rule + the duct construction standard; no seamed radius elbow has been checked against a cut part) - first-article before production"
+   ]
+  }
+ ],
+ "run": {
+  "notes": [
+   "D1: 2 blank(s), Rect tee 14x10 x 20, branch 8x6",
+   "WARNING: unverified shop standard: seams.pittsburgh (Pittsburgh lock)",
+   "WARNING: unverified shop standard: ends.s_and_drive (Slip & Drive)",
+   "WARNING: unverified shop standard: ends.s_and_drive (Slip & Drive)",
+   "WARNING: VERIFY: limited reference data. There is no reference cut-metal geometry for any tee/cross/wye/pants. The branch-to-body male-tab/female-pocket convention is INFERRED by analogy to the radius elbow's construction-standard sect.4.2 cheek/wrapper rule \u2014 not measured. First-article this fitting before cutting.",
+   "D2: 4 blank(s), Radius elbow 16x10 R6 90 deg",
+   "WARNING: Pittsburgh lock elbow construction - male-on-cheek / pocket-on-wrapper applied to curved edges is INFERRED (shop rule + the duct construction standard; no seamed radius elbow has been checked against a cut part) - first-article before production",
+   "one gauge and one material per sheet, each program at its own feed - 24 ga galvanized: sheet 1; 22 ga galvanized: sheet 2",
+   "metal weight: 22.6 lb (blanks, w/ allowances)"
+  ],
+  "item_errors": [],
+  "gauge": "24",
+  "material": "galvanized",
+  "coil_width": 60.0,
+  "pieces": [
+   "D1 #1 BODY",
+   "D1 #1 BRANCH",
+   "D2 #1 CHK1",
+   "D2 #1 CHK2",
+   "D2 #1 THRT",
+   "D2 #1 HEEL"
+  ],
+  "report": "sheet 1: 2 piece(s), 28.25\" of coil, 73% utilisation\nsheet 2: 4 piece(s), 31.26\" of coil, 72% utilisation",
+  "sheets": [
+   {
+    "stock": [
+     "galvanized",
+     "24"
+    ],
+    "separation_x": 28.25,
+    "coil_edge_seps": [],
+    "coil_height": null,
+    "remnant": null,
+    "placements": [
+     [
+      "D1 #1 BODY",
+      0.125,
+      0.125,
+      90,
+      0
+     ],
+     [
+      "D1 #1 BRANCH",
+      21.375,
+      0.125,
+      90,
+      0
+     ]
+    ]
+   },
+   {
+    "stock": [
+     "galvanized",
+     "22"
+    ],
+    "separation_x": 31.262941451123613,
+    "coil_edge_seps": [],
+    "coil_height": null,
+    "remnant": null,
+    "placements": [
+     [
+      "D2 #1 HEEL",
+      0.125,
+      0.125,
+      0,
+      0
+     ],
+     [
+      "D2 #1 CHK1",
+      0.125,
+      36.125,
+      0,
+      0
+     ],
+     [
+      "D2 #1 CHK2",
+      12.5,
+      0.125,
+      135.0,
+      0
+     ],
+     [
+      "D2 #1 THRT",
+      20.625,
+      47.875,
+      90,
+      0
+     ]
+    ]
+   }
+  ],
+  "programs": [
+   [
+    "T-992-001-24GA.dxf",
+    "0\nSECTION\n2\nHEADER\n9\n$ACADVER\n1\nAC1009\n9\n$INSUNITS\n70\n1\n9\n$MEASUREMENT\n70\n0\n9\n$EXTMIN\n10\n0.125000\n20\n0.000000\n30\n0.0\n9\n$EXTMAX\n10\n28.250000\n20\n60.000000\n30\n0.0\n0\nENDSEC\n0\nSECTION\n2\nTABLES\n0\nTABLE\n2\nLAYER\n70\n6\n0\nLAYER\n2\nOUTER_PROFILES\n70\n0\n62\n7\n6\nCONTINUOUS\n0\nLAYER\n2\nINTERIOR_PROFILES\n70\n0\n62\n1\n6\nCONTINUOUS\n0\nLAYER\n2\nBEND_UP\n70\n0\n62\n3\n6\nCONTINUOUS\n0\nLAYER\n2\nBEND_DOWN\n70\n0\n62\n5\n6\nCONTINUOUS\n0\nLAYER\n2\nETCH\n70\n0\n62\n6\n6\nCONTINUOUS\n0\nLAYER\n2\nTEXT\n70\n0\n62\n2\n6\nCONTINUOUS\n0\nENDTAB\n0\nENDSEC\n0\nSECTION\n2\nENTITIES\n0\nLINE\n8\nINTERIOR_PROFILES\n10\n13.625000\n20\n14.125000\n30\n0.0\n11\n13.625000\n21\n22.125000\n31\n0.0\n0\nLINE\n8\nINTERIOR_PROFILES\n10\n13.625000\n20\n22.125000\n30\n0.0\n11\n7.625000\n21\n22.125000\n31\n0.0\n0\nLINE\n8\nINTERIOR_PROFILES\n10\n7.625000\n20\n22.125000\n30\n0.0\n11\n7.625000\n21\n14.125000\n31\n0.0\n0\nLINE\n8\nINTERIOR_PROFILES\n10\n7.625000\n20\n14.125000\n30\n0.0\n11\n13.625000\n21\n14.125000\n31\n0.0\n0\nLINE\n8\nOUTER_PROFILES\n10\n21.125000\n20\n0.125000\n30\n0.0\n11\n0.125000\n21\n0.125000\n31\n0.0\n0\nLINE\n8\nOUTER_PROFILES\n10\n0.125000\n20\n0.125000\n30\n0.0\n11\n0.125000\n21\n49.375000\n31\n0.0\n0\nLINE\n8\nOUTER_PROFILES\n10\n0.125000\n20\n49.375000\n30\n0.0\n11\n21.125000\n21\n49.375000\n31\n0.0\n0\nLINE\n8\nOUTER_PROFILES\n10\n21.125000\n20\n49.375000\n30\n0.0\n11\n21.125000\n21\n0.125000\n31\n0.0\n0\nLINE\n8\nBEND_UP\n10\n21.125000\n20\n11.125000\n30\n0.0\n11\n0.125000\n21\n11.125000\n31\n0.0\n0\nLINE\n8\nBEND_UP\n10\n21.125000\n20\n25.125000\n30\n0.0\n11\n0.125000\n21\n25.125000\n31\n0.0\n0\nLINE\n8\nBEND_UP\n10\n21.125000\n20\n35.125000\n30\n0.0\n11\n0.125000\n21\n35.125000\n31\n0.0\n0\nLINE\n8\nOUTER_PROFILES\n10\n28.125000\n20\n0.125000\n30\n0.0\n11\n21.375000\n21\n0.125000\n31\n0.0\n0\nLINE\n8\nOUTER_PROFILES\n10\n21.375000\n20\n0.125000\n30\n0.0\n11\n21.375000\n21\n29.375000\n31\n0.0\n0\nLINE\n8\nOUTER_PROFILES\n10\n21.375000\n20\n29.375000\n30\n0.0\n11\n28.125000\n21\n29.375000\n31\n0.0\n0\nLINE\n8\nOUTER_PROFILES\n10\n28.125000\n20\n29.375000\n30\n0.0\n11\n28.125000\n21\n0.125000\n31\n0.0\n0\nLINE\n8\nBEND_UP\n10\n28.125000\n20\n9.125000\n30\n0.0\n11\n21.375000\n21\n9.125000\n31\n0.0\n0\nLINE\n8\nBEND_UP\n10\n28.125000\n20\n15.125000\n30\n0.0\n11\n21.375000\n21\n15.125000\n31\n0.0\n0\nLINE\n8\nBEND_UP\n10\n28.125000\n20\n23.125000\n30\n0.0\n11\n21.375000\n21\n23.125000\n31\n0.0\n0\nLINE\n8\nOUTER_PROFILES\n10\n28.250000\n20\n0.000000\n30\n0.0\n11\n28.250000\n21\n60.000000\n31\n0.0\n0\nENDSEC\n0\nEOF\n"
+   ],
+   [
+    "T-992-002-22GA.dxf",
+    "0\nSECTION\n2\nHEADER\n9\n$ACADVER\n1\nAC1009\n9\n$INSUNITS\n70\n1\n9\n$MEASUREMENT\n70\n0\n9\n$EXTMIN\n10\n0.125000\n20\n0.000000\n30\n0.0\n9\n$EXTMAX\n10\n31.262941\n20\n60.000000\n30\n0.0\n0\nENDSEC\n0\nSECTION\n2\nTABLES\n0\nTABLE\n2\nLAYER\n70\n6\n0\nLAYER\n2\nOUTER_PROFILES\n70\n0\n62\n7\n6\nCONTINUOUS\n0\nLAYER\n2\nINTERIOR_PROFILES\n70\n0\n62\n1\n6\nCONTINUOUS\n0\nLAYER\n2\nBEND_UP\n70\n0\n62\n3\n6\nCONTINUOUS\n0\nLAYER\n2\nBEND_DOWN\n70\n0\n62\n5\n6\nCONTINUOUS\n0\nLAYER\n2\nETCH\n70\n0\n62\n6\n6\nCONTINUOUS\n0\nLAYER\n2\nTEXT\n70\n0\n62\n2\n6\nCONTINUOUS\n0\nENDTAB\n0\nENDSEC\n0\nSECTION\n2\nENTITIES\n0\nLINE\n8\nOUTER_PROFILES\n10\n1.425000\n20\n0.125000\n30\n0.0\n11\n1.136325\n21\n0.625000\n31\n0.0\n0\nLINE\n8\nOUTER_PROFILES\n10\n1.136325\n20\n0.625000\n30\n0.0\n11\n1.125000\n21\n1.250000\n31\n0.0\n0\nLINE\n8\nOUTER_PROFILES\n10\n1.125000\n20\n1.250000\n30\n0.0\n11\n0.125000\n21\n1.517949\n31\n0.0\n0\nLINE\n8\nOUTER_PROFILES\n10\n0.125000\n20\n1.517949\n30\n0.0\n11\n0.125000\n21\n34.377733\n31\n0.0\n0\nLINE\n8\nOUTER_PROFILES\n10\n0.125000\n20\n34.377733\n30\n0.0\n11\n1.125000\n21\n34.645683\n31\n0.0\n0\nLINE\n8\nOUTER_PROFILES\n10\n1.125000\n20\n34.645683\n30\n0.0\n11\n1.136325\n21\n35.270683\n31\n0.0\n0\nLINE\n8\nOUTER_PROFILES\n10\n1.136325\n20\n35.270683\n30\n0.0\n11\n1.425000\n21\n35.770683\n31\n0.0\n0\nLINE\n8\nOUTER_PROFILES\n10\n1.425000\n20\n35.770683\n30\n0.0\n11\n10.825000\n21\n35.770683\n31\n0.0\n0\nLINE\n8\nOUTER_PROFILES\n10\n10.825000\n20\n35.770683\n30\n0.0\n11\n11.113675\n21\n35.270683\n31\n0.0\n0\nLINE\n8\nOUTER_PROFILES\n10\n11.113675\n20\n35.270683\n30\n0.0\n11\n11.125000\n21\n34.645683\n31\n0.0\n0\nLINE\n8\nOUTER_PROFILES\n10\n11.125000\n20\n34.645683\n30\n0.0\n11\n12.125000\n21\n34.377733\n31\n0.0\n0\nLINE\n8\nOUTER_PROFILES\n10\n12.125000\n20\n34.377733\n30\n0.0\n11\n12.125000\n21\n1.517949\n31\n0.0\n0\nLINE\n8\nOUTER_PROFILES\n10\n12.125000\n20\n1.517949\n30\n0.0\n11\n11.125000\n21\n1.250000\n31\n0.0\n0\nLINE\n8\nOUTER_PROFILES\n10\n11.125000\n20\n1.250000\n30\n0.0\n11\n11.113675\n21\n0.625000\n31\n0.0\n0\nLINE\n8\nOUTER_PROFILES\n10\n11.113675\n20\n0.625000\n30\n0.0\n11\n10.825000\n21\n0.125000\n31\n0.0\n0\nLINE\n8\nOUTER_PROFILES\n10\n10.825000\n20\n0.125000\n30\n0.0\n11\n1.425000\n21\n0.125000\n31\n0.0\n0\nLINE\n8\nOUTER_PROFILES\n10\n23.294156\n20\n37.250074\n30\n0.0\n11\n23.274525\n21\n36.687917\n31\n0.0\n0\nLINE\n8\nOUTER_PROFILES\n10\n23.274525\n20\n36.687917\n30\n0.0\n11\n22.949525\n21\n36.125000\n31\n0.0\n0\nLINE\n8\nOUTER_PROFILES\n10\n22.949525\n20\n36.125000\n30\n0.0\n11\n7.638787\n21\n36.125000\n31\n0.0\n0\nLINE\n8\nOUTER_PROFILES\n10\n7.638787\n20\n36.125000\n30\n0.0\n11\n7.313787\n21\n36.687917\n31\n0.0\n0\nLINE\n8\nOUTER_PROFILES\n10\n7.313787\n20\n36.687917\n30\n0.0\n11\n7.294156\n21\n37.250074\n31\n0.0\n0\nLINE\n8\nOUTER_PROFILES\n10\n7.294156\n20\n37.250074\n30\n0.0\n11\n7.044110\n21\n37.317061\n31\n0.0\n0\nARC\n8\nOUTER_PROFILES\n10\n1.294156\n20\n37.294156\n30\n0.0\n40\n5.750000\n50\n0.228242\n51\n89.771758\n0\nLINE\n8\nOUTER_PROFILES\n10\n1.317061\n20\n43.044110\n30\n0.0\n11\n1.250074\n21\n43.294156\n31\n0.0\n0\nLINE\n8\nOUTER_PROFILES\n10\n1.250074\n20\n43.294156\n30\n0.0\n11\n0.687917\n21\n43.313787\n31\n0.0\n0\nLINE\n8\nOUTER_PROFILES\n10\n0.687917\n20\n43.313787\n30\n0.0\n11\n0.125000\n21\n43.638787\n31\n0.0\n0\nLINE\n8\nOUTER_PROFILES\n10\n0.125000\n20\n43.638787\n30\n0.0\n11\n0.125000\n21\n58.949525\n31\n0.0\n0\nLINE\n8\nOUTER_PROFILES\n10\n0.125000\n20\n58.949525\n30\n0.0\n11\n0.687917\n21\n59.274525\n31\n0.0\n0\nLINE\n8\nOUTER_PROFILES\n10\n0.687917\n20\n59.274525\n30\n0.0\n11\n1.250074\n21\n59.294156\n31\n0.0\n0\nLINE\n8\nOUTER_PROFILES\n10\n1.250074\n20\n59.294156\n30\n0.0\n11\n1.317061\n21\n59.544144\n31\n0.0\n0\nARC\n8\nOUTER_PROFILES\n10\n1.294156\n20\n37.294156\n30\n0.0\n40\n22.250000\n50\n0.058984\n51\n89.941016\n0\nLINE\n8\nOUTER_PROFILES\n10\n23.544144\n20\n37.317061\n30\n0.0\n11\n23.294156\n21\n37.250074\n31\n0.0\n0\nLINE\n8\nOUTER_PROFILES\n10\n19.224821\n20\n31.851896\n30\n0.0\n11\n19.636208\n21\n32.235520\n31\n0.0\n0\nLINE\n8\nOUTER_PROFILES\n10\n19.636208\n20\n32.235520\n30\n0.0\n11\n20.264060\n21\n32.403752\n31\n0.0\n0\nLINE\n8\nOUTER_PROFILES\n10\n20.264060\n20\n32.403752\n30\n0.0\n11\n31.090386\n21\n21.577426\n31\n0.0\n0\nLINE\n8\nOUTER_PROFILES\n10\n31.090386\n20\n21.577426\n30\n0.0\n11\n30.922154\n21\n20.949574\n31\n0.0\n0\nLINE\n8\nOUTER_PROFILES\n10\n30.922154\n20\n20.949574\n30\n0.0\n11\n30.538530\n21\n20.538187\n31\n0.0\n0\nLINE\n8\nOUTER_PROFILES\n10\n30.538530\n20\n20.538187\n30\n0.0\n11\n30.667972\n21\n20.314011\n31\n0.0\n0\nARC\n8\nOUTER_PROFILES\n10\n34.750000\n20\n16.264376\n30\n0.0\n40\n5.750000\n50\n135.228242\n51\n224.771758\n0\nLINE\n8\nOUTER_PROFILES\n10\n30.667972\n20\n12.214741\n30\n0.0\n11\n30.538530\n21\n11.990565\n31\n0.0\n0\nLINE\n8\nOUTER_PROFILES\n10\n30.538530\n20\n11.990565\n30\n0.0\n11\n30.922154\n21\n11.579178\n31\n0.0\n0\nLINE\n8\nOUTER_PROFILES\n10\n30.922154\n20\n11.579178\n30\n0.0\n11\n31.090386\n21\n10.951327\n31\n0.0\n0\nLINE\n8\nOUTER_PROFILES\n10\n31.090386\n20\n10.951327\n30\n0.0\n11\n20.264060\n21\n0.125000\n31\n0.0\n0\nLINE\n8\nOUTER_PROFILES\n10\n20.264060\n20\n0.125000\n30\n0.0\n11\n19.636208\n21\n0.293232\n31\n0.0\n0\nLINE\n8\nOUTER_PROFILES\n10\n19.636208\n20\n0.293232\n30\n0.0\n11\n19.224821\n21\n0.676856\n31\n0.0\n0\nLINE\n8\nOUTER_PROFILES\n10\n19.224821\n20\n0.676856\n30\n0.0\n11\n19.000686\n21\n0.547455\n31\n0.0\n0\nARC\n8\nOUTER_PROFILES\n10\n34.750000\n20\n16.264376\n30\n0.0\n40\n22.250000\n50\n135.058984\n51\n224.941016\n0\nLINE\n8\nOUTER_PROFILES\n10\n19.000686\n20\n31.981297\n30\n0.0\n11\n19.224821\n21\n31.851896\n31\n0.0\n0\nLINE\n8\nOUTER_PROFILES\n10\n31.137941\n20\n49.175000\n30\n0.0\n11\n30.637941\n21\n48.886325\n31\n0.0\n0\nLINE\n8\nOUTER_PROFILES\n10\n30.637941\n20\n48.886325\n30\n0.0\n11\n30.012941\n21\n48.875000\n31\n0.0\n0\nLINE\n8\nOUTER_PROFILES\n10\n30.012941\n20\n48.875000\n30\n0.0\n11\n29.744992\n21\n47.875000\n31\n0.0\n0\nLINE\n8\nOUTER_PROFILES\n10\n29.744992\n20\n47.875000\n30\n0.0\n11\n22.017949\n21\n47.875000\n31\n0.0\n0\nLINE\n8\nOUTER_PROFILES\n10\n22.017949\n20\n47.875000\n30\n0.0\n11\n21.750000\n21\n48.875000\n31\n0.0\n0\nLINE\n8\nOUTER_PROFILES\n10\n21.750000\n20\n48.875000\n30\n0.0\n11\n21.125000\n21\n48.886325\n31\n0.0\n0\nLINE\n8\nOUTER_PROFILES\n10\n21.125000\n20\n48.886325\n30\n0.0\n11\n20.625000\n21\n49.175000\n31\n0.0\n0\nLINE\n8\nOUTER_PROFILES\n10\n20.625000\n20\n49.175000\n30\n0.0\n11\n20.625000\n21\n58.575000\n31\n0.0\n0\nLINE\n8\nOUTER_PROFILES\n10\n20.625000\n20\n58.575000\n30\n0.0\n11\n21.125000\n21\n58.863675\n31\n0.0\n0\nLINE\n8\nOUTER_PROFILES\n10\n21.125000\n20\n58.863675\n30\n0.0\n11\n21.750000\n21\n58.875000\n31\n0.0\n0\nLINE\n8\nOUTER_PROFILES\n10\n21.750000\n20\n58.875000\n30\n0.0\n11\n22.017949\n21\n59.875000\n31\n0.0\n0\nLINE\n8\nOUTER_PROFILES\n10\n22.017949\n20\n59.875000\n30\n0.0\n11\n29.744992\n21\n59.875000\n31\n0.0\n0\nLINE\n8\nOUTER_PROFILES\n10\n29.744992\n20\n59.875000\n30\n0.0\n11\n30.012941\n21\n58.875000\n31\n0.0\n0\nLINE\n8\nOUTER_PROFILES\n10\n30.012941\n20\n58.875000\n30\n0.0\n11\n30.637941\n21\n58.863675\n31\n0.0\n0\nLINE\n8\nOUTER_PROFILES\n10\n30.637941\n20\n58.863675\n30\n0.0\n11\n31.137941\n21\n58.575000\n31\n0.0\n0\nLINE\n8\nOUTER_PROFILES\n10\n31.137941\n20\n58.575000\n30\n0.0\n11\n31.137941\n21\n49.175000\n31\n0.0\n0\nLINE\n8\nOUTER_PROFILES\n10\n31.262941\n20\n0.000000\n30\n0.0\n11\n31.262941\n21\n60.000000\n31\n0.0\n0\nENDSEC\n0\nEOF\n"
+   ]
+  ],
+  "post_notes": [],
+  "dxfs": [
+   "0\nSECTION\n2\nHEADER\n9\n$ACADVER\n1\nAC1009\n9\n$INSUNITS\n70\n1\n9\n$MEASUREMENT\n70\n0\n9\n$EXTMIN\n10\n0.125000\n20\n0.125000\n30\n0.0\n9\n$EXTMAX\n10\n28.125000\n20\n49.375000\n30\n0.0\n0\nENDSEC\n0\nSECTION\n2\nTABLES\n0\nTABLE\n2\nLAYER\n70\n6\n0\nLAYER\n2\nOUTER_PROFILES\n70\n0\n62\n7\n6\nCONTINUOUS\n0\nLAYER\n2\nINTERIOR_PROFILES\n70\n0\n62\n1\n6\nCONTINUOUS\n0\nLAYER\n2\nBEND_UP\n70\n0\n62\n3\n6\nCONTINUOUS\n0\nLAYER\n2\nBEND_DOWN\n70\n0\n62\n5\n6\nCONTINUOUS\n0\nLAYER\n2\nETCH\n70\n0\n62\n6\n6\nCONTINUOUS\n0\nLAYER\n2\nTEXT\n70\n0\n62\n2\n6\nCONTINUOUS\n0\nENDTAB\n0\nENDSEC\n0\nSECTION\n2\nENTITIES\n0\nLINE\n8\nINTERIOR_PROFILES\n10\n13.625000\n20\n14.125000\n30\n0.0\n11\n13.625000\n21\n22.125000\n31\n0.0\n0\nLINE\n8\nINTERIOR_PROFILES\n10\n13.625000\n20\n22.125000\n30\n0.0\n11\n7.625000\n21\n22.125000\n31\n0.0\n0\nLINE\n8\nINTERIOR_PROFILES\n10\n7.625000\n20\n22.125000\n30\n0.0\n11\n7.625000\n21\n14.125000\n31\n0.0\n0\nLINE\n8\nINTERIOR_PROFILES\n10\n7.625000\n20\n14.125000\n30\n0.0\n11\n13.625000\n21\n14.125000\n31\n0.0\n0\nLINE\n8\nOUTER_PROFILES\n10\n21.125000\n20\n0.125000\n30\n0.0\n11\n0.125000\n21\n0.125000\n31\n0.0\n0\nLINE\n8\nOUTER_PROFILES\n10\n0.125000\n20\n0.125000\n30\n0.0\n11\n0.125000\n21\n49.375000\n31\n0.0\n0\nLINE\n8\nOUTER_PROFILES\n10\n0.125000\n20\n49.375000\n30\n0.0\n11\n21.125000\n21\n49.375000\n31\n0.0\n0\nLINE\n8\nOUTER_PROFILES\n10\n21.125000\n20\n49.375000\n30\n0.0\n11\n21.125000\n21\n0.125000\n31\n0.0\n0\nLINE\n8\nBEND_UP\n10\n21.125000\n20\n11.125000\n30\n0.0\n11\n0.125000\n21\n11.125000\n31\n0.0\n0\nLINE\n8\nBEND_UP\n10\n21.125000\n20\n25.125000\n30\n0.0\n11\n0.125000\n21\n25.125000\n31\n0.0\n0\nLINE\n8\nBEND_UP\n10\n21.125000\n20\n35.125000\n30\n0.0\n11\n0.125000\n21\n35.125000\n31\n0.0\n0\nLINE\n8\nOUTER_PROFILES\n10\n28.125000\n20\n0.125000\n30\n0.0\n11\n21.375000\n21\n0.125000\n31\n0.0\n0\nLINE\n8\nOUTER_PROFILES\n10\n21.375000\n20\n0.125000\n30\n0.0\n11\n21.375000\n21\n29.375000\n31\n0.0\n0\nLINE\n8\nOUTER_PROFILES\n10\n21.375000\n20\n29.375000\n30\n0.0\n11\n28.125000\n21\n29.375000\n31\n0.0\n0\nLINE\n8\nOUTER_PROFILES\n10\n28.125000\n20\n29.375000\n30\n0.0\n11\n28.125000\n21\n0.125000\n31\n0.0\n0\nLINE\n8\nBEND_UP\n10\n28.125000\n20\n9.125000\n30\n0.0\n11\n21.375000\n21\n9.125000\n31\n0.0\n0\nLINE\n8\nBEND_UP\n10\n28.125000\n20\n15.125000\n30\n0.0\n11\n21.375000\n21\n15.125000\n31\n0.0\n0\nLINE\n8\nBEND_UP\n10\n28.125000\n20\n23.125000\n30\n0.0\n11\n21.375000\n21\n23.125000\n31\n0.0\n0\nENDSEC\n0\nEOF\n",
+   "0\nSECTION\n2\nHEADER\n9\n$ACADVER\n1\nAC1009\n9\n$INSUNITS\n70\n1\n9\n$MEASUREMENT\n70\n0\n9\n$EXTMIN\n10\n0.125000\n20\n0.125000\n30\n0.0\n9\n$EXTMAX\n10\n31.137941\n20\n59.875000\n30\n0.0\n0\nENDSEC\n0\nSECTION\n2\nTABLES\n0\nTABLE\n2\nLAYER\n70\n6\n0\nLAYER\n2\nOUTER_PROFILES\n70\n0\n62\n7\n6\nCONTINUOUS\n0\nLAYER\n2\nINTERIOR_PROFILES\n70\n0\n62\n1\n6\nCONTINUOUS\n0\nLAYER\n2\nBEND_UP\n70\n0\n62\n3\n6\nCONTINUOUS\n0\nLAYER\n2\nBEND_DOWN\n70\n0\n62\n5\n6\nCONTINUOUS\n0\nLAYER\n2\nETCH\n70\n0\n62\n6\n6\nCONTINUOUS\n0\nLAYER\n2\nTEXT\n70\n0\n62\n2\n6\nCONTINUOUS\n0\nENDTAB\n0\nENDSEC\n0\nSECTION\n2\nENTITIES\n0\nLINE\n8\nOUTER_PROFILES\n10\n1.425000\n20\n0.125000\n30\n0.0\n11\n1.136325\n21\n0.625000\n31\n0.0\n0\nLINE\n8\nOUTER_PROFILES\n10\n1.136325\n20\n0.625000\n30\n0.0\n11\n1.125000\n21\n1.250000\n31\n0.0\n0\nLINE\n8\nOUTER_PROFILES\n10\n1.125000\n20\n1.250000\n30\n0.0\n11\n0.125000\n21\n1.517949\n31\n0.0\n0\nLINE\n8\nOUTER_PROFILES\n10\n0.125000\n20\n1.517949\n30\n0.0\n11\n0.125000\n21\n34.377733\n31\n0.0\n0\nLINE\n8\nOUTER_PROFILES\n10\n0.125000\n20\n34.377733\n30\n0.0\n11\n1.125000\n21\n34.645683\n31\n0.0\n0\nLINE\n8\nOUTER_PROFILES\n10\n1.125000\n20\n34.645683\n30\n0.0\n11\n1.136325\n21\n35.270683\n31\n0.0\n0\nLINE\n8\nOUTER_PROFILES\n10\n1.136325\n20\n35.270683\n30\n0.0\n11\n1.425000\n21\n35.770683\n31\n0.0\n0\nLINE\n8\nOUTER_PROFILES\n10\n1.425000\n20\n35.770683\n30\n0.0\n11\n10.825000\n21\n35.770683\n31\n0.0\n0\nLINE\n8\nOUTER_PROFILES\n10\n10.825000\n20\n35.770683\n30\n0.0\n11\n11.113675\n21\n35.270683\n31\n0.0\n0\nLINE\n8\nOUTER_PROFILES\n10\n11.113675\n20\n35.270683\n30\n0.0\n11\n11.125000\n21\n34.645683\n31\n0.0\n0\nLINE\n8\nOUTER_PROFILES\n10\n11.125000\n20\n34.645683\n30\n0.0\n11\n12.125000\n21\n34.377733\n31\n0.0\n0\nLINE\n8\nOUTER_PROFILES\n10\n12.125000\n20\n34.377733\n30\n0.0\n11\n12.125000\n21\n1.517949\n31\n0.0\n0\nLINE\n8\nOUTER_PROFILES\n10\n12.125000\n20\n1.517949\n30\n0.0\n11\n11.125000\n21\n1.250000\n31\n0.0\n0\nLINE\n8\nOUTER_PROFILES\n10\n11.125000\n20\n1.250000\n30\n0.0\n11\n11.113675\n21\n0.625000\n31\n0.0\n0\nLINE\n8\nOUTER_PROFILES\n10\n11.113675\n20\n0.625000\n30\n0.0\n11\n10.825000\n21\n0.125000\n31\n0.0\n0\nLINE\n8\nOUTER_PROFILES\n10\n10.825000\n20\n0.125000\n30\n0.0\n11\n1.425000\n21\n0.125000\n31\n0.0\n0\nLINE\n8\nOUTER_PROFILES\n10\n23.294156\n20\n37.250074\n30\n0.0\n11\n23.274525\n21\n36.687917\n31\n0.0\n0\nLINE\n8\nOUTER_PROFILES\n10\n23.274525\n20\n36.687917\n30\n0.0\n11\n22.949525\n21\n36.125000\n31\n0.0\n0\nLINE\n8\nOUTER_PROFILES\n10\n22.949525\n20\n36.125000\n30\n0.0\n11\n7.638787\n21\n36.125000\n31\n0.0\n0\nLINE\n8\nOUTER_PROFILES\n10\n7.638787\n20\n36.125000\n30\n0.0\n11\n7.313787\n21\n36.687917\n31\n0.0\n0\nLINE\n8\nOUTER_PROFILES\n10\n7.313787\n20\n36.687917\n30\n0.0\n11\n7.294156\n21\n37.250074\n31\n0.0\n0\nLINE\n8\nOUTER_PROFILES\n10\n7.294156\n20\n37.250074\n30\n0.0\n11\n7.044110\n21\n37.317061\n31\n0.0\n0\nARC\n8\nOUTER_PROFILES\n10\n1.294156\n20\n37.294156\n30\n0.0\n40\n5.750000\n50\n0.228242\n51\n89.771758\n0\nLINE\n8\nOUTER_PROFILES\n10\n1.317061\n20\n43.044110\n30\n0.0\n11\n1.250074\n21\n43.294156\n31\n0.0\n0\nLINE\n8\nOUTER_PROFILES\n10\n1.250074\n20\n43.294156\n30\n0.0\n11\n0.687917\n21\n43.313787\n31\n0.0\n0\nLINE\n8\nOUTER_PROFILES\n10\n0.687917\n20\n43.313787\n30\n0.0\n11\n0.125000\n21\n43.638787\n31\n0.0\n0\nLINE\n8\nOUTER_PROFILES\n10\n0.125000\n20\n43.638787\n30\n0.0\n11\n0.125000\n21\n58.949525\n31\n0.0\n0\nLINE\n8\nOUTER_PROFILES\n10\n0.125000\n20\n58.949525\n30\n0.0\n11\n0.687917\n21\n59.274525\n31\n0.0\n0\nLINE\n8\nOUTER_PROFILES\n10\n0.687917\n20\n59.274525\n30\n0.0\n11\n1.250074\n21\n59.294156\n31\n0.0\n0\nLINE\n8\nOUTER_PROFILES\n10\n1.250074\n20\n59.294156\n30\n0.0\n11\n1.317061\n21\n59.544144\n31\n0.0\n0\nARC\n8\nOUTER_PROFILES\n10\n1.294156\n20\n37.294156\n30\n0.0\n40\n22.250000\n50\n0.058984\n51\n89.941016\n0\nLINE\n8\nOUTER_PROFILES\n10\n23.544144\n20\n37.317061\n30\n0.0\n11\n23.294156\n21\n37.250074\n31\n0.0\n0\nLINE\n8\nOUTER_PROFILES\n10\n19.224821\n20\n31.851896\n30\n0.0\n11\n19.636208\n21\n32.235520\n31\n0.0\n0\nLINE\n8\nOUTER_PROFILES\n10\n19.636208\n20\n32.235520\n30\n0.0\n11\n20.264060\n21\n32.403752\n31\n0.0\n0\nLINE\n8\nOUTER_PROFILES\n10\n20.264060\n20\n32.403752\n30\n0.0\n11\n31.090386\n21\n21.577426\n31\n0.0\n0\nLINE\n8\nOUTER_PROFILES\n10\n31.090386\n20\n21.577426\n30\n0.0\n11\n30.922154\n21\n20.949574\n31\n0.0\n0\nLINE\n8\nOUTER_PROFILES\n10\n30.922154\n20\n20.949574\n30\n0.0\n11\n30.538530\n21\n20.538187\n31\n0.0\n0\nLINE\n8\nOUTER_PROFILES\n10\n30.538530\n20\n20.538187\n30\n0.0\n11\n30.667972\n21\n20.314011\n31\n0.0\n0\nARC\n8\nOUTER_PROFILES\n10\n34.750000\n20\n16.264376\n30\n0.0\n40\n5.750000\n50\n135.228242\n51\n224.771758\n0\nLINE\n8\nOUTER_PROFILES\n10\n30.667972\n20\n12.214741\n30\n0.0\n11\n30.538530\n21\n11.990565\n31\n0.0\n0\nLINE\n8\nOUTER_PROFILES\n10\n30.538530\n20\n11.990565\n30\n0.0\n11\n30.922154\n21\n11.579178\n31\n0.0\n0\nLINE\n8\nOUTER_PROFILES\n10\n30.922154\n20\n11.579178\n30\n0.0\n11\n31.090386\n21\n10.951327\n31\n0.0\n0\nLINE\n8\nOUTER_PROFILES\n10\n31.090386\n20\n10.951327\n30\n0.0\n11\n20.264060\n21\n0.125000\n31\n0.0\n0\nLINE\n8\nOUTER_PROFILES\n10\n20.264060\n20\n0.125000\n30\n0.0\n11\n19.636208\n21\n0.293232\n31\n0.0\n0\nLINE\n8\nOUTER_PROFILES\n10\n19.636208\n20\n0.293232\n30\n0.0\n11\n19.224821\n21\n0.676856\n31\n0.0\n0\nLINE\n8\nOUTER_PROFILES\n10\n19.224821\n20\n0.676856\n30\n0.0\n11\n19.000686\n21\n0.547455\n31\n0.0\n0\nARC\n8\nOUTER_PROFILES\n10\n34.750000\n20\n16.264376\n30\n0.0\n40\n22.250000\n50\n135.058984\n51\n224.941016\n0\nLINE\n8\nOUTER_PROFILES\n10\n19.000686\n20\n31.981297\n30\n0.0\n11\n19.224821\n21\n31.851896\n31\n0.0\n0\nLINE\n8\nOUTER_PROFILES\n10\n31.137941\n20\n49.175000\n30\n0.0\n11\n30.637941\n21\n48.886325\n31\n0.0\n0\nLINE\n8\nOUTER_PROFILES\n10\n30.637941\n20\n48.886325\n30\n0.0\n11\n30.012941\n21\n48.875000\n31\n0.0\n0\nLINE\n8\nOUTER_PROFILES\n10\n30.012941\n20\n48.875000\n30\n0.0\n11\n29.744992\n21\n47.875000\n31\n0.0\n0\nLINE\n8\nOUTER_PROFILES\n10\n29.744992\n20\n47.875000\n30\n0.0\n11\n22.017949\n21\n47.875000\n31\n0.0\n0\nLINE\n8\nOUTER_PROFILES\n10\n22.017949\n20\n47.875000\n30\n0.0\n11\n21.750000\n21\n48.875000\n31\n0.0\n0\nLINE\n8\nOUTER_PROFILES\n10\n21.750000\n20\n48.875000\n30\n0.0\n11\n21.125000\n21\n48.886325\n31\n0.0\n0\nLINE\n8\nOUTER_PROFILES\n10\n21.125000\n20\n48.886325\n30\n0.0\n11\n20.625000\n21\n49.175000\n31\n0.0\n0\nLINE\n8\nOUTER_PROFILES\n10\n20.625000\n20\n49.175000\n30\n0.0\n11\n20.625000\n21\n58.575000\n31\n0.0\n0\nLINE\n8\nOUTER_PROFILES\n10\n20.625000\n20\n58.575000\n30\n0.0\n11\n21.125000\n21\n58.863675\n31\n0.0\n0\nLINE\n8\nOUTER_PROFILES\n10\n21.125000\n20\n58.863675\n30\n0.0\n11\n21.750000\n21\n58.875000\n31\n0.0\n0\nLINE\n8\nOUTER_PROFILES\n10\n21.750000\n20\n58.875000\n30\n0.0\n11\n22.017949\n21\n59.875000\n31\n0.0\n0\nLINE\n8\nOUTER_PROFILES\n10\n22.017949\n20\n59.875000\n30\n0.0\n11\n29.744992\n21\n59.875000\n31\n0.0\n0\nLINE\n8\nOUTER_PROFILES\n10\n29.744992\n20\n59.875000\n30\n0.0\n11\n30.012941\n21\n58.875000\n31\n0.0\n0\nLINE\n8\nOUTER_PROFILES\n10\n30.012941\n20\n58.875000\n30\n0.0\n11\n30.637941\n21\n58.863675\n31\n0.0\n0\nLINE\n8\nOUTER_PROFILES\n10\n30.637941\n20\n58.863675\n30\n0.0\n11\n31.137941\n21\n58.575000\n31\n0.0\n0\nLINE\n8\nOUTER_PROFILES\n10\n31.137941\n20\n58.575000\n30\n0.0\n11\n31.137941\n21\n49.175000\n31\n0.0\n0\nENDSEC\n0\nEOF\n"
+  ]
+ }
+}

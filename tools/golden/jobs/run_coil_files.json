@@ -1,0 +1,9 @@
+{"job": "CF-1", "proj": "Made-up Annex", "coil_files": true, "run": {"skip_failed": true},
+ "standards": {"coil_line": {"round_up": 0.5, "max_length": 100, "min_length": 20}},
+ "items": [
+  {"type": "straight_rect", "name": "K-01", "width": 20, "depth": 12, "length": 60, "end_a": "raw", "end_b": "raw", "construction": "two_L", "route": "coil_line", "qty": 2, "gauge": "24", "drawing": "M-201", "floor": "2", "change_order": "7"},
+  {"type": "straight_rect", "name": "K-02", "width": 16, "depth": 8, "length": 60, "end_a": "raw", "end_b": "raw", "construction": "two_L", "route": "coil_line", "gauge": "24", "system": "SA-1"},
+  {"type": "straight_rect", "name": "K-04", "width": 16, "depth": 8, "length": 48, "route": "coil_line", "gauge": "24"},
+  {"type": "straight_rect", "name": "K-03", "width": 20, "depth": 10, "length": 48, "gauge": "24"},
+  {"type": "straight_rect", "name": "K-05", "width": 14, "depth": 10, "length": 60, "end_a": "raw", "end_b": "raw", "construction": "two_L", "route": "coil_line", "gauge": "22", "material": "stainless", "drawing": "M-202"}
+ ]}

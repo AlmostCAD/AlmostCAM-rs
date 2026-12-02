@@ -1,0 +1,7 @@
+{"job": "PX-2", "machine": "dxf-b", "run": {},
+ "standards": {"cam": {"coil_edge_margin": 0.0},
+   "machines": {"dxf-b": {"extends": "dxf-a", "stock": {"default": "coil", "margin": null, "part_gap": null}}}},
+ "items": [
+  {"type": "straight_rect", "name": "Y-01", "width": 16, "depth": 10, "length": 59, "qty": 2, "gauge": "24"},
+  {"type": "blank", "name": "Y-02", "width": 10, "length": 12, "gauge": "24", "cutouts": [{"shape": "circle", "x": 5, "y": 6, "dia": 2}]}
+ ]}

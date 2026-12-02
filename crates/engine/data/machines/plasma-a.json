@@ -1,0 +1,43 @@
+{
+ "id": "plasma-a",
+ "label": "Plasma table A (coil)",
+ "process": "plasma",
+ "_verify": true,
+ "_note": "A stand-in coil table: the table post's own words, every shop number read from the standards' cam block.",
+ "output": "gcode",
+ "file_ext": ".cnc",
+ "units": "inch",
+ "positioning": "absolute",
+ "arc_centers": "incremental",
+ "full_circle": "one_block",
+ "line_numbers": {"on": false},
+ "comments": {"on": false},
+ "codes": {
+  "header": ["G90", "G70", "F{feed}"],
+  "footer": ["{park}", "M30"],
+  "rapid": "G00X{x}Y{y}",
+  "line": "G01X{x}Y{y}",
+  "arc_cw": "G02X{x}Y{y}I{i}J{j}",
+  "arc_ccw": "G03X{x}Y{y}I{i}J{j}",
+  "circle_ccw": "G03I{i}J{j}",
+  "beam_on": "M03",
+  "beam_off": "M05",
+  "feed": "F{feed}"
+ },
+ "stock": {
+  "default": "coil",
+  "options": [
+   {"id": "coil", "mode": "coil"},
+   {"id": "sheet_48x96", "mode": "sheet", "width": 48, "length": 96, "label": "48 x 96 sheet (4' x 8')"}
+  ]
+ },
+ "shear": {"mode": null, "_note": "null = the coil gets its separation cut, a fixed sheet none"},
+ "cut": {
+  "order": "part",
+  "lead_in": {"type": "none"},
+  "lead_out": {"type": "none"},
+  "hole_speed_factor": 1.0,
+  "segment_speed": []
+ },
+ "kerf": {"mode": "off"}
+}

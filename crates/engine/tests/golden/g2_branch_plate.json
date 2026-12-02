@@ -1,0 +1,889 @@
+{
+ "job": "G2-10",
+ "items": [
+  {
+   "name": "BP1",
+   "blanks": [
+    {
+     "name": "BP1 #1 PLATE",
+     "closed": true,
+     "outline": [
+      {
+       "t": "A",
+       "c": [
+        0.0,
+        0.0
+       ],
+       "r": 7.0,
+       "s": 0.0,
+       "e": 360.0
+      }
+     ],
+     "bend_lines": [],
+     "meta": {
+      "copy": 1
+     },
+     "item": {
+      "name": "BP1",
+      "width": 0.0,
+      "depth": 0.0,
+      "length": 0.0,
+      "diameter": 14.0,
+      "gauge": "24",
+      "gauge_table": "GALVANIZED",
+      "material": "galvanized",
+      "qty": 1,
+      "seam": "grooved",
+      "fitting": "Branch plate"
+     },
+     "holes": [
+      [
+       {
+        "t": "A",
+        "c": [
+         0.0,
+         0.0
+        ],
+        "r": 3.0,
+        "s": 0.0,
+        "e": 360.0
+       }
+      ]
+     ]
+    },
+    {
+     "name": "BP1 #1 COLLAR",
+     "closed": true,
+     "outline": [
+      {
+       "t": "L",
+       "a": [
+        0.125,
+        0.0
+       ],
+       "b": [
+        0.0,
+        0.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        0.0,
+        0.0
+       ],
+       "b": [
+        0.0,
+        18.84955592153876
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        0.0,
+        18.84955592153876
+       ],
+       "b": [
+        0.125,
+        18.84955592153876
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        0.125,
+        18.84955592153876
+       ],
+       "b": [
+        0.14246038474587386,
+        19.34955592153876
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        0.14246038474587386,
+        19.34955592153876
+       ],
+       "b": [
+        2.501,
+        19.34955592153876
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        2.501,
+        19.34955592153876
+       ],
+       "b": [
+        2.501,
+        18.84955592153876
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        2.501,
+        18.84955592153876
+       ],
+       "b": [
+        2.501,
+        0.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        2.501,
+        0.0
+       ],
+       "b": [
+        0.125,
+        0.0
+       ]
+      }
+     ],
+     "bend_lines": [],
+     "meta": {
+      "copy": 1,
+      "girth_class": "COLLAR"
+     },
+     "item": {
+      "name": "BP1",
+      "width": 0.0,
+      "depth": 0.0,
+      "length": 0.0,
+      "diameter": 14.0,
+      "gauge": "24",
+      "gauge_table": "GALVANIZED",
+      "material": "galvanized",
+      "qty": 1,
+      "seam": "grooved",
+      "fitting": "Branch plate"
+     }
+    }
+   ],
+   "warnings": [
+    "FIRST ARTICLE / VERIFY: no reference cut part exists for this fitting. The saddle and the hole are exact (parallel-line development, checked against published ordinates and folded back into 3D); the 5/8\" swedged-out attach flange (round_branch.attach_allow), the 2\" straights and the grooved seams are the shop's existing round-tee numbers reused, not measured on this fitting - cut ONE and fit it before production."
+   ],
+   "notes": [
+    "Branch plate: 14\" round plate, 6\" round hole at (0, 0) from the centre, 1/2\" or more of solid plate round it.",
+    "COLLAR: 6\" collar strip, 2.501\" wide, lap 0.5\" (the shop's round collar, sq2r.collar_*), swedged into the hole."
+   ],
+   "dxf": "0\r\nSECTION\r\n2\r\nHEADER\r\n9\r\n$ACADVER\r\n1\r\nAC1009\r\n9\r\n$INSUNITS\r\n70\r\n1\r\n9\r\n$MEASUREMENT\r\n70\r\n0\r\n9\r\n$EXTMIN\r\n10\r\n0.000000\r\n20\r\n0.000000\r\n30\r\n0.0\r\n9\r\n$EXTMAX\r\n10\r\n18.501000\r\n20\r\n19.349556\r\n30\r\n0.0\r\n0\r\nENDSEC\r\n0\r\nSECTION\r\n2\r\nTABLES\r\n0\r\nTABLE\r\n2\r\nLAYER\r\n70\r\n3\r\n0\r\nLAYER\r\n2\r\nCUT\r\n70\r\n0\r\n62\r\n7\r\n6\r\nCONTINUOUS\r\n0\r\nLAYER\r\n2\r\nBEND\r\n70\r\n0\r\n62\r\n3\r\n6\r\nCONTINUOUS\r\n0\r\nLAYER\r\n2\r\nTEXT\r\n70\r\n0\r\n62\r\n2\r\n6\r\nCONTINUOUS\r\n0\r\nENDTAB\r\n0\r\nENDSEC\r\n0\r\nSECTION\r\n2\r\nENTITIES\r\n0\r\nCIRCLE\r\n8\r\nCUT\r\n10\r\n7.000000\r\n20\r\n7.000000\r\n30\r\n0.0\r\n40\r\n7.000000\r\n0\r\nTEXT\r\n8\r\nTEXT\r\n10\r\n0.000000\r\n20\r\n-0.750000\r\n30\r\n0.0\r\n40\r\n0.250000\r\n1\r\nBP1 #1 PLATE\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n16.125000\r\n20\r\n0.000000\r\n30\r\n0.0\r\n11\r\n16.000000\r\n21\r\n0.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n16.000000\r\n20\r\n0.000000\r\n30\r\n0.0\r\n11\r\n16.000000\r\n21\r\n18.849556\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n16.000000\r\n20\r\n18.849556\r\n30\r\n0.0\r\n11\r\n16.125000\r\n21\r\n18.849556\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n16.125000\r\n20\r\n18.849556\r\n30\r\n0.0\r\n11\r\n16.142460\r\n21\r\n19.349556\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n16.142460\r\n20\r\n19.349556\r\n30\r\n0.0\r\n11\r\n18.501000\r\n21\r\n19.349556\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n18.501000\r\n20\r\n19.349556\r\n30\r\n0.0\r\n11\r\n18.501000\r\n21\r\n18.849556\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n18.501000\r\n20\r\n18.849556\r\n30\r\n0.0\r\n11\r\n18.501000\r\n21\r\n0.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n18.501000\r\n20\r\n0.000000\r\n30\r\n0.0\r\n11\r\n16.125000\r\n21\r\n0.000000\r\n31\r\n0.0\r\n0\r\nTEXT\r\n8\r\nTEXT\r\n10\r\n16.000000\r\n20\r\n-0.750000\r\n30\r\n0.0\r\n40\r\n0.250000\r\n1\r\nBP1 #1 COLLAR\r\n0\r\nENDSEC\r\n0\r\nEOF\r\n"
+  },
+  {
+   "name": "BP2",
+   "blanks": [
+    {
+     "name": "BP2 #1 PLATE",
+     "closed": true,
+     "outline": [
+      {
+       "t": "L",
+       "a": [
+        -10.0,
+        -6.0
+       ],
+       "b": [
+        10.0,
+        -6.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        10.0,
+        -6.0
+       ],
+       "b": [
+        10.0,
+        6.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        10.0,
+        6.0
+       ],
+       "b": [
+        -10.0,
+        6.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        -10.0,
+        6.0
+       ],
+       "b": [
+        -10.0,
+        -6.0
+       ]
+      }
+     ],
+     "bend_lines": [],
+     "meta": {
+      "drive_on": "depth",
+      "conn_side": "both",
+      "conn_role": "both",
+      "copy": 1
+     },
+     "item": {
+      "name": "BP2",
+      "width": 20.0,
+      "depth": 12.0,
+      "length": 0.0,
+      "diameter": 0.0,
+      "gauge": "24",
+      "gauge_table": "GALVANIZED",
+      "material": "galvanized",
+      "qty": 1,
+      "seam": "grooved",
+      "fitting": "Branch plate"
+     },
+     "holes": [
+      [
+       {
+        "t": "A",
+        "c": [
+         -4.0,
+         0.0
+        ],
+        "r": 2.5,
+        "s": 0.0,
+        "e": 360.0
+       }
+      ]
+     ]
+    }
+   ],
+   "warnings": [
+    "FIRST ARTICLE / VERIFY: no reference cut part exists for this fitting. The saddle and the hole are exact (parallel-line development, checked against published ordinates and folded back into 3D); the 5/8\" swedged-out attach flange (round_branch.attach_allow), the 2\" straights and the grooved seams are the shop's existing round-tee numbers reused, not measured on this fitting - cut ONE and fit it before production."
+   ],
+   "notes": [
+    "Branch plate: 20\"x12\" rect plate, 5\" round hole at (-4, 0) from the centre, 1/2\" or more of solid plate round it."
+   ],
+   "dxf": "0\r\nSECTION\r\n2\r\nHEADER\r\n9\r\n$ACADVER\r\n1\r\nAC1009\r\n9\r\n$INSUNITS\r\n70\r\n1\r\n9\r\n$MEASUREMENT\r\n70\r\n0\r\n9\r\n$EXTMIN\r\n10\r\n0.000000\r\n20\r\n0.000000\r\n30\r\n0.0\r\n9\r\n$EXTMAX\r\n10\r\n20.000000\r\n20\r\n12.000000\r\n30\r\n0.0\r\n0\r\nENDSEC\r\n0\r\nSECTION\r\n2\r\nTABLES\r\n0\r\nTABLE\r\n2\r\nLAYER\r\n70\r\n3\r\n0\r\nLAYER\r\n2\r\nCUT\r\n70\r\n0\r\n62\r\n7\r\n6\r\nCONTINUOUS\r\n0\r\nLAYER\r\n2\r\nBEND\r\n70\r\n0\r\n62\r\n3\r\n6\r\nCONTINUOUS\r\n0\r\nLAYER\r\n2\r\nTEXT\r\n70\r\n0\r\n62\r\n2\r\n6\r\nCONTINUOUS\r\n0\r\nENDTAB\r\n0\r\nENDSEC\r\n0\r\nSECTION\r\n2\r\nENTITIES\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n0.000000\r\n20\r\n0.000000\r\n30\r\n0.0\r\n11\r\n20.000000\r\n21\r\n0.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n20.000000\r\n20\r\n0.000000\r\n30\r\n0.0\r\n11\r\n20.000000\r\n21\r\n12.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n20.000000\r\n20\r\n12.000000\r\n30\r\n0.0\r\n11\r\n0.000000\r\n21\r\n12.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n0.000000\r\n20\r\n12.000000\r\n30\r\n0.0\r\n11\r\n0.000000\r\n21\r\n0.000000\r\n31\r\n0.0\r\n0\r\nTEXT\r\n8\r\nTEXT\r\n10\r\n0.000000\r\n20\r\n-0.750000\r\n30\r\n0.0\r\n40\r\n0.250000\r\n1\r\nBP2 #1 PLATE\r\n0\r\nENDSEC\r\n0\r\nEOF\r\n"
+  },
+  {
+   "name": "BP3",
+   "blanks": [
+    {
+     "name": "BP3 #1 PLATE",
+     "closed": true,
+     "outline": [
+      {
+       "t": "L",
+       "a": [
+        -8.0,
+        -5.0
+       ],
+       "b": [
+        8.0,
+        -5.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        8.0,
+        -5.0
+       ],
+       "b": [
+        8.0,
+        5.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        8.0,
+        5.0
+       ],
+       "b": [
+        -8.0,
+        5.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        -8.0,
+        5.0
+       ],
+       "b": [
+        -8.0,
+        -5.0
+       ]
+      }
+     ],
+     "bend_lines": [],
+     "meta": {
+      "copy": 1
+     },
+     "item": {
+      "name": "BP3",
+      "width": 0.0,
+      "depth": 0.0,
+      "length": 0.0,
+      "diameter": 0.0,
+      "gauge": "24",
+      "gauge_table": "GALVANIZED",
+      "material": "galvanized",
+      "qty": 2,
+      "seam": "grooved",
+      "fitting": "Branch plate"
+     },
+     "holes": [
+      [
+       {
+        "t": "A",
+        "c": [
+         0.0,
+         1.5
+        ],
+        "r": 3.0,
+        "s": 0.0,
+        "e": 360.0
+       }
+      ]
+     ]
+    },
+    {
+     "name": "BP3 #1 COLLAR",
+     "closed": true,
+     "outline": [
+      {
+       "t": "L",
+       "a": [
+        0.125,
+        0.0
+       ],
+       "b": [
+        0.0,
+        0.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        0.0,
+        0.0
+       ],
+       "b": [
+        0.0,
+        18.84955592153876
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        0.0,
+        18.84955592153876
+       ],
+       "b": [
+        0.125,
+        18.84955592153876
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        0.125,
+        18.84955592153876
+       ],
+       "b": [
+        0.14246038474587386,
+        19.34955592153876
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        0.14246038474587386,
+        19.34955592153876
+       ],
+       "b": [
+        3.0,
+        19.34955592153876
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        3.0,
+        19.34955592153876
+       ],
+       "b": [
+        3.0,
+        18.84955592153876
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        3.0,
+        18.84955592153876
+       ],
+       "b": [
+        3.0,
+        0.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        3.0,
+        0.0
+       ],
+       "b": [
+        0.125,
+        0.0
+       ]
+      }
+     ],
+     "bend_lines": [],
+     "meta": {
+      "copy": 1,
+      "girth_class": "COLLAR"
+     },
+     "item": {
+      "name": "BP3",
+      "width": 0.0,
+      "depth": 0.0,
+      "length": 0.0,
+      "diameter": 0.0,
+      "gauge": "24",
+      "gauge_table": "GALVANIZED",
+      "material": "galvanized",
+      "qty": 2,
+      "seam": "grooved",
+      "fitting": "Branch plate"
+     }
+    },
+    {
+     "name": "BP3 #2 PLATE",
+     "closed": true,
+     "outline": [
+      {
+       "t": "L",
+       "a": [
+        -8.0,
+        -5.0
+       ],
+       "b": [
+        8.0,
+        -5.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        8.0,
+        -5.0
+       ],
+       "b": [
+        8.0,
+        5.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        8.0,
+        5.0
+       ],
+       "b": [
+        -8.0,
+        5.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        -8.0,
+        5.0
+       ],
+       "b": [
+        -8.0,
+        -5.0
+       ]
+      }
+     ],
+     "bend_lines": [],
+     "meta": {
+      "copy": 2
+     },
+     "item": {
+      "name": "BP3",
+      "width": 0.0,
+      "depth": 0.0,
+      "length": 0.0,
+      "diameter": 0.0,
+      "gauge": "24",
+      "gauge_table": "GALVANIZED",
+      "material": "galvanized",
+      "qty": 2,
+      "seam": "grooved",
+      "fitting": "Branch plate"
+     },
+     "holes": [
+      [
+       {
+        "t": "A",
+        "c": [
+         0.0,
+         1.5
+        ],
+        "r": 3.0,
+        "s": 0.0,
+        "e": 360.0
+       }
+      ]
+     ]
+    },
+    {
+     "name": "BP3 #2 COLLAR",
+     "closed": true,
+     "outline": [
+      {
+       "t": "L",
+       "a": [
+        0.125,
+        0.0
+       ],
+       "b": [
+        0.0,
+        0.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        0.0,
+        0.0
+       ],
+       "b": [
+        0.0,
+        18.84955592153876
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        0.0,
+        18.84955592153876
+       ],
+       "b": [
+        0.125,
+        18.84955592153876
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        0.125,
+        18.84955592153876
+       ],
+       "b": [
+        0.14246038474587386,
+        19.34955592153876
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        0.14246038474587386,
+        19.34955592153876
+       ],
+       "b": [
+        3.0,
+        19.34955592153876
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        3.0,
+        19.34955592153876
+       ],
+       "b": [
+        3.0,
+        18.84955592153876
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        3.0,
+        18.84955592153876
+       ],
+       "b": [
+        3.0,
+        0.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        3.0,
+        0.0
+       ],
+       "b": [
+        0.125,
+        0.0
+       ]
+      }
+     ],
+     "bend_lines": [],
+     "meta": {
+      "copy": 2,
+      "girth_class": "COLLAR"
+     },
+     "item": {
+      "name": "BP3",
+      "width": 0.0,
+      "depth": 0.0,
+      "length": 0.0,
+      "diameter": 0.0,
+      "gauge": "24",
+      "gauge_table": "GALVANIZED",
+      "material": "galvanized",
+      "qty": 2,
+      "seam": "grooved",
+      "fitting": "Branch plate"
+     }
+    }
+   ],
+   "warnings": [
+    "FIRST ARTICLE / VERIFY: no reference cut part exists for this fitting. The saddle and the hole are exact (parallel-line development, checked against published ordinates and folded back into 3D); the 5/8\" swedged-out attach flange (round_branch.attach_allow), the 2\" straights and the grooved seams are the shop's existing round-tee numbers reused, not measured on this fitting - cut ONE and fit it before production."
+   ],
+   "notes": [
+    "Branch plate: 16\"x10\" rect plate, 6\" round hole at (0, 1.5) from the centre, 1/2\" or more of solid plate round it.",
+    "COLLAR: 6\" collar strip, 3\" wide, lap 0.5\" (the shop's round collar, sq2r.collar_*), swedged into the hole."
+   ],
+   "dxf": "0\r\nSECTION\r\n2\r\nHEADER\r\n9\r\n$ACADVER\r\n1\r\nAC1009\r\n9\r\n$INSUNITS\r\n70\r\n1\r\n9\r\n$MEASUREMENT\r\n70\r\n0\r\n9\r\n$EXTMIN\r\n10\r\n0.000000\r\n20\r\n0.000000\r\n30\r\n0.0\r\n9\r\n$EXTMAX\r\n10\r\n44.000000\r\n20\r\n19.349556\r\n30\r\n0.0\r\n0\r\nENDSEC\r\n0\r\nSECTION\r\n2\r\nTABLES\r\n0\r\nTABLE\r\n2\r\nLAYER\r\n70\r\n3\r\n0\r\nLAYER\r\n2\r\nCUT\r\n70\r\n0\r\n62\r\n7\r\n6\r\nCONTINUOUS\r\n0\r\nLAYER\r\n2\r\nBEND\r\n70\r\n0\r\n62\r\n3\r\n6\r\nCONTINUOUS\r\n0\r\nLAYER\r\n2\r\nTEXT\r\n70\r\n0\r\n62\r\n2\r\n6\r\nCONTINUOUS\r\n0\r\nENDTAB\r\n0\r\nENDSEC\r\n0\r\nSECTION\r\n2\r\nENTITIES\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n0.000000\r\n20\r\n0.000000\r\n30\r\n0.0\r\n11\r\n16.000000\r\n21\r\n0.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n16.000000\r\n20\r\n0.000000\r\n30\r\n0.0\r\n11\r\n16.000000\r\n21\r\n10.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n16.000000\r\n20\r\n10.000000\r\n30\r\n0.0\r\n11\r\n0.000000\r\n21\r\n10.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n0.000000\r\n20\r\n10.000000\r\n30\r\n0.0\r\n11\r\n0.000000\r\n21\r\n0.000000\r\n31\r\n0.0\r\n0\r\nTEXT\r\n8\r\nTEXT\r\n10\r\n0.000000\r\n20\r\n-0.750000\r\n30\r\n0.0\r\n40\r\n0.250000\r\n1\r\nBP3 #1 PLATE\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n18.125000\r\n20\r\n0.000000\r\n30\r\n0.0\r\n11\r\n18.000000\r\n21\r\n0.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n18.000000\r\n20\r\n0.000000\r\n30\r\n0.0\r\n11\r\n18.000000\r\n21\r\n18.849556\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n18.000000\r\n20\r\n18.849556\r\n30\r\n0.0\r\n11\r\n18.125000\r\n21\r\n18.849556\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n18.125000\r\n20\r\n18.849556\r\n30\r\n0.0\r\n11\r\n18.142460\r\n21\r\n19.349556\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n18.142460\r\n20\r\n19.349556\r\n30\r\n0.0\r\n11\r\n21.000000\r\n21\r\n19.349556\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n21.000000\r\n20\r\n19.349556\r\n30\r\n0.0\r\n11\r\n21.000000\r\n21\r\n18.849556\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n21.000000\r\n20\r\n18.849556\r\n30\r\n0.0\r\n11\r\n21.000000\r\n21\r\n0.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n21.000000\r\n20\r\n0.000000\r\n30\r\n0.0\r\n11\r\n18.125000\r\n21\r\n0.000000\r\n31\r\n0.0\r\n0\r\nTEXT\r\n8\r\nTEXT\r\n10\r\n18.000000\r\n20\r\n-0.750000\r\n30\r\n0.0\r\n40\r\n0.250000\r\n1\r\nBP3 #1 COLLAR\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n23.000000\r\n20\r\n0.000000\r\n30\r\n0.0\r\n11\r\n39.000000\r\n21\r\n0.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n39.000000\r\n20\r\n0.000000\r\n30\r\n0.0\r\n11\r\n39.000000\r\n21\r\n10.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n39.000000\r\n20\r\n10.000000\r\n30\r\n0.0\r\n11\r\n23.000000\r\n21\r\n10.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n23.000000\r\n20\r\n10.000000\r\n30\r\n0.0\r\n11\r\n23.000000\r\n21\r\n0.000000\r\n31\r\n0.0\r\n0\r\nTEXT\r\n8\r\nTEXT\r\n10\r\n23.000000\r\n20\r\n-0.750000\r\n30\r\n0.0\r\n40\r\n0.250000\r\n1\r\nBP3 #2 PLATE\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n41.125000\r\n20\r\n0.000000\r\n30\r\n0.0\r\n11\r\n41.000000\r\n21\r\n0.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n41.000000\r\n20\r\n0.000000\r\n30\r\n0.0\r\n11\r\n41.000000\r\n21\r\n18.849556\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n41.000000\r\n20\r\n18.849556\r\n30\r\n0.0\r\n11\r\n41.125000\r\n21\r\n18.849556\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n41.125000\r\n20\r\n18.849556\r\n30\r\n0.0\r\n11\r\n41.142460\r\n21\r\n19.349556\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n41.142460\r\n20\r\n19.349556\r\n30\r\n0.0\r\n11\r\n44.000000\r\n21\r\n19.349556\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n44.000000\r\n20\r\n19.349556\r\n30\r\n0.0\r\n11\r\n44.000000\r\n21\r\n18.849556\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n44.000000\r\n20\r\n18.849556\r\n30\r\n0.0\r\n11\r\n44.000000\r\n21\r\n0.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n44.000000\r\n20\r\n0.000000\r\n30\r\n0.0\r\n11\r\n41.125000\r\n21\r\n0.000000\r\n31\r\n0.0\r\n0\r\nTEXT\r\n8\r\nTEXT\r\n10\r\n41.000000\r\n20\r\n-0.750000\r\n30\r\n0.0\r\n40\r\n0.250000\r\n1\r\nBP3 #2 COLLAR\r\n0\r\nENDSEC\r\n0\r\nEOF\r\n"
+  },
+  {
+   "name": "BP4",
+   "error": "JobError",
+   "message": "BP4: plate_shape 'oval' is not one of round, rect"
+  },
+  {
+   "name": "BP5",
+   "blanks": [
+    {
+     "name": "BP5 #1 PLATE",
+     "closed": true,
+     "outline": [
+      {
+       "t": "L",
+       "a": [
+        -5.0,
+        -4.0
+       ],
+       "b": [
+        5.0,
+        -4.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        5.0,
+        -4.0
+       ],
+       "b": [
+        5.0,
+        4.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        5.0,
+        4.0
+       ],
+       "b": [
+        -5.0,
+        4.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        -5.0,
+        4.0
+       ],
+       "b": [
+        -5.0,
+        -4.0
+       ]
+      }
+     ],
+     "bend_lines": [],
+     "meta": {
+      "drive_on": "depth",
+      "conn_side": "both",
+      "conn_role": "both",
+      "copy": 1
+     },
+     "item": {
+      "name": "BP5",
+      "width": 10.0,
+      "depth": 8.0,
+      "length": 0.0,
+      "diameter": 0.0,
+      "gauge": "24",
+      "gauge_table": "GALVANIZED",
+      "material": "galvanized",
+      "qty": 1,
+      "seam": "grooved",
+      "fitting": "Branch plate"
+     },
+     "holes": [
+      [
+       {
+        "t": "A",
+        "c": [
+         1.0,
+         0.0
+        ],
+        "r": 3.0,
+        "s": 0.0,
+        "e": 360.0
+       }
+      ]
+     ]
+    },
+    {
+     "name": "BP5 #1 COLLAR",
+     "closed": true,
+     "outline": [
+      {
+       "t": "L",
+       "a": [
+        0.125,
+        0.0
+       ],
+       "b": [
+        0.0,
+        0.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        0.0,
+        0.0
+       ],
+       "b": [
+        0.0,
+        18.84955592153876
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        0.0,
+        18.84955592153876
+       ],
+       "b": [
+        0.125,
+        18.84955592153876
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        0.125,
+        18.84955592153876
+       ],
+       "b": [
+        0.14246038474587386,
+        19.34955592153876
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        0.14246038474587386,
+        19.34955592153876
+       ],
+       "b": [
+        2.501,
+        19.34955592153876
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        2.501,
+        19.34955592153876
+       ],
+       "b": [
+        2.501,
+        18.84955592153876
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        2.501,
+        18.84955592153876
+       ],
+       "b": [
+        2.501,
+        0.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        2.501,
+        0.0
+       ],
+       "b": [
+        0.125,
+        0.0
+       ]
+      }
+     ],
+     "bend_lines": [],
+     "meta": {
+      "drive_on": "depth",
+      "conn_side": "both",
+      "conn_role": "both",
+      "copy": 1,
+      "girth_class": "COLLAR"
+     },
+     "item": {
+      "name": "BP5",
+      "width": 10.0,
+      "depth": 8.0,
+      "length": 0.0,
+      "diameter": 0.0,
+      "gauge": "24",
+      "gauge_table": "GALVANIZED",
+      "material": "galvanized",
+      "qty": 1,
+      "seam": "grooved",
+      "fitting": "Branch plate"
+     }
+    }
+   ],
+   "warnings": [
+    "FIRST ARTICLE / VERIFY: no reference cut part exists for this fitting. The saddle and the hole are exact (parallel-line development, checked against published ordinates and folded back into 3D); the 5/8\" swedged-out attach flange (round_branch.attach_allow), the 2\" straights and the grooved seams are the shop's existing round-tee numbers reused, not measured on this fitting - cut ONE and fit it before production."
+   ],
+   "notes": [
+    "Branch plate: 10\"x8\" rect plate, 6\" round hole at (1, 0) from the centre, 1/2\" or more of solid plate round it.",
+    "COLLAR: 6\" collar strip, 2.501\" wide, lap 0.5\" (the shop's round collar, sq2r.collar_*), swedged into the hole."
+   ],
+   "dxf": "0\r\nSECTION\r\n2\r\nHEADER\r\n9\r\n$ACADVER\r\n1\r\nAC1009\r\n9\r\n$INSUNITS\r\n70\r\n1\r\n9\r\n$MEASUREMENT\r\n70\r\n0\r\n9\r\n$EXTMIN\r\n10\r\n0.000000\r\n20\r\n0.000000\r\n30\r\n0.0\r\n9\r\n$EXTMAX\r\n10\r\n14.501000\r\n20\r\n19.349556\r\n30\r\n0.0\r\n0\r\nENDSEC\r\n0\r\nSECTION\r\n2\r\nTABLES\r\n0\r\nTABLE\r\n2\r\nLAYER\r\n70\r\n3\r\n0\r\nLAYER\r\n2\r\nCUT\r\n70\r\n0\r\n62\r\n7\r\n6\r\nCONTINUOUS\r\n0\r\nLAYER\r\n2\r\nBEND\r\n70\r\n0\r\n62\r\n3\r\n6\r\nCONTINUOUS\r\n0\r\nLAYER\r\n2\r\nTEXT\r\n70\r\n0\r\n62\r\n2\r\n6\r\nCONTINUOUS\r\n0\r\nENDTAB\r\n0\r\nENDSEC\r\n0\r\nSECTION\r\n2\r\nENTITIES\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n0.000000\r\n20\r\n0.000000\r\n30\r\n0.0\r\n11\r\n10.000000\r\n21\r\n0.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n10.000000\r\n20\r\n0.000000\r\n30\r\n0.0\r\n11\r\n10.000000\r\n21\r\n8.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n10.000000\r\n20\r\n8.000000\r\n30\r\n0.0\r\n11\r\n0.000000\r\n21\r\n8.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n0.000000\r\n20\r\n8.000000\r\n30\r\n0.0\r\n11\r\n0.000000\r\n21\r\n0.000000\r\n31\r\n0.0\r\n0\r\nTEXT\r\n8\r\nTEXT\r\n10\r\n0.000000\r\n20\r\n-0.750000\r\n30\r\n0.0\r\n40\r\n0.250000\r\n1\r\nBP5 #1 PLATE\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n12.125000\r\n20\r\n0.000000\r\n30\r\n0.0\r\n11\r\n12.000000\r\n21\r\n0.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n12.000000\r\n20\r\n0.000000\r\n30\r\n0.0\r\n11\r\n12.000000\r\n21\r\n18.849556\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n12.000000\r\n20\r\n18.849556\r\n30\r\n0.0\r\n11\r\n12.125000\r\n21\r\n18.849556\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n12.125000\r\n20\r\n18.849556\r\n30\r\n0.0\r\n11\r\n12.142460\r\n21\r\n19.349556\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n12.142460\r\n20\r\n19.349556\r\n30\r\n0.0\r\n11\r\n14.501000\r\n21\r\n19.349556\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n14.501000\r\n20\r\n19.349556\r\n30\r\n0.0\r\n11\r\n14.501000\r\n21\r\n18.849556\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n14.501000\r\n20\r\n18.849556\r\n30\r\n0.0\r\n11\r\n14.501000\r\n21\r\n0.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n14.501000\r\n20\r\n0.000000\r\n30\r\n0.0\r\n11\r\n12.125000\r\n21\r\n0.000000\r\n31\r\n0.0\r\n0\r\nTEXT\r\n8\r\nTEXT\r\n10\r\n12.000000\r\n20\r\n-0.750000\r\n30\r\n0.0\r\n40\r\n0.250000\r\n1\r\nBP5 #1 COLLAR\r\n0\r\nENDSEC\r\n0\r\nEOF\r\n"
+  }
+ ]
+}

@@ -1,0 +1,11 @@
+{"job": "G2-41", "dxf": true, "notes": true,
+ "standards": {"ends": {"s_and_drive": {"design_inset": 0.625}}},
+ "items": [
+  {"type": "pyramid_hood", "name": "PH1", "width": 36, "depth": 30, "width2": 12, "depth2": 10, "length": 14},
+  {"type": "pyramid_hood", "name": "PH2", "width": 40, "depth": 32, "width2": 14, "depth2": 12, "length": 18, "offset_x": 6, "offset_y": -4},
+  {"type": "pyramid_hood", "name": "PH3", "width": 30, "depth": 30, "width2": 10, "depth2": 10, "length": 12, "end_a": "hem_half", "end_b": "tdc", "fit_params": {"pocket_on": "width"}},
+  {"type": "pyramid_hood", "name": "PH4", "width": 24, "depth": 20, "width2": 30, "depth2": 10, "length": 12},
+  {"type": "pyramid_hood", "name": "PH5", "width": 24, "depth": 20, "width2": 12, "depth2": 10, "length": 12, "offset_x": 8},
+  {"type": "pyramid_hood", "name": "PH6", "width": 24, "depth": 20, "depth2": 10, "length": 12},
+  {"type": "pyramid_hood", "name": "PH7", "width": 24, "depth": 20, "width2": 12, "depth2": 10, "length": 12, "qty": 2, "seam": "button_punch"}
+ ]}

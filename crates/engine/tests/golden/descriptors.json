@@ -1,0 +1,460 @@
+{
+ "job": "DS-1",
+ "items": [],
+ "descriptors": {
+  "available": [
+   "offset_boot_rect",
+   "transition_rect"
+  ],
+  "exprs": [
+   {
+    "value": true
+   },
+   {
+    "value": true
+   },
+   {
+    "value": true
+   },
+   {
+    "value": true
+   },
+   {
+    "value": 0.0
+   },
+   {
+    "value": 12.0
+   },
+   {
+    "value": true
+   },
+   {
+    "value": 20.0
+   },
+   {
+    "value": -15.0
+   },
+   {
+    "value": true
+   },
+   {
+    "value": false
+   },
+   {
+    "value": true
+   },
+   {
+    "value": true
+   },
+   {
+    "value": 12.0
+   },
+   {
+    "value": 5.0
+   },
+   {
+    "error": "ExprError",
+    "message": "FloorDiv is not allowed in a descriptor expression"
+   },
+   {
+    "error": "ExprError",
+    "message": "Attribute is not allowed in a descriptor expression"
+   },
+   {
+    "error": "ExprError",
+    "message": "Subscript is not allowed in a descriptor expression"
+   },
+   {
+    "error": "ExprError",
+    "message": "unknown name 'foo' in expression"
+   },
+   {
+    "error": "ExprError",
+    "message": "only abs(), min() and max() may be called"
+   },
+   {
+    "error": "ExprError",
+    "message": "keyword arguments are not allowed"
+   },
+   {
+    "error": "ExprError",
+    "message": "In is not allowed in a descriptor expression"
+   },
+   {
+    "error": "ExprError",
+    "message": "Tuple is not allowed in a descriptor expression"
+   },
+   {
+    "error": "ExprError",
+    "message": "List is not allowed in a descriptor expression"
+   },
+   {
+    "error": "ExprError",
+    "message": "cannot parse 'width >': invalid syntax (<unknown>, line 1)"
+   },
+   {
+    "error": "ExprError",
+    "message": "Invert is not allowed in a descriptor expression"
+   },
+   {
+    "error": "ExprError",
+    "message": "Is is not allowed in a descriptor expression"
+   },
+   {
+    "error": "ExprError",
+    "message": "Lambda is not allowed in a descriptor expression"
+   },
+   {
+    "error": "ExprError",
+    "message": "BitAnd is not allowed in a descriptor expression"
+   },
+   {
+    "value": false
+   }
+  ],
+  "validate": [
+   {
+    "ok": true
+   },
+   {
+    "error": "ValueError",
+    "message": "transition_rect: schema_version must be 1"
+   },
+   {
+    "error": "ValueError",
+    "message": "other_id: id field 'transition_rect' does not match its filename"
+   },
+   {
+    "error": "ValueError",
+    "message": "transition_rect: missing required key 'family'"
+   },
+   {
+    "error": "ValueError",
+    "message": "transition_rect: duplicate input key 'width'"
+   },
+   {
+    "error": "ValueError",
+    "message": "transition_rect: input missing 'letter': {'key': 'width', 'label': 'W', 'units': 'in'}"
+   },
+   {
+    "error": "ExprError",
+    "message": "unknown name 'zed' in expression"
+   },
+   {
+    "error": "ValueError",
+    "message": "transition_rect: constraint needs expr and message"
+   },
+   {
+    "error": "ValueError",
+    "message": "transition_rect: exactly one construction must be default (found 2)"
+   },
+   {
+    "error": "ValueError",
+    "message": "transition_rect: exactly one construction must be default (found 0)"
+   },
+   {
+    "error": "ValueError",
+    "message": "transition_rect/panels_cheeks: pieces=3 but 4 piece_shapes listed"
+   },
+   {
+    "error": "ValueError",
+    "message": "transition_rect: duplicate construction 'four_piece'"
+   },
+   {
+    "error": "ValueError",
+    "message": "transition_rect: construction missing 'seam'"
+   },
+   {
+    "error": "ExprError",
+    "message": "unknown name 'sleeve' in expression"
+   }
+  ],
+  "items": [
+   {
+    "values": {
+     "width": 20.0,
+     "depth": 12.0,
+     "width2": 14.0,
+     "depth2": 10.0,
+     "offset_x": 0.0,
+     "offset_y": 0.0,
+     "length": 16.0
+    },
+    "bad": [],
+    "warnings": [],
+    "pick": "four_piece"
+   },
+   {
+    "values": {
+     "width": 12.0,
+     "depth": 10.0,
+     "width2": 0.0,
+     "depth2": 0.0,
+     "offset_x": 0.0,
+     "offset_y": 4.0,
+     "length": 24.0
+    },
+    "bad": [],
+    "warnings": [],
+    "pick": "panels_cheeks"
+   },
+   {
+    "values": {
+     "width": 12.0,
+     "depth": 10.0,
+     "width2": 0.0,
+     "depth2": 0.0,
+     "offset_x": 0.0,
+     "offset_y": 4.0,
+     "length": 6.0
+    },
+    "bad": [],
+    "warnings": [],
+    "pick": "four_piece"
+   },
+   {
+    "values": {
+     "width": 12.0,
+     "depth": 10.0,
+     "width2": 0.0,
+     "depth2": 0.0,
+     "offset_x": 0.0,
+     "offset_y": 4.0,
+     "length": 24.0
+    },
+    "bad": [],
+    "warnings": [],
+    "pick": "four_panel_pitts"
+   },
+   {
+    "values": {
+     "width": 12.0,
+     "depth": 10.0,
+     "width2": 8.0,
+     "depth2": 0.0,
+     "offset_x": 0.0,
+     "offset_y": 0.0,
+     "length": 24.0
+    },
+    "bad": [],
+    "warnings": [],
+    "error": "ValueError",
+    "message": "transition_rect: construction 'panels_cheeks' does not apply here (Panels + cheeks is the single-axis OFFSET construction: end sizes equal, exactly one offset axis, and length over twice the 3.25\" brake landing.)"
+   },
+   {
+    "values": {
+     "width": 12.0,
+     "depth": 10.0,
+     "width2": 0.0,
+     "depth2": 0.0,
+     "offset_x": 0.0,
+     "offset_y": 0.0,
+     "length": 24.0
+    },
+    "bad": [],
+    "warnings": [],
+    "error": "ValueError",
+    "message": "transition_rect: unknown construction 'spiral'; have 'panels_cheeks', 'four_piece', 'four_panel_pitts', 'wrap_breaks'"
+   },
+   {
+    "error": "ValueError",
+    "message": "transition_rect: missing required input L (Length, item key 'length')"
+   },
+   {
+    "values": {
+     "width": 12.0,
+     "depth": 10.0,
+     "width2": 0.0,
+     "depth2": 0.0,
+     "offset_x": 0.0,
+     "offset_y": 0.0,
+     "length": 24.0
+    },
+    "bad": [],
+    "warnings": [],
+    "pick": "four_piece"
+   },
+   {
+    "error": "ValueError",
+    "message": "could not convert string to float: 'two feet'"
+   },
+   {
+    "values": {
+     "width": 12.0,
+     "depth": -10.0,
+     "width2": 0.0,
+     "depth2": -2.0,
+     "offset_x": 0.0,
+     "offset_y": 0.0,
+     "length": 24.0
+    },
+    "bad": [
+     "Width, depth and length must all be positive.",
+     "End-B dimensions cannot be negative. Leave blank for 'same as end A'."
+    ],
+    "warnings": [],
+    "pick": "four_piece"
+   },
+   {
+    "values": {
+     "width": 12.0,
+     "depth": 10.0,
+     "width2": 0.0,
+     "depth2": 0.0,
+     "offset_x": 0.0,
+     "offset_y": 0.0,
+     "length": 0.5
+    },
+    "bad": [],
+    "warnings": [
+     "Very short transition \u2014 the end allowances and seam setbacks may not fit on the slant height. The engine will reject it outright if they do not."
+    ],
+    "pick": "four_piece"
+   },
+   {
+    "values": {
+     "width": 16.0,
+     "depth": 10.0,
+     "width2": 0.0,
+     "depth2": 6.0,
+     "offset_x": 0.0,
+     "offset_y": 0.0,
+     "length": 12.0,
+     "back_flat": 1,
+     "u_open_face": "TOP",
+     "boot_blank_fits_stock": 1,
+     "straight": 6.0
+    },
+    "bad": [],
+    "warnings": [],
+    "pick": "two_piece_u_str"
+   },
+   {
+    "values": {
+     "width": 16.0,
+     "depth": 10.0,
+     "width2": 0.0,
+     "depth2": 6.0,
+     "offset_x": 0.0,
+     "offset_y": 0.0,
+     "length": 12.0,
+     "back_flat": 1,
+     "u_open_face": "TOP",
+     "boot_blank_fits_stock": 1,
+     "straight": 0.0
+    },
+    "bad": [],
+    "warnings": [],
+    "pick": "two_piece_u_scoop"
+   },
+   {
+    "values": {
+     "width": 16.0,
+     "depth": 10.0,
+     "width2": 0.0,
+     "depth2": 0.0,
+     "offset_x": 0.0,
+     "offset_y": 0.0,
+     "length": 12.0,
+     "back_flat": 1,
+     "u_open_face": "TOP",
+     "boot_blank_fits_stock": 1,
+     "straight": 0.0
+    },
+    "bad": [],
+    "warnings": [
+     "No offset and no end-B size given \u2014 this is a straight piece of duct, not an offset. Use straight_rect."
+    ],
+    "pick": "two_piece_u"
+   },
+   {
+    "values": {
+     "width": 16.0,
+     "depth": 10.0,
+     "width2": 0.0,
+     "depth2": 0.0,
+     "offset_x": 40.0,
+     "offset_y": 0.0,
+     "length": 12.0,
+     "back_flat": 1,
+     "u_open_face": "TOP",
+     "boot_blank_fits_stock": 1,
+     "straight": 0.0
+    },
+    "bad": [],
+    "warnings": [
+     "VERIFY: offset is more than 3x the length. Very steep offsets can bowtie \u2014 the strip-aware taper clamp is ticket U19 and is not implemented. The 3.0 figure is a sanity rail, NOT a measured shop limit."
+    ],
+    "pick": "two_piece_u"
+   },
+   {
+    "values": {
+     "width": 16.0,
+     "depth": 10.0,
+     "width2": 0.0,
+     "depth2": 6.0,
+     "offset_x": 0.0,
+     "offset_y": 0.0,
+     "length": 12.0,
+     "back_flat": 1,
+     "u_open_face": "TOP",
+     "boot_blank_fits_stock": 0,
+     "straight": 0.0
+    },
+    "bad": [],
+    "warnings": [],
+    "pick": "four_piece"
+   },
+   {
+    "values": {
+     "width": 16.0,
+     "depth": 10.0,
+     "width2": 0.0,
+     "depth2": 6.0,
+     "offset_x": 0.0,
+     "offset_y": 0.0,
+     "length": 12.0,
+     "back_flat": 0,
+     "u_open_face": "TOP",
+     "boot_blank_fits_stock": 1,
+     "straight": 0.0
+    },
+    "bad": [],
+    "warnings": [],
+    "error": "ValueError",
+    "message": "offset_boot_rect: construction 'two_piece_u' does not apply here (A boot is 2 pieces only when the back is flat AND the three-sided blank fits usable stock; otherwise it falls back to four panels.)"
+   },
+   {
+    "values": {
+     "width": 16.0,
+     "depth": 10.0,
+     "width2": 0.0,
+     "depth2": 6.0,
+     "offset_x": 0.0,
+     "offset_y": 0.0,
+     "length": 12.0,
+     "back_flat": true,
+     "u_open_face": "TOP",
+     "boot_blank_fits_stock": 1,
+     "straight": 0.0
+    },
+    "bad": [],
+    "warnings": [],
+    "error": "ValueError",
+    "message": "offset_boot_rect: construction 'two_piece_u_str' does not apply here (Straight-collar boot: STR > 0, the taper on depth -> depth2 (W1 -> W2, the legs), width == width2 (the flat back, D), and the strip fits usable stock.)"
+   },
+   {
+    "error": "KeyError",
+    "message": "\"no fitting descriptor '../profiles/x' - known: offset_boot_rect, transition_rect\""
+   },
+   {
+    "error": "KeyError",
+    "message": "\"no fitting descriptor 'taxonomy' - known: offset_boot_rect, transition_rect\""
+   },
+   {
+    "error": "KeyError",
+    "message": "\"no fitting descriptor 'Transition_Rect' - known: offset_boot_rect, transition_rect\""
+   }
+  ]
+ }
+}

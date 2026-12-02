@@ -1,0 +1,10 @@
+{"job": "T-1600", "items": [
+ {"type": "square_to_round", "name": "T1", "width": 20, "depth": 12, "length": 12, "seam": "grooved", "fit_params": {"dia": 10}},
+ {"type": "square_to_round", "name": "T2", "width": 16, "depth": 16, "length": 10, "seam": "pittsburgh", "end_a": "s_and_drive", "fit_params": {"dia": 14}, "qty": 2},
+ {"type": "square_to_round", "name": "T3", "width": 24, "depth": 10, "length": 14, "seam": "grooved", "end_a": "tdc", "fit_params": {"dia": 12, "collar": false}},
+ {"type": "square_to_round", "name": "T4", "width": 20, "depth": 12, "length": 12, "seam": "grooved", "fit_params": {"dia": 10, "offset_x": 2}},
+ {"type": "square_to_round", "name": "T5", "width": 20, "depth": 12, "length": 12, "seam": "grooved", "fit_params": {"dia": 10, "seam_on": "width"}},
+ {"type": "ecc_square_to_round", "name": "T6", "width": 18, "depth": 14, "length": 9, "seam": "button_punch", "end_a": "drive", "fit_params": {"dia": 16, "collar_height": 4}},
+ {"type": "square_to_round", "name": "T7", "width": 30, "depth": 30, "length": 3, "seam": "grooved", "end_a": "s_and_drive", "fit_params": {"dia": 40}},
+ {"type": "square_to_round", "width": 12, "depth": 8, "length": 8, "seam": "grooved", "fit_params": {"dia": 6}}
+]}

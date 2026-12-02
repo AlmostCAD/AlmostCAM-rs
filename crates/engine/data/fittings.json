@@ -1,0 +1,7071 @@
+{
+ "_about": "Every fitting a takeoff table can name: its type, name, shape, the size fields a row fills (role, item key, label, required), the takeoff tile's presets (item key, value, label), size copies (from, to, label), the words that name only it and the shop words several fittings share. Names and tile presets only - no shop number.",
+ "not_built": [
+  "vane"
+ ],
+ "fittings": [
+  {
+   "type": "straight_rect",
+   "label": "Rect straight",
+   "shape": "rect",
+   "words": [
+    "rect straight",
+    "rectangular straight",
+    "rect duct",
+    "rectangular duct",
+    "rect joint",
+    "rectangular joint",
+    "rect straight duct",
+    "rectangular straight duct"
+   ],
+   "generic": [
+    "straight",
+    "duct",
+    "joint",
+    "straight duct",
+    "str",
+    "st",
+    "straight joint",
+    "straight section",
+    "straight run",
+    "run",
+    "section"
+   ],
+   "fields": [
+    [
+     "w",
+     "width",
+     "Width",
+     true
+    ],
+    [
+     "d",
+     "depth",
+     "Depth",
+     true
+    ],
+    [
+     "l",
+     "length",
+     "Length",
+     true
+    ]
+   ]
+  },
+  {
+   "type": "straight_round",
+   "label": "Round straight",
+   "shape": "round",
+   "words": [
+    "round straight",
+    "round duct",
+    "round pipe",
+    "round straight duct",
+    "round joint",
+    "pipe"
+   ],
+   "generic": [
+    "straight",
+    "duct",
+    "joint",
+    "straight duct",
+    "str",
+    "st",
+    "straight joint",
+    "straight section",
+    "straight run",
+    "run",
+    "section"
+   ],
+   "fields": [
+    [
+     "dia",
+     "dia",
+     "Diameter",
+     true
+    ],
+    [
+     "l",
+     "length",
+     "Length",
+     true
+    ]
+   ]
+  },
+  {
+   "type": "oval_straight",
+   "label": "Flat oval straight",
+   "shape": "oval",
+   "words": [
+    "flat oval",
+    "oval",
+    "oval straight",
+    "flat oval straight",
+    "oval duct",
+    "flat oval duct",
+    "oval joint"
+   ],
+   "generic": [],
+   "fields": [
+    [
+     "w",
+     "width",
+     "Width",
+     true
+    ],
+    [
+     "d",
+     "depth",
+     "Depth",
+     true
+    ],
+    [
+     "l",
+     "length",
+     "Length",
+     true
+    ]
+   ]
+  },
+  {
+   "type": "radius_elbow",
+   "label": "Radius elbow",
+   "shape": "rect",
+   "words": [
+    "radius elbow",
+    "rect radius elbow",
+    "rectangular radius elbow",
+    "radius ell",
+    "rad elbow",
+    "rad ell",
+    "rect elbow",
+    "rectangular elbow",
+    "rect ell",
+    "curved elbow",
+    "radius turn",
+    "r elbow"
+   ],
+   "generic": [
+    "elbow",
+    "ell",
+    "elb",
+    "bend",
+    "turn"
+   ],
+   "fields": [
+    [
+     "w",
+     "width",
+     "Width",
+     true
+    ],
+    [
+     "d",
+     "depth",
+     "Depth",
+     true
+    ],
+    [
+     "angle",
+     "fit.angle",
+     "Angle",
+     false
+    ],
+    [
+     "throat",
+     "fit.throat",
+     "Throat radius",
+     false
+    ]
+   ],
+   "defaults": [
+    [
+     "fit.throat",
+     4,
+     "Throat radius"
+    ]
+   ]
+  },
+  {
+   "type": "elbow_sq_throat_heel",
+   "label": "Square throat elbow",
+   "shape": "rect",
+   "words": [
+    "square throat",
+    "square throat elbow",
+    "square elbow",
+    "sq elbow",
+    "sq throat",
+    "sq throat elbow",
+    "square throat and heel",
+    "square throat heel",
+    "sq ell",
+    "square ell",
+    "mitered elbow",
+    "mitre elbow",
+    "miter elbow",
+    "square throat ell",
+    "square heel"
+   ],
+   "generic": [
+    "elbow",
+    "ell",
+    "elb",
+    "bend",
+    "turn"
+   ],
+   "fields": [
+    [
+     "w",
+     "width",
+     "Width",
+     true
+    ],
+    [
+     "d",
+     "depth",
+     "Depth",
+     true
+    ],
+    [
+     "angle",
+     "fit.angle_deg",
+     "Angle",
+     false
+    ]
+   ],
+   "defaults": [
+    [
+     "fit.throat_vertical",
+     6,
+     "Throat leg A"
+    ],
+    [
+     "fit.throat_horizontal",
+     6,
+     "Throat leg B"
+    ],
+    [
+     "fit.upper_width",
+     "=width",
+     "Width at side B"
+    ]
+   ]
+  },
+  {
+   "type": "gore_elbow",
+   "label": "Round gored elbow",
+   "shape": "round",
+   "words": [
+    "round elbow",
+    "gored elbow",
+    "gore elbow",
+    "round ell",
+    "round gored elbow",
+    "gore ell",
+    "gored ell",
+    "segmented elbow"
+   ],
+   "generic": [
+    "elbow",
+    "ell",
+    "elb",
+    "bend",
+    "turn"
+   ],
+   "fields": [
+    [
+     "dia",
+     "dia",
+     "Diameter",
+     true
+    ],
+    [
+     "angle",
+     "fit.angle",
+     "Angle",
+     false
+    ],
+    [
+     "throat",
+     "fit.throat",
+     "Throat radius",
+     false
+    ]
+   ],
+   "defaults": [
+    [
+     "fit.throat",
+     6,
+     "Throat radius"
+    ],
+    [
+     "seam",
+     "grooved",
+     "Seam"
+    ],
+    [
+     "fit.pieces",
+     5,
+     "Gores"
+    ],
+    [
+     "fit.gores",
+     5,
+     "Gore count"
+    ],
+    [
+     "end_a",
+     "s_and_drive",
+     "End A"
+    ],
+    [
+     "end_b",
+     "s_and_drive",
+     "End B"
+    ]
+   ]
+  },
+  {
+   "type": "oval_elbow",
+   "label": "Flat oval elbow",
+   "shape": "oval",
+   "words": [
+    "oval elbow",
+    "flat oval elbow",
+    "oval ell",
+    "flat oval ell"
+   ],
+   "generic": [],
+   "fields": [
+    [
+     "w",
+     "width",
+     "Width",
+     true
+    ],
+    [
+     "d",
+     "depth",
+     "Depth",
+     true
+    ],
+    [
+     "angle",
+     "fit.angle",
+     "Angle",
+     false
+    ],
+    [
+     "throat",
+     "fit.radius",
+     "Radius",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "ogee_offset",
+   "label": "Ogee offset",
+   "shape": "rect",
+   "words": [
+    "ogee",
+    "ogee offset",
+    "s offset",
+    "offset",
+    "rect offset",
+    "rectangular offset",
+    "jog",
+    "z offset"
+   ],
+   "generic": [],
+   "fields": [
+    [
+     "w",
+     "width",
+     "Width",
+     true
+    ],
+    [
+     "d",
+     "depth",
+     "Depth",
+     true
+    ],
+    [
+     "l",
+     "length",
+     "Length",
+     true
+    ],
+    [
+     "offset",
+     "offset_y",
+     "Offset (vertical jog)",
+     true
+    ]
+   ]
+  },
+  {
+   "type": "transition_rect",
+   "label": "Rect transition",
+   "shape": "rect",
+   "words": [
+    "rect transition",
+    "rectangular transition",
+    "rect reducer",
+    "rectangular reducer",
+    "rect taper",
+    "rect increaser",
+    "transition rect",
+    "rect to rect"
+   ],
+   "generic": [
+    "transition",
+    "reducer",
+    "taper",
+    "increaser",
+    "reducing",
+    "trans"
+   ],
+   "fields": [
+    [
+     "w",
+     "width",
+     "Width",
+     true
+    ],
+    [
+     "d",
+     "depth",
+     "Depth",
+     true
+    ],
+    [
+     "w2",
+     "width2",
+     "Width 2",
+     true
+    ],
+    [
+     "d2",
+     "depth2",
+     "Depth 2",
+     true
+    ],
+    [
+     "l",
+     "length",
+     "Length",
+     true
+    ]
+   ]
+  },
+  {
+   "type": "cone_reducer",
+   "label": "Round reducer",
+   "shape": "round",
+   "words": [
+    "round reducer",
+    "round transition",
+    "cone reducer",
+    "round taper",
+    "round increaser",
+    "round to round",
+    "concentric reducer"
+   ],
+   "generic": [
+    "transition",
+    "reducer",
+    "taper",
+    "increaser",
+    "reducing",
+    "trans"
+   ],
+   "fields": [
+    [
+     "dia",
+     "fit.dia",
+     "Diameter",
+     true
+    ],
+    [
+     "dia2",
+     "fit.dia2",
+     "Diameter 2",
+     true
+    ],
+    [
+     "l",
+     "length",
+     "Length",
+     true
+    ]
+   ]
+  },
+  {
+   "type": "square_to_round",
+   "label": "Square to round",
+   "shape": "mixed",
+   "words": [
+    "square to round",
+    "sq to round",
+    "sq to rd",
+    "square to rd",
+    "sq2r",
+    "s2r",
+    "sq round",
+    "square round",
+    "rect to round",
+    "rectangular to round",
+    "sq to r",
+    "sqr",
+    "square to round transition",
+    "r2r",
+    "rect round"
+   ],
+   "generic": [],
+   "fields": [
+    [
+     "w",
+     "width",
+     "Width",
+     true
+    ],
+    [
+     "d",
+     "depth",
+     "Depth",
+     true
+    ],
+    [
+     "dia",
+     "fit.dia",
+     "Diameter",
+     true
+    ],
+    [
+     "l",
+     "length",
+     "Length",
+     true
+    ]
+   ],
+   "defaults": [
+    [
+     "seam",
+     "sq2r_half_lap",
+     "Seam"
+    ],
+    [
+     "end_a",
+     "s_and_drive",
+     "End A"
+    ],
+    [
+     "end_b",
+     "raw",
+     "End B"
+    ]
+   ]
+  },
+  {
+   "type": "rect_to_oval",
+   "label": "Rect to flat oval",
+   "shape": "mixed",
+   "words": [
+    "rect to oval",
+    "rectangular to oval",
+    "sq to oval",
+    "square to oval",
+    "rect oval"
+   ],
+   "generic": [],
+   "fields": [
+    [
+     "w",
+     "width",
+     "Width",
+     true
+    ],
+    [
+     "d",
+     "depth",
+     "Depth",
+     true
+    ],
+    [
+     "w2",
+     "width2",
+     "Oval width",
+     true
+    ],
+    [
+     "d2",
+     "depth2",
+     "Oval depth",
+     true
+    ],
+    [
+     "l",
+     "length",
+     "Length",
+     true
+    ]
+   ]
+  },
+  {
+   "type": "oval_to_round",
+   "label": "Flat oval to round",
+   "shape": "mixed",
+   "words": [
+    "oval to round",
+    "flat oval to round",
+    "oval to rd",
+    "oval round"
+   ],
+   "generic": [],
+   "fields": [
+    [
+     "w",
+     "width",
+     "Width",
+     true
+    ],
+    [
+     "d",
+     "depth",
+     "Depth",
+     true
+    ],
+    [
+     "dia",
+     "fit.dia",
+     "Diameter",
+     true
+    ],
+    [
+     "l",
+     "length",
+     "Length",
+     true
+    ]
+   ]
+  },
+  {
+   "type": "oval_reducer",
+   "label": "Flat oval reducer",
+   "shape": "oval",
+   "words": [
+    "oval reducer",
+    "flat oval reducer",
+    "oval transition",
+    "flat oval transition",
+    "oval to oval"
+   ],
+   "generic": [],
+   "fields": [
+    [
+     "w",
+     "width",
+     "Width",
+     true
+    ],
+    [
+     "d",
+     "depth",
+     "Depth",
+     true
+    ],
+    [
+     "w2",
+     "width2",
+     "Width 2",
+     true
+    ],
+    [
+     "d2",
+     "depth2",
+     "Depth 2",
+     true
+    ],
+    [
+     "l",
+     "length",
+     "Length",
+     true
+    ]
+   ]
+  },
+  {
+   "type": "boot_rect",
+   "label": "Boot",
+   "shape": "rect",
+   "words": [
+    "boot",
+    "rect boot",
+    "register boot",
+    "duct boot",
+    "u boot",
+    "ceiling boot",
+    "floor boot",
+    "boot rect"
+   ],
+   "generic": [],
+   "fields": [
+    [
+     "w",
+     "depth",
+     "W1 (base wide)",
+     true
+    ],
+    [
+     "d",
+     "width",
+     "D1 (base back)",
+     true
+    ],
+    [
+     "w2",
+     "depth2",
+     "W2 (collar wide)",
+     true
+    ],
+    [
+     "d2",
+     "width2",
+     "D2 (collar back)",
+     false
+    ],
+    [
+     "l",
+     "length",
+     "L (height)",
+     true
+    ],
+    [
+     "str",
+     "fit.straight",
+     "STR",
+     false
+    ]
+   ],
+   "defaults": [
+    [
+     "seam",
+     "lg_pittsburgh",
+     "Seam"
+    ],
+    [
+     "end_a",
+     "flange_out",
+     "End A"
+    ],
+    [
+     "end_b",
+     "s_and_drive",
+     "End B"
+    ],
+    [
+     "end_a_flange",
+     1,
+     "End A flange depth"
+    ],
+    [
+     "fit.straight",
+     6,
+     "STR (straight collar)"
+    ]
+   ]
+  },
+  {
+   "type": "end_cap",
+   "label": "Rect end cap",
+   "shape": "rect",
+   "words": [
+    "end cap",
+    "endcap",
+    "rect cap",
+    "rect end cap",
+    "rectangular end cap",
+    "rectangular cap",
+    "duct cap"
+   ],
+   "generic": [
+    "cap"
+   ],
+   "fields": [
+    [
+     "w",
+     "width",
+     "Width",
+     true
+    ],
+    [
+     "d",
+     "depth",
+     "Depth",
+     true
+    ]
+   ]
+  },
+  {
+   "type": "round_cap",
+   "label": "Round end cap",
+   "shape": "round",
+   "words": [
+    "round cap",
+    "round end cap",
+    "round endcap"
+   ],
+   "generic": [
+    "cap",
+    "end cap",
+    "endcap",
+    "duct cap"
+   ],
+   "fields": [
+    [
+     "dia",
+     "dia",
+     "Diameter",
+     true
+    ]
+   ]
+  },
+  {
+   "type": "oval_cap",
+   "label": "Flat oval end cap",
+   "shape": "oval",
+   "words": [
+    "oval cap",
+    "oval end cap",
+    "flat oval cap",
+    "flat oval end cap"
+   ],
+   "generic": [],
+   "fields": [
+    [
+     "w",
+     "width",
+     "Width",
+     true
+    ],
+    [
+     "d",
+     "depth",
+     "Depth",
+     true
+    ]
+   ],
+   "defaults": [
+    [
+     "seam",
+     "grooved",
+     "Seam"
+    ],
+    [
+     "end_a",
+     "raw",
+     "End A"
+    ],
+    [
+     "end_b",
+     "raw",
+     "End B"
+    ],
+    [
+     "fit.collar",
+     2,
+     "Collar"
+    ]
+   ]
+  },
+  {
+   "type": "tee_rect",
+   "label": "Rect tee",
+   "shape": "rect",
+   "words": [
+    "rect tee",
+    "rectangular tee",
+    "tee rect",
+    "bullhead tee",
+    "bullhead"
+   ],
+   "generic": [
+    "tee"
+   ],
+   "fields": [
+    [
+     "w",
+     "width",
+     "Width",
+     true
+    ],
+    [
+     "d",
+     "depth",
+     "Depth",
+     true
+    ],
+    [
+     "l",
+     "length",
+     "Length",
+     true
+    ],
+    [
+     "w2",
+     "fit.branch_depth",
+     "Branch width (along the run)",
+     true
+    ],
+    [
+     "d2",
+     "fit.branch_width",
+     "Branch height (across)",
+     false
+    ],
+    [
+     "bl",
+     "fit.branch_length",
+     "Branch length",
+     false
+    ]
+   ],
+   "defaults": [
+    [
+     "seam",
+     "pittsburgh",
+     "Seam"
+    ],
+    [
+     "end_a",
+     "s_and_drive",
+     "End A"
+    ],
+    [
+     "end_b",
+     "s_and_drive",
+     "End B"
+    ],
+    [
+     "fit.branch_face",
+     "depth1",
+     "Branch face"
+    ]
+   ]
+  },
+  {
+   "type": "round_tee",
+   "label": "Round tee",
+   "shape": "round",
+   "words": [
+    "round tee",
+    "tee round"
+   ],
+   "generic": [
+    "tee"
+   ],
+   "bl_default": 0,
+   "zero_auto": true,
+   "fields": [
+    [
+     "dia",
+     "fit.dia2",
+     "Main diameter",
+     true
+    ],
+    [
+     "dia2",
+     "fit.dia",
+     "Branch diameter",
+     true
+    ],
+    [
+     "l",
+     "length",
+     "Main length",
+     false
+    ],
+    [
+     "bl",
+     "fit.branch_length",
+     "Branch length",
+     false
+    ]
+   ]
+  },
+  {
+   "type": "rect_tap",
+   "label": "Rect tap",
+   "shape": "rect",
+   "words": [
+    "rect tap",
+    "rectangular tap",
+    "tap in",
+    "rect takeoff",
+    "spin in rect"
+   ],
+   "generic": [
+    "tap",
+    "takeoff",
+    "take off"
+   ],
+   "fields": [
+    [
+     "w",
+     "fit.tap_width",
+     "Tap width",
+     true
+    ],
+    [
+     "d",
+     "fit.tap_depth",
+     "Tap depth",
+     true
+    ],
+    [
+     "l",
+     "fit.insertion_depth",
+     "Insertion depth",
+     true
+    ]
+   ]
+  },
+  {
+   "type": "round_collar",
+   "label": "Round collar / tap",
+   "shape": "round",
+   "words": [
+    "round collar",
+    "collar",
+    "round tap",
+    "round takeoff",
+    "spin in",
+    "spin-in",
+    "spin in tap"
+   ],
+   "generic": [
+    "tap",
+    "takeoff",
+    "take off"
+   ],
+   "fields": [
+    [
+     "dia",
+     "dia",
+     "Diameter",
+     true
+    ]
+   ],
+   "defaults": [
+    [
+     "seam",
+     "pittsburgh",
+     "Seam"
+    ],
+    [
+     "end_a",
+     "s_and_drive",
+     "End A"
+    ],
+    [
+     "end_b",
+     "s_and_drive",
+     "End B"
+    ],
+    [
+     "length",
+     4,
+     "Collar length"
+    ]
+   ]
+  },
+  {
+   "type": "round_coupling",
+   "label": "Round coupling",
+   "shape": "round",
+   "words": [
+    "coupling",
+    "round coupling",
+    "sleeve",
+    "round sleeve"
+   ],
+   "generic": [],
+   "fields": [
+    [
+     "dia",
+     "dia",
+     "Diameter",
+     true
+    ],
+    [
+     "l",
+     "length",
+     "Length",
+     true
+    ]
+   ],
+   "defaults": [
+    [
+     "seam",
+     "lap_weld",
+     "Seam"
+    ],
+    [
+     "end_a",
+     "s_and_drive",
+     "End A"
+    ],
+    [
+     "end_b",
+     "s_and_drive",
+     "End B"
+    ]
+   ]
+  },
+  {
+   "type": "blank",
+   "label": "Flat blank / plate",
+   "shape": "flat",
+   "words": [
+    "blank",
+    "plate",
+    "flat blank",
+    "flat plate",
+    "filler",
+    "flat sheet"
+   ],
+   "generic": [],
+   "fields": [
+    [
+     "w",
+     "width",
+     "Width",
+     true
+    ],
+    [
+     "l",
+     "length",
+     "Length",
+     true
+    ]
+   ]
+  },
+  {
+   "type": "panel",
+   "label": "Panel",
+   "shape": "flat",
+   "words": [
+    "panel",
+    "flat panel"
+   ],
+   "generic": [],
+   "fields": [
+    [
+     "w",
+     "width",
+     "Width",
+     true
+    ],
+    [
+     "l",
+     "length",
+     "Length",
+     true
+    ]
+   ],
+   "defaults": [
+    [
+     "seam",
+     "pittsburgh",
+     "Seam"
+    ],
+    [
+     "end_a",
+     "s_and_drive",
+     "End A"
+    ],
+    [
+     "end_b",
+     "s_and_drive",
+     "End B"
+    ]
+   ]
+  },
+  {
+   "type": "curb",
+   "label": "Roof curb",
+   "shape": "rect",
+   "words": [
+    "curb",
+    "roof curb",
+    "equipment curb",
+    "curb box",
+    "welded curb"
+   ],
+   "generic": [],
+   "fields": [
+    [
+     "w",
+     "width",
+     "W (fold line)",
+     true
+    ],
+    [
+     "d",
+     "depth",
+     "D (fold line)",
+     true
+    ],
+    [
+     "l",
+     "fit.wall",
+     "Wall height",
+     true
+    ]
+   ],
+   "defaults": [
+    [
+     "fit.base_flange",
+     3,
+     "Base flange out"
+    ],
+    [
+     "fit.top_flange",
+     2,
+     "Top flange in"
+    ],
+    [
+     "fit.return",
+     1,
+     "Return up"
+    ],
+    [
+     "fit.corner",
+     "miter",
+     "Corner"
+    ],
+    [
+     "material",
+     "black_iron",
+     "Material"
+    ],
+    [
+     "gauge",
+     "14",
+     "Gauge"
+    ],
+    [
+     "seam",
+     "butt_weld",
+     "Seam"
+    ],
+    [
+     "end_a",
+     "raw",
+     "End A"
+    ],
+    [
+     "end_b",
+     "raw",
+     "End B"
+    ]
+   ]
+  },
+  {
+   "type": "curb_adapter",
+   "label": "Curb adapter",
+   "shape": "rect",
+   "words": [
+    "curb adapter",
+    "curb adaptor",
+    "curb cap",
+    "transition curb",
+    "curb reducer",
+    "z adapter",
+    "adapter ring"
+   ],
+   "generic": [],
+   "fields": [
+    [
+     "w",
+     "width",
+     "W1 (outer, skirt)",
+     true
+    ],
+    [
+     "d",
+     "depth",
+     "D1 (outer)",
+     true
+    ],
+    [
+     "w2",
+     "fit.w2",
+     "W2 (inner, collar)",
+     true
+    ],
+    [
+     "d2",
+     "fit.d2",
+     "D2 (inner)",
+     true
+    ]
+   ],
+   "defaults": [
+    [
+     "fit.band_outer",
+     2,
+     "Skirt leg down"
+    ],
+    [
+     "fit.band_inner",
+     2,
+     "Collar leg up"
+    ],
+    [
+     "fit.rise",
+     0,
+     "Shelf rise"
+    ],
+    [
+     "fit.direction",
+     "z",
+     "Direction"
+    ],
+    [
+     "material",
+     "black_iron",
+     "Material"
+    ],
+    [
+     "gauge",
+     "14",
+     "Gauge"
+    ],
+    [
+     "seam",
+     "butt_weld",
+     "Seam"
+    ],
+    [
+     "end_a",
+     "raw",
+     "End A"
+    ],
+    [
+     "end_b",
+     "raw",
+     "End B"
+    ]
+   ]
+  },
+  {
+   "type": "box_on_round",
+   "label": "Box on round",
+   "shape": "mixed",
+   "words": [
+    "box on round",
+    "wall tap plate",
+    "tap plate",
+    "branch plate hole",
+    "plate on round"
+   ],
+   "generic": [],
+   "fields": [
+    [
+     "w",
+     "width",
+     "Wall width",
+     true
+    ],
+    [
+     "d",
+     "depth",
+     "Wall depth",
+     true
+    ],
+    [
+     "dia",
+     "fit.dia",
+     "Tap diameter",
+     true
+    ]
+   ]
+  },
+  {
+   "type": "drop_cheek_elbow",
+   "label": "Drop cheek elbow",
+   "shape": "rect",
+   "words": [
+    "drop cheek",
+    "drop cheek elbow",
+    "drop cheek bend",
+    "reducing elbow",
+    "reducing bend",
+    "transitional elbow",
+    "transition elbow"
+   ],
+   "generic": [],
+   "copy": [
+    [
+     "width",
+     "width_a"
+    ]
+   ],
+   "fields": [
+    [
+     "w",
+     "width",
+     "Width at A",
+     true
+    ],
+    [
+     "d",
+     "depth",
+     "Depth",
+     true
+    ],
+    [
+     "w2",
+     "width_b",
+     "Width at B",
+     true
+    ],
+    [
+     "angle",
+     "fit.angle",
+     "Angle",
+     false
+    ],
+    [
+     "throat",
+     "fit.throat",
+     "Throat radius",
+     false
+    ]
+   ],
+   "defaults": [
+    [
+     "fit.throat",
+     4,
+     "Throat radius"
+    ]
+   ]
+  },
+  {
+   "type": "ecc_cone_reducer",
+   "label": "Eccentric round reducer",
+   "shape": "round",
+   "words": [
+    "ecc reducer",
+    "eccentric reducer",
+    "ecc round reducer",
+    "eccentric round reducer",
+    "flat side reducer",
+    "flat side round reducer",
+    "ecc cone reducer",
+    "ecc round transition"
+   ],
+   "generic": [],
+   "fields": [
+    [
+     "dia",
+     "fit.dia",
+     "Large diameter",
+     true
+    ],
+    [
+     "dia2",
+     "fit.dia2",
+     "Small diameter",
+     true
+    ],
+    [
+     "l",
+     "length",
+     "Length",
+     true
+    ]
+   ],
+   "defaults": [
+    [
+     "seam",
+     "grooved",
+     "Seam"
+    ],
+    [
+     "end_a",
+     "raw",
+     "End A"
+    ],
+    [
+     "end_b",
+     "raw",
+     "End B"
+    ]
+   ]
+  },
+  {
+   "type": "ecc_square_to_round",
+   "label": "Eccentric square to round",
+   "shape": "mixed",
+   "words": [
+    "ecc square to round",
+    "ecc sq to round",
+    "ecc sq to rd",
+    "eccentric square to round",
+    "eccentric sq to round",
+    "offset square to round",
+    "offset sq to round",
+    "offset sq2r",
+    "ecc sq2r",
+    "length break square to round"
+   ],
+   "generic": [],
+   "fields": [
+    [
+     "w",
+     "width",
+     "Base width",
+     true
+    ],
+    [
+     "d",
+     "depth",
+     "Base depth",
+     true
+    ],
+    [
+     "dia",
+     "fit.dia",
+     "Round diameter",
+     true
+    ],
+    [
+     "l",
+     "length",
+     "Height",
+     true
+    ],
+    [
+     "offset",
+     "fit.offset_y",
+     "Offset past the back (0 = flat to the back)",
+     true
+    ]
+   ],
+   "defaults": [
+    [
+     "fit.offset_x",
+     0,
+     "Offset sideways"
+    ],
+    [
+     "seam",
+     "sq2r_half_lap",
+     "Seam"
+    ],
+    [
+     "end_a",
+     "s_and_drive",
+     "End A"
+    ],
+    [
+     "end_b",
+     "raw",
+     "End B"
+    ]
+   ]
+  },
+  {
+   "type": "oval_tee",
+   "label": "Flat oval tee",
+   "shape": "oval",
+   "words": [
+    "oval tee",
+    "flat oval tee",
+    "round on oval tee",
+    "tee on flat oval"
+   ],
+   "generic": [],
+   "bl_default": 0,
+   "zero_auto": true,
+   "fields": [
+    [
+     "w",
+     "width",
+     "Main width",
+     true
+    ],
+    [
+     "d",
+     "depth",
+     "Main depth",
+     true
+    ],
+    [
+     "dia",
+     "fit.dia",
+     "Branch diameter",
+     true
+    ],
+    [
+     "l",
+     "length",
+     "Main length (0 = auto)",
+     false
+    ],
+    [
+     "bl",
+     "fit.branch_length",
+     "Branch length (0 = auto)",
+     false
+    ]
+   ],
+   "defaults": [
+    [
+     "length",
+     0,
+     "Main length (0 = auto)"
+    ],
+    [
+     "seam",
+     "grooved",
+     "Seam"
+    ],
+    [
+     "end_a",
+     "raw",
+     "End A"
+    ],
+    [
+     "end_b",
+     "raw",
+     "End B"
+    ]
+   ]
+  },
+  {
+   "type": "oval_tap",
+   "label": "Tap on flat oval",
+   "shape": "oval",
+   "words": [
+    "oval tap",
+    "flat oval tap",
+    "tap on flat oval",
+    "tap on oval",
+    "round tap on oval",
+    "flat oval saddle tap"
+   ],
+   "generic": [],
+   "bl_default": 0,
+   "zero_auto": true,
+   "fields": [
+    [
+     "w",
+     "width",
+     "Main width",
+     true
+    ],
+    [
+     "d",
+     "depth",
+     "Main depth",
+     true
+    ],
+    [
+     "dia",
+     "fit.dia",
+     "Branch diameter",
+     true
+    ],
+    [
+     "bl",
+     "fit.branch_length",
+     "Branch length (0 = auto)",
+     false
+    ]
+   ],
+   "defaults": [
+    [
+     "seam",
+     "grooved",
+     "Seam"
+    ],
+    [
+     "end_a",
+     "raw",
+     "End A"
+    ],
+    [
+     "end_b",
+     "raw",
+     "End B"
+    ]
+   ]
+  },
+  {
+   "type": "cross_rect",
+   "label": "Rect cross",
+   "shape": "rect",
+   "words": [
+    "rect cross",
+    "rectangular cross",
+    "cross rect",
+    "bullhead cross",
+    "rect four way",
+    "rectangular four way",
+    "four way rect"
+   ],
+   "generic": [
+    "cross",
+    "four way"
+   ],
+   "fields": [
+    [
+     "w",
+     "width",
+     "Run width",
+     true
+    ],
+    [
+     "d",
+     "depth",
+     "Depth",
+     true
+    ],
+    [
+     "l",
+     "length",
+     "Trunk length",
+     true
+    ],
+    [
+     "w2",
+     "fit.branch_depth",
+     "Branch width (along the run)",
+     true
+    ],
+    [
+     "d2",
+     "fit.branch_width",
+     "Branch height (across)",
+     false
+    ],
+    [
+     "bl",
+     "fit.branch_length",
+     "Branch length",
+     false
+    ]
+   ],
+   "defaults": [
+    [
+     "fit.branch_face",
+     "depth1",
+     "Branch face"
+    ]
+   ]
+  },
+  {
+   "type": "round_cross",
+   "label": "Round cross",
+   "shape": "round",
+   "words": [
+    "round cross",
+    "cross round",
+    "round four way"
+   ],
+   "generic": [
+    "cross",
+    "four way"
+   ],
+   "bl_default": 0,
+   "zero_auto": true,
+   "fields": [
+    [
+     "dia",
+     "fit.dia2",
+     "Main diameter",
+     true
+    ],
+    [
+     "dia2",
+     "fit.dia",
+     "Branch diameter",
+     true
+    ],
+    [
+     "l",
+     "length",
+     "Main length (0 = auto)",
+     false
+    ],
+    [
+     "bl",
+     "fit.branch_length",
+     "Branch length (0 = auto)",
+     false
+    ]
+   ],
+   "defaults": [
+    [
+     "length",
+     0,
+     "Main length (0 = auto)"
+    ],
+    [
+     "seam",
+     "grooved",
+     "Seam"
+    ],
+    [
+     "end_a",
+     "raw",
+     "End A"
+    ],
+    [
+     "end_b",
+     "raw",
+     "End B"
+    ]
+   ]
+  },
+  {
+   "type": "round_lateral",
+   "label": "Round lateral",
+   "shape": "round",
+   "words": [
+    "lateral",
+    "round lateral",
+    "45 lateral",
+    "round wye",
+    "wye round",
+    "round y",
+    "lat"
+   ],
+   "generic": [
+    "wye"
+   ],
+   "bl_default": 0,
+   "zero_auto": true,
+   "fields": [
+    [
+     "dia",
+     "fit.dia2",
+     "Main diameter",
+     true
+    ],
+    [
+     "dia2",
+     "fit.dia",
+     "Branch diameter",
+     true
+    ],
+    [
+     "l",
+     "length",
+     "Main length (0 = auto)",
+     false
+    ],
+    [
+     "angle",
+     "fit.angle",
+     "Branch angle",
+     false
+    ],
+    [
+     "bl",
+     "fit.branch_length",
+     "Branch length (0 = auto)",
+     false
+    ]
+   ],
+   "defaults": [
+    [
+     "fit.angle",
+     45,
+     "Branch angle"
+    ],
+    [
+     "length",
+     0,
+     "Main length (0 = auto)"
+    ],
+    [
+     "seam",
+     "grooved",
+     "Seam"
+    ],
+    [
+     "end_a",
+     "raw",
+     "End A"
+    ],
+    [
+     "end_b",
+     "raw",
+     "End B"
+    ]
+   ]
+  },
+  {
+   "type": "round_damper",
+   "label": "Round damper blade",
+   "shape": "round",
+   "words": [
+    "damper",
+    "round damper",
+    "volume damper",
+    "volume damper blade",
+    "damper blade"
+   ],
+   "generic": [],
+   "fields": [
+    [
+     "dia",
+     "diameter",
+     "Blade diameter",
+     true
+    ]
+   ]
+  },
+  {
+   "type": "flex_section",
+   "label": "Flex connector",
+   "shape": "rect",
+   "words": [
+    "flex",
+    "flex connector",
+    "flex collar",
+    "flex band",
+    "flex connector band",
+    "flexible connector"
+   ],
+   "generic": [],
+   "fields": [
+    [
+     "w",
+     "width",
+     "Width",
+     true
+    ],
+    [
+     "d",
+     "depth",
+     "Depth",
+     true
+    ]
+   ],
+   "defaults": [
+    [
+     "seam",
+     "lap_weld",
+     "Seam"
+    ]
+   ]
+  },
+  {
+   "type": "screen_frame",
+   "label": "Screen frame",
+   "shape": "rect",
+   "words": [
+    "screen frame",
+    "mesh frame",
+    "bird screen frame",
+    "screen",
+    "bird screen"
+   ],
+   "generic": [],
+   "fields": [
+    [
+     "w",
+     "width",
+     "Opening width",
+     true
+    ],
+    [
+     "d",
+     "depth",
+     "Opening height",
+     true
+    ]
+   ],
+   "defaults": [
+    [
+     "fit.band",
+     2,
+     "Band width (flat)"
+    ]
+   ]
+  },
+  {
+   "type": "shoe_tap",
+   "label": "Shoe tap",
+   "shape": "round",
+   "words": [
+    "shoe",
+    "shoe tap",
+    "45 shoe",
+    "shoe takeoff",
+    "angled shoe tap",
+    "shoe tap 45"
+   ],
+   "generic": [],
+   "zero_auto": true,
+   "fields": [
+    [
+     "dia",
+     "fit.dia",
+     "Branch diameter",
+     true
+    ],
+    [
+     "dia2",
+     "fit.trunk_dia",
+     "Main diameter (0 = flat wall)",
+     false
+    ],
+    [
+     "angle",
+     "fit.angle_deg",
+     "Shoe angle",
+     false
+    ],
+    [
+     "l",
+     "fit.straight_extra",
+     "Straight extra",
+     false
+    ]
+   ],
+   "defaults": [
+    [
+     "fit.trunk_dia",
+     0,
+     "Main diameter (0 = flat wall)"
+    ],
+    [
+     "fit.angle_deg",
+     45,
+     "Shoe angle"
+    ],
+    [
+     "fit.straight_extra",
+     4,
+     "Straight extra"
+    ],
+    [
+     "fit.style",
+     "boot",
+     "Shoe style"
+    ],
+    [
+     "seam",
+     "grooved",
+     "Seam"
+    ],
+    [
+     "end_a",
+     "raw",
+     "End A"
+    ],
+    [
+     "end_b",
+     "raw",
+     "End B"
+    ]
+   ]
+  },
+  {
+   "type": "offset_pinwheel",
+   "label": "Pinwheel offset (TDC)",
+   "shape": "rect",
+   "words": [
+    "pinwheel offset",
+    "pinwheel",
+    "tdc offset",
+    "tdf offset",
+    "offset pinwheel"
+   ],
+   "generic": [],
+   "fields": [
+    [
+     "w",
+     "width",
+     "Width",
+     true
+    ],
+    [
+     "d",
+     "depth",
+     "Depth",
+     true
+    ],
+    [
+     "l",
+     "length",
+     "Length",
+     true
+    ],
+    [
+     "offset",
+     "offset_y",
+     "Offset (along the depth)",
+     true
+    ]
+   ],
+   "defaults": [
+    [
+     "offset_x",
+     0,
+     "Offset along the width"
+    ],
+    [
+     "fit.offset_axis",
+     "y",
+     "Offset axis"
+    ],
+    [
+     "fit.offset",
+     "=offset_y",
+     "Offset"
+    ],
+    [
+     "width2",
+     "=width",
+     "Width at B"
+    ],
+    [
+     "depth2",
+     "=depth",
+     "Depth at B"
+    ],
+    [
+     "construction",
+     "pinwheel",
+     "Construction"
+    ],
+    [
+     "end_a",
+     "tdc",
+     "End A"
+    ],
+    [
+     "end_b",
+     "tdc",
+     "End B"
+    ]
+   ]
+  },
+  {
+   "type": "rect_y_branch",
+   "label": "Y branch",
+   "shape": "rect",
+   "words": [
+    "rect y branch",
+    "rectangular y branch",
+    "rect wye branch",
+    "rect breeches",
+    "rectangular breeches",
+    "two way branch"
+   ],
+   "generic": [
+    "y branch",
+    "breeches"
+   ],
+   "fields": [
+    [
+     "w",
+     "width",
+     "Trunk width",
+     true
+    ],
+    [
+     "d",
+     "depth",
+     "Depth",
+     true
+    ],
+    [
+     "str",
+     "fit.trunk_straight",
+     "Trunk straight",
+     false
+    ],
+    [
+     "w2",
+     "fit.width_left",
+     "Left leg width",
+     false
+    ],
+    [
+     "bl",
+     "fit.leg_length",
+     "Leg length",
+     false
+    ],
+    [
+     "angle",
+     "fit.angle_left",
+     "Left leg angle",
+     false
+    ]
+   ],
+   "defaults": [
+    [
+     "seam",
+     "pittsburgh",
+     "Seam"
+    ],
+    [
+     "end_a",
+     "s_and_drive",
+     "End A"
+    ],
+    [
+     "end_b",
+     "s_and_drive",
+     "End B"
+    ],
+    [
+     "fit.trunk_straight",
+     8,
+     "Trunk straight"
+    ],
+    [
+     "fit.width_left",
+     8,
+     "Left leg width"
+    ],
+    [
+     "fit.leg_length",
+     14,
+     "Leg length"
+    ],
+    [
+     "fit.angle_left",
+     30,
+     "Left leg angle"
+    ],
+    [
+     "fit.construction",
+     "mitred",
+     "Construction"
+    ]
+   ],
+   "copy": [
+    [
+     "fit.width_left",
+     "fit.width_right",
+     "Right leg width"
+    ],
+    [
+     "fit.angle_left",
+     "fit.angle_right",
+     "Right leg angle"
+    ]
+   ],
+   "bl_default": null
+  },
+  {
+   "type": "rect_three_way",
+   "label": "Three-way branch",
+   "shape": "rect",
+   "words": [
+    "rect three way",
+    "rectangular three way",
+    "three way branch",
+    "rect triple branch"
+   ],
+   "generic": [
+    "three way",
+    "triple branch"
+   ],
+   "fields": [
+    [
+     "w",
+     "width",
+     "Trunk width",
+     true
+    ],
+    [
+     "d",
+     "depth",
+     "Depth",
+     true
+    ],
+    [
+     "str",
+     "fit.trunk_straight",
+     "Trunk straight",
+     false
+    ],
+    [
+     "w2",
+     "fit.width_left",
+     "Left leg width",
+     false
+    ],
+    [
+     "bl",
+     "fit.leg_length",
+     "Leg length",
+     false
+    ],
+    [
+     "angle",
+     "fit.angle_left",
+     "Left leg angle",
+     false
+    ]
+   ],
+   "defaults": [
+    [
+     "seam",
+     "pittsburgh",
+     "Seam"
+    ],
+    [
+     "end_a",
+     "s_and_drive",
+     "End A"
+    ],
+    [
+     "end_b",
+     "s_and_drive",
+     "End B"
+    ],
+    [
+     "fit.trunk_straight",
+     8,
+     "Trunk straight"
+    ],
+    [
+     "fit.width_left",
+     8,
+     "Left leg width"
+    ],
+    [
+     "fit.leg_length",
+     14,
+     "Leg length"
+    ],
+    [
+     "fit.angle_left",
+     30,
+     "Left leg angle"
+    ],
+    [
+     "fit.construction",
+     "mitred",
+     "Construction"
+    ],
+    [
+     "fit.leg_length_centre",
+     16,
+     "Centre leg length"
+    ]
+   ],
+   "copy": [
+    [
+     "fit.width_left",
+     "fit.width_right",
+     "Right leg width"
+    ],
+    [
+     "fit.width_left",
+     "fit.width_centre",
+     "Centre leg width"
+    ],
+    [
+     "fit.angle_left",
+     "fit.angle_right",
+     "Right leg angle"
+    ]
+   ],
+   "bl_default": null
+  },
+  {
+   "type": "rect_pants",
+   "label": "Junction twin bend",
+   "shape": "rect",
+   "words": [
+    "junction twin bend",
+    "twin bend",
+    "rect pants",
+    "rectangular pants",
+    "twin bend junction"
+   ],
+   "generic": [],
+   "fields": [
+    [
+     "w",
+     "width",
+     "Trunk width",
+     true
+    ],
+    [
+     "d",
+     "depth",
+     "Depth",
+     true
+    ],
+    [
+     "str",
+     "fit.trunk_straight",
+     "Trunk straight",
+     false
+    ],
+    [
+     "w2",
+     "fit.width_left",
+     "Left leg width",
+     false
+    ],
+    [
+     "bl",
+     "fit.leg_length",
+     "Leg length",
+     false
+    ],
+    [
+     "angle",
+     "fit.leg_angle",
+     "Leg bend angle",
+     false
+    ],
+    [
+     "throat",
+     "fit.throat_radius",
+     "Throat radius",
+     false
+    ]
+   ],
+   "defaults": [
+    [
+     "seam",
+     "pittsburgh",
+     "Seam"
+    ],
+    [
+     "end_a",
+     "s_and_drive",
+     "End A"
+    ],
+    [
+     "end_b",
+     "s_and_drive",
+     "End B"
+    ],
+    [
+     "fit.trunk_straight",
+     8,
+     "Trunk straight"
+    ],
+    [
+     "fit.width_left",
+     8,
+     "Left leg width"
+    ],
+    [
+     "fit.leg_length",
+     10,
+     "Leg length"
+    ],
+    [
+     "fit.leg_angle",
+     45,
+     "Leg bend angle"
+    ],
+    [
+     "fit.throat_radius",
+     2,
+     "Throat radius"
+    ],
+    [
+     "fit.bend",
+     "opposed",
+     "Bend"
+    ]
+   ],
+   "copy": [
+    [
+     "fit.width_left",
+     "fit.width_right",
+     "Right leg width"
+    ]
+   ],
+   "bl_default": null
+  },
+  {
+   "type": "reducing_elbow",
+   "label": "Reducing elbow",
+   "shape": "rect",
+   "words": [
+    "radius reducing elbow",
+    "rect reducing elbow",
+    "width changing elbow",
+    "tapered elbow",
+    "reducing radius elbow"
+   ],
+   "generic": [],
+   "fields": [
+    [
+     "w",
+     "width",
+     "Width A",
+     true
+    ],
+    [
+     "d",
+     "depth",
+     "Depth",
+     true
+    ],
+    [
+     "w2",
+     "fit.width_b",
+     "Width B",
+     true
+    ],
+    [
+     "throat",
+     "fit.throat",
+     "Throat radius (radius)",
+     false
+    ],
+    [
+     "angle",
+     "fit.angle",
+     "Turn angle (radius)",
+     false
+    ]
+   ],
+   "defaults": [
+    [
+     "seam",
+     "pittsburgh",
+     "Seam"
+    ],
+    [
+     "end_a",
+     "s_and_drive",
+     "End A"
+    ],
+    [
+     "end_b",
+     "s_and_drive",
+     "End B"
+    ],
+    [
+     "fit.throat",
+     2,
+     "Throat radius (radius)"
+    ],
+    [
+     "fit.angle",
+     90,
+     "Turn angle (radius)"
+    ],
+    [
+     "fit.construction",
+     "radius",
+     "Construction"
+    ]
+   ]
+  },
+  {
+   "type": "radius_tee",
+   "label": "Radius throat tee",
+   "shape": "rect",
+   "words": [
+    "radius throat tee",
+    "radius tee",
+    "radiused tee",
+    "rect radius tee",
+    "tee with radius throats"
+   ],
+   "generic": [],
+   "fields": [
+    [
+     "w",
+     "width",
+     "Run width",
+     true
+    ],
+    [
+     "d",
+     "depth",
+     "Depth",
+     true
+    ],
+    [
+     "l",
+     "length",
+     "Trunk length",
+     true
+    ],
+    [
+     "w2",
+     "fit.branch_width",
+     "Branch width",
+     false
+    ],
+    [
+     "bl",
+     "fit.branch_length",
+     "Branch length",
+     false
+    ],
+    [
+     "throat",
+     "fit.throat_radius",
+     "Throat radius",
+     false
+    ]
+   ],
+   "defaults": [
+    [
+     "seam",
+     "pittsburgh",
+     "Seam"
+    ],
+    [
+     "end_a",
+     "s_and_drive",
+     "End A"
+    ],
+    [
+     "end_b",
+     "s_and_drive",
+     "End B"
+    ],
+    [
+     "fit.branch_width",
+     10,
+     "Branch width"
+    ],
+    [
+     "fit.branch_length",
+     12,
+     "Branch length"
+    ],
+    [
+     "fit.throat_radius",
+     3,
+     "Throat radius"
+    ]
+   ],
+   "bl_default": null
+  },
+  {
+   "type": "sq_elbow_angled_back",
+   "label": "Square elbow, angled back",
+   "shape": "rect",
+   "words": [
+    "square elbow angled back",
+    "sq elbow angled back",
+    "chamfered square elbow",
+    "angled back square elbow",
+    "chamfered heel elbow"
+   ],
+   "generic": [],
+   "fields": [
+    [
+     "w",
+     "width",
+     "Width A",
+     true
+    ],
+    [
+     "d",
+     "depth",
+     "Depth",
+     true
+    ],
+    [
+     "w2",
+     "fit.width_b",
+     "Width B",
+     true
+    ],
+    [
+     "angle",
+     "fit.angle_deg",
+     "Turn angle",
+     false
+    ]
+   ],
+   "defaults": [
+    [
+     "seam",
+     "pittsburgh",
+     "Seam"
+    ],
+    [
+     "end_a",
+     "s_and_drive",
+     "End A"
+    ],
+    [
+     "end_b",
+     "s_and_drive",
+     "End B"
+    ],
+    [
+     "fit.angle_deg",
+     90,
+     "Turn angle"
+    ],
+    [
+     "fit.chamfer",
+     4,
+     "Heel chamfer"
+    ],
+    [
+     "fit.throat_horizontal",
+     8,
+     "Throat leg B"
+    ],
+    [
+     "fit.throat_vertical",
+     8,
+     "Throat leg A"
+    ]
+   ]
+  },
+  {
+   "type": "radius_elbow_angled_front",
+   "label": "Radius elbow, angled front",
+   "shape": "rect",
+   "words": [
+    "radius elbow angled front",
+    "angled front radius elbow",
+    "angled front elbow",
+    "radius elbow with angled end"
+   ],
+   "generic": [],
+   "fields": [
+    [
+     "w",
+     "width",
+     "Width A",
+     true
+    ],
+    [
+     "d",
+     "depth",
+     "Depth",
+     true
+    ],
+    [
+     "w2",
+     "fit.width_b",
+     "Width B",
+     true
+    ],
+    [
+     "throat",
+     "fit.throat",
+     "Throat radius",
+     false
+    ],
+    [
+     "angle",
+     "fit.angle",
+     "Turn angle",
+     false
+    ]
+   ],
+   "defaults": [
+    [
+     "seam",
+     "pittsburgh",
+     "Seam"
+    ],
+    [
+     "end_a",
+     "s_and_drive",
+     "End A"
+    ],
+    [
+     "end_b",
+     "s_and_drive",
+     "End B"
+    ],
+    [
+     "fit.throat",
+     4,
+     "Throat radius"
+    ],
+    [
+     "fit.angle",
+     90,
+     "Turn angle"
+    ],
+    [
+     "fit.end_angle_deg",
+     15,
+     "End face angle"
+    ]
+   ]
+  },
+  {
+   "type": "radius_elbow_adj_back",
+   "label": "Radius elbow, adjustable back",
+   "shape": "rect",
+   "words": [
+    "radius elbow adjustable back",
+    "adjustable back radius elbow",
+    "adjustable back elbow",
+    "adj back elbow"
+   ],
+   "generic": [],
+   "fields": [
+    [
+     "w",
+     "width",
+     "Width",
+     true
+    ],
+    [
+     "d",
+     "depth",
+     "Depth",
+     true
+    ],
+    [
+     "throat",
+     "fit.throat",
+     "Throat radius",
+     false
+    ],
+    [
+     "angle",
+     "fit.angle",
+     "Turn angle",
+     false
+    ]
+   ],
+   "defaults": [
+    [
+     "seam",
+     "pittsburgh",
+     "Seam"
+    ],
+    [
+     "end_a",
+     "s_and_drive",
+     "End A"
+    ],
+    [
+     "end_b",
+     "s_and_drive",
+     "End B"
+    ],
+    [
+     "fit.throat",
+     4,
+     "Throat radius"
+    ],
+    [
+     "fit.angle",
+     90,
+     "Turn angle"
+    ],
+    [
+     "fit.heel_radius",
+     24,
+     "Heel radius"
+    ]
+   ]
+  },
+  {
+   "type": "octagonal_elbow",
+   "label": "Octagonal elbow",
+   "shape": "rect",
+   "words": [
+    "octagonal elbow",
+    "octagonal ell",
+    "faceted elbow",
+    "octagon elbow"
+   ],
+   "generic": [],
+   "fields": [
+    [
+     "w",
+     "width",
+     "Width",
+     true
+    ],
+    [
+     "d",
+     "depth",
+     "Depth",
+     true
+    ],
+    [
+     "angle",
+     "fit.angle",
+     "Turn angle",
+     false
+    ]
+   ],
+   "defaults": [
+    [
+     "seam",
+     "pittsburgh",
+     "Seam"
+    ],
+    [
+     "end_a",
+     "s_and_drive",
+     "End A"
+    ],
+    [
+     "end_b",
+     "s_and_drive",
+     "End B"
+    ],
+    [
+     "fit.angle",
+     90,
+     "Turn angle"
+    ],
+    [
+     "fit.heel_radius",
+     24,
+     "Heel radius"
+    ],
+    [
+     "fit.throat",
+     0,
+     "Throat radius (0 = square)"
+    ],
+    [
+     "fit.throat_leg",
+     6,
+     "Throat leg"
+    ]
+   ]
+  },
+  {
+   "type": "offset_tee_rect",
+   "label": "Offset-branch tee",
+   "shape": "rect",
+   "words": [
+    "offset branch tee",
+    "offset tee",
+    "jogged tee",
+    "offset rect tee",
+    "offsetting tee"
+   ],
+   "generic": [],
+   "fields": [
+    [
+     "w",
+     "width",
+     "Run width",
+     true
+    ],
+    [
+     "d",
+     "depth",
+     "Depth",
+     true
+    ],
+    [
+     "l",
+     "length",
+     "Trunk length",
+     true
+    ],
+    [
+     "w2",
+     "fit.branch_width",
+     "Branch width",
+     false
+    ],
+    [
+     "bl",
+     "fit.branch_length",
+     "Branch length",
+     false
+    ],
+    [
+     "offset",
+     "fit.branch_offset",
+     "Branch offset",
+     false
+    ],
+    [
+     "str",
+     "fit.offset_length",
+     "Offset length",
+     false
+    ]
+   ],
+   "defaults": [
+    [
+     "seam",
+     "pittsburgh",
+     "Seam"
+    ],
+    [
+     "end_a",
+     "s_and_drive",
+     "End A"
+    ],
+    [
+     "end_b",
+     "s_and_drive",
+     "End B"
+    ],
+    [
+     "fit.branch_width",
+     10,
+     "Branch width"
+    ],
+    [
+     "fit.branch_length",
+     12,
+     "Branch length"
+    ],
+    [
+     "fit.branch_offset",
+     4,
+     "Branch offset"
+    ],
+    [
+     "fit.offset_length",
+     6,
+     "Offset length"
+    ]
+   ],
+   "bl_default": null
+  },
+  {
+   "type": "radius_transition",
+   "label": "Radius transition",
+   "shape": "rect",
+   "words": [
+    "radius transition",
+    "curved transition",
+    "radius taper",
+    "curved taper",
+    "s curve transition"
+   ],
+   "generic": [],
+   "fields": [
+    [
+     "w",
+     "width",
+     "Width A",
+     true
+    ],
+    [
+     "d",
+     "depth",
+     "Depth",
+     true
+    ],
+    [
+     "w2",
+     "fit.width_b",
+     "Width B",
+     true
+    ],
+    [
+     "l",
+     "length",
+     "Length",
+     true
+    ],
+    [
+     "offset",
+     "fit.offset_x",
+     "Offset across",
+     false
+    ]
+   ],
+   "defaults": [
+    [
+     "seam",
+     "pittsburgh",
+     "Seam"
+    ],
+    [
+     "end_a",
+     "s_and_drive",
+     "End A"
+    ],
+    [
+     "end_b",
+     "s_and_drive",
+     "End B"
+    ],
+    [
+     "fit.offset_x",
+     0,
+     "Offset across"
+    ],
+    [
+     "fit.curve",
+     "s_curve",
+     "Curve"
+    ]
+   ]
+  },
+  {
+   "type": "transition_angled",
+   "label": "Angled transition",
+   "shape": "rect",
+   "words": [
+    "angled transition",
+    "tilted transition",
+    "angled taper",
+    "angle transition"
+   ],
+   "generic": [],
+   "fields": [
+    [
+     "w",
+     "width",
+     "Width A",
+     true
+    ],
+    [
+     "d",
+     "depth",
+     "Depth A",
+     true
+    ],
+    [
+     "w2",
+     "width2",
+     "Width B",
+     true
+    ],
+    [
+     "d2",
+     "depth2",
+     "Depth B",
+     true
+    ],
+    [
+     "l",
+     "length",
+     "Length",
+     true
+    ],
+    [
+     "angle",
+     "fit.tilt_deg",
+     "Tilt",
+     false
+    ]
+   ],
+   "defaults": [
+    [
+     "seam",
+     "pittsburgh",
+     "Seam"
+    ],
+    [
+     "end_a",
+     "s_and_drive",
+     "End A"
+    ],
+    [
+     "end_b",
+     "s_and_drive",
+     "End B"
+    ],
+    [
+     "fit.tilt_deg",
+     15,
+     "Tilt"
+    ],
+    [
+     "fit.tilt_axis",
+     "width",
+     "Tilt axis"
+    ],
+    [
+     "fit.tilt_other_deg",
+     0,
+     "Tilt, other axis"
+    ]
+   ]
+  },
+  {
+   "type": "transition_twisted",
+   "label": "Twisted transition",
+   "shape": "rect",
+   "words": [
+    "twisted transition",
+    "twist transition",
+    "rotated transition",
+    "twisted taper"
+   ],
+   "generic": [],
+   "fields": [
+    [
+     "w",
+     "width",
+     "Width A",
+     true
+    ],
+    [
+     "d",
+     "depth",
+     "Depth A",
+     true
+    ],
+    [
+     "w2",
+     "width2",
+     "Width B",
+     true
+    ],
+    [
+     "d2",
+     "depth2",
+     "Depth B",
+     true
+    ],
+    [
+     "l",
+     "length",
+     "Length",
+     true
+    ],
+    [
+     "angle",
+     "fit.twist_deg",
+     "Twist",
+     false
+    ]
+   ],
+   "defaults": [
+    [
+     "seam",
+     "pittsburgh",
+     "Seam"
+    ],
+    [
+     "end_a",
+     "s_and_drive",
+     "End A"
+    ],
+    [
+     "end_b",
+     "s_and_drive",
+     "End B"
+    ],
+    [
+     "fit.twist_deg",
+     30,
+     "Twist"
+    ]
+   ]
+  },
+  {
+   "type": "taper_unequal_ext",
+   "label": "Taper, unequal straights",
+   "shape": "rect",
+   "words": [
+    "taper unequal straights",
+    "taper with extensions",
+    "reducer with straights",
+    "unequal straight taper",
+    "taper with straights"
+   ],
+   "generic": [],
+   "fields": [
+    [
+     "w",
+     "width",
+     "Width A",
+     true
+    ],
+    [
+     "d",
+     "depth",
+     "Depth A",
+     true
+    ],
+    [
+     "w2",
+     "width2",
+     "Width B",
+     true
+    ],
+    [
+     "d2",
+     "depth2",
+     "Depth B",
+     true
+    ],
+    [
+     "l",
+     "length",
+     "Overall length",
+     true
+    ]
+   ],
+   "defaults": [
+    [
+     "seam",
+     "pittsburgh",
+     "Seam"
+    ],
+    [
+     "end_a",
+     "s_and_drive",
+     "End A"
+    ],
+    [
+     "end_b",
+     "s_and_drive",
+     "End B"
+    ],
+    [
+     "fit.ext_a",
+     6,
+     "Straight at A"
+    ],
+    [
+     "fit.ext_b",
+     12,
+     "Straight at B"
+    ]
+   ]
+  },
+  {
+   "type": "offset_two_way",
+   "label": "Two-way offset",
+   "shape": "rect",
+   "words": [
+    "two way offset",
+    "width and depth offset",
+    "diagonal offset",
+    "double axis offset"
+   ],
+   "generic": [],
+   "fields": [
+    [
+     "w",
+     "width",
+     "Width",
+     true
+    ],
+    [
+     "d",
+     "depth",
+     "Depth",
+     true
+    ],
+    [
+     "l",
+     "length",
+     "Length",
+     true
+    ],
+    [
+     "offset",
+     "offset_y",
+     "Offset across depth",
+     false
+    ]
+   ],
+   "defaults": [
+    [
+     "seam",
+     "pittsburgh",
+     "Seam"
+    ],
+    [
+     "end_a",
+     "s_and_drive",
+     "End A"
+    ],
+    [
+     "end_b",
+     "s_and_drive",
+     "End B"
+    ],
+    [
+     "offset_x",
+     8,
+     "Offset across the width"
+    ],
+    [
+     "offset_y",
+     4,
+     "Offset across depth"
+    ]
+   ]
+  },
+  {
+   "type": "double_offset",
+   "label": "Double offset",
+   "shape": "rect",
+   "words": [
+    "double offset",
+    "offset and return",
+    "return offset",
+    "dogleg offset"
+   ],
+   "generic": [],
+   "fields": [
+    [
+     "w",
+     "width",
+     "Width",
+     true
+    ],
+    [
+     "d",
+     "depth",
+     "Depth",
+     true
+    ],
+    [
+     "offset",
+     "fit.offset1",
+     "First offset",
+     false
+    ],
+    [
+     "str",
+     "fit.straight",
+     "Straight between",
+     false
+    ]
+   ],
+   "defaults": [
+    [
+     "seam",
+     "pittsburgh",
+     "Seam"
+    ],
+    [
+     "end_a",
+     "s_and_drive",
+     "End A"
+    ],
+    [
+     "end_b",
+     "s_and_drive",
+     "End B"
+    ],
+    [
+     "fit.offset1",
+     10,
+     "First offset"
+    ],
+    [
+     "fit.straight",
+     12,
+     "Straight between"
+    ],
+    [
+     "fit.construction",
+     "mitred",
+     "Construction"
+    ],
+    [
+     "fit.offset2",
+     -10,
+     "Second offset"
+    ],
+    [
+     "fit.offset_axis",
+     "x",
+     "Offset axis"
+    ],
+    [
+     "fit.run1",
+     18,
+     "First run"
+    ],
+    [
+     "fit.run2",
+     18,
+     "Second run"
+    ]
+   ]
+  },
+  {
+   "type": "plenum_box",
+   "label": "Plenum box",
+   "shape": "rect",
+   "words": [
+    "plenum box",
+    "supply plenum",
+    "return plenum",
+    "rect plenum",
+    "box plenum"
+   ],
+   "generic": [],
+   "fields": [
+    [
+     "w",
+     "width",
+     "Width",
+     true
+    ],
+    [
+     "d",
+     "depth",
+     "Depth",
+     true
+    ],
+    [
+     "l",
+     "length",
+     "Height",
+     true
+    ],
+    [
+     "dia",
+     "fit.collar_dia",
+     "Collar diameter",
+     false
+    ]
+   ],
+   "defaults": [
+    [
+     "seam",
+     "pittsburgh",
+     "Seam"
+    ],
+    [
+     "end_a",
+     "s_and_drive",
+     "End A"
+    ],
+    [
+     "end_b",
+     "s_and_drive",
+     "End B"
+    ],
+    [
+     "fit.collar_dia",
+     10,
+     "Collar diameter"
+    ],
+    [
+     "fit.collar_face",
+     "top",
+     "Collar on"
+    ],
+    [
+     "fit.open_face",
+     "none",
+     "Open face"
+    ]
+   ]
+  },
+  {
+   "type": "grille_box",
+   "label": "Grille box",
+   "shape": "rect",
+   "words": [
+    "grille box",
+    "register box",
+    "plenum grille box",
+    "diffuser box",
+    "sloped grille box"
+   ],
+   "generic": [],
+   "fields": [
+    [
+     "w",
+     "width",
+     "Width",
+     true
+    ],
+    [
+     "d",
+     "depth",
+     "Depth",
+     true
+    ],
+    [
+     "l",
+     "length",
+     "Height",
+     true
+    ],
+    [
+     "dia",
+     "fit.collar_dia",
+     "Collar diameter",
+     false
+    ]
+   ],
+   "defaults": [
+    [
+     "seam",
+     "pittsburgh",
+     "Seam"
+    ],
+    [
+     "end_a",
+     "s_and_drive",
+     "End A"
+    ],
+    [
+     "end_b",
+     "s_and_drive",
+     "End B"
+    ],
+    [
+     "fit.collar_dia",
+     10,
+     "Collar diameter"
+    ],
+    [
+     "fit.collar_face",
+     "top",
+     "Collar on"
+    ],
+    [
+     "fit.open_face",
+     "bottom",
+     "Open face"
+    ],
+    [
+     "fit.slope_deg",
+     0,
+     "Face slope"
+    ]
+   ]
+  },
+  {
+   "type": "filter_box",
+   "label": "Filter box",
+   "shape": "rect",
+   "words": [
+    "filter box",
+    "filter plenum",
+    "filter housing box",
+    "filter slot box"
+   ],
+   "generic": [],
+   "fields": [
+    [
+     "w",
+     "width",
+     "Width",
+     true
+    ],
+    [
+     "d",
+     "depth",
+     "Depth",
+     true
+    ],
+    [
+     "l",
+     "length",
+     "Height",
+     true
+    ],
+    [
+     "dia",
+     "fit.collar_dia",
+     "Collar diameter",
+     false
+    ]
+   ],
+   "defaults": [
+    [
+     "seam",
+     "pittsburgh",
+     "Seam"
+    ],
+    [
+     "end_a",
+     "s_and_drive",
+     "End A"
+    ],
+    [
+     "end_b",
+     "s_and_drive",
+     "End B"
+    ],
+    [
+     "fit.collar_dia",
+     12,
+     "Collar diameter"
+    ],
+    [
+     "fit.collar_face",
+     "left+right",
+     "Collar on"
+    ],
+    [
+     "fit.slot_face",
+     "front",
+     "Slot face"
+    ],
+    [
+     "fit.slot_h",
+     2,
+     "Slot height"
+    ],
+    [
+     "fit.slot_w",
+     20,
+     "Slot width"
+    ],
+    [
+     "fit.slot_y",
+     12,
+     "Slot height from bottom"
+    ]
+   ]
+  },
+  {
+   "type": "slotted_plenum",
+   "label": "Slotted plenum",
+   "shape": "rect",
+   "words": [
+    "slotted plenum",
+    "slot plenum",
+    "slot diffuser box",
+    "slotted box"
+   ],
+   "generic": [],
+   "fields": [
+    [
+     "w",
+     "width",
+     "Width",
+     true
+    ],
+    [
+     "d",
+     "depth",
+     "Depth",
+     true
+    ],
+    [
+     "l",
+     "length",
+     "Height",
+     true
+    ],
+    [
+     "dia",
+     "fit.collar_dia",
+     "Collar diameter",
+     false
+    ]
+   ],
+   "defaults": [
+    [
+     "seam",
+     "pittsburgh",
+     "Seam"
+    ],
+    [
+     "end_a",
+     "s_and_drive",
+     "End A"
+    ],
+    [
+     "end_b",
+     "s_and_drive",
+     "End B"
+    ],
+    [
+     "fit.collar_dia",
+     8,
+     "Collar diameter"
+    ],
+    [
+     "fit.collar_face",
+     "top",
+     "Collar on"
+    ],
+    [
+     "fit.slot_face",
+     "bottom",
+     "Slot face"
+    ],
+    [
+     "fit.slot_l",
+     20,
+     "Slot length"
+    ],
+    [
+     "fit.slot_w",
+     2,
+     "Slot width"
+    ]
+   ]
+  },
+  {
+   "type": "skip_box",
+   "label": "Skip box",
+   "shape": "rect",
+   "words": [
+    "skip box",
+    "skip tray box",
+    "hemmed skip box"
+   ],
+   "generic": [],
+   "fields": [
+    [
+     "w",
+     "width",
+     "Width",
+     true
+    ],
+    [
+     "d",
+     "depth",
+     "Depth",
+     true
+    ],
+    [
+     "l",
+     "length",
+     "Height",
+     true
+    ]
+   ],
+   "defaults": [
+    [
+     "seam",
+     "pittsburgh",
+     "Seam"
+    ],
+    [
+     "end_a",
+     "s_and_drive",
+     "End A"
+    ],
+    [
+     "end_b",
+     "s_and_drive",
+     "End B"
+    ]
+   ]
+  },
+  {
+   "type": "pyramid_hood",
+   "label": "Pyramid hood",
+   "shape": "rect",
+   "words": [
+    "pyramid hood",
+    "hood pyramid",
+    "rect pyramid hood",
+    "exhaust pyramid hood"
+   ],
+   "generic": [],
+   "fields": [
+    [
+     "w",
+     "width",
+     "Base width",
+     true
+    ],
+    [
+     "d",
+     "depth",
+     "Base depth",
+     true
+    ],
+    [
+     "w2",
+     "width2",
+     "Neck width",
+     true
+    ],
+    [
+     "d2",
+     "depth2",
+     "Neck depth",
+     true
+    ],
+    [
+     "l",
+     "length",
+     "Height",
+     true
+    ]
+   ],
+   "defaults": [
+    [
+     "seam",
+     "pittsburgh",
+     "Seam"
+    ],
+    [
+     "end_a",
+     "flange_out",
+     "End A"
+    ],
+    [
+     "end_b",
+     "s_and_drive",
+     "End B"
+    ],
+    [
+     "end_a_flange",
+     1,
+     "End A flange depth"
+    ]
+   ]
+  },
+  {
+   "type": "canopy_hood",
+   "label": "Canopy hood",
+   "shape": "rect",
+   "words": [
+    "canopy hood",
+    "hood canopy",
+    "exhaust canopy hood",
+    "skirted hood"
+   ],
+   "generic": [],
+   "fields": [
+    [
+     "w",
+     "width",
+     "Base width",
+     true
+    ],
+    [
+     "d",
+     "depth",
+     "Base depth",
+     true
+    ],
+    [
+     "w2",
+     "width2",
+     "Neck width",
+     true
+    ],
+    [
+     "d2",
+     "depth2",
+     "Neck depth",
+     true
+    ],
+    [
+     "l",
+     "length",
+     "Height",
+     true
+    ]
+   ],
+   "defaults": [
+    [
+     "seam",
+     "pittsburgh",
+     "Seam"
+    ],
+    [
+     "end_a",
+     "flange_out",
+     "End A"
+    ],
+    [
+     "end_b",
+     "s_and_drive",
+     "End B"
+    ],
+    [
+     "end_a_flange",
+     1,
+     "End A flange depth"
+    ],
+    [
+     "fit.h_skirt",
+     6,
+     "Skirt height"
+    ]
+   ]
+  },
+  {
+   "type": "weather_skirt",
+   "label": "Weather skirt",
+   "shape": "rect",
+   "words": [
+    "weather skirt",
+    "roof skirt",
+    "weather apron",
+    "rain skirt"
+   ],
+   "generic": [],
+   "fields": [
+    [
+     "w",
+     "width",
+     "Width",
+     true
+    ],
+    [
+     "d",
+     "depth",
+     "Depth",
+     true
+    ],
+    [
+     "l",
+     "length",
+     "Band height",
+     true
+    ],
+    [
+     "angle",
+     "fit.apron_slope_deg",
+     "Apron slope",
+     false
+    ]
+   ],
+   "defaults": [
+    [
+     "seam",
+     "pittsburgh",
+     "Seam"
+    ],
+    [
+     "end_a",
+     "s_and_drive",
+     "End A"
+    ],
+    [
+     "end_b",
+     "s_and_drive",
+     "End B"
+    ],
+    [
+     "fit.apron_slope_deg",
+     30,
+     "Apron slope"
+    ],
+    [
+     "fit.apron_run",
+     3,
+     "Apron run"
+    ],
+    [
+     "fit.clearance",
+     0.5,
+     "Clearance"
+    ],
+    [
+     "fit.corner",
+     "mitre",
+     "Corner"
+    ]
+   ]
+  },
+  {
+   "type": "cowl_rect",
+   "label": "Rectangular cowl",
+   "shape": "rect",
+   "words": [
+    "rect cowl",
+    "rectangular cowl",
+    "exhaust cowl",
+    "roof cowl"
+   ],
+   "generic": [],
+   "fields": [
+    [
+     "w",
+     "width",
+     "Width",
+     true
+    ],
+    [
+     "d",
+     "depth",
+     "Depth",
+     true
+    ]
+   ],
+   "defaults": [
+    [
+     "seam",
+     "pittsburgh",
+     "Seam"
+    ],
+    [
+     "end_a",
+     "s_and_drive",
+     "End A"
+    ],
+    [
+     "end_b",
+     "s_and_drive",
+     "End B"
+    ],
+    [
+     "fit.cowl_type",
+     1,
+     "Cowl type"
+    ]
+   ]
+  },
+  {
+   "type": "twin_roof_hood",
+   "label": "Twin roof hood",
+   "shape": "rect",
+   "words": [
+    "twin roof hood",
+    "gable hood",
+    "twin pitch hood",
+    "double roof hood"
+   ],
+   "generic": [],
+   "fields": [
+    [
+     "w",
+     "width",
+     "Width",
+     true
+    ],
+    [
+     "d",
+     "depth",
+     "Depth",
+     true
+    ],
+    [
+     "l",
+     "length",
+     "Wall height",
+     true
+    ],
+    [
+     "angle",
+     "fit.pitch_deg",
+     "Roof pitch",
+     false
+    ]
+   ],
+   "defaults": [
+    [
+     "seam",
+     "pittsburgh",
+     "Seam"
+    ],
+    [
+     "end_a",
+     "s_and_drive",
+     "End A"
+    ],
+    [
+     "end_b",
+     "s_and_drive",
+     "End B"
+    ],
+    [
+     "fit.pitch_deg",
+     30,
+     "Roof pitch"
+    ],
+    [
+     "fit.open_h",
+     6,
+     "Opening height"
+    ],
+    [
+     "fit.open_w",
+     14,
+     "Opening width"
+    ],
+    [
+     "fit.overhang",
+     1,
+     "Overhang"
+    ]
+   ]
+  },
+  {
+   "type": "straight_access_door",
+   "label": "Straight, access door",
+   "shape": "rect",
+   "words": [
+    "straight access door",
+    "access door straight",
+    "straight with access door",
+    "duct with access door"
+   ],
+   "generic": [],
+   "fields": [
+    [
+     "w",
+     "width",
+     "Width",
+     true
+    ],
+    [
+     "d",
+     "depth",
+     "Depth",
+     true
+    ],
+    [
+     "l",
+     "length",
+     "Length",
+     true
+    ]
+   ],
+   "defaults": [
+    [
+     "seam",
+     "pittsburgh",
+     "Seam"
+    ],
+    [
+     "end_a",
+     "s_and_drive",
+     "End A"
+    ],
+    [
+     "end_b",
+     "s_and_drive",
+     "End B"
+    ],
+    [
+     "fit.door_face",
+     "top",
+     "Door face"
+    ],
+    [
+     "fit.door_h",
+     10,
+     "Door height"
+    ],
+    [
+     "fit.door_w",
+     14,
+     "Door width"
+    ]
+   ]
+  },
+  {
+   "type": "cap_with_hole",
+   "label": "Rect cap with hole",
+   "shape": "rect",
+   "words": [
+    "rect cap with hole",
+    "end cap with hole",
+    "rect cap hole",
+    "rectangular cap with hole"
+   ],
+   "generic": [],
+   "fields": [
+    [
+     "w",
+     "width",
+     "Width",
+     true
+    ],
+    [
+     "d",
+     "depth",
+     "Depth",
+     true
+    ],
+    [
+     "dia",
+     "fit.hole_dia",
+     "Hole dia (round)",
+     false
+    ]
+   ],
+   "defaults": [
+    [
+     "seam",
+     "pittsburgh",
+     "Seam"
+    ],
+    [
+     "end_a",
+     "s_and_drive",
+     "End A"
+    ],
+    [
+     "end_b",
+     "s_and_drive",
+     "End B"
+    ],
+    [
+     "fit.hole_dia",
+     10,
+     "Hole dia (round)"
+    ],
+    [
+     "fit.collar",
+     "yes",
+     "Collar"
+    ],
+    [
+     "fit.hole_shape",
+     "round",
+     "Hole shape"
+    ]
+   ]
+  },
+  {
+   "type": "tap_plate",
+   "label": "Tap plate",
+   "shape": "flat",
+   "words": [
+    "tap plate with hole",
+    "tap hole plate",
+    "plate with tap hole",
+    "collar plate"
+   ],
+   "generic": [],
+   "fields": [
+    [
+     "w",
+     "width",
+     "Plate width",
+     true
+    ],
+    [
+     "l",
+     "length",
+     "Plate length",
+     true
+    ],
+    [
+     "dia",
+     "fit.hole_dia",
+     "Hole dia (round)",
+     false
+    ]
+   ],
+   "defaults": [
+    [
+     "seam",
+     "pittsburgh",
+     "Seam"
+    ],
+    [
+     "end_a",
+     "s_and_drive",
+     "End A"
+    ],
+    [
+     "end_b",
+     "s_and_drive",
+     "End B"
+    ],
+    [
+     "fit.hole_dia",
+     8,
+     "Hole dia (round)"
+    ],
+    [
+     "fit.hole_shape",
+     "round",
+     "Hole shape"
+    ]
+   ]
+  },
+  {
+   "type": "damper_sleeve_rect",
+   "label": "Rect damper sleeve",
+   "shape": "rect",
+   "words": [
+    "rect damper sleeve",
+    "damper sleeve",
+    "rectangular damper sleeve",
+    "damper sleeve rect"
+   ],
+   "generic": [],
+   "fields": [
+    [
+     "w",
+     "width",
+     "Width",
+     true
+    ],
+    [
+     "d",
+     "depth",
+     "Depth",
+     true
+    ],
+    [
+     "l",
+     "length",
+     "Sleeve length",
+     true
+    ]
+   ],
+   "defaults": [
+    [
+     "seam",
+     "pittsburgh",
+     "Seam"
+    ],
+    [
+     "end_a",
+     "s_and_drive",
+     "End A"
+    ],
+    [
+     "end_b",
+     "s_and_drive",
+     "End B"
+    ],
+    [
+     "fit.action",
+     "opposed",
+     "Action"
+    ],
+    [
+     "fit.blades",
+     2,
+     "Blades"
+    ],
+    [
+     "fit.shaft_dia",
+     0.5,
+     "Shaft dia"
+    ]
+   ]
+  },
+  {
+   "type": "damper_box_rect",
+   "label": "Rect damper box",
+   "shape": "rect",
+   "words": [
+    "rect damper box",
+    "damper box",
+    "rectangular damper box",
+    "tdc damper box"
+   ],
+   "generic": [],
+   "fields": [
+    [
+     "w",
+     "width",
+     "Width",
+     true
+    ],
+    [
+     "d",
+     "depth",
+     "Depth",
+     true
+    ],
+    [
+     "l",
+     "length",
+     "Box length",
+     true
+    ]
+   ],
+   "defaults": [
+    [
+     "seam",
+     "pittsburgh",
+     "Seam"
+    ],
+    [
+     "end_a",
+     "tdc",
+     "End A"
+    ],
+    [
+     "end_b",
+     "tdc",
+     "End B"
+    ],
+    [
+     "fit.blades",
+     3,
+     "Blades"
+    ],
+    [
+     "fit.shaft_dia",
+     0.5,
+     "Shaft dia"
+    ]
+   ]
+  },
+  {
+   "type": "straight_splitter",
+   "label": "Straight with splitter",
+   "shape": "rect",
+   "words": [
+    "straight with splitter",
+    "splitter duct",
+    "splitter straight",
+    "duct with splitter"
+   ],
+   "generic": [],
+   "fields": [
+    [
+     "w",
+     "width",
+     "Width",
+     true
+    ],
+    [
+     "d",
+     "depth",
+     "Depth",
+     true
+    ],
+    [
+     "l",
+     "length",
+     "Length",
+     true
+    ]
+   ],
+   "defaults": [
+    [
+     "seam",
+     "pittsburgh",
+     "Seam"
+    ],
+    [
+     "end_a",
+     "s_and_drive",
+     "End A"
+    ],
+    [
+     "end_b",
+     "s_and_drive",
+     "End B"
+    ],
+    [
+     "fit.split_pos",
+     10,
+     "Split position"
+    ]
+   ]
+  },
+  {
+   "type": "trunking_rising_branch",
+   "label": "Rising branch straight",
+   "shape": "rect",
+   "words": [
+    "rising branch straight",
+    "rising branch",
+    "straight with rising branch",
+    "branch riser"
+   ],
+   "generic": [],
+   "fields": [
+    [
+     "w",
+     "width",
+     "Width",
+     true
+    ],
+    [
+     "d",
+     "depth",
+     "Depth",
+     true
+    ],
+    [
+     "l",
+     "length",
+     "Trunk length",
+     true
+    ],
+    [
+     "w2",
+     "fit.branch_w",
+     "Branch width",
+     false
+    ],
+    [
+     "d2",
+     "fit.branch_d",
+     "Branch depth",
+     false
+    ],
+    [
+     "bl",
+     "fit.branch_len",
+     "Branch length",
+     false
+    ],
+    [
+     "offset",
+     "fit.branch_x",
+     "Branch position",
+     false
+    ]
+   ],
+   "defaults": [
+    [
+     "seam",
+     "pittsburgh",
+     "Seam"
+    ],
+    [
+     "end_a",
+     "s_and_drive",
+     "End A"
+    ],
+    [
+     "end_b",
+     "s_and_drive",
+     "End B"
+    ],
+    [
+     "fit.branch_w",
+     10,
+     "Branch width"
+    ],
+    [
+     "fit.branch_d",
+     8,
+     "Branch depth"
+    ],
+    [
+     "fit.branch_len",
+     12,
+     "Branch length"
+    ],
+    [
+     "fit.branch_x",
+     20,
+     "Branch position"
+    ]
+   ],
+   "bl_default": null
+  },
+  {
+   "type": "tray_holes",
+   "label": "Perforated tray",
+   "shape": "rect",
+   "words": [
+    "perforated tray",
+    "tray with holes",
+    "punched tray",
+    "perf tray"
+   ],
+   "generic": [],
+   "fields": [
+    [
+     "w",
+     "width",
+     "Width",
+     true
+    ],
+    [
+     "d",
+     "depth",
+     "Depth",
+     true
+    ],
+    [
+     "l",
+     "length",
+     "Fold height",
+     true
+    ]
+   ],
+   "defaults": [
+    [
+     "seam",
+     "pittsburgh",
+     "Seam"
+    ],
+    [
+     "end_a",
+     "s_and_drive",
+     "End A"
+    ],
+    [
+     "end_b",
+     "s_and_drive",
+     "End B"
+    ],
+    [
+     "fit.cols",
+     5,
+     "Columns"
+    ],
+    [
+     "fit.hem",
+     2,
+     "Hem"
+    ],
+    [
+     "fit.hole_dia",
+     1,
+     "Hole dia"
+    ],
+    [
+     "fit.pitch_x",
+     4,
+     "Pitch across"
+    ],
+    [
+     "fit.pitch_y",
+     3,
+     "Pitch down"
+    ],
+    [
+     "fit.rows",
+     3,
+     "Rows"
+    ]
+   ]
+  },
+  {
+   "type": "round_multi_tap",
+   "label": "Multi tap",
+   "shape": "round",
+   "words": [
+    "multi tap",
+    "round multi tap",
+    "multi tap round",
+    "multiple taps"
+   ],
+   "generic": [],
+   "fields": [
+    [
+     "dia",
+     "fit.main_dia",
+     "Main dia",
+     true
+    ],
+    [
+     "dia2",
+     "fit.tap_dia",
+     "Tap dia",
+     false
+    ],
+    [
+     "angle",
+     "fit.tap_angle",
+     "Tap angle",
+     false
+    ],
+    [
+     "l",
+     "length",
+     "Main length (0 = auto)",
+     false
+    ]
+   ],
+   "defaults": [
+    [
+     "seam",
+     "grooved",
+     "Seam"
+    ],
+    [
+     "end_a",
+     "raw",
+     "End A"
+    ],
+    [
+     "end_b",
+     "raw",
+     "End B"
+    ],
+    [
+     "fit.tap_dia",
+     8,
+     "Tap dia"
+    ],
+    [
+     "fit.tap_angle",
+     90,
+     "Tap angle"
+    ],
+    [
+     "length",
+     0,
+     "Main length (0 = auto)"
+    ],
+    [
+     "length",
+     0,
+     "Length (0 = auto)"
+    ],
+    [
+     "fit.main_shape",
+     "round",
+     "Main shape"
+    ],
+    [
+     "fit.tap_count",
+     3,
+     "Taps"
+    ]
+   ],
+   "zero_auto": true
+  },
+  {
+   "type": "rect_multi_tap",
+   "label": "Rect multi tap",
+   "shape": "rect",
+   "words": [
+    "rect multi tap",
+    "rectangular multi tap",
+    "multi tap rect",
+    "multi tap on rect"
+   ],
+   "generic": [],
+   "fields": [
+    [
+     "w",
+     "width",
+     "Width",
+     true
+    ],
+    [
+     "d",
+     "depth",
+     "Depth",
+     true
+    ],
+    [
+     "l",
+     "length",
+     "Main length (0 = auto)",
+     false
+    ],
+    [
+     "w2",
+     "fit.tap_w",
+     "Tap width (rect)",
+     false
+    ],
+    [
+     "d2",
+     "fit.tap_d",
+     "Tap depth (rect)",
+     false
+    ]
+   ],
+   "defaults": [
+    [
+     "seam",
+     "pittsburgh",
+     "Seam"
+    ],
+    [
+     "end_a",
+     "s_and_drive",
+     "End A"
+    ],
+    [
+     "end_b",
+     "s_and_drive",
+     "End B"
+    ],
+    [
+     "length",
+     0,
+     "Main length (0 = auto)"
+    ],
+    [
+     "fit.tap_w",
+     6,
+     "Tap width (rect)"
+    ],
+    [
+     "fit.tap_d",
+     8,
+     "Tap depth (rect)"
+    ],
+    [
+     "length",
+     0,
+     "Length (0 = auto)"
+    ],
+    [
+     "fit.face",
+     "width1",
+     "Face"
+    ],
+    [
+     "fit.tap_count",
+     3,
+     "Taps"
+    ],
+    [
+     "fit.tap_shape",
+     "rect",
+     "Tap shape"
+    ]
+   ],
+   "zero_auto": true
+  },
+  {
+   "type": "tangential_saddle",
+   "label": "Tangential saddle",
+   "shape": "round",
+   "words": [
+    "tangential saddle",
+    "tangent saddle",
+    "tangential tap",
+    "tangent saddle tap"
+   ],
+   "generic": [],
+   "fields": [
+    [
+     "dia",
+     "fit.main_dia",
+     "Main dia",
+     true
+    ],
+    [
+     "dia2",
+     "fit.dia",
+     "Branch dia",
+     true
+    ],
+    [
+     "angle",
+     "fit.angle",
+     "Branch angle",
+     false
+    ],
+    [
+     "l",
+     "length",
+     "Main length (0 = auto)",
+     false
+    ]
+   ],
+   "defaults": [
+    [
+     "seam",
+     "grooved",
+     "Seam"
+    ],
+    [
+     "end_a",
+     "raw",
+     "End A"
+    ],
+    [
+     "end_b",
+     "raw",
+     "End B"
+    ],
+    [
+     "fit.angle",
+     90,
+     "Branch angle"
+    ],
+    [
+     "length",
+     0,
+     "Main length (0 = auto)"
+    ],
+    [
+     "length",
+     0,
+     "Length (0 = auto)"
+    ],
+    [
+     "fit.branch_shape",
+     "round",
+     "Branch shape"
+    ],
+    [
+     "fit.tangent",
+     "yes",
+     "Tangent"
+    ]
+   ],
+   "zero_auto": true
+  },
+  {
+   "type": "helix_outlet",
+   "label": "Helix outlet",
+   "shape": "round",
+   "words": [
+    "helix outlet",
+    "helical outlet",
+    "spiral outlet",
+    "helix tap"
+   ],
+   "generic": [],
+   "fields": [
+    [
+     "dia",
+     "fit.main_dia",
+     "Main dia",
+     true
+    ],
+    [
+     "dia2",
+     "fit.dia",
+     "Branch dia",
+     true
+    ],
+    [
+     "angle",
+     "fit.angle",
+     "Branch angle",
+     false
+    ],
+    [
+     "l",
+     "length",
+     "Main length (0 = auto)",
+     false
+    ]
+   ],
+   "defaults": [
+    [
+     "seam",
+     "grooved",
+     "Seam"
+    ],
+    [
+     "end_a",
+     "raw",
+     "End A"
+    ],
+    [
+     "end_b",
+     "raw",
+     "End B"
+    ],
+    [
+     "fit.angle",
+     45,
+     "Branch angle"
+    ],
+    [
+     "length",
+     0,
+     "Main length (0 = auto)"
+    ],
+    [
+     "length",
+     0,
+     "Length (0 = auto)"
+    ]
+   ],
+   "zero_auto": true
+  },
+  {
+   "type": "oval_cross",
+   "label": "Oval cross",
+   "shape": "oval",
+   "words": [
+    "oval cross",
+    "flat oval cross",
+    "oval four way",
+    "cross on oval"
+   ],
+   "generic": [],
+   "fields": [
+    [
+     "w",
+     "width",
+     "Main width",
+     true
+    ],
+    [
+     "d",
+     "depth",
+     "Main depth",
+     true
+    ],
+    [
+     "l",
+     "length",
+     "Main length (0 = auto)",
+     false
+    ],
+    [
+     "dia",
+     "fit.dia",
+     "Branch dia",
+     true
+    ]
+   ],
+   "defaults": [
+    [
+     "seam",
+     "grooved",
+     "Seam"
+    ],
+    [
+     "end_a",
+     "raw",
+     "End A"
+    ],
+    [
+     "end_b",
+     "raw",
+     "End B"
+    ],
+    [
+     "length",
+     0,
+     "Main length (0 = auto)"
+    ],
+    [
+     "length",
+     0,
+     "Length (0 = auto)"
+    ],
+    [
+     "fit.branch_shape",
+     "round",
+     "Branch shape"
+    ]
+   ],
+   "zero_auto": true
+  },
+  {
+   "type": "oval_shoe",
+   "label": "Oval shoe tap",
+   "shape": "oval",
+   "words": [
+    "oval shoe tap",
+    "flat oval shoe tap",
+    "shoe tap on oval",
+    "oval shoe"
+   ],
+   "generic": [],
+   "fields": [
+    [
+     "w",
+     "width",
+     "Main width",
+     true
+    ],
+    [
+     "d",
+     "depth",
+     "Main depth",
+     true
+    ],
+    [
+     "l",
+     "length",
+     "Main length (0 = auto)",
+     false
+    ],
+    [
+     "dia",
+     "fit.dia",
+     "Branch dia",
+     true
+    ]
+   ],
+   "defaults": [
+    [
+     "seam",
+     "grooved",
+     "Seam"
+    ],
+    [
+     "end_a",
+     "raw",
+     "End A"
+    ],
+    [
+     "end_b",
+     "raw",
+     "End B"
+    ],
+    [
+     "length",
+     0,
+     "Main length (0 = auto)"
+    ],
+    [
+     "length",
+     0,
+     "Length (0 = auto)"
+    ]
+   ],
+   "zero_auto": true
+  },
+  {
+   "type": "oval_branch_on_round",
+   "label": "Oval branch on round",
+   "shape": "mixed",
+   "words": [
+    "oval branch on round",
+    "oval tap on round",
+    "oval takeoff on round",
+    "flat oval branch on round"
+   ],
+   "generic": [],
+   "fields": [
+    [
+     "dia",
+     "fit.main_dia",
+     "Main dia",
+     true
+    ],
+    [
+     "w2",
+     "fit.branch_major",
+     "Branch major",
+     false
+    ],
+    [
+     "d2",
+     "fit.branch_minor",
+     "Branch minor",
+     false
+    ],
+    [
+     "angle",
+     "fit.angle",
+     "Branch angle",
+     false
+    ],
+    [
+     "l",
+     "length",
+     "Main length (0 = auto)",
+     false
+    ]
+   ],
+   "defaults": [
+    [
+     "seam",
+     "grooved",
+     "Seam"
+    ],
+    [
+     "end_a",
+     "raw",
+     "End A"
+    ],
+    [
+     "end_b",
+     "raw",
+     "End B"
+    ],
+    [
+     "fit.branch_major",
+     10,
+     "Branch major"
+    ],
+    [
+     "fit.branch_minor",
+     6,
+     "Branch minor"
+    ],
+    [
+     "fit.angle",
+     90,
+     "Branch angle"
+    ],
+    [
+     "length",
+     0,
+     "Main length (0 = auto)"
+    ],
+    [
+     "length",
+     0,
+     "Length (0 = auto)"
+    ],
+    [
+     "fit.way",
+     "hard",
+     "Way"
+    ]
+   ],
+   "zero_auto": true
+  },
+  {
+   "type": "oval_tap_rect",
+   "label": "Branch on rect duct",
+   "shape": "rect",
+   "words": [
+    "branch on rect duct",
+    "oval branch on rect",
+    "oval tap on rect",
+    "flat oval tap on rect",
+    "oval takeoff on rect"
+   ],
+   "generic": [],
+   "fields": [
+    [
+     "w",
+     "width",
+     "Width",
+     true
+    ],
+    [
+     "d",
+     "depth",
+     "Depth",
+     true
+    ],
+    [
+     "l",
+     "length",
+     "Main length (0 = auto)",
+     false
+    ],
+    [
+     "w2",
+     "fit.branch_major",
+     "Branch major",
+     false
+    ],
+    [
+     "d2",
+     "fit.branch_minor",
+     "Branch minor",
+     false
+    ],
+    [
+     "angle",
+     "fit.angle",
+     "Branch angle",
+     false
+    ]
+   ],
+   "defaults": [
+    [
+     "seam",
+     "pittsburgh",
+     "Seam"
+    ],
+    [
+     "end_a",
+     "s_and_drive",
+     "End A"
+    ],
+    [
+     "end_b",
+     "s_and_drive",
+     "End B"
+    ],
+    [
+     "length",
+     0,
+     "Main length (0 = auto)"
+    ],
+    [
+     "fit.branch_major",
+     10,
+     "Branch major"
+    ],
+    [
+     "fit.branch_minor",
+     6,
+     "Branch minor"
+    ],
+    [
+     "fit.angle",
+     45,
+     "Branch angle"
+    ],
+    [
+     "length",
+     0,
+     "Length (0 = auto)"
+    ],
+    [
+     "fit.branch_shape",
+     "oval",
+     "Branch shape"
+    ],
+    [
+     "fit.face",
+     "width1",
+     "Face"
+    ],
+    [
+     "fit.way",
+     "easy",
+     "Way"
+    ]
+   ],
+   "zero_auto": true
+  },
+  {
+   "type": "round_cap_hole",
+   "label": "Round cap with hole",
+   "shape": "round",
+   "words": [
+    "round cap with hole",
+    "round cap hole",
+    "round end cap with hole",
+    "round cap collar"
+   ],
+   "generic": [],
+   "fields": [
+    [
+     "dia",
+     "fit.dia",
+     "Cap dia",
+     true
+    ],
+    [
+     "dia2",
+     "fit.hole_dia",
+     "Hole dia",
+     false
+    ]
+   ],
+   "defaults": [
+    [
+     "seam",
+     "grooved",
+     "Seam"
+    ],
+    [
+     "end_a",
+     "raw",
+     "End A"
+    ],
+    [
+     "end_b",
+     "raw",
+     "End B"
+    ],
+    [
+     "fit.hole_dia",
+     6,
+     "Hole dia"
+    ],
+    [
+     "fit.cap_shape",
+     "round",
+     "Cap shape"
+    ],
+    [
+     "fit.collar",
+     "yes",
+     "Collar"
+    ]
+   ]
+  },
+  {
+   "type": "saddle_access_panel",
+   "label": "Saddle access panel",
+   "shape": "round",
+   "words": [
+    "saddle access panel",
+    "round access panel",
+    "access panel on round",
+    "access saddle"
+   ],
+   "generic": [],
+   "fields": [
+    [
+     "dia",
+     "fit.main_dia",
+     "Main dia",
+     true
+    ],
+    [
+     "w2",
+     "fit.opening_w",
+     "Opening width",
+     false
+    ],
+    [
+     "d2",
+     "fit.opening_d",
+     "Opening depth",
+     false
+    ],
+    [
+     "l",
+     "length",
+     "Main length (0 = auto)",
+     false
+    ]
+   ],
+   "defaults": [
+    [
+     "seam",
+     "grooved",
+     "Seam"
+    ],
+    [
+     "end_a",
+     "raw",
+     "End A"
+    ],
+    [
+     "end_b",
+     "raw",
+     "End B"
+    ],
+    [
+     "fit.opening_w",
+     10,
+     "Opening width"
+    ],
+    [
+     "fit.opening_d",
+     8,
+     "Opening depth"
+    ],
+    [
+     "length",
+     0,
+     "Main length (0 = auto)"
+    ],
+    [
+     "length",
+     0,
+     "Length (0 = auto)"
+    ]
+   ],
+   "zero_auto": true
+  },
+  {
+   "type": "branch_plate",
+   "label": "Branch plate",
+   "shape": "rect",
+   "words": [
+    "branch plate",
+    "branch connection plate",
+    "wall branch plate",
+    "branch hole plate"
+   ],
+   "generic": [],
+   "fields": [
+    [
+     "w",
+     "width",
+     "Width",
+     true
+    ],
+    [
+     "d",
+     "depth",
+     "Depth",
+     true
+    ],
+    [
+     "dia",
+     "fit.hole_dia",
+     "Hole dia",
+     false
+    ]
+   ],
+   "defaults": [
+    [
+     "seam",
+     "grooved",
+     "Seam"
+    ],
+    [
+     "end_a",
+     "raw",
+     "End A"
+    ],
+    [
+     "end_b",
+     "raw",
+     "End B"
+    ],
+    [
+     "fit.hole_dia",
+     8,
+     "Hole dia"
+    ],
+    [
+     "fit.collar",
+     "yes",
+     "Collar"
+    ],
+    [
+     "fit.plate_shape",
+     "rect",
+     "Plate shape"
+    ]
+   ]
+  },
+  {
+   "type": "round_y_branch",
+   "label": "Round Y branch",
+   "shape": "round",
+   "words": [
+    "round y branch",
+    "round breeches",
+    "round wye branch",
+    "round trouser"
+   ],
+   "generic": [
+    "y branch",
+    "breeches"
+   ],
+   "fields": [
+    [
+     "dia",
+     "fit.dia",
+     "Trunk dia",
+     true
+    ],
+    [
+     "l",
+     "length",
+     "Length (0 = auto)",
+     false
+    ],
+    [
+     "dia2",
+     "fit.dia_left",
+     "Left leg dia",
+     false
+    ],
+    [
+     "angle",
+     "fit.angle_left",
+     "Left leg angle",
+     false
+    ]
+   ],
+   "defaults": [
+    [
+     "seam",
+     "grooved",
+     "Seam"
+    ],
+    [
+     "end_a",
+     "raw",
+     "End A"
+    ],
+    [
+     "end_b",
+     "raw",
+     "End B"
+    ],
+    [
+     "length",
+     0,
+     "Length (0 = auto)"
+    ],
+    [
+     "fit.dia_left",
+     10,
+     "Left leg dia"
+    ],
+    [
+     "fit.angle_left",
+     30,
+     "Left leg angle"
+    ],
+    [
+     "length",
+     0,
+     "Length (0 = auto)"
+    ],
+    [
+     "fit.construction",
+     "cones",
+     "Construction"
+    ]
+   ],
+   "copy": [
+    [
+     "fit.dia_left",
+     "fit.dia_right",
+     "Right leg dia"
+    ],
+    [
+     "fit.angle_left",
+     "fit.angle_right",
+     "Right leg angle"
+    ]
+   ],
+   "zero_auto": true
+  },
+  {
+   "type": "round_three_way",
+   "label": "Round three-way",
+   "shape": "round",
+   "words": [
+    "round three way",
+    "round triple branch",
+    "three way round"
+   ],
+   "generic": [
+    "three way",
+    "triple branch"
+   ],
+   "fields": [
+    [
+     "dia",
+     "fit.dia",
+     "Trunk dia",
+     true
+    ],
+    [
+     "l",
+     "length",
+     "Length (0 = auto)",
+     false
+    ],
+    [
+     "dia2",
+     "fit.dia_left",
+     "Left leg dia",
+     false
+    ],
+    [
+     "angle",
+     "fit.angle_left",
+     "Left leg angle",
+     false
+    ]
+   ],
+   "defaults": [
+    [
+     "seam",
+     "grooved",
+     "Seam"
+    ],
+    [
+     "end_a",
+     "raw",
+     "End A"
+    ],
+    [
+     "end_b",
+     "raw",
+     "End B"
+    ],
+    [
+     "length",
+     0,
+     "Length (0 = auto)"
+    ],
+    [
+     "fit.dia_left",
+     8,
+     "Left leg dia"
+    ],
+    [
+     "fit.angle_left",
+     40,
+     "Left leg angle"
+    ],
+    [
+     "length",
+     0,
+     "Length (0 = auto)"
+    ],
+    [
+     "fit.angle_center",
+     0,
+     "Centre leg angle"
+    ]
+   ],
+   "copy": [
+    [
+     "fit.dia_left",
+     "fit.dia_right",
+     "Right leg dia"
+    ],
+    [
+     "fit.dia_left",
+     "fit.dia_center",
+     "Centre leg dia"
+    ],
+    [
+     "fit.angle_left",
+     "fit.angle_right",
+     "Right leg angle"
+    ]
+   ],
+   "zero_auto": true
+  },
+  {
+   "type": "oval_y_branch",
+   "label": "Oval Y branch",
+   "shape": "oval",
+   "words": [
+    "oval y branch",
+    "flat oval y branch",
+    "flat oval breeches",
+    "oval wye branch"
+   ],
+   "generic": [],
+   "fields": [
+    [
+     "w",
+     "width",
+     "Trunk width",
+     true
+    ],
+    [
+     "d",
+     "depth",
+     "Trunk depth",
+     true
+    ],
+    [
+     "l",
+     "length",
+     "Length (0 = auto)",
+     false
+    ],
+    [
+     "angle",
+     "fit.angle_left",
+     "Left leg angle",
+     false
+    ]
+   ],
+   "defaults": [
+    [
+     "seam",
+     "grooved",
+     "Seam"
+    ],
+    [
+     "end_a",
+     "raw",
+     "End A"
+    ],
+    [
+     "end_b",
+     "raw",
+     "End B"
+    ],
+    [
+     "length",
+     0,
+     "Length (0 = auto)"
+    ],
+    [
+     "fit.angle_left",
+     25,
+     "Left leg angle"
+    ],
+    [
+     "length",
+     0,
+     "Length (0 = auto)"
+    ],
+    [
+     "fit.construction",
+     "cones",
+     "Construction"
+    ]
+   ],
+   "copy": [
+    [
+     "fit.angle_left",
+     "fit.angle_right",
+     "Right leg angle"
+    ]
+   ],
+   "zero_auto": true
+  },
+  {
+   "type": "oval_to_round_breeches",
+   "label": "Oval to round breeches",
+   "shape": "mixed",
+   "words": [
+    "oval to round breeches",
+    "oval round breeches",
+    "oval to round y branch",
+    "oval to round wye"
+   ],
+   "generic": [],
+   "fields": [
+    [
+     "w",
+     "width",
+     "Trunk width",
+     true
+    ],
+    [
+     "d",
+     "depth",
+     "Trunk depth",
+     true
+    ],
+    [
+     "l",
+     "length",
+     "Length (0 = auto)",
+     false
+    ],
+    [
+     "dia",
+     "fit.dia_left",
+     "Left leg dia",
+     false
+    ],
+    [
+     "angle",
+     "fit.angle_left",
+     "Left leg angle",
+     false
+    ]
+   ],
+   "defaults": [
+    [
+     "seam",
+     "grooved",
+     "Seam"
+    ],
+    [
+     "end_a",
+     "raw",
+     "End A"
+    ],
+    [
+     "end_b",
+     "raw",
+     "End B"
+    ],
+    [
+     "length",
+     0,
+     "Length (0 = auto)"
+    ],
+    [
+     "fit.dia_left",
+     8,
+     "Left leg dia"
+    ],
+    [
+     "fit.angle_left",
+     30,
+     "Left leg angle"
+    ],
+    [
+     "length",
+     0,
+     "Length (0 = auto)"
+    ]
+   ],
+   "copy": [
+    [
+     "fit.dia_left",
+     "fit.dia_right",
+     "Right leg dia"
+    ],
+    [
+     "fit.angle_left",
+     "fit.angle_right",
+     "Right leg angle"
+    ]
+   ],
+   "zero_auto": true
+  },
+  {
+   "type": "reducer_tap",
+   "label": "Reducer + tap",
+   "shape": "round",
+   "words": [
+    "reducer tap",
+    "reducer with tap",
+    "reducer and tap",
+    "cone reducer with tap"
+   ],
+   "generic": [],
+   "fields": [
+    [
+     "dia",
+     "fit.dia",
+     "Large dia",
+     true
+    ],
+    [
+     "dia2",
+     "fit.dia2",
+     "Small dia",
+     true
+    ],
+    [
+     "l",
+     "length",
+     "Length",
+     true
+    ]
+   ],
+   "defaults": [
+    [
+     "seam",
+     "grooved",
+     "Seam"
+    ],
+    [
+     "end_a",
+     "raw",
+     "End A"
+    ],
+    [
+     "end_b",
+     "raw",
+     "End B"
+    ],
+    [
+     "fit.branch_angle",
+     90,
+     "Tap angle"
+    ],
+    [
+     "fit.branch_around",
+     0,
+     "Taps spaced around"
+    ],
+    [
+     "fit.branch_count",
+     1,
+     "Taps"
+    ],
+    [
+     "fit.branch_dia",
+     6,
+     "Tap dia"
+    ],
+    [
+     "fit.branch_length",
+     0,
+     "Tap length (0 = auto)"
+    ],
+    [
+     "fit.branch_shape",
+     "round",
+     "Branch shape"
+    ],
+    [
+     "fit.branch_station",
+     7,
+     "Tap station"
+    ],
+    [
+     "fit.ecc",
+     0,
+     "Eccentricity"
+    ]
+   ]
+  },
+  {
+   "type": "conical_tee",
+   "label": "Conical tee",
+   "shape": "round",
+   "words": [
+    "conical tee",
+    "cone tee",
+    "conical branch tee",
+    "cone branch tee"
+   ],
+   "generic": [],
+   "fields": [
+    [
+     "dia",
+     "fit.dia",
+     "Branch dia",
+     true
+    ],
+    [
+     "dia2",
+     "fit.dia2",
+     "Main dia",
+     true
+    ],
+    [
+     "l",
+     "length",
+     "Length (0 = auto)",
+     false
+    ]
+   ],
+   "defaults": [
+    [
+     "seam",
+     "grooved",
+     "Seam"
+    ],
+    [
+     "end_a",
+     "raw",
+     "End A"
+    ],
+    [
+     "end_b",
+     "raw",
+     "End B"
+    ],
+    [
+     "length",
+     0,
+     "Length (0 = auto)"
+    ],
+    [
+     "length",
+     0,
+     "Length (0 = auto)"
+    ],
+    [
+     "fit.dia_big",
+     8,
+     "Branch big end"
+    ],
+    [
+     "fit.style",
+     "tee",
+     "Style"
+    ]
+   ],
+   "zero_auto": true
+  },
+  {
+   "type": "reducing_gore_elbow",
+   "label": "Reducing gored elbow",
+   "shape": "round",
+   "words": [
+    "reducing gored elbow",
+    "reducing round elbow",
+    "reducing gore elbow",
+    "gored reducing elbow"
+   ],
+   "generic": [],
+   "fields": [
+    [
+     "dia",
+     "fit.dia_a",
+     "Dia at A",
+     true
+    ],
+    [
+     "dia2",
+     "fit.dia_b",
+     "Dia at B",
+     true
+    ],
+    [
+     "angle",
+     "fit.angle",
+     "Turn angle",
+     false
+    ]
+   ],
+   "defaults": [
+    [
+     "seam",
+     "grooved",
+     "Seam"
+    ],
+    [
+     "end_a",
+     "raw",
+     "End A"
+    ],
+    [
+     "end_b",
+     "raw",
+     "End B"
+    ],
+    [
+     "fit.angle",
+     90,
+     "Turn angle"
+    ],
+    [
+     "fit.pieces",
+     5,
+     "Gores"
+    ]
+   ]
+  },
+  {
+   "type": "gored_offset",
+   "label": "Gored offset",
+   "shape": "round",
+   "words": [
+    "gored offset",
+    "round offset",
+    "round gored offset",
+    "gore offset"
+   ],
+   "generic": [],
+   "fields": [
+    [
+     "dia",
+     "fit.dia",
+     "Duct dia",
+     true
+    ],
+    [
+     "offset",
+     "fit.offset",
+     "Offset",
+     false
+    ],
+    [
+     "angle",
+     "fit.angle",
+     "Bend angle",
+     false
+    ],
+    [
+     "str",
+     "fit.straight",
+     "Straight between",
+     false
+    ]
+   ],
+   "defaults": [
+    [
+     "seam",
+     "grooved",
+     "Seam"
+    ],
+    [
+     "end_a",
+     "raw",
+     "End A"
+    ],
+    [
+     "end_b",
+     "raw",
+     "End B"
+    ],
+    [
+     "fit.offset",
+     12,
+     "Offset"
+    ],
+    [
+     "fit.angle",
+     45,
+     "Bend angle"
+    ],
+    [
+     "fit.straight",
+     0,
+     "Straight between"
+    ],
+    [
+     "fit.pieces",
+     3,
+     "Gores per bend"
+    ]
+   ],
+   "zero_ok": [
+    "str"
+   ]
+  },
+  {
+   "type": "offset_reducing_bend",
+   "label": "Offset reducing bend",
+   "shape": "round",
+   "words": [
+    "offset reducing bend",
+    "eccentric gored elbow",
+    "offset reducing elbow",
+    "flush reducing bend"
+   ],
+   "generic": [],
+   "fields": [
+    [
+     "dia",
+     "fit.dia_a",
+     "Dia at A",
+     true
+    ],
+    [
+     "dia2",
+     "fit.dia_b",
+     "Dia at B",
+     true
+    ],
+    [
+     "angle",
+     "fit.angle",
+     "Turn angle",
+     false
+    ]
+   ],
+   "defaults": [
+    [
+     "seam",
+     "grooved",
+     "Seam"
+    ],
+    [
+     "end_a",
+     "raw",
+     "End A"
+    ],
+    [
+     "end_b",
+     "raw",
+     "End B"
+    ],
+    [
+     "fit.angle",
+     90,
+     "Turn angle"
+    ],
+    [
+     "fit.flush",
+     "throat",
+     "Flush"
+    ],
+    [
+     "fit.pieces",
+     5,
+     "Gores"
+    ]
+   ]
+  },
+  {
+   "type": "oval_offset",
+   "label": "Oval offset",
+   "shape": "oval",
+   "words": [
+    "oval offset",
+    "flat oval offset",
+    "oval ogee",
+    "oval jog"
+   ],
+   "generic": [],
+   "fields": [
+    [
+     "w",
+     "width",
+     "Width",
+     true
+    ],
+    [
+     "d",
+     "depth",
+     "Depth",
+     true
+    ],
+    [
+     "angle",
+     "fit.angle",
+     "Bend angle",
+     false
+    ],
+    [
+     "offset",
+     "fit.offset",
+     "Offset",
+     false
+    ]
+   ],
+   "defaults": [
+    [
+     "seam",
+     "grooved",
+     "Seam"
+    ],
+    [
+     "end_a",
+     "raw",
+     "End A"
+    ],
+    [
+     "end_b",
+     "raw",
+     "End B"
+    ],
+    [
+     "fit.angle",
+     45,
+     "Bend angle"
+    ],
+    [
+     "fit.offset",
+     12,
+     "Offset"
+    ],
+    [
+     "fit.pieces",
+     3,
+     "Gores per bend"
+    ],
+    [
+     "fit.way",
+     "hard",
+     "Way"
+    ]
+   ]
+  },
+  {
+   "type": "reducing_oval_elbow",
+   "label": "Reducing oval elbow",
+   "shape": "oval",
+   "words": [
+    "reducing oval elbow",
+    "reducing flat oval elbow",
+    "oval reducing elbow",
+    "oval reducing bend"
+   ],
+   "generic": [],
+   "fields": [
+    [
+     "w",
+     "width",
+     "Width A",
+     true
+    ],
+    [
+     "d",
+     "depth",
+     "Depth A",
+     true
+    ],
+    [
+     "w2",
+     "fit.width2",
+     "Width B",
+     true
+    ],
+    [
+     "d2",
+     "fit.depth2",
+     "Depth B",
+     true
+    ],
+    [
+     "angle",
+     "fit.angle",
+     "Turn angle",
+     false
+    ]
+   ],
+   "defaults": [
+    [
+     "seam",
+     "grooved",
+     "Seam"
+    ],
+    [
+     "end_a",
+     "raw",
+     "End A"
+    ],
+    [
+     "end_b",
+     "raw",
+     "End B"
+    ],
+    [
+     "fit.angle",
+     90,
+     "Turn angle"
+    ],
+    [
+     "fit.pieces",
+     5,
+     "Gores"
+    ]
+   ]
+  },
+  {
+   "type": "round_to_oval_offset",
+   "label": "Round to oval offset",
+   "shape": "mixed",
+   "words": [
+    "round to oval offset",
+    "round oval offset",
+    "offset round to oval"
+   ],
+   "generic": [],
+   "fields": [
+    [
+     "w",
+     "width",
+     "Oval width",
+     true
+    ],
+    [
+     "d",
+     "depth",
+     "Oval depth",
+     true
+    ],
+    [
+     "l",
+     "length",
+     "Length",
+     true
+    ],
+    [
+     "dia",
+     "fit.dia",
+     "Round dia",
+     true
+    ],
+    [
+     "offset",
+     "fit.offset_y",
+     "Offset down",
+     false
+    ]
+   ],
+   "defaults": [
+    [
+     "seam",
+     "grooved",
+     "Seam"
+    ],
+    [
+     "end_a",
+     "raw",
+     "End A"
+    ],
+    [
+     "end_b",
+     "raw",
+     "End B"
+    ],
+    [
+     "fit.offset_y",
+     4,
+     "Offset down"
+    ],
+    [
+     "fit.offset_x",
+     0,
+     "Offset across"
+    ]
+   ]
+  },
+  {
+   "type": "oval_reducer_offset",
+   "label": "Oval reducer offset",
+   "shape": "oval",
+   "words": [
+    "oval reducer offset",
+    "offset oval reducer",
+    "eccentric oval reducer",
+    "ecc oval reducer",
+    "oval offset reducer"
+   ],
+   "generic": [],
+   "fields": [
+    [
+     "w",
+     "width",
+     "Width A",
+     true
+    ],
+    [
+     "d",
+     "depth",
+     "Depth A",
+     true
+    ],
+    [
+     "l",
+     "length",
+     "Length",
+     true
+    ],
+    [
+     "w2",
+     "fit.width2",
+     "Width B",
+     true
+    ],
+    [
+     "d2",
+     "fit.depth2",
+     "Depth B",
+     true
+    ],
+    [
+     "offset",
+     "fit.offset_y",
+     "Offset down",
+     false
+    ]
+   ],
+   "defaults": [
+    [
+     "seam",
+     "grooved",
+     "Seam"
+    ],
+    [
+     "end_a",
+     "raw",
+     "End A"
+    ],
+    [
+     "end_b",
+     "raw",
+     "End B"
+    ],
+    [
+     "fit.offset_y",
+     3,
+     "Offset down"
+    ],
+    [
+     "fit.offset_x",
+     0,
+     "Offset across"
+    ]
+   ]
+  },
+  {
+   "type": "s2r_angled",
+   "label": "Angled square to round",
+   "shape": "mixed",
+   "words": [
+    "angled square to round",
+    "angled sq to round",
+    "angled sq2r",
+    "tilted square to round",
+    "angled s2r"
+   ],
+   "generic": [],
+   "fields": [
+    [
+     "w",
+     "width",
+     "Width",
+     true
+    ],
+    [
+     "d",
+     "depth",
+     "Depth",
+     true
+    ],
+    [
+     "l",
+     "length",
+     "Length",
+     true
+    ],
+    [
+     "dia",
+     "fit.dia",
+     "Round dia",
+     true
+    ],
+    [
+     "angle",
+     "fit.tilt_deg",
+     "Tilt",
+     false
+    ]
+   ],
+   "defaults": [
+    [
+     "seam",
+     "sq2r_half_lap",
+     "Seam"
+    ],
+    [
+     "end_a",
+     "s_and_drive",
+     "End A"
+    ],
+    [
+     "end_b",
+     "raw",
+     "End B"
+    ],
+    [
+     "fit.tilt_deg",
+     20,
+     "Tilt"
+    ],
+    [
+     "fit.tilt_about",
+     "depth",
+     "Tilt about"
+    ]
+   ]
+  },
+  {
+   "type": "s2r_side_outlet",
+   "label": "Right angled square to round",
+   "shape": "mixed",
+   "words": [
+    "right angled square to round",
+    "side outlet square to round",
+    "side outlet sq2r",
+    "right angle sq to round"
+   ],
+   "generic": [],
+   "fields": [
+    [
+     "w",
+     "width",
+     "Width",
+     true
+    ],
+    [
+     "d",
+     "depth",
+     "Depth",
+     true
+    ],
+    [
+     "l",
+     "length",
+     "Length",
+     true
+    ],
+    [
+     "dia",
+     "fit.dia",
+     "Round dia",
+     true
+    ]
+   ],
+   "defaults": [
+    [
+     "seam",
+     "sq2r_half_lap",
+     "Seam"
+    ],
+    [
+     "end_a",
+     "s_and_drive",
+     "End A"
+    ],
+    [
+     "end_b",
+     "raw",
+     "End B"
+    ],
+    [
+     "fit.side",
+     "right",
+     "Side"
+    ]
+   ]
+  },
+  {
+   "type": "s2r_shoed",
+   "label": "Shoed square to round",
+   "shape": "mixed",
+   "words": [
+    "shoed square to round",
+    "shoe square to round",
+    "shoed sq2r",
+    "raked square to round"
+   ],
+   "generic": [],
+   "fields": [
+    [
+     "w",
+     "width",
+     "Width",
+     true
+    ],
+    [
+     "d",
+     "depth",
+     "Depth",
+     true
+    ],
+    [
+     "l",
+     "length",
+     "Length",
+     true
+    ],
+    [
+     "dia",
+     "fit.dia",
+     "Round dia",
+     true
+    ]
+   ],
+   "defaults": [
+    [
+     "seam",
+     "sq2r_half_lap",
+     "Seam"
+    ],
+    [
+     "end_a",
+     "s_and_drive",
+     "End A"
+    ],
+    [
+     "end_b",
+     "raw",
+     "End B"
+    ]
+   ]
+  },
+  {
+   "type": "s2r_twisted_offset",
+   "label": "Twisted offset square to round",
+   "shape": "mixed",
+   "words": [
+    "twisted offset square to round",
+    "twisted sq2r",
+    "twist offset square to round",
+    "twisted offset sq to round"
+   ],
+   "generic": [],
+   "fields": [
+    [
+     "w",
+     "width",
+     "Width",
+     true
+    ],
+    [
+     "d",
+     "depth",
+     "Depth",
+     true
+    ],
+    [
+     "l",
+     "length",
+     "Length",
+     true
+    ],
+    [
+     "dia",
+     "fit.dia",
+     "Round dia",
+     true
+    ],
+    [
+     "angle",
+     "fit.twist_deg",
+     "Twist",
+     false
+    ],
+    [
+     "offset",
+     "fit.offset_x",
+     "Offset across",
+     false
+    ]
+   ],
+   "defaults": [
+    [
+     "seam",
+     "sq2r_half_lap",
+     "Seam"
+    ],
+    [
+     "end_a",
+     "s_and_drive",
+     "End A"
+    ],
+    [
+     "end_b",
+     "raw",
+     "End B"
+    ],
+    [
+     "fit.twist_deg",
+     15,
+     "Twist"
+    ],
+    [
+     "fit.offset_x",
+     1,
+     "Offset across"
+    ]
+   ]
+  },
+  {
+   "type": "elliptical_reducer",
+   "label": "Elliptical reducer",
+   "shape": "mixed",
+   "words": [
+    "elliptical reducer",
+    "elliptical transition",
+    "ellipse reducer"
+   ],
+   "generic": [],
+   "fields": [
+    [
+     "w",
+     "width",
+     "Width",
+     true
+    ],
+    [
+     "d",
+     "depth",
+     "Depth",
+     true
+    ],
+    [
+     "l",
+     "length",
+     "Length",
+     true
+    ],
+    [
+     "dia",
+     "fit.dia",
+     "Round dia",
+     true
+    ]
+   ],
+   "defaults": [
+    [
+     "seam",
+     "grooved",
+     "Seam"
+    ],
+    [
+     "end_a",
+     "raw",
+     "End A"
+    ],
+    [
+     "end_b",
+     "raw",
+     "End B"
+    ]
+   ]
+  },
+  {
+   "type": "split_cone_holes",
+   "label": "Split cone with holes",
+   "shape": "round",
+   "words": [
+    "split cone with holes",
+    "split cone",
+    "perforated cone",
+    "cone with holes"
+   ],
+   "generic": [],
+   "fields": [
+    [
+     "dia",
+     "fit.dia",
+     "Large dia",
+     true
+    ],
+    [
+     "dia2",
+     "fit.dia2",
+     "Small dia",
+     true
+    ],
+    [
+     "l",
+     "length",
+     "Length",
+     true
+    ]
+   ],
+   "defaults": [
+    [
+     "seam",
+     "grooved",
+     "Seam"
+    ],
+    [
+     "end_a",
+     "raw",
+     "End A"
+    ],
+    [
+     "end_b",
+     "raw",
+     "End B"
+    ],
+    [
+     "fit.hole_dia",
+     0.5,
+     "Hole dia"
+    ],
+    [
+     "fit.pitch",
+     3,
+     "Pitch"
+    ],
+    [
+     "fit.row_on",
+     "centre",
+     "Row on"
+    ]
+   ]
+  },
+  {
+   "type": "oval_damper",
+   "label": "Oval damper",
+   "shape": "oval",
+   "words": [
+    "oval damper",
+    "flat oval damper",
+    "oval volume damper",
+    "damper oval"
+   ],
+   "generic": [],
+   "fields": [
+    [
+     "w",
+     "width",
+     "Width",
+     true
+    ],
+    [
+     "d",
+     "depth",
+     "Depth",
+     true
+    ],
+    [
+     "l",
+     "length",
+     "Sleeve length",
+     true
+    ]
+   ],
+   "defaults": [
+    [
+     "seam",
+     "grooved",
+     "Seam"
+    ],
+    [
+     "end_a",
+     "raw",
+     "End A"
+    ],
+    [
+     "end_b",
+     "raw",
+     "End B"
+    ],
+    [
+     "fit.shaft_axis",
+     "minor",
+     "Shaft axis"
+    ]
+   ]
+  }
+ ]
+}

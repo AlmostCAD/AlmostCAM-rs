@@ -1,0 +1,7 @@
+{"job": "BT-2", "port_standards": true, "label_template": "builtin-roll-4x6",
+ "write_job": {"skip_failed": true, "date": "03/04/2027", "generated": "2027-03-04T12:00:00+00:00"},
+ "items": [
+  {"type": "straight_rect", "name": "R-01", "width": 18, "depth": 10, "length": 30, "gauge": "24"},
+  {"type": "radius_elbow", "name": "R-02", "width": 12, "depth": 8, "gauge": "22", "fit_params": {"throat": 4, "angle": 45}},
+  {"type": "straight_rect", "name": "R-03", "width": "wide", "depth": 10, "length": 30}
+ ]}

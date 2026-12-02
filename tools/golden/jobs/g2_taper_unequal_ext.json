@@ -1,0 +1,9 @@
+{"job": "G2-56", "dxf": true, "notes": true,
+ "standards": {"ends": {"s_and_drive": {"design_inset": 0.625}}},
+ "items": [
+  {"type": "taper_unequal_ext", "name": "TE1", "width": 24, "depth": 14, "width2": 16, "depth2": 10, "length": 12, "fit_params": {"ext_a": 4, "ext_b": 8}},
+  {"type": "taper_unequal_ext", "name": "TE2", "width": 20, "depth": 12, "width2": 12, "depth2": 12, "length": 10, "offset_x": 3, "fit_params": {"ext_b": 6}},
+  {"type": "taper_unequal_ext", "name": "TE3", "width": 20, "depth": 12, "width2": 16, "length": 14, "qty": 2, "end_a": "raw"},
+  {"type": "taper_unequal_ext", "name": "TE4", "width": 20, "depth": 12, "width2": 16, "length": 14, "fit_params": {"ext_a": 0.5}},
+  {"type": "taper_unequal_ext", "name": "TE5", "width": 20, "depth": 12, "width2": 16, "length": 1}
+ ]}

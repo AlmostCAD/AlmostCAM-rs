@@ -1,0 +1,5 @@
+{"job": "RD-2", "notes": true,
+ "standards": {"damper": {"blade_clearance": null}},
+ "items": [
+  {"type": "round_damper", "name": "RB1", "fit_params": {"duct_diameter": 10}}
+ ]}

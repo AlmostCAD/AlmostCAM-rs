@@ -1,0 +1,12 @@
+{"job": "G2-46", "dxf": true, "notes": true,
+ "standards": {"ends": {"tdc": {"design_inset": 1.0}}},
+ "items": [
+  {"type": "straight_access_door", "name": "AD1", "width": 20, "depth": 12, "length": 36, "fit_params": {"door_w": 12, "door_h": 10}},
+  {"type": "straight_access_door", "name": "AD2", "width": 24, "depth": 14, "length": 48, "end_a": "tdc", "end_b": "tdc", "fit_params": {"door_face": "left", "door_w": 8, "door_h": 12, "door_x": 14, "door_u": 1.5}},
+  {"type": "straight_access_door", "name": "AD3", "width": 18, "depth": 18, "length": 30, "qty": 2, "fit_params": {"door_face": "right", "door_w": 10, "door_h": 10, "door_x": 20, "door_u": -2}},
+  {"type": "straight_access_door", "name": "AD4", "width": 18, "depth": 10, "length": 30, "fit_params": {"door_face": "bottom", "door_w": 10, "door_h": 10, "door_u": 3}},
+  {"type": "straight_access_door", "name": "AD5", "width": 18, "depth": 10, "length": 30, "fit_params": {"door_face": "front", "door_w": 10, "door_h": 10}},
+  {"type": "straight_access_door", "name": "AD6", "width": 18, "depth": 10, "length": 30, "fit_params": {"door_w": 10, "door_h": 10, "door_x": 3}},
+  {"type": "straight_access_door", "name": "AD7", "width": 18, "depth": 10, "length": 30, "fit_params": {"door_h": 10}},
+  {"type": "straight_access_door", "name": "AD8", "width": 18, "depth": 10, "length": 30, "fit_params": {"door_face": "left", "door_w": 9, "door_h": 10}}
+ ]}

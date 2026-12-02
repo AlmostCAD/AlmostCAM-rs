@@ -1,0 +1,647 @@
+{
+ "job": "PG-2",
+ "items": [],
+ "page": {
+  "options": {
+   "supported_types": [
+    "straight_rect",
+    "transition_rect",
+    "radius_elbow",
+    "square_to_round",
+    "elbow_sq_throat_heel",
+    "blank",
+    "panel",
+    "screen_frame",
+    "ogee_offset",
+    "straight_round",
+    "round_collar",
+    "round_coupling",
+    "round_cap",
+    "gore_elbow",
+    "box_on_round",
+    "rect_tap",
+    "shoe_tap",
+    "tee_rect",
+    "cross_rect",
+    "end_cap",
+    "round_damper",
+    "flex_section",
+    "drop_cheek_elbow",
+    "boot_rect",
+    "offset_pinwheel",
+    "curb_adapter",
+    "curb",
+    "ecc_square_to_round",
+    "round_tee",
+    "round_lateral",
+    "round_cross",
+    "cone_reducer",
+    "ecc_cone_reducer",
+    "oval_straight",
+    "oval_elbow",
+    "oval_cap",
+    "oval_tee",
+    "oval_tap",
+    "oval_to_round",
+    "oval_reducer",
+    "rect_to_oval",
+    "dxf_part",
+    "branch_plate",
+    "canopy_hood",
+    "cap_with_hole",
+    "conical_tee",
+    "cowl_rect",
+    "damper_box_rect",
+    "damper_sleeve_rect",
+    "double_offset",
+    "elliptical_reducer",
+    "filter_box",
+    "gored_offset",
+    "grille_box",
+    "helix_outlet",
+    "octagonal_elbow",
+    "offset_reducing_bend",
+    "offset_tee_rect",
+    "offset_two_way",
+    "oval_branch_on_round",
+    "oval_cross",
+    "oval_damper",
+    "oval_offset",
+    "oval_reducer_offset",
+    "oval_shoe",
+    "oval_tap_rect",
+    "oval_to_round_breeches",
+    "oval_y_branch",
+    "plenum_box",
+    "pyramid_hood",
+    "radius_elbow_adj_back",
+    "radius_elbow_angled_front",
+    "radius_tee",
+    "radius_transition",
+    "rect_multi_tap",
+    "rect_pants",
+    "rect_three_way",
+    "rect_y_branch",
+    "reducer_tap",
+    "reducing_elbow",
+    "reducing_gore_elbow",
+    "reducing_oval_elbow",
+    "round_cap_hole",
+    "round_multi_tap",
+    "round_three_way",
+    "round_to_oval_offset",
+    "round_y_branch",
+    "s2r_angled",
+    "s2r_shoed",
+    "s2r_side_outlet",
+    "s2r_twisted_offset",
+    "saddle_access_panel",
+    "skip_box",
+    "slotted_plenum",
+    "split_cone_holes",
+    "sq_elbow_angled_back",
+    "straight_access_door",
+    "straight_splitter",
+    "tangential_saddle",
+    "tap_plate",
+    "taper_unequal_ext",
+    "transition_angled",
+    "transition_twisted",
+    "tray_holes",
+    "trunking_rising_branch",
+    "twin_roof_hood",
+    "weather_skirt"
+   ],
+   "seams": [
+    {
+     "key": "pittsburgh",
+     "label": "Pittsburgh lock",
+     "flag": "verify",
+     "forms_corner": true
+    },
+    {
+     "key": "button_punch",
+     "label": "Button punch snaplock",
+     "flag": "verify",
+     "forms_corner": true
+    },
+    {
+     "key": "grooved",
+     "label": "Grooved seam (round longitudinal)",
+     "flag": "verify",
+     "forms_corner": false
+    },
+    {
+     "key": "butt_weld",
+     "label": "Butt weld",
+     "flag": "",
+     "forms_corner": true
+    },
+    {
+     "key": "open",
+     "label": "No seam (open blank)",
+     "flag": "",
+     "forms_corner": false
+    },
+    {
+     "key": "lg_pittsburgh",
+     "label": "Large Pittsburgh",
+     "flag": "verify",
+     "forms_corner": true
+    },
+    {
+     "key": "lap_weld",
+     "label": "Lap seam (spot welded)",
+     "flag": "verify",
+     "forms_corner": true
+    },
+    {
+     "key": "sq2r_half_lap",
+     "label": "1/2\" Lap (sq-to-round)",
+     "flag": "verify",
+     "forms_corner": false
+    }
+   ],
+   "ends": [
+    {
+     "key": "s_and_drive",
+     "label": "Slip & Drive",
+     "flag": "verify",
+     "allow": 0.5
+    },
+    {
+     "key": "tdf",
+     "label": "TDF flange (1-1/4 roll-formed)",
+     "flag": "verify",
+     "allow": 1.25
+    },
+    {
+     "key": "pocket_2",
+     "label": "2 inch standing/pocket edge",
+     "flag": "verify",
+     "allow": 2.0
+    },
+    {
+     "key": "edge_3_4",
+     "label": "3/4 folded edge",
+     "flag": "verify",
+     "allow": 0.75
+    },
+    {
+     "key": "raw",
+     "label": "Raw edge",
+     "flag": "verify",
+     "allow": 0.0
+    },
+    {
+     "key": "tdc",
+     "label": "TDC flange (1-7/8 roll-formed)",
+     "flag": "verify",
+     "allow": 1.875
+    },
+    {
+     "key": "bar_slip",
+     "label": "Bar slip (5/8 fold)",
+     "flag": "verify",
+     "allow": 0.625
+    },
+    {
+     "key": "pocket_lock",
+     "label": "Pocket lock (1 inch)",
+     "flag": "verify",
+     "allow": 1.0
+    },
+    {
+     "key": "hammer_lock",
+     "label": "Hammer lock (2 inch)",
+     "flag": "verify",
+     "allow": 2.0
+    },
+    {
+     "key": "clinch_lock",
+     "label": "Clinch lock (2-1/4)",
+     "flag": "verify",
+     "allow": 2.25
+    },
+    {
+     "key": "hem_half",
+     "label": "1/2 inch hem",
+     "flag": "verify",
+     "allow": 0.5
+    },
+    {
+     "key": "lap_weld",
+     "label": "1 in lap edge (spot welded)",
+     "flag": "verify",
+     "allow": 1.0
+    },
+    {
+     "key": "flange_out",
+     "label": "Raw flange, bent out",
+     "flag": "verify",
+     "allow": 1.0
+    },
+    {
+     "key": "flange_in",
+     "label": "Raw flange, bent in",
+     "flag": "verify",
+     "allow": 1.0
+    }
+   ],
+   "gauge_tables": {
+    "galvanized": [
+     "30",
+     "28",
+     "26",
+     "24",
+     "22",
+     "20",
+     "18",
+     "16"
+    ],
+    "steel_uncoated": [
+     "26",
+     "24",
+     "22",
+     "20",
+     "18",
+     "16",
+     "14"
+    ],
+    "stainless": [
+     "28",
+     "26",
+     "24",
+     "22",
+     "20",
+     "18",
+     "16"
+    ],
+    "black_iron": [
+     "28",
+     "26",
+     "24",
+     "22",
+     "20",
+     "18",
+     "16",
+     "14",
+     "12",
+     "10",
+     "8"
+    ],
+    "aluminum": [
+     "24",
+     "22",
+     "20",
+     "18",
+     "16",
+     "14",
+     "12"
+    ]
+   },
+   "default_table": "galvanized",
+   "feeds_by_gauge": {
+    "26": 300,
+    "24": 250,
+    "22": 200,
+    "20": 175,
+    "18": 150,
+    "16": 100
+   },
+   "weights": {
+    "galvanized": {
+     "8": 6.875,
+     "10": 5.871,
+     "12": 4.531,
+     "14": 3.281,
+     "16": 2.656,
+     "18": 2.156,
+     "20": 1.656,
+     "22": 1.406,
+     "24": 1.156,
+     "26": 0.906,
+     "28": 0.781
+    },
+    "stainless": {
+     "16": 2.52,
+     "18": 2.016,
+     "20": 1.512,
+     "22": 1.26,
+     "24": 1.008,
+     "26": 0.788,
+     "28": 0.656
+    },
+    "black_iron": {
+     "8": 6.875,
+     "10": 5.625,
+     "12": 4.375,
+     "14": 3.125,
+     "16": 2.5,
+     "18": 2.0,
+     "20": 1.5,
+     "22": 1.25,
+     "24": 1.0,
+     "26": 0.75,
+     "28": 0.625
+    },
+    "aluminum": {
+     "12": 1.287,
+     "14": 1.139,
+     "16": 0.898,
+     "18": 0.713,
+     "20": 0.57,
+     "22": 0.456,
+     "24": 0.356
+    }
+   },
+   "estimating": {
+    "labor_rate": 65,
+    "markup": {
+     "pct": 10
+    }
+   },
+   "coil_width": 48,
+   "machines": {
+    "list": [
+     {
+      "id": "dxf-a",
+      "label": "Any table that reads DXF (one DXF per sheet)",
+      "process": "any",
+      "output": "dxf",
+      "file_ext": ".dxf",
+      "default_stock": "sheet_48x120",
+      "stocks": [
+       {
+        "id": "sheet_48x120",
+        "label": "48 x 120 sheet (4' x 10')",
+        "mode": "sheet",
+        "width": 48.0,
+        "length": 120.0
+       },
+       {
+        "id": "coil",
+        "label": "48\" coil",
+        "mode": "coil",
+        "width": 48.0,
+        "length": 118.0
+       }
+      ],
+      "lead_in": "none",
+      "lead_out": "none",
+      "order": "part",
+      "kerf": "off",
+      "hole_speed_factor": 1.0,
+      "shear": null,
+      "verify": true,
+      "note": "A stand-in: geometry only, at nominal size - the table's own software adds leads and kerf. Outlines CW, holes CCW, bend lines on their own layer."
+     },
+     {
+      "id": "plasma-a",
+      "label": "Plasma table A (coil)",
+      "process": "plasma",
+      "output": "gcode",
+      "file_ext": ".cnc",
+      "default_stock": "coil",
+      "stocks": [
+       {
+        "id": "coil",
+        "label": "48\" coil",
+        "mode": "coil",
+        "width": 48.0,
+        "length": 118.0
+       },
+       {
+        "id": "sheet_48x96",
+        "label": "48 x 96 sheet (4' x 8')",
+        "mode": "sheet",
+        "width": 48.0,
+        "length": 96.0
+       }
+      ],
+      "lead_in": "none",
+      "lead_out": "none",
+      "order": "part",
+      "kerf": "off",
+      "hole_speed_factor": 1.0,
+      "shear": null,
+      "verify": true,
+      "note": "A stand-in coil table: the table post's own words, every shop number read from the standards' cam block."
+     },
+     {
+      "id": "plasma-b",
+      "label": "Plasma table B (sheets)",
+      "process": "plasma",
+      "output": "gcode",
+      "file_ext": ".tap",
+      "default_stock": "sheet_48x96",
+      "stocks": [
+       {
+        "id": "sheet_48x96",
+        "label": "48 x 96 sheet (4' x 8')",
+        "mode": "sheet",
+        "width": 48.0,
+        "length": 96.0
+       },
+       {
+        "id": "sheet_48x144",
+        "label": "48 x 144 sheet",
+        "mode": "sheet",
+        "width": 48.0,
+        "length": 144.0
+       },
+       {
+        "id": "line",
+        "label": "Coil line - each sheet cut to the nest's length (max 150)",
+        "mode": "coil_sheet",
+        "width": 48.0,
+        "length": 150.0
+       }
+      ],
+      "lead_in": "line",
+      "lead_out": "arc",
+      "order": "holes_first",
+      "kerf": "controller",
+      "hole_speed_factor": 0.6,
+      "shear": "conditional",
+      "verify": true,
+      "note": "A stand-in sheet table: every word and number here is made up. Check each against the controller's manual before cutting."
+     }
+    ],
+    "default": "plasma-a",
+    "error": null
+   },
+   "dxf_layers": {
+    "convention": "cad",
+    "names": [
+     "CUT_OUT",
+     "INTERIOR_PROFILES",
+     "BEND_UP",
+     "BEND_DOWN",
+     "MARK",
+     "TEXT"
+    ]
+   },
+   "specs": [
+    {
+     "key": "low",
+     "label": "Low pressure",
+     "pressure": 1,
+     "material": "galvanized",
+     "verify": true
+    },
+    {
+     "key": "neg",
+     "label": "Negative",
+     "pressure": -2,
+     "material": "",
+     "verify": false
+    },
+    {
+     "key": "hi",
+     "label": "High",
+     "pressure": 4,
+     "material": "stainless",
+     "verify": false
+    },
+    {
+     "key": "plain",
+     "label": "No class",
+     "pressure": null,
+     "material": "",
+     "verify": false
+    }
+   ],
+   "default_spec": "low",
+   "end_fields": [
+    [
+     "label",
+     "Name",
+     "text"
+    ],
+    [
+     "allow",
+     "Metal allowance",
+     "in"
+    ],
+    [
+     "liner_allow",
+     "Liner allowance (lined duct)",
+     "in"
+    ],
+    [
+     "notch_depth",
+     "V-notch depth (0 = the allowance)",
+     "in"
+    ],
+    [
+     "notch_splay_deg",
+     "V-notch splay",
+     "deg"
+    ],
+    [
+     "notch_chamfer_45",
+     "45 deg entry chamfer",
+     "in"
+    ],
+    [
+     "end_cutback",
+     "End cutback",
+     "in"
+    ],
+    [
+     "seam_setback",
+     "Seam setback",
+     "in"
+    ],
+    [
+     "rod_setback",
+     "Rod hole setback (blank = allowance + standard)",
+     "in"
+    ],
+    [
+     "max_gauge",
+     "Max gauge (heaviest it forms)",
+     "ga"
+    ],
+    [
+     "next",
+     "Next connector (heavier metal)",
+     "key"
+    ],
+    [
+     "cost",
+     "Cost per end",
+     "$"
+    ],
+    [
+     "labor_min",
+     "Labor per end",
+     "min"
+    ]
+   ],
+   "seam_fields": [
+    [
+     "label",
+     "Name",
+     "text"
+    ],
+    [
+     "allow_a",
+     "Female (pocket) allowance",
+     "in"
+    ],
+    [
+     "allow_b",
+     "Male (tab) allowance",
+     "in"
+    ],
+    [
+     "liner_allow_a",
+     "Female liner allowance",
+     "in"
+    ],
+    [
+     "liner_allow_b",
+     "Male liner allowance",
+     "in"
+    ],
+    [
+     "taper_deg",
+     "Relief taper",
+     "deg"
+    ],
+    [
+     "notch_splay_deg",
+     "Break notch splay",
+     "deg"
+    ],
+    [
+     "notch_chamfer_45",
+     "Break notch chamfer",
+     "in"
+    ],
+    [
+     "max_gauge",
+     "Max gauge (heaviest it forms)",
+     "ga"
+    ],
+    [
+     "next",
+     "Next seam (heavier metal)",
+     "key"
+    ],
+    [
+     "cost_per_ft",
+     "Cost per foot",
+     "$"
+    ],
+    [
+     "labor_min_per_ft",
+     "Labor per foot",
+     "min"
+    ]
+   ]
+  }
+ }
+}

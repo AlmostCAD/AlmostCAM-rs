@@ -1,0 +1,11 @@
+{"job": "W-310", "proj": "Made-up Annex", "gauge": "24",
+ "port_standards": true,
+ "write_job": {"skip_failed": true, "date": "11/30/2026", "generated": "2026-11-30T17:05:09.123456+00:00"},
+ "standards": {"company": {"name": "Sample Sheet Metal Co"}},
+ "items": [
+  {"type": "straight_rect", "name": "A-01", "width": 20, "depth": 12, "length": 48, "qty": 2, "pressure": "2in WG", "drawing": "M-201"},
+  {"type": "radius_elbow", "name": "E-01", "width": 16, "depth": 10, "fit_params": {"throat": 6, "angle": 90}},
+  {"type": "straight_rect", "name": "B-01", "width": 20, "depth": 12, "length": -5},
+  {"type": "transition_rect", "name": "T-01", "width": 24, "depth": 12, "width2": 18, "depth2": 10, "length": 14},
+  {"type": "not_a_fitting", "name": "Z-01", "width": 10, "depth": 10, "length": 10}
+ ]}

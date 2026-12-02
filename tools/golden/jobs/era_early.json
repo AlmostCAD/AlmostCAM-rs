@@ -1,0 +1,7 @@
+{"job": "T-1901", "standards": {"elbow": {"cheek_early_return": {"flange_ext": 1.55}}},
+ "items": [
+ {"type": "radius_elbow", "name": "H1", "width": 16, "depth": 10, "fit_params": {"throat": 6, "angle": 90}},
+ {"type": "radius_elbow", "name": "H2", "width": 24, "depth": 12, "fit_params": {"throat": 8, "angle": 45}, "end_a": "flange_out"},
+ {"type": "radius_elbow", "name": "H3", "width": 12, "depth": 8, "fit_params": {"throat": 4, "angle": 60}, "end_b": "pocket_2"},
+ {"type": "radius_elbow", "name": "H4", "width": 12, "depth": 8, "fit_params": {"throat": 0.2}}
+]}

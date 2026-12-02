@@ -1,0 +1,9 @@
+{"job": "T-700", "dxf": true, "items": [
+ {"type": "transition_rect", "name": "K1", "width": 10, "depth": 6, "width2": 8, "depth2": 8, "length": 8, "piece_construction": "four_panel_pitts"},
+ {"type": "transition_rect", "name": "K2", "width": 24, "depth": 12, "width2": 16, "depth2": 10, "length": 18, "offset_x": 2, "offset_y": -1, "piece_construction": "four_panel_pitts", "fit_params": {"pocket_on": "width"}, "qty": 2},
+ {"type": "transition_rect", "name": "K3", "width": 20, "depth": 12, "length": 16, "offset_y": 3, "piece_construction": "four_panel_pitts", "seam": "lg_pittsburgh"},
+ {"type": "transition_rect", "name": "K4", "width": 30, "depth": 14, "width2": 20, "depth2": 14, "length": 16, "end_a": "tdc", "end_b": "tdf", "piece_construction": "four_panel_pitts"},
+ {"type": "transition_rect", "name": "K5", "width": 16, "depth": 12, "width2": 12, "depth2": 8, "length": 12, "end_b": "raw", "piece_construction": "four_panel_pitts"},
+ {"type": "transition_rect", "name": "K6", "width": 16, "depth": 12, "width2": 12, "depth2": 8, "length": 12, "piece_construction": "four_panel_pitts", "pocket_on": "up"},
+ {"type": "transition_rect", "name": "K7", "width": 12, "depth": 8, "width2": 20, "depth2": 14, "length": 15, "end_a": "hem_half", "end_b": "s_and_drive", "piece_construction": "four_panel_pitts", "drive_on": "width"}
+]}

@@ -1,0 +1,46 @@
+{
+ "job": "RD-2",
+ "items": [
+  {
+   "name": "RB1",
+   "blanks": [
+    {
+     "name": "RB1 #1 DAMPER BLADE",
+     "closed": true,
+     "outline": [
+      {
+       "t": "A",
+       "c": [
+        4.9375,
+        4.9375
+       ],
+       "r": 4.9375,
+       "s": 0.0,
+       "e": 360.0
+      }
+     ],
+     "bend_lines": [],
+     "meta": {
+      "copy": 1
+     },
+     "item": {
+      "name": "RB1",
+      "diameter": 9.875,
+      "gauge": "24",
+      "material": "galvanized",
+      "qty": 1,
+      "fitting": "Round damper",
+      "gauge_table": "GALVANIZED"
+     }
+    }
+   ],
+   "warnings": [
+    "FIRST ARTICLE / SCOPE: round_damper builds ONLY the flat blade disc. No axle/quadrant-operator hardware is cut (none observed on any measured disc) and no separate collar is built (the round housing is the square_to_round collar, shared). Confirm hardware and mounting before cutting a production run.",
+    "unverified: damper.blade_clearance is not yet a standards key - the round damper's own measured 0.125\" default is in use; add the real key when this fitting is wired"
+   ],
+   "notes": [
+    "Round damper blade: 9.875\" dia flat disc (duct 10\" - 0.125\" clearance)"
+   ]
+  }
+ ]
+}

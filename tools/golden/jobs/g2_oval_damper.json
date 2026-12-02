@@ -1,0 +1,15 @@
+{"job": "G2-72", "dxf": true, "notes": true,
+ "items": [
+  {"type": "oval_damper", "name": "OD1", "width": 24, "depth": 12, "length": 14},
+  {"type": "oval_damper", "name": "OD2", "width": 10, "depth": 22, "length": 8, "seam": "pittsburgh", "end_a": "crimp", "fit_params": {"shaft_axis": "Major", "shaft_dia": 0.625}},
+  {"type": "oval_damper", "name": "OD3", "width": 30, "depth": 14, "length": 16, "qty": 2, "end_a": "hem_half", "end_b": "flange_out", "fit_params": {"shaft_dia": 0.375}},
+  {"type": "oval_damper", "name": "OD4", "width": 14, "depth": 30, "length": 32, "seam": "butt_weld", "fit_params": {"shaft_axis": "minor"}},
+  {"type": "oval_damper", "name": "OD5", "width": 14, "depth": 14, "length": 12},
+  {"type": "oval_damper", "name": "OD6", "width": 13, "depth": 12, "length": 12, "fit_params": {"shaft_dia": 0.5}},
+  {"type": "oval_damper", "name": "OD7", "width": 24, "depth": 12, "length": 0.5},
+  {"type": "oval_damper", "name": "OD8", "width": 24, "depth": 12, "length": 12, "fit_params": {"shaft_axis": "diagonal"}},
+  {"type": "oval_damper", "name": "OD9", "width": 24, "depth": 12, "length": 12, "fit_params": {"shaft_dia": 0}},
+  {"type": "oval_damper", "name": "OD10", "width": 0.1, "depth": 0.2, "length": 12},
+  {"type": "oval_damper", "name": "OD11", "width": 24, "depth": 12, "fit_params": {}},
+  {"type": "oval_damper", "name": "OD12", "width": 24, "depth": 12, "length": 12, "fit_params": {"shaft_dia": "thick"}}
+ ]}

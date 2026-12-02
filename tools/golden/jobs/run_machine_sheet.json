@@ -1,0 +1,8 @@
+{"job": "MS-1", "machine": "plasma-b", "run": {"skip_failed": true, "programs": false},
+ "items": [
+  {"type": "straight_rect", "name": "S-01", "width": 20, "depth": 12, "length": 48, "construction": "two_L", "gauge": "24", "qty": 2},
+  {"type": "straight_rect", "name": "S-02", "width": 14, "depth": 10, "length": 36, "material": "stainless", "gauge": "24"},
+  {"type": "straight_rect", "name": "S-03", "width": 16, "depth": 8, "length": 74, "construction": "two_L", "material": "stainless", "gauge": "24"},
+  {"type": "radius_elbow", "name": "S-04", "width": 16, "depth": 10, "gauge": "16", "fit_params": {"throat": 6, "angle": 90}},
+  {"type": "straight_rect", "name": "S-05", "width": 18, "depth": 10, "length": 40, "gauge": "16"}
+ ]}

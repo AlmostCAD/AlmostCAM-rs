@@ -1,0 +1,5 @@
+{"job": "T-993/A", "feed": "190", "run": {}, "standards": {"dxf": {"mark_pieces": 1, "mark_height": 0.75, "layers": {"cut_outer": "CUT", "bend_up": "FOLD"}}},
+ "items": [
+ {"type": "tee_rect", "name": "G1", "width": 14, "depth": 10, "length": 20, "qty": 2, "fit_params": {"branch_width": 8, "branch_depth": 6, "branch_length": 6}},
+ {"type": "straight_rect", "name": "G2", "width": 20, "depth": 12, "length": 48, "material": "aluminum", "gauge": "20"}
+]}

@@ -1,0 +1,15 @@
+{"job": "T-970", "gauge": "20", "run": {"skip_failed": true},
+ "standards": {"materials": {"galvanized": {"gauges": {"22": {"lb_sqft": 1.1}, "20": {"lb_sqft": 1.4}, "24": {"lb_sqft": 0.9}}},
+                             "stainless": {"gauges": {"18": {"lb_sqft": 2.1, "feed": 95}}}}},
+ "items": [
+ {"type": "straight_rect", "name": "S1", "width": 20, "depth": 12, "length": 48, "gauge": 22, "qty": 2},
+ {"type": "radius_elbow", "name": "S2", "width": 16, "depth": 10, "fit_params": {"throat": 6, "angle": 90}},
+ {"type": "straight_rect", "name": "S3", "width": 18, "depth": 10, "length": 36, "gauge": "18", "material": "stainless"},
+ {"type": "transition_rect", "name": "S4", "width": 24, "depth": 12, "width2": 16, "depth2": 10, "length": 18, "gauge": 22},
+ {"type": "straight_rect", "name": "S5", "width": 12, "depth": 8, "length": 0.5},
+ {"type": "tee_rect", "name": "S6", "gauge": "28", "width": 14, "depth": 10, "length": 20, "fit_params": {"branch_width": 8, "branch_depth": 6, "branch_length": 6}},
+ {"type": "straight_rect", "name": "S7", "width": 12, "depth": 8, "length": 30, "buyout": "yes"},
+ {"type": "radius_elbow", "name": "S8", "width": 54, "depth": 12, "fit_params": {"throat": 27, "angle": 90}},
+ {"type": "boot_rect", "width": 14, "depth": 8, "width2": 10, "depth2": 8, "length": 12, "gauge": " 24 ", "material": "stainless", "qty": 2},
+ {"type": "elbow_sq_throat_heel", "name": "S10", "width": 12, "depth": 10, "fit_params": {"throat_vertical": 6, "throat_horizontal": 6}, "material": "stainless", "gauge": 18}
+]}

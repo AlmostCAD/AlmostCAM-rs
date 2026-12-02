@@ -1,0 +1,8 @@
+{"job": "T-701", "standards": {
+  "ends": {"s_and_drive": {"allow": 1.125, "design_inset": 0.625,
+            "corner_relief": {"cutback": 0.3447, "diag_h": 0.4875, "diag_deg": 30.0, "taper_deg": 15.0}}},
+  "seams": {"pittsburgh": {"allow_a": 1.25, "allow_b": 0.3125}}},
+ "items": [
+ {"type": "transition_rect", "name": "L1", "width": 10, "depth": 6, "width2": 8, "depth2": 8, "length": 8, "piece_construction": "four_panel_pitts"},
+ {"type": "transition_rect", "name": "L2", "width": 26, "depth": 14, "width2": 18, "depth2": 14, "length": 20, "offset_x": 3, "piece_construction": "four_panel_pitts"}
+]}

@@ -1,0 +1,1781 @@
+{
+ "job": "ST-1",
+ "items": [],
+ "stores": [
+  {
+   "store": "jobs",
+   "op": "list"
+  },
+  {
+   "store": "jobs",
+   "op": "save",
+   "name": "  Annex A  ",
+   "doc": {
+    "ui": {
+     "items": [
+      {
+       "id": 1,
+       "fit": "Rect straight"
+      }
+     ],
+     "layout": {}
+    },
+    "engine": {
+     "job": "1001",
+     "proj": "Test Shop Annex",
+     "items": [
+      {
+       "type": "straight_rect",
+       "name": "A-01",
+       "width": 20,
+       "depth": 12,
+       "length": 48
+      }
+     ]
+    },
+    "job": "1001",
+    "proj": "Test Shop Annex — east"
+   }
+  },
+  {
+   "store": "jobs",
+   "op": "save",
+   "name": "annex a",
+   "doc": {
+    "ui": {
+     "items": [
+      {
+       "id": 1,
+       "fit": "Rect straight"
+      }
+     ],
+     "layout": {}
+    },
+    "engine": {
+     "job": "1001",
+     "proj": "Test Shop Annex",
+     "items": [
+      {
+       "type": "straight_rect",
+       "name": "A-01",
+       "width": 20,
+       "depth": 12,
+       "length": 48
+      }
+     ]
+    },
+    "job": "1001",
+    "proj": "Test Shop Annex — east"
+   }
+  },
+  {
+   "store": "jobs",
+   "op": "save",
+   "name": "ANNEX A",
+   "doc": {
+    "ui": {
+     "items": [
+      {
+       "id": 1,
+       "fit": "Rect straight"
+      }
+     ],
+     "layout": {}
+    },
+    "engine": {
+     "job": "1001",
+     "proj": "Test Shop Annex",
+     "items": [
+      {
+       "type": "straight_rect",
+       "name": "A-01",
+       "width": 20,
+       "depth": 12,
+       "length": 48
+      }
+     ]
+    },
+    "job": "1001",
+    "proj": "Second save"
+   },
+   "overwrite": true
+  },
+  {
+   "store": "jobs",
+   "op": "save",
+   "name": "Bare",
+   "doc": {
+    "job": "1001",
+    "proj": "Test Shop Annex",
+    "items": [
+     {
+      "type": "straight_rect",
+      "name": "A-01",
+      "width": 20,
+      "depth": 12,
+      "length": 48
+     }
+    ]
+   }
+  },
+  {
+   "store": "jobs",
+   "op": "save",
+   "name": "../etc/x",
+   "doc": {
+    "job": "1001",
+    "proj": "Test Shop Annex",
+    "items": [
+     {
+      "type": "straight_rect",
+      "name": "A-01",
+      "width": 20,
+      "depth": 12,
+      "length": 48
+     }
+    ]
+   }
+  },
+  {
+   "store": "jobs",
+   "op": "save",
+   "name": "_mine",
+   "doc": {
+    "job": "1001",
+    "proj": "Test Shop Annex",
+    "items": [
+     {
+      "type": "straight_rect",
+      "name": "A-01",
+      "width": 20,
+      "depth": 12,
+      "length": 48
+     }
+    ]
+   }
+  },
+  {
+   "store": "jobs",
+   "op": "save",
+   "name": "com3.old",
+   "doc": {
+    "job": "1001",
+    "proj": "Test Shop Annex",
+    "items": [
+     {
+      "type": "straight_rect",
+      "name": "A-01",
+      "width": 20,
+      "depth": 12,
+      "length": 48
+     }
+    ]
+   }
+  },
+  {
+   "store": "jobs",
+   "op": "save",
+   "name": "   ",
+   "doc": {
+    "job": "1001",
+    "proj": "Test Shop Annex",
+    "items": [
+     {
+      "type": "straight_rect",
+      "name": "A-01",
+      "width": 20,
+      "depth": 12,
+      "length": 48
+     }
+    ]
+   }
+  },
+  {
+   "store": "jobs",
+   "op": "save",
+   "name": 12,
+   "doc": {
+    "job": "1001",
+    "proj": "Test Shop Annex",
+    "items": [
+     {
+      "type": "straight_rect",
+      "name": "A-01",
+      "width": 20,
+      "depth": 12,
+      "length": 48
+     }
+    ]
+   }
+  },
+  {
+   "store": "jobs",
+   "op": "save",
+   "name": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+   "doc": {
+    "job": "1001",
+    "proj": "Test Shop Annex",
+    "items": [
+     {
+      "type": "straight_rect",
+      "name": "A-01",
+      "width": 20,
+      "depth": 12,
+      "length": 48
+     }
+    ]
+   }
+  },
+  {
+   "store": "jobs",
+   "op": "save",
+   "name": "Empty",
+   "doc": [
+    1,
+    2
+   ]
+  },
+  {
+   "store": "jobs",
+   "op": "save",
+   "name": "Empty",
+   "doc": {
+    "note": "nothing"
+   }
+  },
+  {
+   "store": "jobs",
+   "op": "save",
+   "name": "Empty",
+   "doc": {
+    "ui": {
+     "items": [
+      3
+     ]
+    }
+   }
+  },
+  {
+   "store": "jobs",
+   "op": "save",
+   "name": "Empty",
+   "doc": {
+    "ui": {
+     "items": []
+    },
+    "engine": {
+     "items": 4
+    }
+   }
+  },
+  {
+   "store": "jobs",
+   "op": "save",
+   "name": "Newer",
+   "doc": {
+    "ui": {
+     "items": [
+      {
+       "id": 1,
+       "fit": "Rect straight"
+      }
+     ],
+     "layout": {}
+    },
+    "engine": {
+     "job": "1001",
+     "proj": "Test Shop Annex",
+     "items": [
+      {
+       "type": "straight_rect",
+       "name": "A-01",
+       "width": 20,
+       "depth": 12,
+       "length": 48
+      }
+     ]
+    },
+    "job": "1001",
+    "proj": "Test Shop Annex — east",
+    "schema_version": 7
+   }
+  },
+  {
+   "store": "jobs",
+   "op": "save",
+   "name": "Newer",
+   "doc": {
+    "ui": {
+     "items": [
+      {
+       "id": 1,
+       "fit": "Rect straight"
+      }
+     ],
+     "layout": {}
+    },
+    "engine": {
+     "job": "1001",
+     "proj": "Test Shop Annex",
+     "items": [
+      {
+       "type": "straight_rect",
+       "name": "A-01",
+       "width": 20,
+       "depth": 12,
+       "length": 48
+      }
+     ]
+    },
+    "job": "1001",
+    "proj": "Test Shop Annex — east",
+    "schema_version": "1"
+   }
+  },
+  {
+   "store": "jobs",
+   "op": "save",
+   "name": "Other",
+   "doc": {
+    "ui": {
+     "items": [
+      {
+       "id": 1,
+       "fit": "Rect straight"
+      }
+     ],
+     "layout": {}
+    },
+    "engine": {
+     "job": "1001",
+     "proj": "Test Shop Annex",
+     "items": [
+      {
+       "type": "straight_rect",
+       "name": "A-01",
+       "width": 20,
+       "depth": 12,
+       "length": 48
+      }
+     ]
+    },
+    "job": "1001",
+    "proj": "Test Shop Annex — east",
+    "format": "spreadsheet"
+   }
+  },
+  {
+   "store": "jobs",
+   "op": "save",
+   "name": "Old",
+   "doc": {
+    "schema_version": 0,
+    "job": "77",
+    "items": []
+   }
+  },
+  {
+   "store": "jobs",
+   "op": "list"
+  },
+  {
+   "store": "jobs",
+   "op": "open",
+   "name": "annex a"
+  },
+  {
+   "store": "jobs",
+   "op": "open",
+   "name": "Annex A",
+   "backup": true
+  },
+  {
+   "store": "jobs",
+   "op": "open",
+   "name": "Bare",
+   "backup": true
+  },
+  {
+   "store": "jobs",
+   "op": "open",
+   "name": "Nobody"
+  },
+  {
+   "store": "fs",
+   "op": "write",
+   "name": "Broken.job.json",
+   "text": "{\"format\": 5, \"ui\": {\"items\": []}}"
+  },
+  {
+   "store": "jobs",
+   "op": "open",
+   "name": "Broken"
+  },
+  {
+   "store": "jobs",
+   "op": "autosave",
+   "doc": {
+    "ui": {
+     "items": [
+      {
+       "id": 1,
+       "fit": "Rect straight"
+      }
+     ],
+     "layout": {}
+    },
+    "engine": {
+     "job": "1001",
+     "proj": "Test Shop Annex",
+     "items": [
+      {
+       "type": "straight_rect",
+       "name": "A-01",
+       "width": 20,
+       "depth": 12,
+       "length": 48
+      }
+     ]
+    },
+    "job": "1001",
+    "proj": "Test Shop Annex — east",
+    "name": "Annex A"
+   }
+  },
+  {
+   "store": "jobs",
+   "op": "read_autosave"
+  },
+  {
+   "store": "jobs",
+   "op": "autosave",
+   "doc": "text"
+  },
+  {
+   "store": "jobs",
+   "op": "delete",
+   "name": "Bare"
+  },
+  {
+   "store": "jobs",
+   "op": "save",
+   "name": "Bare",
+   "doc": {
+    "job": "1001",
+    "proj": "Test Shop Annex",
+    "items": [
+     {
+      "type": "straight_rect",
+      "name": "A-01",
+      "width": 20,
+      "depth": 12,
+      "length": 48
+     }
+    ]
+   }
+  },
+  {
+   "store": "jobs",
+   "op": "delete",
+   "name": "bare"
+  },
+  {
+   "store": "jobs",
+   "op": "delete",
+   "name": "Bare"
+  },
+  {
+   "store": "jobs",
+   "op": "autosave",
+   "doc": null
+  },
+  {
+   "store": "jobs",
+   "op": "read_autosave"
+  },
+  {
+   "store": "remnants",
+   "op": "list"
+  },
+  {
+   "store": "remnants",
+   "op": "save",
+   "rec": {
+    "w": 24,
+    "len": "36.25",
+    "gauge": 24,
+    "material": "Black Iron",
+    "note": "off the 1001 nest",
+    "job": "1001"
+   }
+  },
+  {
+   "store": "remnants",
+   "op": "save",
+   "rec": {
+    "w": 48.123456,
+    "length": 60,
+    "gauge": "22 ",
+    "date": "10/01/2026",
+    "id": "mine",
+    "used": {
+     "job": "x"
+    }
+   }
+  },
+  {
+   "store": "remnants",
+   "op": "save",
+   "rec": {
+    "w": 0,
+    "len": 10
+   }
+  },
+  {
+   "store": "remnants",
+   "op": "save",
+   "rec": {
+    "w": "wide",
+    "len": 10
+   }
+  },
+  {
+   "store": "remnants",
+   "op": "save",
+   "rec": {
+    "w": 10
+   }
+  },
+  {
+   "store": "remnants",
+   "op": "mark_used",
+   "id": "000000000001",
+   "job": "1002"
+  },
+  {
+   "store": "remnants",
+   "op": "mark_used",
+   "id": "nope",
+   "job": "1002"
+  },
+  {
+   "store": "remnants",
+   "op": "find",
+   "id": "000000000002"
+  },
+  {
+   "store": "remnants",
+   "op": "import",
+   "rows": [
+    {
+     "w": 24,
+     "len": 36.25,
+     "gauge": "24",
+     "date": "11/30/2026"
+    },
+    {
+     "w": 12,
+     "len": 12,
+     "gauge": "26",
+     "date": "09/09/2026"
+    },
+    "junk",
+    {
+     "w": -1,
+     "len": 3
+    },
+    {
+     "w": 12,
+     "len": 12,
+     "gauge": "26",
+     "date": "09/09/2026"
+    }
+   ]
+  },
+  {
+   "store": "remnants",
+   "op": "import",
+   "rows": {
+    "w": 1
+   }
+  },
+  {
+   "store": "remnants",
+   "op": "delete",
+   "id": "000000000002"
+  },
+  {
+   "store": "remnants",
+   "op": "delete",
+   "id": "000000000002"
+  },
+  {
+   "store": "remnants",
+   "op": "list"
+  },
+  {
+   "store": "prefs",
+   "op": "list"
+  },
+  {
+   "store": "prefs",
+   "op": "set",
+   "key": "favs",
+   "value": [
+    "Rect straight",
+    " Radius elbow ",
+    "Rect straight",
+    "",
+    5
+   ]
+  },
+  {
+   "store": "prefs",
+   "op": "set",
+   "key": "fit_density",
+   "value": "m"
+  },
+  {
+   "store": "prefs",
+   "op": "set",
+   "key": "fit_density",
+   "value": "huge"
+  },
+  {
+   "store": "prefs",
+   "op": "set",
+   "key": "fit_density",
+   "value": null
+  },
+  {
+   "store": "prefs",
+   "op": "set",
+   "key": "colour",
+   "value": "red"
+  },
+  {
+   "store": "prefs",
+   "op": "set",
+   "key": "favs",
+   "value": "Rect straight"
+  },
+  {
+   "store": "prefs",
+   "op": "set",
+   "key": "setup_checks",
+   "value": {
+    "cam": 1,
+    "seams": 0
+   }
+  },
+  {
+   "store": "prefs",
+   "op": "set",
+   "key": "setup_checks",
+   "value": [
+    1
+   ]
+  },
+  {
+   "store": "prefs",
+   "op": "set",
+   "key": "import_map",
+   "value": {
+    "byHeader": {
+     "Size": "size",
+     "Qty": 3
+    }
+   }
+  },
+  {
+   "store": "prefs",
+   "op": "set",
+   "key": "import_map",
+   "value": "cols"
+  },
+  {
+   "store": "prefs",
+   "op": "import",
+   "prefs": {
+    "favs": [
+     "Square to round",
+     "Rect straight"
+    ],
+    "setup_checks": {
+     "seams": true,
+     "bend": false,
+     "ends": true
+    },
+    "import_map": {
+     "units": "mm",
+     "byHeader": {
+      "Size": "dims",
+      "Fitting": "type"
+     }
+    },
+    "fit_density": "L",
+    "other": 1,
+    "layout": "x"
+   }
+  },
+  {
+   "store": "prefs",
+   "op": "import",
+   "prefs": {
+    "fit_density": "XL"
+   }
+  },
+  {
+   "store": "prefs",
+   "op": "import",
+   "prefs": [
+    1
+   ]
+  },
+  {
+   "store": "labels",
+   "op": "list"
+  },
+  {
+   "store": "labels",
+   "op": "save",
+   "tpl": {
+    "id": "shop-small",
+    "name": "Shop small",
+    "builtin": true,
+    "series": {
+     "width": 4.0,
+     "height": 6.0,
+     "rows": 1,
+     "columns": 1,
+     "left": 0.25,
+     "top": 0.5,
+     "col_gap": 0.0,
+     "row_gap": 0.0,
+     "page_width": 8.5,
+     "page_height": 11.0,
+     "roll": true,
+     "border": true,
+     "landscape": false,
+     "job_color": "band",
+     "band_height": 0.18,
+     "dpi": 203
+    },
+    "fields": [
+     {
+      "kind": "field",
+      "x": 0.2,
+      "y": 0.3,
+      "w": 2.2,
+      "h": 1.0,
+      "key": "num",
+      "size": 64,
+      "bold": true
+     },
+     {
+      "kind": "qr",
+      "x": 2.75,
+      "y": 0.3,
+      "w": 1.05,
+      "h": 1.05
+     },
+     {
+      "kind": "field",
+      "x": 0.2,
+      "y": 1.45,
+      "w": 3.6,
+      "h": 0.3,
+      "key": "fitting",
+      "size": 18,
+      "bold": true
+     },
+     {
+      "kind": "field",
+      "x": 0.2,
+      "y": 1.8,
+      "w": 3.6,
+      "h": 0.26,
+      "key": "dims",
+      "size": 14
+     },
+     {
+      "kind": "field",
+      "x": 0.2,
+      "y": 2.1,
+      "w": 3.6,
+      "h": 0.26,
+      "key": "gauge_line",
+      "size": 14,
+      "bold": true
+     },
+     {
+      "kind": "field",
+      "x": 0.2,
+      "y": 2.4,
+      "w": 3.6,
+      "h": 0.3,
+      "key": "seam_big",
+      "size": 18,
+      "bold": true
+     },
+     {
+      "kind": "field",
+      "x": 0.2,
+      "y": 2.75,
+      "w": 3.6,
+      "h": 0.2,
+      "key": "drives",
+      "size": 9
+     },
+     {
+      "kind": "picture",
+      "x": 0.2,
+      "y": 3.0,
+      "w": 1.6,
+      "h": 1.1
+     },
+     {
+      "kind": "field",
+      "x": 2.0,
+      "y": 3.0,
+      "w": 1.8,
+      "h": 0.2,
+      "key": "drawing",
+      "size": 10,
+      "show_label": true,
+      "label": "Dwg"
+     },
+     {
+      "kind": "field",
+      "x": 2.0,
+      "y": 3.22,
+      "w": 1.8,
+      "h": 0.2,
+      "key": "floor",
+      "size": 10,
+      "show_label": true,
+      "label": "Floor"
+     },
+     {
+      "kind": "field",
+      "x": 2.0,
+      "y": 3.44,
+      "w": 1.8,
+      "h": 0.2,
+      "key": "sys",
+      "size": 10,
+      "show_label": true,
+      "label": "Sys"
+     },
+     {
+      "kind": "field",
+      "x": 2.0,
+      "y": 3.66,
+      "w": 1.8,
+      "h": 0.2,
+      "key": "change_order",
+      "size": 10,
+      "show_label": true,
+      "label": "CO"
+     },
+     {
+      "kind": "field",
+      "x": 2.0,
+      "y": 3.9,
+      "w": 1.8,
+      "h": 0.2,
+      "key": "blank_n_of_m",
+      "size": 10,
+      "bold": true
+     },
+     {
+      "kind": "field",
+      "x": 0.2,
+      "y": 4.2,
+      "w": 3.6,
+      "h": 0.26,
+      "key": "special",
+      "size": 14,
+      "bold": true
+     },
+     {
+      "kind": "code39",
+      "x": 0.15,
+      "y": 4.55,
+      "w": 3.7,
+      "h": 0.8
+     },
+     {
+      "kind": "field",
+      "x": 0.2,
+      "y": 5.4,
+      "w": 3.6,
+      "h": 0.18,
+      "key": "barcode_id",
+      "size": 9,
+      "align": "c"
+     },
+     {
+      "kind": "field",
+      "x": 0.2,
+      "y": 5.65,
+      "w": 3.6,
+      "h": 0.16,
+      "key": "seq",
+      "size": 8
+     },
+     {
+      "kind": "field",
+      "x": 0.2,
+      "y": 5.65,
+      "w": 3.6,
+      "h": 0.16,
+      "key": "prog",
+      "size": 8,
+      "align": "r"
+     }
+    ]
+   }
+  },
+  {
+   "store": "labels",
+   "op": "save",
+   "tpl": {
+    "id": "shop-small",
+    "name": "Shop  Small ",
+    "builtin": true,
+    "series": {
+     "width": 4.0,
+     "height": 6.0,
+     "rows": 1,
+     "columns": 1,
+     "left": 0.25,
+     "top": 0.5,
+     "col_gap": 0.0,
+     "row_gap": 0.0,
+     "page_width": 8.5,
+     "page_height": 11.0,
+     "roll": true,
+     "border": true,
+     "landscape": false,
+     "job_color": "band",
+     "band_height": 0.18,
+     "dpi": 203
+    },
+    "fields": [
+     {
+      "kind": "field",
+      "x": 0.2,
+      "y": 0.3,
+      "w": 2.2,
+      "h": 1.0,
+      "key": "num",
+      "size": 64,
+      "bold": true
+     },
+     {
+      "kind": "qr",
+      "x": 2.75,
+      "y": 0.3,
+      "w": 1.05,
+      "h": 1.05
+     },
+     {
+      "kind": "field",
+      "x": 0.2,
+      "y": 1.45,
+      "w": 3.6,
+      "h": 0.3,
+      "key": "fitting",
+      "size": 18,
+      "bold": true
+     },
+     {
+      "kind": "field",
+      "x": 0.2,
+      "y": 1.8,
+      "w": 3.6,
+      "h": 0.26,
+      "key": "dims",
+      "size": 14
+     },
+     {
+      "kind": "field",
+      "x": 0.2,
+      "y": 2.1,
+      "w": 3.6,
+      "h": 0.26,
+      "key": "gauge_line",
+      "size": 14,
+      "bold": true
+     },
+     {
+      "kind": "field",
+      "x": 0.2,
+      "y": 2.4,
+      "w": 3.6,
+      "h": 0.3,
+      "key": "seam_big",
+      "size": 18,
+      "bold": true
+     },
+     {
+      "kind": "field",
+      "x": 0.2,
+      "y": 2.75,
+      "w": 3.6,
+      "h": 0.2,
+      "key": "drives",
+      "size": 9
+     },
+     {
+      "kind": "picture",
+      "x": 0.2,
+      "y": 3.0,
+      "w": 1.6,
+      "h": 1.1
+     },
+     {
+      "kind": "field",
+      "x": 2.0,
+      "y": 3.0,
+      "w": 1.8,
+      "h": 0.2,
+      "key": "drawing",
+      "size": 10,
+      "show_label": true,
+      "label": "Dwg"
+     },
+     {
+      "kind": "field",
+      "x": 2.0,
+      "y": 3.22,
+      "w": 1.8,
+      "h": 0.2,
+      "key": "floor",
+      "size": 10,
+      "show_label": true,
+      "label": "Floor"
+     },
+     {
+      "kind": "field",
+      "x": 2.0,
+      "y": 3.44,
+      "w": 1.8,
+      "h": 0.2,
+      "key": "sys",
+      "size": 10,
+      "show_label": true,
+      "label": "Sys"
+     },
+     {
+      "kind": "field",
+      "x": 2.0,
+      "y": 3.66,
+      "w": 1.8,
+      "h": 0.2,
+      "key": "change_order",
+      "size": 10,
+      "show_label": true,
+      "label": "CO"
+     },
+     {
+      "kind": "field",
+      "x": 2.0,
+      "y": 3.9,
+      "w": 1.8,
+      "h": 0.2,
+      "key": "blank_n_of_m",
+      "size": 10,
+      "bold": true
+     },
+     {
+      "kind": "field",
+      "x": 0.2,
+      "y": 4.2,
+      "w": 3.6,
+      "h": 0.26,
+      "key": "special",
+      "size": 14,
+      "bold": true
+     },
+     {
+      "kind": "code39",
+      "x": 0.15,
+      "y": 4.55,
+      "w": 3.7,
+      "h": 0.8
+     },
+     {
+      "kind": "field",
+      "x": 0.2,
+      "y": 5.4,
+      "w": 3.6,
+      "h": 0.18,
+      "key": "barcode_id",
+      "size": 9,
+      "align": "c"
+     },
+     {
+      "kind": "field",
+      "x": 0.2,
+      "y": 5.65,
+      "w": 3.6,
+      "h": 0.16,
+      "key": "seq",
+      "size": 8
+     },
+     {
+      "kind": "field",
+      "x": 0.2,
+      "y": 5.65,
+      "w": 3.6,
+      "h": 0.16,
+      "key": "prog",
+      "size": 8,
+      "align": "r"
+     }
+    ]
+   },
+   "overwrite": false
+  },
+  {
+   "store": "labels",
+   "op": "save",
+   "tpl": {
+    "id": "builtin-roll-4x6",
+    "name": "Roll 4 x 6 - big number + barcode",
+    "builtin": true,
+    "series": {
+     "width": 4.0,
+     "height": 6.0,
+     "rows": 1,
+     "columns": 1,
+     "left": 0.25,
+     "top": 0.5,
+     "col_gap": 0.0,
+     "row_gap": 0.0,
+     "page_width": 8.5,
+     "page_height": 11.0,
+     "roll": true,
+     "border": true,
+     "landscape": false,
+     "job_color": "band",
+     "band_height": 0.18,
+     "dpi": 203
+    },
+    "fields": [
+     {
+      "kind": "field",
+      "x": 0.2,
+      "y": 0.3,
+      "w": 2.2,
+      "h": 1.0,
+      "key": "num",
+      "size": 64,
+      "bold": true
+     },
+     {
+      "kind": "qr",
+      "x": 2.75,
+      "y": 0.3,
+      "w": 1.05,
+      "h": 1.05
+     },
+     {
+      "kind": "field",
+      "x": 0.2,
+      "y": 1.45,
+      "w": 3.6,
+      "h": 0.3,
+      "key": "fitting",
+      "size": 18,
+      "bold": true
+     },
+     {
+      "kind": "field",
+      "x": 0.2,
+      "y": 1.8,
+      "w": 3.6,
+      "h": 0.26,
+      "key": "dims",
+      "size": 14
+     },
+     {
+      "kind": "field",
+      "x": 0.2,
+      "y": 2.1,
+      "w": 3.6,
+      "h": 0.26,
+      "key": "gauge_line",
+      "size": 14,
+      "bold": true
+     },
+     {
+      "kind": "field",
+      "x": 0.2,
+      "y": 2.4,
+      "w": 3.6,
+      "h": 0.3,
+      "key": "seam_big",
+      "size": 18,
+      "bold": true
+     },
+     {
+      "kind": "field",
+      "x": 0.2,
+      "y": 2.75,
+      "w": 3.6,
+      "h": 0.2,
+      "key": "drives",
+      "size": 9
+     },
+     {
+      "kind": "picture",
+      "x": 0.2,
+      "y": 3.0,
+      "w": 1.6,
+      "h": 1.1
+     },
+     {
+      "kind": "field",
+      "x": 2.0,
+      "y": 3.0,
+      "w": 1.8,
+      "h": 0.2,
+      "key": "drawing",
+      "size": 10,
+      "show_label": true,
+      "label": "Dwg"
+     },
+     {
+      "kind": "field",
+      "x": 2.0,
+      "y": 3.22,
+      "w": 1.8,
+      "h": 0.2,
+      "key": "floor",
+      "size": 10,
+      "show_label": true,
+      "label": "Floor"
+     },
+     {
+      "kind": "field",
+      "x": 2.0,
+      "y": 3.44,
+      "w": 1.8,
+      "h": 0.2,
+      "key": "sys",
+      "size": 10,
+      "show_label": true,
+      "label": "Sys"
+     },
+     {
+      "kind": "field",
+      "x": 2.0,
+      "y": 3.66,
+      "w": 1.8,
+      "h": 0.2,
+      "key": "change_order",
+      "size": 10,
+      "show_label": true,
+      "label": "CO"
+     },
+     {
+      "kind": "field",
+      "x": 2.0,
+      "y": 3.9,
+      "w": 1.8,
+      "h": 0.2,
+      "key": "blank_n_of_m",
+      "size": 10,
+      "bold": true
+     },
+     {
+      "kind": "field",
+      "x": 0.2,
+      "y": 4.2,
+      "w": 3.6,
+      "h": 0.26,
+      "key": "special",
+      "size": 14,
+      "bold": true
+     },
+     {
+      "kind": "code39",
+      "x": 0.15,
+      "y": 4.55,
+      "w": 3.7,
+      "h": 0.8
+     },
+     {
+      "kind": "field",
+      "x": 0.2,
+      "y": 5.4,
+      "w": 3.6,
+      "h": 0.18,
+      "key": "barcode_id",
+      "size": 9,
+      "align": "c"
+     },
+     {
+      "kind": "field",
+      "x": 0.2,
+      "y": 5.65,
+      "w": 3.6,
+      "h": 0.16,
+      "key": "seq",
+      "size": 8
+     },
+     {
+      "kind": "field",
+      "x": 0.2,
+      "y": 5.65,
+      "w": 3.6,
+      "h": 0.16,
+      "key": "prog",
+      "size": 8,
+      "align": "r"
+     }
+    ]
+   }
+  },
+  {
+   "store": "labels",
+   "op": "save",
+   "tpl": {
+    "id": "bad-one",
+    "name": "Bad one",
+    "builtin": true,
+    "series": {
+     "width": 4.0,
+     "height": 6.0,
+     "rows": 1,
+     "columns": 1,
+     "left": 0.25,
+     "top": 0.5,
+     "col_gap": 0.0,
+     "row_gap": 0.0,
+     "page_width": 8.5,
+     "page_height": 11.0,
+     "roll": true,
+     "border": true,
+     "landscape": false,
+     "job_color": "band",
+     "band_height": 0.18,
+     "dpi": 203
+    },
+    "fields": [
+     {
+      "kind": "field",
+      "x": "left",
+      "y": 0.3,
+      "w": 2.2,
+      "h": 1.0,
+      "key": "num",
+      "size": 64,
+      "bold": true
+     },
+     {
+      "kind": "qr",
+      "x": 2.75,
+      "y": 0.3,
+      "w": 1.05,
+      "h": 1.05
+     },
+     {
+      "kind": "field",
+      "x": 0.2,
+      "y": 1.45,
+      "w": 3.6,
+      "h": 0.3,
+      "key": "fitting",
+      "size": 18,
+      "bold": true
+     },
+     {
+      "kind": "field",
+      "x": 0.2,
+      "y": 1.8,
+      "w": 3.6,
+      "h": 0.26,
+      "key": "dims",
+      "size": 14
+     },
+     {
+      "kind": "field",
+      "x": 0.2,
+      "y": 2.1,
+      "w": 3.6,
+      "h": 0.26,
+      "key": "gauge_line",
+      "size": 14,
+      "bold": true
+     },
+     {
+      "kind": "field",
+      "x": 0.2,
+      "y": 2.4,
+      "w": 3.6,
+      "h": 0.3,
+      "key": "seam_big",
+      "size": 18,
+      "bold": true
+     },
+     {
+      "kind": "field",
+      "x": 0.2,
+      "y": 2.75,
+      "w": 3.6,
+      "h": 0.2,
+      "key": "drives",
+      "size": 9
+     },
+     {
+      "kind": "picture",
+      "x": 0.2,
+      "y": 3.0,
+      "w": 1.6,
+      "h": 1.1
+     },
+     {
+      "kind": "field",
+      "x": 2.0,
+      "y": 3.0,
+      "w": 1.8,
+      "h": 0.2,
+      "key": "drawing",
+      "size": 10,
+      "show_label": true,
+      "label": "Dwg"
+     },
+     {
+      "kind": "field",
+      "x": 2.0,
+      "y": 3.22,
+      "w": 1.8,
+      "h": 0.2,
+      "key": "floor",
+      "size": 10,
+      "show_label": true,
+      "label": "Floor"
+     },
+     {
+      "kind": "field",
+      "x": 2.0,
+      "y": 3.44,
+      "w": 1.8,
+      "h": 0.2,
+      "key": "sys",
+      "size": 10,
+      "show_label": true,
+      "label": "Sys"
+     },
+     {
+      "kind": "field",
+      "x": 2.0,
+      "y": 3.66,
+      "w": 1.8,
+      "h": 0.2,
+      "key": "change_order",
+      "size": 10,
+      "show_label": true,
+      "label": "CO"
+     },
+     {
+      "kind": "field",
+      "x": 2.0,
+      "y": 3.9,
+      "w": 1.8,
+      "h": 0.2,
+      "key": "blank_n_of_m",
+      "size": 10,
+      "bold": true
+     },
+     {
+      "kind": "field",
+      "x": 0.2,
+      "y": 4.2,
+      "w": 3.6,
+      "h": 0.26,
+      "key": "special",
+      "size": 14,
+      "bold": true
+     },
+     {
+      "kind": "code39",
+      "x": 0.15,
+      "y": 4.55,
+      "w": 3.7,
+      "h": 0.8
+     },
+     {
+      "kind": "field",
+      "x": 0.2,
+      "y": 5.4,
+      "w": 3.6,
+      "h": 0.18,
+      "key": "barcode_id",
+      "size": 9,
+      "align": "c"
+     },
+     {
+      "kind": "field",
+      "x": 0.2,
+      "y": 5.65,
+      "w": 3.6,
+      "h": 0.16,
+      "key": "seq",
+      "size": 8
+     },
+     {
+      "kind": "field",
+      "x": 0.2,
+      "y": 5.65,
+      "w": 3.6,
+      "h": 0.16,
+      "key": "prog",
+      "size": 8,
+      "align": "r"
+     }
+    ]
+   }
+  },
+  {
+   "store": "labels",
+   "op": "save",
+   "tpl": [
+    1
+   ]
+  },
+  {
+   "store": "labels",
+   "op": "list"
+  },
+  {
+   "store": "labels",
+   "op": "delete",
+   "id": "Shop Small"
+  },
+  {
+   "store": "labels",
+   "op": "delete",
+   "id": "shop-small"
+  },
+  {
+   "store": "labels",
+   "op": "delete",
+   "id": "builtin-roll-4x6"
+  },
+  {
+   "store": "labels",
+   "op": "save",
+   "tpl": {
+    "id": "shop-small",
+    "name": "Shop small",
+    "builtin": true,
+    "series": {
+     "width": 4.0,
+     "height": 6.0,
+     "rows": 1,
+     "columns": 1,
+     "left": 0.25,
+     "top": 0.5,
+     "col_gap": 0.0,
+     "row_gap": 0.0,
+     "page_width": 8.5,
+     "page_height": 11.0,
+     "roll": true,
+     "border": true,
+     "landscape": false,
+     "job_color": "band",
+     "band_height": 0.18,
+     "dpi": 203
+    },
+    "fields": [
+     {
+      "kind": "field",
+      "x": 0.2,
+      "y": 0.3,
+      "w": 2.2,
+      "h": 1.0,
+      "key": "num",
+      "size": 64,
+      "bold": true
+     },
+     {
+      "kind": "qr",
+      "x": 2.75,
+      "y": 0.3,
+      "w": 1.05,
+      "h": 1.05
+     },
+     {
+      "kind": "field",
+      "x": 0.2,
+      "y": 1.45,
+      "w": 3.6,
+      "h": 0.3,
+      "key": "fitting",
+      "size": 18,
+      "bold": true
+     },
+     {
+      "kind": "field",
+      "x": 0.2,
+      "y": 1.8,
+      "w": 3.6,
+      "h": 0.26,
+      "key": "dims",
+      "size": 14
+     },
+     {
+      "kind": "field",
+      "x": 0.2,
+      "y": 2.1,
+      "w": 3.6,
+      "h": 0.26,
+      "key": "gauge_line",
+      "size": 14,
+      "bold": true
+     },
+     {
+      "kind": "field",
+      "x": 0.2,
+      "y": 2.4,
+      "w": 3.6,
+      "h": 0.3,
+      "key": "seam_big",
+      "size": 18,
+      "bold": true
+     },
+     {
+      "kind": "field",
+      "x": 0.2,
+      "y": 2.75,
+      "w": 3.6,
+      "h": 0.2,
+      "key": "drives",
+      "size": 9
+     },
+     {
+      "kind": "picture",
+      "x": 0.2,
+      "y": 3.0,
+      "w": 1.6,
+      "h": 1.1
+     },
+     {
+      "kind": "field",
+      "x": 2.0,
+      "y": 3.0,
+      "w": 1.8,
+      "h": 0.2,
+      "key": "drawing",
+      "size": 10,
+      "show_label": true,
+      "label": "Dwg"
+     },
+     {
+      "kind": "field",
+      "x": 2.0,
+      "y": 3.22,
+      "w": 1.8,
+      "h": 0.2,
+      "key": "floor",
+      "size": 10,
+      "show_label": true,
+      "label": "Floor"
+     },
+     {
+      "kind": "field",
+      "x": 2.0,
+      "y": 3.44,
+      "w": 1.8,
+      "h": 0.2,
+      "key": "sys",
+      "size": 10,
+      "show_label": true,
+      "label": "Sys"
+     },
+     {
+      "kind": "field",
+      "x": 2.0,
+      "y": 3.66,
+      "w": 1.8,
+      "h": 0.2,
+      "key": "change_order",
+      "size": 10,
+      "show_label": true,
+      "label": "CO"
+     },
+     {
+      "kind": "field",
+      "x": 2.0,
+      "y": 3.9,
+      "w": 1.8,
+      "h": 0.2,
+      "key": "blank_n_of_m",
+      "size": 10,
+      "bold": true
+     },
+     {
+      "kind": "field",
+      "x": 0.2,
+      "y": 4.2,
+      "w": 3.6,
+      "h": 0.26,
+      "key": "special",
+      "size": 14,
+      "bold": true
+     },
+     {
+      "kind": "code39",
+      "x": 0.15,
+      "y": 4.55,
+      "w": 3.7,
+      "h": 0.8
+     },
+     {
+      "kind": "field",
+      "x": 0.2,
+      "y": 5.4,
+      "w": 3.6,
+      "h": 0.18,
+      "key": "barcode_id",
+      "size": 9,
+      "align": "c"
+     },
+     {
+      "kind": "field",
+      "x": 0.2,
+      "y": 5.65,
+      "w": 3.6,
+      "h": 0.16,
+      "key": "seq",
+      "size": 8
+     },
+     {
+      "kind": "field",
+      "x": 0.2,
+      "y": 5.65,
+      "w": 3.6,
+      "h": 0.16,
+      "key": "prog",
+      "size": 8,
+      "align": "r"
+     }
+    ]
+   }
+  },
+  {
+   "store": "labels",
+   "op": "delete",
+   "id": "shop-small"
+  },
+  {
+   "store": "labels",
+   "op": "list"
+  }
+ ]
+}

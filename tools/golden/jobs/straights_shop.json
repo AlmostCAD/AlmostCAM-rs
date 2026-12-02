@@ -1,0 +1,14 @@
+{"job": "T-101", "standards": {
+  "ends": {"s_and_drive": {"allow": 1.0, "design_inset": 0.5, "notch_depth": 0.55, "seam_setback_pocket": 2.4, "seam_setback_tab": 2.1,
+            "corner_relief": {"cutback": 0.33, "diag_h": 0.55, "diag_deg": 30.0, "wall_h": 1.0, "taper_deg": 15.0}},
+           "tdc": {"seam_setback_pocket": 2.6, "seam_setback_tab": 2.2},
+           "flange_out": {"strip_end_taper_deg": 6.0}},
+  "seams": {"pittsburgh": {"allow_a": 1.2, "allow_b": 0.3}}},
+ "items": [
+ {"type": "straight_rect", "name": "P1", "width": 20, "depth": 12, "length": 48},
+ {"type": "straight_rect", "name": "P2", "width": 24, "depth": 24, "length": 36, "construction": "four_panel"},
+ {"type": "straight_rect", "name": "P3", "width": 30, "depth": 18, "length": 56, "end_a": "tdc", "end_b": "s_and_drive"},
+ {"type": "straight_rect", "name": "P4", "width": 16, "depth": 8, "length": 30, "end_a": "flange_out", "end_b": "s_and_drive", "end_a_flange": 1.0},
+ {"type": "straight_rect", "name": "P5", "width": 16, "depth": 8, "length": 0.75},
+ {"type": "straight_rect", "name": "P6", "width": 12, "depth": 10, "length": 58, "construction": "one_piece"}
+]}

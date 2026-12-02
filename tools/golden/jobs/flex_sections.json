@@ -1,0 +1,12 @@
+{"job": "FX-1", "dxf": true, "notes": true,
+ "items": [
+  {"type": "flex_section", "name": "FX1", "width": 24, "depth": 12},
+  {"type": "flex_section", "name": "FX2", "width": 18, "depth": 18, "end": "flange_out", "end_flange": 1.5, "seam": "lap_weld", "fit_params": {"band_width": 5}},
+  {"type": "flex_section", "width": 30, "depth": 14, "end": "tdc", "qty": 2, "fit_params": {"band_width": 6.5}},
+  {"type": "flex_section", "name": "FX4", "width": 20, "depth": 10, "seam": "button_punch", "end": "s_and_drive"},
+  {"type": "flex_section", "name": "FX5", "width": 20, "depth": 0},
+  {"type": "flex_section", "name": "FX6", "width": 20, "depth": 10, "fit_params": {"band_width": 0}},
+  {"type": "flex_section", "name": "FX7", "width": 20, "depth": 10, "seam": "butt_weld"},
+  {"type": "flex_section", "name": "FX8", "width": 20, "depth": 10, "end": "flange_out", "end_flange": -1},
+  {"type": "flex_section", "name": "FX9", "width": 20, "depth": 10, "end": "pocket_9"}
+ ]}

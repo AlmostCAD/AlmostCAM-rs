@@ -1,0 +1,7 @@
+{"job": "1001", "proj": "Sample Project", "gauge": "24",
+ "items": [
+  {"type": "straight_rect", "name": "A-01", "width": 20, "depth": 12, "length": 48, "qty": 2},
+  {"type": "radius_elbow", "name": "A-02", "width": 16, "depth": 10, "fit_params": {"throat": 6, "angle": 90}},
+  {"type": "transition_rect", "name": "A-03", "width": 24, "depth": 12, "width2": 16, "depth2": 10, "length": 18},
+  {"type": "tee_rect", "name": "A-04", "width": 20, "depth": 12, "length": 30, "fit_params": {"branch_width": 10, "branch_depth": 8, "branch_length": 6}}
+ ]}

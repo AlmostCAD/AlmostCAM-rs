@@ -1,0 +1,732 @@
+{
+ "job": "BR-1",
+ "items": [
+  {
+   "name": "BR1",
+   "blanks": [
+    {
+     "name": "BR1 #1 WALL",
+     "closed": true,
+     "outline": [
+      {
+       "t": "L",
+       "a": [
+        0.0,
+        0.0
+       ],
+       "b": [
+        24.0,
+        0.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        24.0,
+        0.0
+       ],
+       "b": [
+        24.0,
+        28.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        24.0,
+        28.0
+       ],
+       "b": [
+        0.0,
+        28.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        0.0,
+        28.0
+       ],
+       "b": [
+        0.0,
+        0.0
+       ]
+      }
+     ],
+     "bend_lines": [],
+     "meta": {
+      "drive_on": "width",
+      "conn_side": "both",
+      "conn_role": "both",
+      "copy": 1
+     },
+     "item": {
+      "name": "BR1",
+      "width": 24.0,
+      "depth": 28.0,
+      "diameter": 16.0,
+      "gauge": "24",
+      "gauge_table": "GALVANIZED",
+      "material": "galvanized",
+      "qty": 1,
+      "fitting": "Box on round"
+     },
+     "holes": [
+      [
+       {
+        "t": "A",
+        "c": [
+         12.0,
+         14.0
+        ],
+        "r": 8.0,
+        "s": 0.0,
+        "e": 360.0
+       }
+      ]
+     ]
+    },
+    {
+     "name": "BR1 #1 BR1 COLLAR",
+     "closed": true,
+     "outline": [
+      {
+       "t": "L",
+       "a": [
+        0.125,
+        0.0
+       ],
+       "b": [
+        0.0,
+        0.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        0.0,
+        0.0
+       ],
+       "b": [
+        0.0,
+        50.26548245743669
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        0.0,
+        50.26548245743669
+       ],
+       "b": [
+        0.125,
+        50.26548245743669
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        0.125,
+        50.26548245743669
+       ],
+       "b": [
+        0.14246038474587386,
+        50.76548245743669
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        0.14246038474587386,
+        50.76548245743669
+       ],
+       "b": [
+        2.501,
+        50.76548245743669
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        2.501,
+        50.76548245743669
+       ],
+       "b": [
+        2.501,
+        50.26548245743669
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        2.501,
+        50.26548245743669
+       ],
+       "b": [
+        2.501,
+        0.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        2.501,
+        0.0
+       ],
+       "b": [
+        0.125,
+        0.0
+       ]
+      }
+     ],
+     "bend_lines": [],
+     "meta": {
+      "drive_on": "width",
+      "conn_side": "both",
+      "conn_role": "both",
+      "copy": 1
+     },
+     "item": {
+      "name": "BR1",
+      "width": 24.0,
+      "depth": 28.0,
+      "diameter": 16.0,
+      "gauge": "24",
+      "gauge_table": "GALVANIZED",
+      "material": "galvanized",
+      "qty": 1,
+      "fitting": "Box on round"
+     }
+    }
+   ],
+   "warnings": [
+    "WALL + HOLE is checked against real cut parts \u2014 first-article the OVERALL box assembly regardless: how this wall is joined to the rest of the box (fold vs. weld vs. rivet) is not part of the cut file, and a FLANGED wall variant also exists that is NOT what this item builds.",
+    "collar is INFERRED, not reference-paired: no box-on-round reference part carries a round-collar strip alongside its wall+hole \u2014 this reuses the measured square-to-round collar recipe (sq2r.collar_*) rather than inventing new numbers, but the PAIRING itself is a guess. First-article the collar fit before cutting a production run."
+   ],
+   "notes": [
+    "Box-on-round wall: 24\" x 28\" with a 16\" dia tap centered at (12, 14)"
+   ],
+   "dxf": "0\r\nSECTION\r\n2\r\nHEADER\r\n9\r\n$ACADVER\r\n1\r\nAC1009\r\n9\r\n$INSUNITS\r\n70\r\n1\r\n9\r\n$MEASUREMENT\r\n70\r\n0\r\n9\r\n$EXTMIN\r\n10\r\n0.000000\r\n20\r\n0.000000\r\n30\r\n0.0\r\n9\r\n$EXTMAX\r\n10\r\n28.501000\r\n20\r\n50.765482\r\n30\r\n0.0\r\n0\r\nENDSEC\r\n0\r\nSECTION\r\n2\r\nTABLES\r\n0\r\nTABLE\r\n2\r\nLAYER\r\n70\r\n3\r\n0\r\nLAYER\r\n2\r\nCUT\r\n70\r\n0\r\n62\r\n7\r\n6\r\nCONTINUOUS\r\n0\r\nLAYER\r\n2\r\nBEND\r\n70\r\n0\r\n62\r\n3\r\n6\r\nCONTINUOUS\r\n0\r\nLAYER\r\n2\r\nTEXT\r\n70\r\n0\r\n62\r\n2\r\n6\r\nCONTINUOUS\r\n0\r\nENDTAB\r\n0\r\nENDSEC\r\n0\r\nSECTION\r\n2\r\nENTITIES\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n0.000000\r\n20\r\n0.000000\r\n30\r\n0.0\r\n11\r\n24.000000\r\n21\r\n0.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n24.000000\r\n20\r\n0.000000\r\n30\r\n0.0\r\n11\r\n24.000000\r\n21\r\n28.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n24.000000\r\n20\r\n28.000000\r\n30\r\n0.0\r\n11\r\n0.000000\r\n21\r\n28.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n0.000000\r\n20\r\n28.000000\r\n30\r\n0.0\r\n11\r\n0.000000\r\n21\r\n0.000000\r\n31\r\n0.0\r\n0\r\nTEXT\r\n8\r\nTEXT\r\n10\r\n0.000000\r\n20\r\n-0.750000\r\n30\r\n0.0\r\n40\r\n0.250000\r\n1\r\nBR1 #1 WALL\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n26.125000\r\n20\r\n0.000000\r\n30\r\n0.0\r\n11\r\n26.000000\r\n21\r\n0.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n26.000000\r\n20\r\n0.000000\r\n30\r\n0.0\r\n11\r\n26.000000\r\n21\r\n50.265482\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n26.000000\r\n20\r\n50.265482\r\n30\r\n0.0\r\n11\r\n26.125000\r\n21\r\n50.265482\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n26.125000\r\n20\r\n50.265482\r\n30\r\n0.0\r\n11\r\n26.142460\r\n21\r\n50.765482\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n26.142460\r\n20\r\n50.765482\r\n30\r\n0.0\r\n11\r\n28.501000\r\n21\r\n50.765482\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n28.501000\r\n20\r\n50.765482\r\n30\r\n0.0\r\n11\r\n28.501000\r\n21\r\n50.265482\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n28.501000\r\n20\r\n50.265482\r\n30\r\n0.0\r\n11\r\n28.501000\r\n21\r\n0.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n28.501000\r\n20\r\n0.000000\r\n30\r\n0.0\r\n11\r\n26.125000\r\n21\r\n0.000000\r\n31\r\n0.0\r\n0\r\nTEXT\r\n8\r\nTEXT\r\n10\r\n26.000000\r\n20\r\n-0.750000\r\n30\r\n0.0\r\n40\r\n0.250000\r\n1\r\nBR1 #1 BR1 COLLAR\r\n0\r\nENDSEC\r\n0\r\nEOF\r\n"
+  },
+  {
+   "name": "BR2",
+   "blanks": [
+    {
+     "name": "BR2 #1 WALL",
+     "closed": true,
+     "outline": [
+      {
+       "t": "L",
+       "a": [
+        0.0,
+        0.0
+       ],
+       "b": [
+        30.0,
+        0.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        30.0,
+        0.0
+       ],
+       "b": [
+        30.0,
+        20.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        30.0,
+        20.0
+       ],
+       "b": [
+        0.0,
+        20.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        0.0,
+        20.0
+       ],
+       "b": [
+        0.0,
+        0.0
+       ]
+      }
+     ],
+     "bend_lines": [],
+     "meta": {
+      "drive_on": "depth",
+      "conn_side": "both",
+      "conn_role": "both",
+      "copy": 1
+     },
+     "item": {
+      "name": "BR2",
+      "width": 30.0,
+      "depth": 20.0,
+      "diameter": 10.0,
+      "gauge": "24",
+      "gauge_table": "GALVANIZED",
+      "material": "galvanized",
+      "qty": 2,
+      "fitting": "Box on round"
+     },
+     "holes": [
+      [
+       {
+        "t": "A",
+        "c": [
+         21.0,
+         7.5
+        ],
+        "r": 5.0,
+        "s": 0.0,
+        "e": 360.0
+       }
+      ]
+     ]
+    },
+    {
+     "name": "BR2 #1 BR2 COLLAR",
+     "closed": true,
+     "outline": [
+      {
+       "t": "L",
+       "a": [
+        0.125,
+        0.0
+       ],
+       "b": [
+        0.0,
+        0.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        0.0,
+        0.0
+       ],
+       "b": [
+        0.0,
+        31.41592653589793
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        0.0,
+        31.41592653589793
+       ],
+       "b": [
+        0.125,
+        31.41592653589793
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        0.125,
+        31.41592653589793
+       ],
+       "b": [
+        0.14246038474587386,
+        31.91592653589793
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        0.14246038474587386,
+        31.91592653589793
+       ],
+       "b": [
+        2.501,
+        31.91592653589793
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        2.501,
+        31.91592653589793
+       ],
+       "b": [
+        2.501,
+        31.41592653589793
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        2.501,
+        31.41592653589793
+       ],
+       "b": [
+        2.501,
+        0.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        2.501,
+        0.0
+       ],
+       "b": [
+        0.125,
+        0.0
+       ]
+      }
+     ],
+     "bend_lines": [],
+     "meta": {
+      "drive_on": "depth",
+      "conn_side": "both",
+      "conn_role": "both",
+      "copy": 1
+     },
+     "item": {
+      "name": "BR2",
+      "width": 30.0,
+      "depth": 20.0,
+      "diameter": 10.0,
+      "gauge": "24",
+      "gauge_table": "GALVANIZED",
+      "material": "galvanized",
+      "qty": 2,
+      "fitting": "Box on round"
+     }
+    },
+    {
+     "name": "BR2 #2 WALL",
+     "closed": true,
+     "outline": [
+      {
+       "t": "L",
+       "a": [
+        0.0,
+        0.0
+       ],
+       "b": [
+        30.0,
+        0.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        30.0,
+        0.0
+       ],
+       "b": [
+        30.0,
+        20.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        30.0,
+        20.0
+       ],
+       "b": [
+        0.0,
+        20.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        0.0,
+        20.0
+       ],
+       "b": [
+        0.0,
+        0.0
+       ]
+      }
+     ],
+     "bend_lines": [],
+     "meta": {
+      "drive_on": "depth",
+      "conn_side": "both",
+      "conn_role": "both",
+      "copy": 2
+     },
+     "item": {
+      "name": "BR2",
+      "width": 30.0,
+      "depth": 20.0,
+      "diameter": 10.0,
+      "gauge": "24",
+      "gauge_table": "GALVANIZED",
+      "material": "galvanized",
+      "qty": 2,
+      "fitting": "Box on round"
+     },
+     "holes": [
+      [
+       {
+        "t": "A",
+        "c": [
+         21.0,
+         7.5
+        ],
+        "r": 5.0,
+        "s": 0.0,
+        "e": 360.0
+       }
+      ]
+     ]
+    },
+    {
+     "name": "BR2 #2 BR2 COLLAR",
+     "closed": true,
+     "outline": [
+      {
+       "t": "L",
+       "a": [
+        0.125,
+        0.0
+       ],
+       "b": [
+        0.0,
+        0.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        0.0,
+        0.0
+       ],
+       "b": [
+        0.0,
+        31.41592653589793
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        0.0,
+        31.41592653589793
+       ],
+       "b": [
+        0.125,
+        31.41592653589793
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        0.125,
+        31.41592653589793
+       ],
+       "b": [
+        0.14246038474587386,
+        31.91592653589793
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        0.14246038474587386,
+        31.91592653589793
+       ],
+       "b": [
+        2.501,
+        31.91592653589793
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        2.501,
+        31.91592653589793
+       ],
+       "b": [
+        2.501,
+        31.41592653589793
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        2.501,
+        31.41592653589793
+       ],
+       "b": [
+        2.501,
+        0.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        2.501,
+        0.0
+       ],
+       "b": [
+        0.125,
+        0.0
+       ]
+      }
+     ],
+     "bend_lines": [],
+     "meta": {
+      "drive_on": "depth",
+      "conn_side": "both",
+      "conn_role": "both",
+      "copy": 2
+     },
+     "item": {
+      "name": "BR2",
+      "width": 30.0,
+      "depth": 20.0,
+      "diameter": 10.0,
+      "gauge": "24",
+      "gauge_table": "GALVANIZED",
+      "material": "galvanized",
+      "qty": 2,
+      "fitting": "Box on round"
+     }
+    }
+   ],
+   "warnings": [
+    "WALL + HOLE is checked against real cut parts \u2014 first-article the OVERALL box assembly regardless: how this wall is joined to the rest of the box (fold vs. weld vs. rivet) is not part of the cut file, and a FLANGED wall variant also exists that is NOT what this item builds.",
+    "collar is INFERRED, not reference-paired: no box-on-round reference part carries a round-collar strip alongside its wall+hole \u2014 this reuses the measured square-to-round collar recipe (sq2r.collar_*) rather than inventing new numbers, but the PAIRING itself is a guess. First-article the collar fit before cutting a production run."
+   ],
+   "notes": [
+    "Box-on-round wall: 30\" x 20\" with a 10\" dia tap centered at (21, 7.5)"
+   ],
+   "dxf": "0\r\nSECTION\r\n2\r\nHEADER\r\n9\r\n$ACADVER\r\n1\r\nAC1009\r\n9\r\n$INSUNITS\r\n70\r\n1\r\n9\r\n$MEASUREMENT\r\n70\r\n0\r\n9\r\n$EXTMIN\r\n10\r\n0.000000\r\n20\r\n0.000000\r\n30\r\n0.0\r\n9\r\n$EXTMAX\r\n10\r\n71.002000\r\n20\r\n31.915927\r\n30\r\n0.0\r\n0\r\nENDSEC\r\n0\r\nSECTION\r\n2\r\nTABLES\r\n0\r\nTABLE\r\n2\r\nLAYER\r\n70\r\n3\r\n0\r\nLAYER\r\n2\r\nCUT\r\n70\r\n0\r\n62\r\n7\r\n6\r\nCONTINUOUS\r\n0\r\nLAYER\r\n2\r\nBEND\r\n70\r\n0\r\n62\r\n3\r\n6\r\nCONTINUOUS\r\n0\r\nLAYER\r\n2\r\nTEXT\r\n70\r\n0\r\n62\r\n2\r\n6\r\nCONTINUOUS\r\n0\r\nENDTAB\r\n0\r\nENDSEC\r\n0\r\nSECTION\r\n2\r\nENTITIES\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n0.000000\r\n20\r\n0.000000\r\n30\r\n0.0\r\n11\r\n30.000000\r\n21\r\n0.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n30.000000\r\n20\r\n0.000000\r\n30\r\n0.0\r\n11\r\n30.000000\r\n21\r\n20.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n30.000000\r\n20\r\n20.000000\r\n30\r\n0.0\r\n11\r\n0.000000\r\n21\r\n20.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n0.000000\r\n20\r\n20.000000\r\n30\r\n0.0\r\n11\r\n0.000000\r\n21\r\n0.000000\r\n31\r\n0.0\r\n0\r\nTEXT\r\n8\r\nTEXT\r\n10\r\n0.000000\r\n20\r\n-0.750000\r\n30\r\n0.0\r\n40\r\n0.250000\r\n1\r\nBR2 #1 WALL\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n32.125000\r\n20\r\n0.000000\r\n30\r\n0.0\r\n11\r\n32.000000\r\n21\r\n0.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n32.000000\r\n20\r\n0.000000\r\n30\r\n0.0\r\n11\r\n32.000000\r\n21\r\n31.415927\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n32.000000\r\n20\r\n31.415927\r\n30\r\n0.0\r\n11\r\n32.125000\r\n21\r\n31.415927\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n32.125000\r\n20\r\n31.415927\r\n30\r\n0.0\r\n11\r\n32.142460\r\n21\r\n31.915927\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n32.142460\r\n20\r\n31.915927\r\n30\r\n0.0\r\n11\r\n34.501000\r\n21\r\n31.915927\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n34.501000\r\n20\r\n31.915927\r\n30\r\n0.0\r\n11\r\n34.501000\r\n21\r\n31.415927\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n34.501000\r\n20\r\n31.415927\r\n30\r\n0.0\r\n11\r\n34.501000\r\n21\r\n0.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n34.501000\r\n20\r\n0.000000\r\n30\r\n0.0\r\n11\r\n32.125000\r\n21\r\n0.000000\r\n31\r\n0.0\r\n0\r\nTEXT\r\n8\r\nTEXT\r\n10\r\n32.000000\r\n20\r\n-0.750000\r\n30\r\n0.0\r\n40\r\n0.250000\r\n1\r\nBR2 #1 BR2 COLLAR\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n36.501000\r\n20\r\n0.000000\r\n30\r\n0.0\r\n11\r\n66.501000\r\n21\r\n0.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n66.501000\r\n20\r\n0.000000\r\n30\r\n0.0\r\n11\r\n66.501000\r\n21\r\n20.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n66.501000\r\n20\r\n20.000000\r\n30\r\n0.0\r\n11\r\n36.501000\r\n21\r\n20.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n36.501000\r\n20\r\n20.000000\r\n30\r\n0.0\r\n11\r\n36.501000\r\n21\r\n0.000000\r\n31\r\n0.0\r\n0\r\nTEXT\r\n8\r\nTEXT\r\n10\r\n36.501000\r\n20\r\n-0.750000\r\n30\r\n0.0\r\n40\r\n0.250000\r\n1\r\nBR2 #2 WALL\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n68.626000\r\n20\r\n0.000000\r\n30\r\n0.0\r\n11\r\n68.501000\r\n21\r\n0.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n68.501000\r\n20\r\n0.000000\r\n30\r\n0.0\r\n11\r\n68.501000\r\n21\r\n31.415927\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n68.501000\r\n20\r\n31.415927\r\n30\r\n0.0\r\n11\r\n68.626000\r\n21\r\n31.415927\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n68.626000\r\n20\r\n31.415927\r\n30\r\n0.0\r\n11\r\n68.643460\r\n21\r\n31.915927\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n68.643460\r\n20\r\n31.915927\r\n30\r\n0.0\r\n11\r\n71.002000\r\n21\r\n31.915927\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n71.002000\r\n20\r\n31.915927\r\n30\r\n0.0\r\n11\r\n71.002000\r\n21\r\n31.415927\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n71.002000\r\n20\r\n31.415927\r\n30\r\n0.0\r\n11\r\n71.002000\r\n21\r\n0.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n71.002000\r\n20\r\n0.000000\r\n30\r\n0.0\r\n11\r\n68.626000\r\n21\r\n0.000000\r\n31\r\n0.0\r\n0\r\nTEXT\r\n8\r\nTEXT\r\n10\r\n68.501000\r\n20\r\n-0.750000\r\n30\r\n0.0\r\n40\r\n0.250000\r\n1\r\nBR2 #2 BR2 COLLAR\r\n0\r\nENDSEC\r\n0\r\nEOF\r\n"
+  },
+  {
+   "name": "",
+   "blanks": [
+    {
+     "name": "BOR #1 WALL",
+     "closed": true,
+     "outline": [
+      {
+       "t": "L",
+       "a": [
+        0.0,
+        0.0
+       ],
+       "b": [
+        18.0,
+        0.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        18.0,
+        0.0
+       ],
+       "b": [
+        18.0,
+        18.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        18.0,
+        18.0
+       ],
+       "b": [
+        0.0,
+        18.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        0.0,
+        18.0
+       ],
+       "b": [
+        0.0,
+        0.0
+       ]
+      }
+     ],
+     "bend_lines": [],
+     "meta": {
+      "drive_on": "depth",
+      "conn_side": "both",
+      "conn_role": "both",
+      "copy": 1
+     },
+     "item": {
+      "name": "",
+      "width": 18.0,
+      "depth": 18.0,
+      "diameter": 12.0,
+      "gauge": "24",
+      "gauge_table": "GALVANIZED",
+      "material": "galvanized",
+      "qty": 1,
+      "fitting": "Box on round"
+     },
+     "holes": [
+      [
+       {
+        "t": "A",
+        "c": [
+         9.0,
+         9.0
+        ],
+        "r": 6.0,
+        "s": 0.0,
+        "e": 360.0
+       }
+      ]
+     ]
+    }
+   ],
+   "warnings": [
+    "WALL + HOLE is checked against real cut parts \u2014 first-article the OVERALL box assembly regardless: how this wall is joined to the rest of the box (fold vs. weld vs. rivet) is not part of the cut file, and a FLANGED wall variant also exists that is NOT what this item builds."
+   ],
+   "notes": [
+    "Box-on-round wall: 18\" x 18\" with a 12\" dia tap centered at (9, 9)"
+   ],
+   "dxf": "0\r\nSECTION\r\n2\r\nHEADER\r\n9\r\n$ACADVER\r\n1\r\nAC1009\r\n9\r\n$INSUNITS\r\n70\r\n1\r\n9\r\n$MEASUREMENT\r\n70\r\n0\r\n9\r\n$EXTMIN\r\n10\r\n0.000000\r\n20\r\n0.000000\r\n30\r\n0.0\r\n9\r\n$EXTMAX\r\n10\r\n18.000000\r\n20\r\n18.000000\r\n30\r\n0.0\r\n0\r\nENDSEC\r\n0\r\nSECTION\r\n2\r\nTABLES\r\n0\r\nTABLE\r\n2\r\nLAYER\r\n70\r\n3\r\n0\r\nLAYER\r\n2\r\nCUT\r\n70\r\n0\r\n62\r\n7\r\n6\r\nCONTINUOUS\r\n0\r\nLAYER\r\n2\r\nBEND\r\n70\r\n0\r\n62\r\n3\r\n6\r\nCONTINUOUS\r\n0\r\nLAYER\r\n2\r\nTEXT\r\n70\r\n0\r\n62\r\n2\r\n6\r\nCONTINUOUS\r\n0\r\nENDTAB\r\n0\r\nENDSEC\r\n0\r\nSECTION\r\n2\r\nENTITIES\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n0.000000\r\n20\r\n0.000000\r\n30\r\n0.0\r\n11\r\n18.000000\r\n21\r\n0.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n18.000000\r\n20\r\n0.000000\r\n30\r\n0.0\r\n11\r\n18.000000\r\n21\r\n18.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n18.000000\r\n20\r\n18.000000\r\n30\r\n0.0\r\n11\r\n0.000000\r\n21\r\n18.000000\r\n31\r\n0.0\r\n0\r\nLINE\r\n8\r\nCUT\r\n10\r\n0.000000\r\n20\r\n18.000000\r\n30\r\n0.0\r\n11\r\n0.000000\r\n21\r\n0.000000\r\n31\r\n0.0\r\n0\r\nTEXT\r\n8\r\nTEXT\r\n10\r\n0.000000\r\n20\r\n-0.750000\r\n30\r\n0.0\r\n40\r\n0.250000\r\n1\r\nBOR #1 WALL\r\n0\r\nENDSEC\r\n0\r\nEOF\r\n"
+  },
+  {
+   "name": "BR4",
+   "error": "JobError",
+   "message": "BR4: tap dia 12\" (radius 6\") does not fit inside the 20\" x 12\" wall at offset (0, 0) \u2014 only 6\" of clearance to the nearest edge"
+  },
+  {
+   "name": "BR5",
+   "error": "JobError",
+   "message": "BR5: box_on_round needs fit_params.dia (the tap diameter)"
+  },
+  {
+   "name": "BR6",
+   "error": "JobError",
+   "message": "BR6: tap dia 8\" (radius 4\") does not fit inside the 20\" x 16\" wall at offset (7, 0) \u2014 only 3\" of clearance to the nearest edge"
+  },
+  {
+   "name": "BR7",
+   "error": "JobError",
+   "message": "BR7: diameter -8 is a negative size - type it as a positive number of inches"
+  },
+  {
+   "name": "BR8",
+   "error": "JobError",
+   "message": "BR8: box_on_round needs a wall width and depth"
+  }
+ ]
+}

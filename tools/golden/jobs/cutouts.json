@@ -1,0 +1,17 @@
+{"job": "T-1040", "items": [
+ {"type": "blank", "name": "K1", "width": 20, "length": 30},
+ {"type": "blank", "name": "K2", "width": 24, "length": 36, "qty": 2, "cutouts": [
+   {"shape": "circle", "x": 6, "y": 6, "dia": 4},
+   {"shape": "rect", "x": 18, "y": 12, "w": 6, "h": 3},
+   {"shape": "obround", "x": 28, "y": 18, "w": 8, "h": 3},
+   {"shape": "slot", "x": 10, "y": 18, "w": 2, "h": 6},
+   {"shape": "square", "x": 30, "y": 6, "w": 3, "h": 3},
+   {"shape": "round", "x": 20, "y": 20, "dia": 2.5}]},
+ {"type": "blank", "name": "K3", "width": 10, "length": 10, "cutouts": [{"shape": "circle", "x": 1, "y": 5, "dia": 4}]},
+ {"type": "blank", "name": "K4", "width": 10, "length": 10, "cutouts": [{"shape": "circle", "x": 4, "y": 5, "dia": 4}, {"shape": "rect", "x": 6, "y": 5, "w": 3, "h": 3}]},
+ {"type": "blank", "name": "K5", "width": 10, "length": 10, "cutouts": [{"shape": "star", "x": 4, "y": 5}]},
+ {"type": "blank", "name": "K6", "width": 10, "length": 10, "cutouts": [{"shape": "rect", "x": 5, "y": 5, "w": 6, "h": 6}, {"shape": "circle", "x": 5, "y": 5, "dia": 2}]},
+ {"type": "straight_rect", "name": "K7", "width": 12, "depth": 8, "length": 24, "cutouts": [{"shape": "circle", "x": 4, "y": 4, "dia": 2}]},
+ {"type": "blank", "name": "K8", "width": 0, "length": 10},
+ {"type": "blank", "name": "K9", "width": 10, "length": 10, "cutouts": [{"shape": "obround", "x": 5, "y": 5, "w": 3, "h": 3}]}
+]}

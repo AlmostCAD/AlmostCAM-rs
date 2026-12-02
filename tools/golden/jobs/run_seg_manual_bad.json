@@ -1,0 +1,2 @@
+{"job": "SG-7", "segmenting": "manual", "run": {"message": true},
+ "items": [{"type": "blank", "name": "H-04", "width": 30, "length": 150, "gauge": "24", "cutouts": [{"shape": "circle", "x": 75, "y": 15, "dia": 6}], "fit_params": {"segment_cuts": {"BLANK": [{"axis": "x", "at": 75}]}}}]}

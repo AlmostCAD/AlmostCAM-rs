@@ -1,0 +1,22 @@
+[package]
+name = "almostcam-server"
+description = "AlmostCAM's local page server: the classic page's files and every endpoint it calls, on the ported engine"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+rust-version.workspace = true
+publish.workspace = true
+
+[lints]
+workspace = true
+
+[dependencies]
+almostcam-engine = { workspace = true }
+almostcam-post = { workspace = true }
+almostcam-labels = { path = "../labels" }
+serde_json = { workspace = true }
+
+[dev-dependencies]
+almostcam-golden = { workspace = true }
+regex = { workspace = true }
+miniz_oxide = { workspace = true }

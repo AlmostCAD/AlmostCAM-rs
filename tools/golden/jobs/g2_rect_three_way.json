@@ -1,0 +1,13 @@
+{"job": "G2-31", "dxf": true, "notes": true,
+ "standards": {"ends": {"s_and_drive": {"allow": 1.125}, "tdc": {"design_inset": 1.0}}},
+ "items": [
+  {"type": "rect_three_way", "name": "T1", "width": 36, "depth": 12, "fit_params": {"trunk_straight": 6, "angle": 35, "leg_length": 24, "width_left": 10, "width_right": 10, "width_centre": 10, "leg_length_centre": 20}},
+  {"type": "rect_three_way", "name": "T2", "width": 30, "depth": 10, "fit_params": {"construction": "radius", "throat_radius": 3, "heel_radius": 1.5, "angle_left": 30, "angle_right": 40, "width_left": 8, "width_right": 9, "width_centre": 8, "leg_length": 22, "leg_length_centre": 18, "trunk_straight": 5}},
+  {"type": "rect_three_way", "name": "T3", "width": 30, "depth": 10, "end_b": "tdc", "end_c": "raw", "end_d": "flange_out", "fit_params": {"trunk_straight": 4, "angle": 40, "leg_length": 20, "width_left": 8, "width_right": 8, "width_center": 8, "leg_length_center": 16}},
+  {"type": "rect_three_way", "name": "T4", "width": 30, "depth": 10, "seam": "butt_weld", "qty": 2, "fit_params": {"trunk_straight": 4, "angle": 40, "leg_length": 20, "width_left": 8, "width_right": 8, "width_centre": 8, "leg_length_centre": 16}},
+  {"type": "rect_three_way", "name": "T5", "width": 30, "depth": 10, "fit_params": {"trunk_straight": 4, "angle": 40, "leg_length": 20, "width_left": 8, "width_right": 8, "leg_length_centre": 16}},
+  {"type": "rect_three_way", "name": "T6", "width": 30, "depth": 10, "fit_params": {"trunk_straight": 4, "angle": 40, "leg_length": 4, "width_left": 8, "width_right": 8, "width_centre": 8, "leg_length_centre": 16}},
+  {"type": "rect_three_way", "name": "T7", "width": 30, "depth": 10, "fit_params": {"trunk_straight": 4, "angle": 40, "leg_length": 20, "width_left": 8, "width_right": 8, "width_centre": 8, "leg_length_centre": 2}},
+  {"type": "rect_three_way", "name": "T8", "width": 30, "depth": 10, "fit_params": {"trunk_straight": 4, "angle": 4, "leg_length": 20, "width_left": 8, "width_right": 8, "width_centre": 8, "leg_length_centre": 16}},
+  {"type": "rect_three_way", "name": "T9", "width": 30, "depth": 10, "fit_params": {"trunk_straight": 4, "angle": 40, "leg_length": 20, "width_left": 8, "width_right": 8, "width_centre": 8}}
+ ]}

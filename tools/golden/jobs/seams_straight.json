@@ -1,0 +1,14 @@
+{"job": "SE-1", "seam_edges": true,
+ "items": [
+  {"type": "straight_rect", "name": "S-01", "width": 20, "depth": 12, "length": 48, "qty": 2},
+  {"type": "straight_rect", "name": "S-02", "width": 24, "depth": 10, "length": 36, "construction": "one_piece", "seam_side": "depth"},
+  {"type": "straight_rect", "name": "S-03", "width": 16, "depth": 8, "length": 30, "construction": "one_piece", "seam_side": "width", "seam_hand": "reversed"},
+  {"type": "straight_rect", "name": "S-04", "width": 30, "depth": 14, "length": 40, "construction": "four_panel"},
+  {"type": "straight_rect", "name": "S-05", "width": 150, "depth": 20, "length": 48, "construction": "four_panel", "fit_params": {"face_split": {"width": {"mode": "at", "at": [50, 100]}}}},
+  {"type": "straight_rect", "name": "S-06", "width": 12, "depth": 6, "length": 24, "seam": "lap_weld", "construction": "one_piece"},
+  {"type": "straight_rect", "name": "S-07", "width": 14, "depth": 14, "length": 20, "seam": "button_punch", "end_a": "tdc", "end_b": "raw"},
+  {"type": "straight_rect", "name": "S-08", "width": 18, "depth": 10, "length": 30, "seam": "butt_weld", "construction": "one_piece"},
+  {"type": "straight_rect", "name": "S-09", "width": 22, "depth": 22, "length": 30, "construction": "four_panel", "pocket_on": "width", "end_a": "tdf", "end_b": "tdf"},
+  {"type": "panel", "name": "P-01", "width": 30, "length": 20, "end_a": "s_and_drive", "fit_params": {"seam_right": "pocket", "seam_left": "tab", "breaks": [15]}},
+  {"type": "panel", "name": "P-02", "width": 18, "length": 12, "fit_params": {"seam_left": "pocket"}}
+ ]}

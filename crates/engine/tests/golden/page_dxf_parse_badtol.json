@@ -1,0 +1,23 @@
+{
+ "job": "DX-3",
+ "items": [],
+ "page": {
+  "dxf_parse": [
+   {
+    "name": "zero-flatten",
+    "status": 200,
+    "answer": "{\"parts\": [], \"errors\": [\"the DXF flatten and join tolerances must be positive numbers (Standards > cam.dxf_flatten_tol, cam.dxf_join_tol)\"], \"warnings\": [], \"units\": null, \"units_note\": \"\", \"layers\": {}, \"flatten_tol\": 0, \"join_tol\": 0.005}"
+   },
+   {
+    "name": "zero-flatten-b64-dwg",
+    "status": 200,
+    "answer": "{\"parts\": [], \"errors\": [\"this is a DWG file - export it as an ASCII DXF (R12 or R2000) and load that\"], \"warnings\": [], \"units\": null, \"units_note\": \"\", \"layers\": {}, \"flatten_tol\": 0, \"join_tol\": 0.005}"
+   },
+   {
+    "name": "zero-flatten-b64-ok",
+    "status": 200,
+    "answer": "{\"parts\": [], \"errors\": [\"the DXF flatten and join tolerances must be positive numbers (Standards > cam.dxf_flatten_tol, cam.dxf_join_tol)\"], \"warnings\": [], \"units\": null, \"units_note\": \"\", \"layers\": {}, \"flatten_tol\": 0, \"join_tol\": 0.005}"
+   }
+  ]
+ }
+}

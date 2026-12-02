@@ -1,0 +1,97 @@
+{
+ "job": "SG-7",
+ "items": [
+  {
+   "name": "H-04",
+   "blanks": [
+    {
+     "name": "H-04 #1 BLANK",
+     "closed": true,
+     "outline": [
+      {
+       "t": "L",
+       "a": [
+        0,
+        0
+       ],
+       "b": [
+        150.0,
+        0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        150.0,
+        0
+       ],
+       "b": [
+        150.0,
+        30.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        150.0,
+        30.0
+       ],
+       "b": [
+        0,
+        30.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        0,
+        30.0
+       ],
+       "b": [
+        0,
+        0
+       ]
+      }
+     ],
+     "bend_lines": [],
+     "meta": {
+      "copy": 1
+     },
+     "item": {
+      "name": "H-04",
+      "width": 30.0,
+      "depth": 0.0,
+      "length": 150.0,
+      "gauge": "24",
+      "gauge_table": "GALVANIZED",
+      "material": "galvanized",
+      "seam": "none",
+      "qty": 1,
+      "end_a": "raw",
+      "end_b": "raw",
+      "fitting": "Blank"
+     },
+     "holes": [
+      [
+       {
+        "t": "A",
+        "c": [
+         75.0,
+         15.0
+        ],
+        "r": 3.0,
+        "s": 0.0,
+        "e": 360.0
+       }
+      ]
+     ]
+    }
+   ],
+   "warnings": []
+  }
+ ],
+ "run": {
+  "error": "StockError",
+  "message": "H-04: a piece is bigger than the stock and segmenting (cut lines drawn by hand) cannot cut it - BLANK: the vertical cut at 75.000\" the cut runs through a hole - move it"
+ }
+}

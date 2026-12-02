@@ -1,0 +1,9 @@
+{"job": "G2-50", "dxf": true, "notes": true,
+ "standards": {"ends": {"tdc": {"design_inset": 1.0}, "tdf": {"design_inset": 0.5}}, "gap2": {"rect_misc": {"damper_box_end": "tdf"}}},
+ "items": [
+  {"type": "damper_box_rect", "name": "DB1", "width": 20, "depth": 12, "length": 16, "fit_params": {"blades": 2, "shaft_dia": 0.5}},
+  {"type": "damper_box_rect", "name": "DB2", "width": 24, "depth": 18, "length": 20, "end_a": "tdf", "fit_params": {"blades": 3, "action": "opposed", "shaft_dia": 0.375}},
+  {"type": "damper_box_rect", "name": "DB3", "width": 20, "depth": 12, "depth2": 14, "length": 18, "qty": 2, "fit_params": {"blades": 2, "shaft_dia": 0.5}},
+  {"type": "damper_box_rect", "name": "DB4", "width": 20, "depth": 12, "length": 16, "fit_params": {"blades": 30, "shaft_dia": 0.5}},
+  {"type": "damper_box_rect", "name": "DB5", "width": 20, "depth": 12, "length": 16, "fit_params": {"blades": 2, "shaft_dia": -0.5}}
+ ]}

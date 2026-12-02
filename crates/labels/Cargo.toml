@@ -1,0 +1,23 @@
+[package]
+name = "almostcam-labels"
+description = "Piece labels and shop reports"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+rust-version.workspace = true
+publish.workspace = true
+
+[lints]
+workspace = true
+
+[dependencies]
+almostcam-engine = { workspace = true }
+almostcam-post = { workspace = true }
+almostcam-dxf = { workspace = true }
+serde_json = { workspace = true }
+regex = { workspace = true }
+miniz_oxide = { workspace = true }
+chrono = { workspace = true }
+
+[dev-dependencies]
+almostcam-golden = { workspace = true }

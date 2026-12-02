@@ -1,0 +1,9 @@
+{"job": "G2-6", "dxf": true, "notes": true,
+ "items": [
+  {"type": "oval_branch_on_round", "name": "OB1", "fit_params": {"main_dia": 18, "branch_major": 10, "branch_minor": 6}},
+  {"type": "oval_branch_on_round", "name": "OB2", "length": 30, "fit_params": {"main_dia": 16, "branch_width": 5, "branch_depth": 9, "way": "easy", "angle": 60, "position": 12, "around": 45}},
+  {"type": "oval_branch_on_round", "name": "OB3", "qty": 2, "fit_params": {"main_dia": 20, "branch_major": 12, "branch_minor": 6, "branch_offset": 2, "branch_length": 14}},
+  {"type": "oval_branch_on_round", "name": "OB4", "fit_params": {"main_dia": 18, "branch_major": 6, "branch_minor": 6}},
+  {"type": "oval_branch_on_round", "name": "OB5", "fit_params": {"main_dia": 18, "branch_major": 10, "branch_minor": 6, "way": "sideways"}},
+  {"type": "oval_branch_on_round", "name": "OB6", "fit_params": {"main_dia": 10, "branch_major": 12, "branch_minor": 6}}
+ ]}

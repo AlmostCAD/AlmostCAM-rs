@@ -1,0 +1,10 @@
+{"job": "GL-1", "proj": "Made-up Annex", "segmenting": "half",
+ "geometry": {"skip_failed": true},
+ "start_remnant": {"id": "REM-9", "w": "30", "len": 60, "gauge": 24, "material": "Galvanized"},
+ "standards": {"coil_line": {"round_up": 0.5, "max_length": 100, "min_length": 20}},
+ "items": [
+  {"type": "straight_rect", "name": "L-01", "width": 20, "depth": 12, "length": 60, "end_a": "raw", "end_b": "raw", "construction": "two_L", "route": "coil_line", "qty": 2, "gauge": "24", "drawing": "M-201"},
+  {"type": "straight_rect", "name": "L-02", "width": 16, "depth": 8, "length": 40, "gauge": "24", "floor": "1"},
+  {"type": "blank", "name": "L-03", "width": 28, "length": 140, "gauge": "24", "cutouts": [{"shape": "circle", "x": 70, "y": 14, "dia": 6}]},
+  {"type": "radius_elbow", "name": "L-04", "width": 12, "depth": 8, "gauge": "24", "fit_params": {"throat": 4, "angle": 90}}
+ ]}

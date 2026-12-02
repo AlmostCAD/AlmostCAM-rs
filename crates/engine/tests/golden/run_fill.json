@@ -1,0 +1,1746 @@
+{
+ "job": "FL-1",
+ "items": [
+  {
+   "name": "F-01",
+   "blanks": [
+    {
+     "name": "F-01 #1 BLANK",
+     "closed": true,
+     "outline": [
+      {
+       "t": "L",
+       "a": [
+        0,
+        0
+       ],
+       "b": [
+        40.0,
+        0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        40.0,
+        0
+       ],
+       "b": [
+        40.0,
+        30.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        40.0,
+        30.0
+       ],
+       "b": [
+        0,
+        30.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        0,
+        30.0
+       ],
+       "b": [
+        0,
+        0
+       ]
+      }
+     ],
+     "bend_lines": [],
+     "meta": {
+      "copy": 1
+     },
+     "item": {
+      "name": "F-01",
+      "width": 30.0,
+      "depth": 0.0,
+      "length": 40.0,
+      "gauge": "24",
+      "gauge_table": "GALVANIZED",
+      "material": "galvanized",
+      "seam": "none",
+      "qty": 1,
+      "end_a": "raw",
+      "end_b": "raw",
+      "fitting": "Blank"
+     },
+     "holes": [
+      [
+       {
+        "t": "A",
+        "c": [
+         15.0,
+         20.0
+        ],
+        "r": 6.0,
+        "s": 0.0,
+        "e": 360.0
+       }
+      ]
+     ]
+    }
+   ],
+   "warnings": []
+  },
+  {
+   "name": "F-02",
+   "blanks": [
+    {
+     "name": "F-02 #1 L-PIECE 1",
+     "closed": true,
+     "outline": [
+      {
+       "t": "L",
+       "a": [
+        0.0,
+        1.3929491924311228
+       ],
+       "b": [
+        1.0,
+        1.125
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        1.0,
+        1.125
+       ],
+       "b": [
+        1.0113248654051872,
+        0.5
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        1.0113248654051872,
+        0.5
+       ],
+       "b": [
+        1.3,
+        0.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        1.3,
+        0.0
+       ],
+       "b": [
+        20.866025403784437,
+        0.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        20.866025403784437,
+        0.0
+       ],
+       "b": [
+        21.0,
+        0.5
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        21.0,
+        0.5
+       ],
+       "b": [
+        21.133974596215563,
+        0.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        21.133974596215563,
+        0.0
+       ],
+       "b": [
+        32.7,
+        0.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        32.7,
+        0.0
+       ],
+       "b": [
+        32.988675134594814,
+        0.5
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        32.988675134594814,
+        0.5
+       ],
+       "b": [
+        33.0,
+        1.125
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        33.0,
+        1.125
+       ],
+       "b": [
+        33.25,
+        1.1919872981077806
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        33.25,
+        1.1919872981077806
+       ],
+       "b": [
+        33.25,
+        47.80801270189222
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        33.25,
+        47.80801270189222
+       ],
+       "b": [
+        33.0,
+        47.875
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        33.0,
+        47.875
+       ],
+       "b": [
+        32.988675134594814,
+        48.5
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        32.988675134594814,
+        48.5
+       ],
+       "b": [
+        32.7,
+        49.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        32.7,
+        49.0
+       ],
+       "b": [
+        21.133974596215563,
+        49.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        21.133974596215563,
+        49.0
+       ],
+       "b": [
+        21.0,
+        48.5
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        21.0,
+        48.5
+       ],
+       "b": [
+        20.866025403784437,
+        49.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        20.866025403784437,
+        49.0
+       ],
+       "b": [
+        1.3,
+        49.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        1.3,
+        49.0
+       ],
+       "b": [
+        1.0113248654051872,
+        48.5
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        1.0113248654051872,
+        48.5
+       ],
+       "b": [
+        1.0,
+        47.875
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        1.0,
+        47.875
+       ],
+       "b": [
+        0.0,
+        47.607050807568875
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        0.0,
+        47.607050807568875
+       ],
+       "b": [
+        0.0,
+        1.3929491924311228
+       ]
+      }
+     ],
+     "bend_lines": [
+      [
+       21.0,
+       0.5,
+       21.0,
+       48.5
+      ]
+     ],
+     "meta": {
+      "girth": 33.25,
+      "height": 49.0,
+      "drive_on": "depth",
+      "conn_side": "both",
+      "conn_role": "both",
+      "copy": 1,
+      "seam_gender": "female+male"
+     },
+     "item": {
+      "name": "F-02",
+      "width": 20.0,
+      "depth": 12.0,
+      "length": 48.0,
+      "gauge": "24",
+      "gauge_table": "GALVANIZED",
+      "material": "galvanized",
+      "seam": "pittsburgh",
+      "qty": 1,
+      "construction": "two_L",
+      "end_a": "s_and_drive",
+      "end_b": "s_and_drive"
+     },
+     "seam_kinds": [
+      "pocket",
+      "tab"
+     ]
+    },
+    {
+     "name": "F-02 #1 L-PIECE 2",
+     "closed": true,
+     "outline": [
+      {
+       "t": "L",
+       "a": [
+        0.0,
+        1.3929491924311228
+       ],
+       "b": [
+        1.0,
+        1.125
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        1.0,
+        1.125
+       ],
+       "b": [
+        1.0113248654051872,
+        0.5
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        1.0113248654051872,
+        0.5
+       ],
+       "b": [
+        1.3,
+        0.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        1.3,
+        0.0
+       ],
+       "b": [
+        20.866025403784437,
+        0.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        20.866025403784437,
+        0.0
+       ],
+       "b": [
+        21.0,
+        0.5
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        21.0,
+        0.5
+       ],
+       "b": [
+        21.133974596215563,
+        0.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        21.133974596215563,
+        0.0
+       ],
+       "b": [
+        32.7,
+        0.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        32.7,
+        0.0
+       ],
+       "b": [
+        32.988675134594814,
+        0.5
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        32.988675134594814,
+        0.5
+       ],
+       "b": [
+        33.0,
+        1.125
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        33.0,
+        1.125
+       ],
+       "b": [
+        33.25,
+        1.1919872981077806
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        33.25,
+        1.1919872981077806
+       ],
+       "b": [
+        33.25,
+        47.80801270189222
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        33.25,
+        47.80801270189222
+       ],
+       "b": [
+        33.0,
+        47.875
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        33.0,
+        47.875
+       ],
+       "b": [
+        32.988675134594814,
+        48.5
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        32.988675134594814,
+        48.5
+       ],
+       "b": [
+        32.7,
+        49.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        32.7,
+        49.0
+       ],
+       "b": [
+        21.133974596215563,
+        49.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        21.133974596215563,
+        49.0
+       ],
+       "b": [
+        21.0,
+        48.5
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        21.0,
+        48.5
+       ],
+       "b": [
+        20.866025403784437,
+        49.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        20.866025403784437,
+        49.0
+       ],
+       "b": [
+        1.3,
+        49.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        1.3,
+        49.0
+       ],
+       "b": [
+        1.0113248654051872,
+        48.5
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        1.0113248654051872,
+        48.5
+       ],
+       "b": [
+        1.0,
+        47.875
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        1.0,
+        47.875
+       ],
+       "b": [
+        0.0,
+        47.607050807568875
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        0.0,
+        47.607050807568875
+       ],
+       "b": [
+        0.0,
+        1.3929491924311228
+       ]
+      }
+     ],
+     "bend_lines": [
+      [
+       21.0,
+       0.5,
+       21.0,
+       48.5
+      ]
+     ],
+     "meta": {
+      "girth": 33.25,
+      "height": 49.0,
+      "drive_on": "depth",
+      "conn_side": "both",
+      "conn_role": "both",
+      "copy": 1,
+      "seam_gender": "female+male"
+     },
+     "item": {
+      "name": "F-02",
+      "width": 20.0,
+      "depth": 12.0,
+      "length": 48.0,
+      "gauge": "24",
+      "gauge_table": "GALVANIZED",
+      "material": "galvanized",
+      "seam": "pittsburgh",
+      "qty": 1,
+      "construction": "two_L",
+      "end_a": "s_and_drive",
+      "end_b": "s_and_drive"
+     },
+     "seam_kinds": [
+      "pocket",
+      "tab"
+     ]
+    }
+   ],
+   "warnings": [
+    "unverified shop standard: seams.pittsburgh (Pittsburgh lock)",
+    "unverified shop standard: ends.s_and_drive (Slip & Drive)",
+    "unverified shop standard: ends.s_and_drive (Slip & Drive)",
+    "bend_model='none': girth is outside dimensions, no bend deduction applied. Patterns will run long by ~4x(2r - BA)."
+   ]
+  },
+  {
+   "name": "F-03",
+   "blanks": [
+    {
+     "name": "F-03 #1 L-PIECE 1",
+     "closed": true,
+     "outline": [
+      {
+       "t": "L",
+       "a": [
+        0.0,
+        1.3929491924311228
+       ],
+       "b": [
+        1.0,
+        1.125
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        1.0,
+        1.125
+       ],
+       "b": [
+        1.0113248654051872,
+        0.5
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        1.0113248654051872,
+        0.5
+       ],
+       "b": [
+        1.3,
+        0.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        1.3,
+        0.0
+       ],
+       "b": [
+        10.86602540378444,
+        0.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        10.86602540378444,
+        0.0
+       ],
+       "b": [
+        11.0,
+        0.5
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        11.0,
+        0.5
+       ],
+       "b": [
+        11.13397459621556,
+        0.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        11.13397459621556,
+        0.0
+       ],
+       "b": [
+        16.7,
+        0.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        16.7,
+        0.0
+       ],
+       "b": [
+        16.988675134594814,
+        0.5
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        16.988675134594814,
+        0.5
+       ],
+       "b": [
+        17.0,
+        1.125
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        17.0,
+        1.125
+       ],
+       "b": [
+        17.25,
+        1.1919872981077806
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        17.25,
+        1.1919872981077806
+       ],
+       "b": [
+        17.25,
+        23.80801270189222
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        17.25,
+        23.80801270189222
+       ],
+       "b": [
+        17.0,
+        23.875
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        17.0,
+        23.875
+       ],
+       "b": [
+        16.988675134594814,
+        24.5
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        16.988675134594814,
+        24.5
+       ],
+       "b": [
+        16.7,
+        25.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        16.7,
+        25.0
+       ],
+       "b": [
+        11.13397459621556,
+        25.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        11.13397459621556,
+        25.0
+       ],
+       "b": [
+        11.0,
+        24.5
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        11.0,
+        24.5
+       ],
+       "b": [
+        10.86602540378444,
+        25.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        10.86602540378444,
+        25.0
+       ],
+       "b": [
+        1.3,
+        25.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        1.3,
+        25.0
+       ],
+       "b": [
+        1.0113248654051872,
+        24.5
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        1.0113248654051872,
+        24.5
+       ],
+       "b": [
+        1.0,
+        23.875
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        1.0,
+        23.875
+       ],
+       "b": [
+        0.0,
+        23.60705080756888
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        0.0,
+        23.60705080756888
+       ],
+       "b": [
+        0.0,
+        1.3929491924311228
+       ]
+      }
+     ],
+     "bend_lines": [
+      [
+       11.0,
+       0.5,
+       11.0,
+       24.5
+      ]
+     ],
+     "meta": {
+      "girth": 17.25,
+      "height": 25.0,
+      "drive_on": "depth",
+      "conn_side": "both",
+      "conn_role": "both",
+      "copy": 1,
+      "seam_gender": "female+male"
+     },
+     "item": {
+      "name": "F-03",
+      "width": 10.0,
+      "depth": 6.0,
+      "length": 24.0,
+      "gauge": "22",
+      "gauge_table": "GALVANIZED",
+      "material": "galvanized",
+      "seam": "pittsburgh",
+      "qty": 1,
+      "construction": "two_L",
+      "end_a": "s_and_drive",
+      "end_b": "s_and_drive"
+     },
+     "seam_kinds": [
+      "pocket",
+      "tab"
+     ]
+    },
+    {
+     "name": "F-03 #1 L-PIECE 2",
+     "closed": true,
+     "outline": [
+      {
+       "t": "L",
+       "a": [
+        0.0,
+        1.3929491924311228
+       ],
+       "b": [
+        1.0,
+        1.125
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        1.0,
+        1.125
+       ],
+       "b": [
+        1.0113248654051872,
+        0.5
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        1.0113248654051872,
+        0.5
+       ],
+       "b": [
+        1.3,
+        0.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        1.3,
+        0.0
+       ],
+       "b": [
+        10.86602540378444,
+        0.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        10.86602540378444,
+        0.0
+       ],
+       "b": [
+        11.0,
+        0.5
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        11.0,
+        0.5
+       ],
+       "b": [
+        11.13397459621556,
+        0.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        11.13397459621556,
+        0.0
+       ],
+       "b": [
+        16.7,
+        0.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        16.7,
+        0.0
+       ],
+       "b": [
+        16.988675134594814,
+        0.5
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        16.988675134594814,
+        0.5
+       ],
+       "b": [
+        17.0,
+        1.125
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        17.0,
+        1.125
+       ],
+       "b": [
+        17.25,
+        1.1919872981077806
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        17.25,
+        1.1919872981077806
+       ],
+       "b": [
+        17.25,
+        23.80801270189222
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        17.25,
+        23.80801270189222
+       ],
+       "b": [
+        17.0,
+        23.875
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        17.0,
+        23.875
+       ],
+       "b": [
+        16.988675134594814,
+        24.5
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        16.988675134594814,
+        24.5
+       ],
+       "b": [
+        16.7,
+        25.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        16.7,
+        25.0
+       ],
+       "b": [
+        11.13397459621556,
+        25.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        11.13397459621556,
+        25.0
+       ],
+       "b": [
+        11.0,
+        24.5
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        11.0,
+        24.5
+       ],
+       "b": [
+        10.86602540378444,
+        25.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        10.86602540378444,
+        25.0
+       ],
+       "b": [
+        1.3,
+        25.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        1.3,
+        25.0
+       ],
+       "b": [
+        1.0113248654051872,
+        24.5
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        1.0113248654051872,
+        24.5
+       ],
+       "b": [
+        1.0,
+        23.875
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        1.0,
+        23.875
+       ],
+       "b": [
+        0.0,
+        23.60705080756888
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        0.0,
+        23.60705080756888
+       ],
+       "b": [
+        0.0,
+        1.3929491924311228
+       ]
+      }
+     ],
+     "bend_lines": [
+      [
+       11.0,
+       0.5,
+       11.0,
+       24.5
+      ]
+     ],
+     "meta": {
+      "girth": 17.25,
+      "height": 25.0,
+      "drive_on": "depth",
+      "conn_side": "both",
+      "conn_role": "both",
+      "copy": 1,
+      "seam_gender": "female+male"
+     },
+     "item": {
+      "name": "F-03",
+      "width": 10.0,
+      "depth": 6.0,
+      "length": 24.0,
+      "gauge": "22",
+      "gauge_table": "GALVANIZED",
+      "material": "galvanized",
+      "seam": "pittsburgh",
+      "qty": 1,
+      "construction": "two_L",
+      "end_a": "s_and_drive",
+      "end_b": "s_and_drive"
+     },
+     "seam_kinds": [
+      "pocket",
+      "tab"
+     ]
+    }
+   ],
+   "warnings": [
+    "unverified shop standard: seams.pittsburgh (Pittsburgh lock)",
+    "unverified shop standard: ends.s_and_drive (Slip & Drive)",
+    "unverified shop standard: ends.s_and_drive (Slip & Drive)",
+    "bend_model='none': girth is outside dimensions, no bend deduction applied. Patterns will run long by ~4x(2r - BA)."
+   ]
+  }
+ ],
+ "run": {
+  "notes": [
+   "F-01: 1 blank(s), blank 30 x 40",
+   "F-02: 2 blank(s), 20\" x 12\" x 48\" long, 24 ga",
+   "WARNING: unverified shop standard: seams.pittsburgh (Pittsburgh lock)",
+   "WARNING: unverified shop standard: ends.s_and_drive (Slip & Drive)",
+   "WARNING: unverified shop standard: ends.s_and_drive (Slip & Drive)",
+   "WARNING: bend_model='none': girth is outside dimensions, no bend deduction applied. Patterns will run long by ~4x(2r - BA).",
+   "F-03: 2 blank(s), 10\" x 6\" x 24\" long, 22 ga",
+   "WARNING: unverified shop standard: seams.pittsburgh (Pittsburgh lock)",
+   "WARNING: unverified shop standard: ends.s_and_drive (Slip & Drive)",
+   "WARNING: unverified shop standard: ends.s_and_drive (Slip & Drive)",
+   "WARNING: bend_model='none': girth is outside dimensions, no bend deduction applied. Patterns will run long by ~4x(2r - BA).",
+   "filler BAD: not built - BAD: fitting type 'no_such_fitting' is not built yet - it shows in the takeoff but no cut program can be made for it",
+   "filler parts nested into scrap: 46 x PLATE 4, 3 x TAB (no sheet made longer)",
+   "one gauge and one material per sheet, each program at its own feed - 24 ga galvanized: sheet 1; 22 ga galvanized: sheet 2",
+   "metal weight: 49.4 lb (blanks, w/ allowances)"
+  ],
+  "item_errors": [],
+  "gauge": "24",
+  "material": "galvanized",
+  "coil_width": 60.0,
+  "pieces": [
+   "F-01 #1 BLANK",
+   "F-02 #1 L-PIECE 1",
+   "F-02 #1 L-PIECE 2",
+   "F-03 #1 L-PIECE 1",
+   "F-03 #1 L-PIECE 2",
+   "FILLER PLATE 4 #1 BLANK",
+   "FILLER PLATE 4 #2 BLANK",
+   "FILLER PLATE 4 #3 BLANK",
+   "FILLER PLATE 4 #4 BLANK",
+   "FILLER PLATE 4 #5 BLANK",
+   "FILLER PLATE 4 #6 BLANK",
+   "FILLER PLATE 4 #7 BLANK",
+   "FILLER PLATE 4 #8 BLANK",
+   "FILLER PLATE 4 #9 BLANK",
+   "FILLER PLATE 4 #10 BLANK",
+   "FILLER PLATE 4 #11 BLANK",
+   "FILLER PLATE 4 #12 BLANK",
+   "FILLER PLATE 4 #13 BLANK",
+   "FILLER PLATE 4 #14 BLANK",
+   "FILLER PLATE 4 #15 BLANK",
+   "FILLER PLATE 4 #16 BLANK",
+   "FILLER PLATE 4 #17 BLANK",
+   "FILLER PLATE 4 #18 BLANK",
+   "FILLER PLATE 4 #19 BLANK",
+   "FILLER PLATE 4 #20 BLANK",
+   "FILLER PLATE 4 #21 BLANK",
+   "FILLER PLATE 4 #22 BLANK",
+   "FILLER PLATE 4 #23 BLANK",
+   "FILLER PLATE 4 #24 BLANK",
+   "FILLER PLATE 4 #25 BLANK",
+   "FILLER PLATE 4 #26 BLANK",
+   "FILLER PLATE 4 #27 BLANK",
+   "FILLER PLATE 4 #28 BLANK",
+   "FILLER PLATE 4 #29 BLANK",
+   "FILLER PLATE 4 #30 BLANK",
+   "FILLER PLATE 4 #31 BLANK",
+   "FILLER PLATE 4 #32 BLANK",
+   "FILLER PLATE 4 #33 BLANK",
+   "FILLER PLATE 4 #34 BLANK",
+   "FILLER PLATE 4 #35 BLANK",
+   "FILLER PLATE 4 #36 BLANK",
+   "FILLER PLATE 4 #37 BLANK",
+   "FILLER PLATE 4 #38 BLANK",
+   "FILLER PLATE 4 #39 BLANK",
+   "FILLER PLATE 4 #40 BLANK",
+   "FILLER PLATE 4 #41 BLANK",
+   "FILLER PLATE 4 #42 BLANK",
+   "FILLER PLATE 4 #43 BLANK",
+   "FILLER PLATE 4 #44 BLANK",
+   "FILLER PLATE 4 #45 BLANK",
+   "FILLER PLATE 4 #46 BLANK",
+   "FILLER TAB #1 BLANK",
+   "FILLER TAB #2 BLANK",
+   "FILLER TAB #3 BLANK"
+  ],
+  "report": "sheet 1: 43 piece(s), 97.25\" of coil, 87% utilisation\nsheet 2: 11 piece(s), 17.50\" of coil, 92% utilisation",
+  "sheets": [
+   {
+    "stock": [
+     "galvanized",
+     "24"
+    ],
+    "separation_x": 97.25,
+    "coil_edge_seps": [],
+    "coil_height": null,
+    "remnant": null,
+    "placements": [
+     [
+      "F-02 #1 L-PIECE 1",
+      0.125,
+      0.125,
+      0,
+      0
+     ],
+     [
+      "F-02 #1 L-PIECE 2",
+      33.625,
+      0.125,
+      0,
+      0
+     ],
+     [
+      "FILLER PLATE 4 #37 BLANK",
+      72.25,
+      12.75,
+      0,
+      0
+     ],
+     [
+      "F-01 #1 BLANK",
+      67.125,
+      0.125,
+      90,
+      0
+     ],
+     [
+      "FILLER PLATE 4 #1 BLANK",
+      0.25,
+      49.75,
+      0,
+      0
+     ],
+     [
+      "FILLER PLATE 4 #2 BLANK",
+      0.25,
+      54.25,
+      0,
+      0
+     ],
+     [
+      "FILLER PLATE 4 #3 BLANK",
+      4.75,
+      49.75,
+      0,
+      0
+     ],
+     [
+      "FILLER PLATE 4 #4 BLANK",
+      4.75,
+      54.25,
+      0,
+      0
+     ],
+     [
+      "FILLER PLATE 4 #5 BLANK",
+      9.25,
+      49.75,
+      0,
+      0
+     ],
+     [
+      "FILLER PLATE 4 #6 BLANK",
+      9.25,
+      54.25,
+      0,
+      0
+     ],
+     [
+      "FILLER PLATE 4 #7 BLANK",
+      13.75,
+      49.75,
+      0,
+      0
+     ],
+     [
+      "FILLER PLATE 4 #8 BLANK",
+      13.75,
+      54.25,
+      0,
+      0
+     ],
+     [
+      "FILLER PLATE 4 #9 BLANK",
+      18.25,
+      49.75,
+      0,
+      0
+     ],
+     [
+      "FILLER PLATE 4 #10 BLANK",
+      18.25,
+      54.25,
+      0,
+      0
+     ],
+     [
+      "FILLER PLATE 4 #11 BLANK",
+      22.75,
+      49.75,
+      0,
+      0
+     ],
+     [
+      "FILLER PLATE 4 #12 BLANK",
+      22.75,
+      54.25,
+      0,
+      0
+     ],
+     [
+      "FILLER PLATE 4 #13 BLANK",
+      27.25,
+      49.75,
+      0,
+      0
+     ],
+     [
+      "FILLER PLATE 4 #14 BLANK",
+      27.25,
+      54.25,
+      0,
+      0
+     ],
+     [
+      "FILLER PLATE 4 #15 BLANK",
+      31.75,
+      49.75,
+      0,
+      0
+     ],
+     [
+      "FILLER PLATE 4 #16 BLANK",
+      31.75,
+      54.25,
+      0,
+      0
+     ],
+     [
+      "FILLER PLATE 4 #17 BLANK",
+      36.25,
+      49.75,
+      0,
+      0
+     ],
+     [
+      "FILLER PLATE 4 #18 BLANK",
+      36.25,
+      54.25,
+      0,
+      0
+     ],
+     [
+      "FILLER PLATE 4 #19 BLANK",
+      40.75,
+      49.75,
+      0,
+      0
+     ],
+     [
+      "FILLER PLATE 4 #20 BLANK",
+      40.75,
+      54.25,
+      0,
+      0
+     ],
+     [
+      "FILLER PLATE 4 #21 BLANK",
+      45.25,
+      49.75,
+      0,
+      0
+     ],
+     [
+      "FILLER PLATE 4 #22 BLANK",
+      45.25,
+      54.25,
+      0,
+      0
+     ],
+     [
+      "FILLER PLATE 4 #23 BLANK",
+      49.75,
+      49.75,
+      0,
+      0
+     ],
+     [
+      "FILLER PLATE 4 #24 BLANK",
+      49.75,
+      54.25,
+      0,
+      0
+     ],
+     [
+      "FILLER PLATE 4 #25 BLANK",
+      54.25,
+      49.75,
+      0,
+      0
+     ],
+     [
+      "FILLER PLATE 4 #26 BLANK",
+      54.25,
+      54.25,
+      0,
+      0
+     ],
+     [
+      "FILLER PLATE 4 #27 BLANK",
+      58.75,
+      49.75,
+      0,
+      0
+     ],
+     [
+      "FILLER PLATE 4 #28 BLANK",
+      58.75,
+      54.25,
+      0,
+      0
+     ],
+     [
+      "FILLER PLATE 4 #29 BLANK",
+      63.25,
+      49.75,
+      0,
+      0
+     ],
+     [
+      "FILLER PLATE 4 #30 BLANK",
+      63.25,
+      54.25,
+      0,
+      0
+     ],
+     [
+      "FILLER PLATE 4 #31 BLANK",
+      67.25,
+      40.75,
+      0,
+      0
+     ],
+     [
+      "FILLER PLATE 4 #32 BLANK",
+      67.25,
+      45.25,
+      0,
+      0
+     ],
+     [
+      "FILLER PLATE 4 #33 BLANK",
+      67.75,
+      49.75,
+      0,
+      0
+     ],
+     [
+      "FILLER PLATE 4 #34 BLANK",
+      67.75,
+      54.25,
+      0,
+      0
+     ],
+     [
+      "FILLER PLATE 4 #35 BLANK",
+      71.75,
+      40.75,
+      0,
+      0
+     ],
+     [
+      "FILLER PLATE 4 #36 BLANK",
+      71.75,
+      45.25,
+      0,
+      0
+     ],
+     [
+      "FILLER PLATE 4 #38 BLANK",
+      72.25,
+      49.75,
+      0,
+      0
+     ],
+     [
+      "FILLER PLATE 4 #39 BLANK",
+      72.25,
+      54.25,
+      0,
+      0
+     ],
+     [
+      "FILLER PLATE 4 #40 BLANK",
+      76.25,
+      40.75,
+      0,
+      0
+     ]
+    ]
+   },
+   {
+    "stock": [
+     "galvanized",
+     "22"
+    ],
+    "separation_x": 17.5,
+    "coil_edge_seps": [],
+    "coil_height": null,
+    "remnant": null,
+    "placements": [
+     [
+      "F-03 #1 L-PIECE 1",
+      0.125,
+      0.125,
+      0,
+      0
+     ],
+     [
+      "F-03 #1 L-PIECE 2",
+      0.125,
+      25.375,
+      0,
+      0
+     ],
+     [
+      "FILLER PLATE 4 #41 BLANK",
+      0.25,
+      50.75,
+      0,
+      0
+     ],
+     [
+      "FILLER PLATE 4 #42 BLANK",
+      0.25,
+      55.25,
+      0,
+      0
+     ],
+     [
+      "FILLER PLATE 4 #43 BLANK",
+      4.75,
+      50.75,
+      0,
+      0
+     ],
+     [
+      "FILLER PLATE 4 #44 BLANK",
+      4.75,
+      55.25,
+      0,
+      0
+     ],
+     [
+      "FILLER PLATE 4 #45 BLANK",
+      9.25,
+      50.75,
+      0,
+      0
+     ],
+     [
+      "FILLER PLATE 4 #46 BLANK",
+      9.25,
+      55.25,
+      0,
+      0
+     ],
+     [
+      "FILLER TAB #1 BLANK",
+      13.75,
+      50.75,
+      0,
+      0
+     ],
+     [
+      "FILLER TAB #2 BLANK",
+      13.75,
+      53.25,
+      0,
+      0
+     ],
+     [
+      "FILLER TAB #3 BLANK",
+      13.75,
+      55.75,
+      0,
+      0
+     ]
+    ]
+   }
+  ],
+  "programs": [
+   [
+    "FL-1-001-24GA.cnc",
+    "G90\nG70\nF250\nG00X0.125Y1.518\nM03\nG01X0.125Y47.732\nG01X1.125Y48.000\nG01X1.136Y48.625\nG01X1.425Y49.125\nG01X20.991Y49.125\nG01X21.125Y48.625\nG01X21.259Y49.125\nG01X32.825Y49.125\nG01X33.114Y48.625\nG01X33.125Y48.000\nG01X33.375Y47.933\nG01X33.375Y1.317\nG01X33.125Y1.250\nG01X33.114Y0.625\nG01X32.825Y0.125\nG01X21.259Y0.125\nG01X21.125Y0.625\nG01X20.991Y0.125\nG01X1.425Y0.125\nG01X1.136Y0.625\nG01X1.125Y1.250\nG01X0.125Y1.518\nM05\nG00X33.625Y1.518\nM03\nG01X33.625Y47.732\nG01X34.625Y48.000\nG01X34.636Y48.625\nG01X34.925Y49.125\nG01X54.491Y49.125\nG01X54.625Y48.625\nG01X54.759Y49.125\nG01X66.325Y49.125\nG01X66.614Y48.625\nG01X66.625Y48.000\nG01X66.875Y47.933\nG01X66.875Y1.317\nG01X66.625Y1.250\nG01X66.614Y0.625\nG01X66.325Y0.125\nG01X54.759Y0.125\nG01X54.625Y0.625\nG01X54.491Y0.125\nG01X34.925Y0.125\nG01X34.636Y0.625\nG01X34.625Y1.250\nG01X33.625Y1.518\nM05\nG00X72.250Y12.750\nM03\nG01X72.250Y16.750\nG01X76.250Y16.750\nG01X76.250Y12.750\nG01X72.250Y12.750\nM05\nG00X77.125Y21.125\nM03\nG03I0.000J-6.000\nM05\nG00X97.125Y0.125\nM03\nG01X67.125Y0.125\nG01X67.125Y40.125\nG01X97.125Y40.125\nG01X97.125Y0.125\nM05\nG00X0.250Y49.750\nM03\nG01X0.250Y53.750\nG01X4.250Y53.750\nG01X4.250Y49.750\nG01X0.250Y49.750\nM05\nG00X0.250Y54.250\nM03\nG01X0.250Y58.250\nG01X4.250Y58.250\nG01X4.250Y54.250\nG01X0.250Y54.250\nM05\nG00X4.750Y49.750\nM03\nG01X4.750Y53.750\nG01X8.750Y53.750\nG01X8.750Y49.750\nG01X4.750Y49.750\nM05\nG00X4.750Y54.250\nM03\nG01X4.750Y58.250\nG01X8.750Y58.250\nG01X8.750Y54.250\nG01X4.750Y54.250\nM05\nG00X9.250Y49.750\nM03\nG01X9.250Y53.750\nG01X13.250Y53.750\nG01X13.250Y49.750\nG01X9.250Y49.750\nM05\nG00X9.250Y54.250\nM03\nG01X9.250Y58.250\nG01X13.250Y58.250\nG01X13.250Y54.250\nG01X9.250Y54.250\nM05\nG00X13.750Y49.750\nM03\nG01X13.750Y53.750\nG01X17.750Y53.750\nG01X17.750Y49.750\nG01X13.750Y49.750\nM05\nG00X13.750Y54.250\nM03\nG01X13.750Y58.250\nG01X17.750Y58.250\nG01X17.750Y54.250\nG01X13.750Y54.250\nM05\nG00X18.250Y49.750\nM03\nG01X18.250Y53.750\nG01X22.250Y53.750\nG01X22.250Y49.750\nG01X18.250Y49.750\nM05\nG00X18.250Y54.250\nM03\nG01X18.250Y58.250\nG01X22.250Y58.250\nG01X22.250Y54.250\nG01X18.250Y54.250\nM05\nG00X22.750Y49.750\nM03\nG01X22.750Y53.750\nG01X26.750Y53.750\nG01X26.750Y49.750\nG01X22.750Y49.750\nM05\nG00X22.750Y54.250\nM03\nG01X22.750Y58.250\nG01X26.750Y58.250\nG01X26.750Y54.250\nG01X22.750Y54.250\nM05\nG00X27.250Y49.750\nM03\nG01X27.250Y53.750\nG01X31.250Y53.750\nG01X31.250Y49.750\nG01X27.250Y49.750\nM05\nG00X27.250Y54.250\nM03\nG01X27.250Y58.250\nG01X31.250Y58.250\nG01X31.250Y54.250\nG01X27.250Y54.250\nM05\nG00X31.750Y49.750\nM03\nG01X31.750Y53.750\nG01X35.750Y53.750\nG01X35.750Y49.750\nG01X31.750Y49.750\nM05\nG00X31.750Y54.250\nM03\nG01X31.750Y58.250\nG01X35.750Y58.250\nG01X35.750Y54.250\nG01X31.750Y54.250\nM05\nG00X36.250Y49.750\nM03\nG01X36.250Y53.750\nG01X40.250Y53.750\nG01X40.250Y49.750\nG01X36.250Y49.750\nM05\nG00X36.250Y54.250\nM03\nG01X36.250Y58.250\nG01X40.250Y58.250\nG01X40.250Y54.250\nG01X36.250Y54.250\nM05\nG00X40.750Y49.750\nM03\nG01X40.750Y53.750\nG01X44.750Y53.750\nG01X44.750Y49.750\nG01X40.750Y49.750\nM05\nG00X40.750Y54.250\nM03\nG01X40.750Y58.250\nG01X44.750Y58.250\nG01X44.750Y54.250\nG01X40.750Y54.250\nM05\nG00X45.250Y49.750\nM03\nG01X45.250Y53.750\nG01X49.250Y53.750\nG01X49.250Y49.750\nG01X45.250Y49.750\nM05\nG00X45.250Y54.250\nM03\nG01X45.250Y58.250\nG01X49.250Y58.250\nG01X49.250Y54.250\nG01X45.250Y54.250\nM05\nG00X49.750Y49.750\nM03\nG01X49.750Y53.750\nG01X53.750Y53.750\nG01X53.750Y49.750\nG01X49.750Y49.750\nM05\nG00X49.750Y54.250\nM03\nG01X49.750Y58.250\nG01X53.750Y58.250\nG01X53.750Y54.250\nG01X49.750Y54.250\nM05\nG00X54.250Y49.750\nM03\nG01X54.250Y53.750\nG01X58.250Y53.750\nG01X58.250Y49.750\nG01X54.250Y49.750\nM05\nG00X54.250Y54.250\nM03\nG01X54.250Y58.250\nG01X58.250Y58.250\nG01X58.250Y54.250\nG01X54.250Y54.250\nM05\nG00X58.750Y49.750\nM03\nG01X58.750Y53.750\nG01X62.750Y53.750\nG01X62.750Y49.750\nG01X58.750Y49.750\nM05\nG00X58.750Y54.250\nM03\nG01X58.750Y58.250\nG01X62.750Y58.250\nG01X62.750Y54.250\nG01X58.750Y54.250\nM05\nG00X63.250Y49.750\nM03\nG01X63.250Y53.750\nG01X67.250Y53.750\nG01X67.250Y49.750\nG01X63.250Y49.750\nM05\nG00X63.250Y54.250\nM03\nG01X63.250Y58.250\nG01X67.250Y58.250\nG01X67.250Y54.250\nG01X63.250Y54.250\nM05\nG00X67.250Y40.750\nM03\nG01X67.250Y44.750\nG01X71.250Y44.750\nG01X71.250Y40.750\nG01X67.250Y40.750\nM05\nG00X67.250Y45.250\nM03\nG01X67.250Y49.250\nG01X71.250Y49.250\nG01X71.250Y45.250\nG01X67.250Y45.250\nM05\nG00X67.750Y49.750\nM03\nG01X67.750Y53.750\nG01X71.750Y53.750\nG01X71.750Y49.750\nG01X67.750Y49.750\nM05\nG00X67.750Y54.250\nM03\nG01X67.750Y58.250\nG01X71.750Y58.250\nG01X71.750Y54.250\nG01X67.750Y54.250\nM05\nG00X71.750Y40.750\nM03\nG01X71.750Y44.750\nG01X75.750Y44.750\nG01X75.750Y40.750\nG01X71.750Y40.750\nM05\nG00X71.750Y45.250\nM03\nG01X71.750Y49.250\nG01X75.750Y49.250\nG01X75.750Y45.250\nG01X71.750Y45.250\nM05\nG00X72.250Y49.750\nM03\nG01X72.250Y53.750\nG01X76.250Y53.750\nG01X76.250Y49.750\nG01X72.250Y49.750\nM05\nG00X72.250Y54.250\nM03\nG01X72.250Y58.250\nG01X76.250Y58.250\nG01X76.250Y54.250\nG01X72.250Y54.250\nM05\nG00X76.250Y40.750\nM03\nG01X76.250Y44.750\nG01X80.250Y44.750\nG01X80.250Y40.750\nG01X76.250Y40.750\nM05\nG00X97.250Y0.000\nM03\nG01X97.250Y60.000\nM05\nG00X120.000Y0.000\nM30\n"
+   ],
+   [
+    "FL-1-002-22GA.cnc",
+    "G90\nG70\nF200\nG00X0.125Y1.518\nM03\nG01X0.125Y23.732\nG01X1.125Y24.000\nG01X1.136Y24.625\nG01X1.425Y25.125\nG01X10.991Y25.125\nG01X11.125Y24.625\nG01X11.259Y25.125\nG01X16.825Y25.125\nG01X17.114Y24.625\nG01X17.125Y24.000\nG01X17.375Y23.933\nG01X17.375Y1.317\nG01X17.125Y1.250\nG01X17.114Y0.625\nG01X16.825Y0.125\nG01X11.259Y0.125\nG01X11.125Y0.625\nG01X10.991Y0.125\nG01X1.425Y0.125\nG01X1.136Y0.625\nG01X1.125Y1.250\nG01X0.125Y1.518\nM05\nG00X0.125Y26.768\nM03\nG01X0.125Y48.982\nG01X1.125Y49.250\nG01X1.136Y49.875\nG01X1.425Y50.375\nG01X10.991Y50.375\nG01X11.125Y49.875\nG01X11.259Y50.375\nG01X16.825Y50.375\nG01X17.114Y49.875\nG01X17.125Y49.250\nG01X17.375Y49.183\nG01X17.375Y26.567\nG01X17.125Y26.500\nG01X17.114Y25.875\nG01X16.825Y25.375\nG01X11.259Y25.375\nG01X11.125Y25.875\nG01X10.991Y25.375\nG01X1.425Y25.375\nG01X1.136Y25.875\nG01X1.125Y26.500\nG01X0.125Y26.768\nM05\nG00X0.250Y50.750\nM03\nG01X0.250Y54.750\nG01X4.250Y54.750\nG01X4.250Y50.750\nG01X0.250Y50.750\nM05\nG00X0.250Y55.250\nM03\nG01X0.250Y59.250\nG01X4.250Y59.250\nG01X4.250Y55.250\nG01X0.250Y55.250\nM05\nG00X4.750Y50.750\nM03\nG01X4.750Y54.750\nG01X8.750Y54.750\nG01X8.750Y50.750\nG01X4.750Y50.750\nM05\nG00X4.750Y55.250\nM03\nG01X4.750Y59.250\nG01X8.750Y59.250\nG01X8.750Y55.250\nG01X4.750Y55.250\nM05\nG00X9.250Y50.750\nM03\nG01X9.250Y54.750\nG01X13.250Y54.750\nG01X13.250Y50.750\nG01X9.250Y50.750\nM05\nG00X9.250Y55.250\nM03\nG01X9.250Y59.250\nG01X13.250Y59.250\nG01X13.250Y55.250\nG01X9.250Y55.250\nM05\nG00X13.750Y50.750\nM03\nG01X13.750Y52.750\nG01X16.750Y52.750\nG01X16.750Y50.750\nG01X13.750Y50.750\nM05\nG00X13.750Y53.250\nM03\nG01X13.750Y55.250\nG01X16.750Y55.250\nG01X16.750Y53.250\nG01X13.750Y53.250\nM05\nG00X13.750Y55.750\nM03\nG01X13.750Y57.750\nG01X16.750Y57.750\nG01X16.750Y55.750\nG01X13.750Y55.750\nM05\nG00X17.500Y0.000\nM03\nG01X17.500Y60.000\nM05\nG00X120.000Y0.000\nM30\n"
+   ]
+  ],
+  "post_notes": [],
+  "dxfs": [
+   "0\nSECTION\n2\nHEADER\n9\n$ACADVER\n1\nAC1009\n9\n$INSUNITS\n70\n1\n9\n$MEASUREMENT\n70\n0\n9\n$EXTMIN\n10\n0.125000\n20\n0.125000\n30\n0.0\n9\n$EXTMAX\n10\n97.125000\n20\n58.250000\n30\n0.0\n0\nENDSEC\n0\nSECTION\n2\nTABLES\n0\nTABLE\n2\nLAYER\n70\n6\n0\nLAYER\n2\nOUTER_PROFILES\n70\n0\n62\n7\n6\nCONTINUOUS\n0\nLAYER\n2\nINTERIOR_PROFILES\n70\n0\n62\n1\n6\nCONTINUOUS\n0\nLAYER\n2\nBEND_UP\n70\n0\n62\n3\n6\nCONTINUOUS\n0\nLAYER\n2\nBEND_DOWN\n70\n0\n62\n5\n6\nCONTINUOUS\n0\nLAYER\n2\nETCH\n70\n0\n62\n6\n6\nCONTINUOUS\n0\nLAYER\n2\nTEXT\n70\n0\n62\n2\n6\nCONTINUOUS\n0\nENDTAB\n0\nENDSEC\n0\nSECTION\n2\nENTITIES\n0\nLINE\n8\nOUTER_PROFILES\n10\n0.125000\n20\n1.517949\n30\n0.0\n11\n0.125000\n21\n47.732051\n31\n0.0\n0\nLINE\n8\nOUTER_PROFILES\n10\n0.125000\n20\n47.732051\n30\n0.0\n11\n1.125000\n21\n48.000000\n31\n0.0\n0\nLINE\n8\nOUTER_PROFILES\n10\n1.125000\n20\n48.000000\n30\n0.0\n11\n1.136325\n21\n48.625000\n31\n0.0\n0\nLINE\n8\nOUTER_PROFILES\n10\n1.136325\n20\n48.625000\n30\n0.0\n11\n1.425000\n21\n49.125000\n31\n0.0\n0\nLINE\n8\nOUTER_PROFILES\n10\n1.425000\n20\n49.125000\n30\n0.0\n11\n20.991025\n21\n49.125000\n31\n0.0\n0\nLINE\n8\nOUTER_PROFILES\n10\n20.991025\n20\n49.125000\n30\n0.0\n11\n21.125000\n21\n48.625000\n31\n0.0\n0\nLINE\n8\nOUTER_PROFILES\n10\n21.125000\n20\n48.625000\n30\n0.0\n11\n21.258975\n21\n49.125000\n31\n0.0\n0\nLINE\n8\nOUTER_PROFILES\n10\n21.258975\n20\n49.125000\n30\n0.0\n11\n32.825000\n21\n49.125000\n31\n0.0\n0\nLINE\n8\nOUTER_PROFILES\n10\n32.825000\n20\n49.125000\n30\n0.0\n11\n33.113675\n21\n48.625000\n31\n0.0\n0\nLINE\n8\nOUTER_PROFILES\n10\n33.113675\n20\n48.625000\n30\n0.0\n11\n33.125000\n21\n48.000000\n31\n0.0\n0\nLINE\n8\nOUTER_PROFILES\n10\n33.125000\n20\n48.000000\n30\n0.0\n11\n33.375000\n21\n47.933013\n31\n0.0\n0\nLINE\n8\nOUTER_PROFILES\n10\n33.375000\n20\n47.933013\n30\n0.0\n11\n33.375000\n21\n1.316987\n31\n0.0\n0\nLINE\n8\nOUTER_PROFILES\n10\n33.375000\n20\n1.316987\n30\n0.0\n11\n33.125000\n21\n1.250000\n31\n0.0\n0\nLINE\n8\nOUTER_PROFILES\n10\n33.125000\n20\n1.250000\n30\n0.0\n11\n33.113675\n21\n0.625000\n31\n0.0\n0\nLINE\n8\nOUTER_PROFILES\n10\n33.113675\n20\n0.625000\n30\n0.0\n11\n32.825000\n21\n0.125000\n31\n0.0\n0\nLINE\n8\nOUTER_PROFILES\n10\n32.825000\n20\n0.125000\n30\n0.0\n11\n21.258975\n21\n0.125000\n31\n0.0\n0\nLINE\n8\nOUTER_PROFILES\n10\n21.258975\n20\n0.125000\n30\n0.0\n11\n21.125000\n21\n0.625000\n31\n0.0\n0\nLINE\n8\nOUTER_PROFILES\n10\n21.125000\n20\n0.625000\n30\n0.0\n11\n20.991025\n21\n0.125000\n31\n0.0\n0\nLINE\n8\nOUTER_PROFILES\n10\n20.991025\n20\n0.125000\n30\n0.0\n11\n1.425000\n21\n0.125000\n31\n0.0\n0\nLINE\n8\nOUTER_PROFILES\n10\n1.425000\n20\n0.125000\n30\n0.0\n11\n1.136325\n21\n0.625000\n31\n0.0\n0\nLINE\n8\nOUTER_PROFILES\n10\n1.136325\n20\n0.625000\n30\n0.0\n11\n1.125000\n21\n1.250000\n31\n0.0\n0\nLINE\n8\nOUTER_PROFILES\n10\n1.125000\n20\n1.250000\n30\n0.0\n11\n0.125000\n21\n1.517949\n31\n0.0\n0\nLINE\n8\nBEND_UP\n10\n21.125000\n20\n0.625000\n30\n0.0\n11\n21.125000\n21\n48.625000\n31\n0.0\n0\nLINE\n8\nOUTER_PROFILES\n10\n33.625000\n20\n1.517949\n30\n0.0\n11\n33.625000\n21\n47.732051\n31\n0.0\n0\nLINE\n8\nOUTER_PROFILES\n10\n33.625000\n20\n47.732051\n30\n0.0\n11\n34.625000\n21\n48.000000\n31\n0.0\n0\nLINE\n8\nOUTER_PROFILES\n10\n34.625000\n20\n48.000000\n30\n0.0\n11\n34.636325\n21\n48.625000\n31\n0.0\n0\nLINE\n8\nOUTER_PROFILES\n10\n34.636325\n20\n48.625000\n30\n0.0\n11\n34.925000\n21\n49.125000\n31\n0.0\n0\nLINE\n8\nOUTER_PROFILES\n10\n34.925000\n20\n49.125000\n30\n0.0\n11\n54.491025\n21\n49.125000\n31\n0.0\n0\nLINE\n8\nOUTER_PROFILES\n10\n54.491025\n20\n49.125000\n30\n0.0\n11\n54.625000\n21\n48.625000\n31\n0.0\n0\nLINE\n8\nOUTER_PROFILES\n10\n54.625000\n20\n48.625000\n30\n0.0\n11\n54.758975\n21\n49.125000\n31\n0.0\n0\nLINE\n8\nOUTER_PROFILES\n10\n54.758975\n20\n49.125000\n30\n0.0\n11\n66.325000\n21\n49.125000\n31\n0.0\n0\nLINE\n8\nOUTER_PROFILES\n10\n66.325000\n20\n49.125000\n30\n0.0\n11\n66.613675\n21\n48.625000\n31\n0.0\n0\nLINE\n8\nOUTER_PROFILES\n10\n66.613675\n20\n48.625000\n30\n0.0\n11\n66.625000\n21\n48.000000\n31\n0.0\n0\nLINE\n8\nOUTER_PROFILES\n10\n66.625000\n20\n48.000000\n30\n0.0\n11\n66.875000\n21\n47.933013\n31\n0.0\n0\nLINE\n8\nOUTER_PROFILES\n10\n66.875000\n20\n47.933013\n30\n0.0\n11\n66.875000\n21\n1.316987\n31\n0.0\n0\nLINE\n8\nOUTER_PROFILES\n10\n66.875000\n20\n1.316987\n30\n0.0\n11\n66.625000\n21\n1.250000\n31\n0.0\n0\nLINE\n8\nOUTER_PROFILES\n10\n66.625000\n20\n1.250000\n30\n0.0\n11\n66.613675\n21\n0.625000\n31\n0.0\n0\nLINE\n8\nOUTER_PROFILES\n10\n66.613675\n20\n0.625000\n30\n0.0\n11\n66.325000\n21\n0.125000\n31\n0.0\n0\nLINE\n8\nOUTER_PROFILES\n10\n66.325000\n20\n0.125000\n30\n0.0\n11\n54.758975\n21\n0.125000\n31\n0.0\n0\nLINE\n8\nOUTER_PROFILES\n10\n54.758975\n20\n0.125000\n30\n0.0\n11\n54.625000\n21\n0.625000\n31\n0.0\n0\nLINE\n8\nOUTER_PROFILES\n10\n54.625000\n20\n0.625000\n30\n0.0\n11\n54.491025\n21\n0.125000\n31\n0.0\n0\nLINE\n8\nOUTER_PROFILES\n10\n54.491025\n20\n0.125000\n30\n0.0\n11\n34.925000\n21\n0.125000\n31\n0.0\n0\nLINE\n8\nOUTER_PROFILES\n10\n34.925000\n20\n0.125000\n30\n0.0\n11\n34.636325\n21\n0.625000\n31\n0.0\n0\nLINE\n8\nOUTER_PROFILES\n10\n34.636325\n20\n0.625000\n30\n0.0\n11\n34.625000\n21\n1.250000\n31\n0.0\n0\nLINE\n8\nOUTER_PROFILES\n10\n34.625000\n20\n1.250000\n30\n0.0\n11\n33.625000\n21\n1.517949\n31\n0.0\n0\nLINE\n8\nBEND_UP\n10\n54.625000\n20\n0.625000\n30\n0.0\n11\n54.625000\n21\n48.625000\n31\n0.0\n0\nLINE\n8\nOUTER_PROFILES\n10\n72.250000\n20\n12.750000\n30\n0.0\n11\n72.250000\n21\n16.750000\n31\n0.0\n0\nLINE\n8\nOUTER_PROFILES\n10\n72.250000\n20\n16.750000\n30\n0.0\n11\n76.250000\n21\n16.750000\n31\n0.0\n0\nLINE\n8\nOUTER_PROFILES\n10\n76.250000\n20\n16.750000\n30\n0.0\n11\n76.250000\n21\n12.750000\n31\n0.0\n0\nLINE\n8\nOUTER_PROFILES\n10\n76.250000\n20\n12.750000\n30\n0.0\n11\n72.250000\n21\n12.750000\n31\n0.0\n0\nCIRCLE\n8\nINTERIOR_PROFILES\n10\n77.125000\n20\n15.125000\n30\n0.0\n40\n6.000000\n0\nLINE\n8\nOUTER_PROFILES\n10\n97.125000\n20\n0.125000\n30\n0.0\n11\n67.125000\n21\n0.125000\n31\n0.0\n0\nLINE\n8\nOUTER_PROFILES\n10\n67.125000\n20\n0.125000\n30\n0.0\n11\n67.125000\n21\n40.125000\n31\n0.0\n0\nLINE\n8\nOUTER_PROFILES\n10\n67.125000\n20\n40.125000\n30\n0.0\n11\n97.125000\n21\n40.125000\n31\n0.0\n0\nLINE\n8\nOUTER_PROFILES\n10\n97.125000\n20\n40.125000\n30\n0.0\n11\n97.125000\n21\n0.125000\n31\n0.0\n0\nLINE\n8\nOUTER_PROFILES\n10\n0.250000\n20\n49.750000\n30\n0.0\n11\n0.250000\n21\n53.750000\n31\n0.0\n0\nLINE\n8\nOUTER_PROFILES\n10\n0.250000\n20\n53.750000\n30\n0.0\n11\n4.250000\n21\n53.750000\n31\n0.0\n0\nLINE\n8\nOUTER_PROFILES\n10\n4.250000\n20\n53.750000\n30\n0.0\n11\n4.250000\n21\n49.750000\n31\n0.0\n0\nLINE\n8\nOUTER_PROFILES\n10\n4.250000\n20\n49.750000\n30\n0.0\n11\n0.250000\n21\n49.750000\n31\n0.0\n0\nLINE\n8\nOUTER_PROFILES\n10\n0.250000\n20\n54.250000\n30\n0.0\n11\n0.250000\n21\n58.250000\n31\n0.0\n0\nLINE\n8\nOUTER_PROFILES\n10\n0.250000\n20\n58.250000\n30\n0.0\n11\n4.250000\n21\n58.250000\n31\n0.0\n0\nLINE\n8\nOUTER_PROFILES\n10\n4.250000\n20\n58.250000\n30\n0.0\n11\n4.250000\n21\n54.250000\n31\n0.0\n0\nLINE\n8\nOUTER_PROFILES\n10\n4.250000\n20\n54.250000\n30\n0.0\n11\n0.250000\n21\n54.250000\n31\n0.0\n0\nLINE\n8\nOUTER_PROFILES\n10\n4.750000\n20\n49.750000\n30\n0.0\n11\n4.750000\n21\n53.750000\n31\n0.0\n0\nLINE\n8\nOUTER_PROFILES\n10\n4.750000\n20\n53.750000\n30\n0.0\n11\n8.750000\n21\n53.750000\n31\n0.0\n0\nLINE\n8\nOUTER_PROFILES\n10\n8.750000\n20\n53.750000\n30\n0.0\n11\n8.750000\n21\n49.750000\n31\n0.0\n0\nLINE\n8\nOUTER_PROFILES\n10\n8.750000\n20\n49.750000\n30\n0.0\n11\n4.750000\n21\n49.750000\n31\n0.0\n0\nLINE\n8\nOUTER_PROFILES\n10\n4.750000\n20\n54.250000\n30\n0.0\n11\n4.750000\n21\n58.250000\n31\n0.0\n0\nLINE\n8\nOUTER_PROFILES\n10\n4.750000\n20\n58.250000\n30\n0.0\n11\n8.750000\n21\n58.250000\n31\n0.0\n0\nLINE\n8\nOUTER_PROFILES\n10\n8.750000\n20\n58.250000\n30\n0.0\n11\n8.750000\n21\n54.250000\n31\n0.0\n0\nLINE\n8\nOUTER_PROFILES\n10\n8.750000\n20\n54.250000\n30\n0.0\n11\n4.750000\n21\n54.250000\n31\n0.0\n0\nLINE\n8\nOUTER_PROFILES\n10\n9.250000\n20\n49.750000\n30\n0.0\n11\n9.250000\n21\n53.750000\n31\n0.0\n0\nLINE\n8\nOUTER_PROFILES\n10\n9.250000\n20\n53.750000\n30\n0.0\n11\n13.250000\n21\n53.750000\n31\n0.0\n0\nLINE\n8\nOUTER_PROFILES\n10\n13.250000\n20\n53.750000\n30\n0.0\n11\n13.250000\n21\n49.750000\n31\n0.0\n0\nLINE\n8\nOUTER_PROFILES\n10\n13.250000\n20\n49.750000\n30\n0.0\n11\n9.250000\n21\n49.750000\n31\n0.0\n0\nLINE\n8\nOUTER_PROFILES\n10\n9.250000\n20\n54.250000\n30\n0.0\n11\n9.250000\n21\n58.250000\n31\n0.0\n0\nLINE\n8\nOUTER_PROFILES\n10\n9.250000\n20\n58.250000\n30\n0.0\n11\n13.250000\n21\n58.250000\n31\n0.0\n0\nLINE\n8\nOUTER_PROFILES\n10\n13.250000\n20\n58.250000\n30\n0.0\n11\n13.250000\n21\n54.250000\n31\n0.0\n0\nLINE\n8\nOUTER_PROFILES\n10\n13.250000\n20\n54.250000\n30\n0.0\n11\n9.250000\n21\n54.250000\n31\n0.0\n0\nLINE\n8\nOUTER_PROFILES\n10\n13.750000\n20\n49.750000\n30\n0.0\n11\n13.750000\n21\n53.750000\n31\n0.0\n0\nLINE\n8\nOUTER_PROFILES\n10\n13.750000\n20\n53.750000\n30\n0.0\n11\n17.750000\n21\n53.750000\n31\n0.0\n0\nLINE\n8\nOUTER_PROFILES\n10\n17.750000\n20\n53.750000\n30\n0.0\n11\n17.750000\n21\n49.750000\n31\n0.0\n0\nLINE\n8\nOUTER_PROFILES\n10\n17.750000\n20\n49.750000\n30\n0.0\n11\n13.750000\n21\n49.750000\n31\n0.0\n0\nLINE\n8\nOUTER_PROFILES\n10\n13.750000\n20\n54.250000\n30\n0.0\n11\n13.750000\n21\n58.250000\n31\n0.0\n0\nLINE\n8\nOUTER_PROFILES\n10\n13.750000\n20\n58.250000\n30\n0.0\n11\n17.750000\n21\n58.250000\n31\n0.0\n0\nLINE\n8\nOUTER_PROFILES\n10\n17.750000\n20\n58.250000\n30\n0.0\n11\n17.750000\n21\n54.250000\n31\n0.0\n0\nLINE\n8\nOUTER_PROFILES\n10\n17.750000\n20\n54.250000\n30\n0.0\n11\n13.750000\n21\n54.250000\n31\n0.0\n0\nLINE\n8\nOUTER_PROFILES\n10\n18.250000\n20\n49.750000\n30\n0.0\n11\n18.250000\n21\n53.750000\n31\n0.0\n0\nLINE\n8\nOUTER_PROFILES\n10\n18.250000\n20\n53.750000\n30\n0.0\n11\n22.250000\n21\n53.750000\n31\n0.0\n0\nLINE\n8\nOUTER_PROFILES\n10\n22.250000\n20\n53.750000\n30\n0.0\n11\n22.250000\n21\n49.750000\n31\n0.0\n0\nLINE\n8\nOUTER_PROFILES\n10\n22.250000\n20\n49.750000\n30\n0.0\n11\n18.250000\n21\n49.750000\n31\n0.0\n0\nLINE\n8\nOUTER_PROFILES\n10\n18.250000\n20\n54.250000\n30\n0.0\n11\n18.250000\n21\n58.250000\n31\n0.0\n0\nLINE\n8\nOUTER_PROFILES\n10\n18.250000\n20\n58.250000\n30\n0.0\n11\n22.250000\n21\n58.250000\n31\n0.0\n0\nLINE\n8\nOUTER_PROFILES\n10\n22.250000\n20\n58.250000\n30\n0.0\n11\n22.250000\n21\n54.250000\n31\n0.0\n0\nLINE\n8\nOUTER_PROFILES\n10\n22.250000\n20\n54.250000\n30\n0.0\n11\n18.250000\n21\n54.250000\n31\n0.0\n0\nLINE\n8\nOUTER_PROFILES\n10\n22.750000\n20\n49.750000\n30\n0.0\n11\n22.750000\n21\n53.750000\n31\n0.0\n0\nLINE\n8\nOUTER_PROFILES\n10\n22.750000\n20\n53.750000\n30\n0.0\n11\n26.750000\n21\n53.750000\n31\n0.0\n0\nLINE\n8\nOUTER_PROFILES\n10\n26.750000\n20\n53.750000\n30\n0.0\n11\n26.750000\n21\n49.750000\n31\n0.0\n0\nLINE\n8\nOUTER_PROFILES\n10\n26.750000\n20\n49.750000\n30\n0.0\n11\n22.750000\n21\n49.750000\n31\n0.0\n0\nLINE\n8\nOUTER_PROFILES\n10\n22.750000\n20\n54.250000\n30\n0.0\n11\n22.750000\n21\n58.250000\n31\n0.0\n0\nLINE\n8\nOUTER_PROFILES\n10\n22.750000\n20\n58.250000\n30\n0.0\n11\n26.750000\n21\n58.250000\n31\n0.0\n0\nLINE\n8\nOUTER_PROFILES\n10\n26.750000\n20\n58.250000\n30\n0.0\n11\n26.750000\n21\n54.250000\n31\n0.0\n0\nLINE\n8\nOUTER_PROFILES\n10\n26.750000\n20\n54.250000\n30\n0.0\n11\n22.750000\n21\n54.250000\n31\n0.0\n0\nLINE\n8\nOUTER_PROFILES\n10\n27.250000\n20\n49.750000\n30\n0.0\n11\n27.250000\n21\n53.750000\n31\n0.0\n0\nLINE\n8\nOUTER_PROFILES\n10\n27.250000\n20\n53.750000\n30\n0.0\n11\n31.250000\n21\n53.750000\n31\n0.0\n0\nLINE\n8\nOUTER_PROFILES\n10\n31.250000\n20\n53.750000\n30\n0.0\n11\n31.250000\n21\n49.750000\n31\n0.0\n0\nLINE\n8\nOUTER_PROFILES\n10\n31.250000\n20\n49.750000\n30\n0.0\n11\n27.250000\n21\n49.750000\n31\n0.0\n0\nLINE\n8\nOUTER_PROFILES\n10\n27.250000\n20\n54.250000\n30\n0.0\n11\n27.250000\n21\n58.250000\n31\n0.0\n0\nLINE\n8\nOUTER_PROFILES\n10\n27.250000\n20\n58.250000\n30\n0.0\n11\n31.250000\n21\n58.250000\n31\n0.0\n0\nLINE\n8\nOUTER_PROFILES\n10\n31.250000\n20\n58.250000\n30\n0.0\n11\n31.250000\n21\n54.250000\n31\n0.0\n0\nLINE\n8\nOUTER_PROFILES\n10\n31.250000\n20\n54.250000\n30\n0.0\n11\n27.250000\n21\n54.250000\n31\n0.0\n0\nLINE\n8\nOUTER_PROFILES\n10\n31.750000\n20\n49.750000\n30\n0.0\n11\n31.750000\n21\n53.750000\n31\n0.0\n0\nLINE\n8\nOUTER_PROFILES\n10\n31.750000\n20\n53.750000\n30\n0.0\n11\n35.750000\n21\n53.750000\n31\n0.0\n0\nLINE\n8\nOUTER_PROFILES\n10\n35.750000\n20\n53.750000\n30\n0.0\n11\n35.750000\n21\n49.750000\n31\n0.0\n0\nLINE\n8\nOUTER_PROFILES\n10\n35.750000\n20\n49.750000\n30\n0.0\n11\n31.750000\n21\n49.750000\n31\n0.0\n0\nLINE\n8\nOUTER_PROFILES\n10\n31.750000\n20\n54.250000\n30\n0.0\n11\n31.750000\n21\n58.250000\n31\n0.0\n0\nLINE\n8\nOUTER_PROFILES\n10\n31.750000\n20\n58.250000\n30\n0.0\n11\n35.750000\n21\n58.250000\n31\n0.0\n0\nLINE\n8\nOUTER_PROFILES\n10\n35.750000\n20\n58.250000\n30\n0.0\n11\n35.750000\n21\n54.250000\n31\n0.0\n0\nLINE\n8\nOUTER_PROFILES\n10\n35.750000\n20\n54.250000\n30\n0.0\n11\n31.750000\n21\n54.250000\n31\n0.0\n0\nLINE\n8\nOUTER_PROFILES\n10\n36.250000\n20\n49.750000\n30\n0.0\n11\n36.250000\n21\n53.750000\n31\n0.0\n0\nLINE\n8\nOUTER_PROFILES\n10\n36.250000\n20\n53.750000\n30\n0.0\n11\n40.250000\n21\n53.750000\n31\n0.0\n0\nLINE\n8\nOUTER_PROFILES\n10\n40.250000\n20\n53.750000\n30\n0.0\n11\n40.250000\n21\n49.750000\n31\n0.0\n0\nLINE\n8\nOUTER_PROFILES\n10\n40.250000\n20\n49.750000\n30\n0.0\n11\n36.250000\n21\n49.750000\n31\n0.0\n0\nLINE\n8\nOUTER_PROFILES\n10\n36.250000\n20\n54.250000\n30\n0.0\n11\n36.250000\n21\n58.250000\n31\n0.0\n0\nLINE\n8\nOUTER_PROFILES\n10\n36.250000\n20\n58.250000\n30\n0.0\n11\n40.250000\n21\n58.250000\n31\n0.0\n0\nLINE\n8\nOUTER_PROFILES\n10\n40.250000\n20\n58.250000\n30\n0.0\n11\n40.250000\n21\n54.250000\n31\n0.0\n0\nLINE\n8\nOUTER_PROFILES\n10\n40.250000\n20\n54.250000\n30\n0.0\n11\n36.250000\n21\n54.250000\n31\n0.0\n0\nLINE\n8\nOUTER_PROFILES\n10\n40.750000\n20\n49.750000\n30\n0.0\n11\n40.750000\n21\n53.750000\n31\n0.0\n0\nLINE\n8\nOUTER_PROFILES\n10\n40.750000\n20\n53.750000\n30\n0.0\n11\n44.750000\n21\n53.750000\n31\n0.0\n0\nLINE\n8\nOUTER_PROFILES\n10\n44.750000\n20\n53.750000\n30\n0.0\n11\n44.750000\n21\n49.750000\n31\n0.0\n0\nLINE\n8\nOUTER_PROFILES\n10\n44.750000\n20\n49.750000\n30\n0.0\n11\n40.750000\n21\n49.750000\n31\n0.0\n0\nLINE\n8\nOUTER_PROFILES\n10\n40.750000\n20\n54.250000\n30\n0.0\n11\n40.750000\n21\n58.250000\n31\n0.0\n0\nLINE\n8\nOUTER_PROFILES\n10\n40.750000\n20\n58.250000\n30\n0.0\n11\n44.750000\n21\n58.250000\n31\n0.0\n0\nLINE\n8\nOUTER_PROFILES\n10\n44.750000\n20\n58.250000\n30\n0.0\n11\n44.750000\n21\n54.250000\n31\n0.0\n0\nLINE\n8\nOUTER_PROFILES\n10\n44.750000\n20\n54.250000\n30\n0.0\n11\n40.750000\n21\n54.250000\n31\n0.0\n0\nLINE\n8\nOUTER_PROFILES\n10\n45.250000\n20\n49.750000\n30\n0.0\n11\n45.250000\n21\n53.750000\n31\n0.0\n0\nLINE\n8\nOUTER_PROFILES\n10\n45.250000\n20\n53.750000\n30\n0.0\n11\n49.250000\n21\n53.750000\n31\n0.0\n0\nLINE\n8\nOUTER_PROFILES\n10\n49.250000\n20\n53.750000\n30\n0.0\n11\n49.250000\n21\n49.750000\n31\n0.0\n0\nLINE\n8\nOUTER_PROFILES\n10\n49.250000\n20\n49.750000\n30\n0.0\n11\n45.250000\n21\n49.750000\n31\n0.0\n0\nLINE\n8\nOUTER_PROFILES\n10\n45.250000\n20\n54.250000\n30\n0.0\n11\n45.250000\n21\n58.250000\n31\n0.0\n0\nLINE\n8\nOUTER_PROFILES\n10\n45.250000\n20\n58.250000\n30\n0.0\n11\n49.250000\n21\n58.250000\n31\n0.0\n0\nLINE\n8\nOUTER_PROFILES\n10\n49.250000\n20\n58.250000\n30\n0.0\n11\n49.250000\n21\n54.250000\n31\n0.0\n0\nLINE\n8\nOUTER_PROFILES\n10\n49.250000\n20\n54.250000\n30\n0.0\n11\n45.250000\n21\n54.250000\n31\n0.0\n0\nLINE\n8\nOUTER_PROFILES\n10\n49.750000\n20\n49.750000\n30\n0.0\n11\n49.750000\n21\n53.750000\n31\n0.0\n0\nLINE\n8\nOUTER_PROFILES\n10\n49.750000\n20\n53.750000\n30\n0.0\n11\n53.750000\n21\n53.750000\n31\n0.0\n0\nLINE\n8\nOUTER_PROFILES\n10\n53.750000\n20\n53.750000\n30\n0.0\n11\n53.750000\n21\n49.750000\n31\n0.0\n0\nLINE\n8\nOUTER_PROFILES\n10\n53.750000\n20\n49.750000\n30\n0.0\n11\n49.750000\n21\n49.750000\n31\n0.0\n0\nLINE\n8\nOUTER_PROFILES\n10\n49.750000\n20\n54.250000\n30\n0.0\n11\n49.750000\n21\n58.250000\n31\n0.0\n0\nLINE\n8\nOUTER_PROFILES\n10\n49.750000\n20\n58.250000\n30\n0.0\n11\n53.750000\n21\n58.250000\n31\n0.0\n0\nLINE\n8\nOUTER_PROFILES\n10\n53.750000\n20\n58.250000\n30\n0.0\n11\n53.750000\n21\n54.250000\n31\n0.0\n0\nLINE\n8\nOUTER_PROFILES\n10\n53.750000\n20\n54.250000\n30\n0.0\n11\n49.750000\n21\n54.250000\n31\n0.0\n0\nLINE\n8\nOUTER_PROFILES\n10\n54.250000\n20\n49.750000\n30\n0.0\n11\n54.250000\n21\n53.750000\n31\n0.0\n0\nLINE\n8\nOUTER_PROFILES\n10\n54.250000\n20\n53.750000\n30\n0.0\n11\n58.250000\n21\n53.750000\n31\n0.0\n0\nLINE\n8\nOUTER_PROFILES\n10\n58.250000\n20\n53.750000\n30\n0.0\n11\n58.250000\n21\n49.750000\n31\n0.0\n0\nLINE\n8\nOUTER_PROFILES\n10\n58.250000\n20\n49.750000\n30\n0.0\n11\n54.250000\n21\n49.750000\n31\n0.0\n0\nLINE\n8\nOUTER_PROFILES\n10\n54.250000\n20\n54.250000\n30\n0.0\n11\n54.250000\n21\n58.250000\n31\n0.0\n0\nLINE\n8\nOUTER_PROFILES\n10\n54.250000\n20\n58.250000\n30\n0.0\n11\n58.250000\n21\n58.250000\n31\n0.0\n0\nLINE\n8\nOUTER_PROFILES\n10\n58.250000\n20\n58.250000\n30\n0.0\n11\n58.250000\n21\n54.250000\n31\n0.0\n0\nLINE\n8\nOUTER_PROFILES\n10\n58.250000\n20\n54.250000\n30\n0.0\n11\n54.250000\n21\n54.250000\n31\n0.0\n0\nLINE\n8\nOUTER_PROFILES\n10\n58.750000\n20\n49.750000\n30\n0.0\n11\n58.750000\n21\n53.750000\n31\n0.0\n0\nLINE\n8\nOUTER_PROFILES\n10\n58.750000\n20\n53.750000\n30\n0.0\n11\n62.750000\n21\n53.750000\n31\n0.0\n0\nLINE\n8\nOUTER_PROFILES\n10\n62.750000\n20\n53.750000\n30\n0.0\n11\n62.750000\n21\n49.750000\n31\n0.0\n0\nLINE\n8\nOUTER_PROFILES\n10\n62.750000\n20\n49.750000\n30\n0.0\n11\n58.750000\n21\n49.750000\n31\n0.0\n0\nLINE\n8\nOUTER_PROFILES\n10\n58.750000\n20\n54.250000\n30\n0.0\n11\n58.750000\n21\n58.250000\n31\n0.0\n0\nLINE\n8\nOUTER_PROFILES\n10\n58.750000\n20\n58.250000\n30\n0.0\n11\n62.750000\n21\n58.250000\n31\n0.0\n0\nLINE\n8\nOUTER_PROFILES\n10\n62.750000\n20\n58.250000\n30\n0.0\n11\n62.750000\n21\n54.250000\n31\n0.0\n0\nLINE\n8\nOUTER_PROFILES\n10\n62.750000\n20\n54.250000\n30\n0.0\n11\n58.750000\n21\n54.250000\n31\n0.0\n0\nLINE\n8\nOUTER_PROFILES\n10\n63.250000\n20\n49.750000\n30\n0.0\n11\n63.250000\n21\n53.750000\n31\n0.0\n0\nLINE\n8\nOUTER_PROFILES\n10\n63.250000\n20\n53.750000\n30\n0.0\n11\n67.250000\n21\n53.750000\n31\n0.0\n0\nLINE\n8\nOUTER_PROFILES\n10\n67.250000\n20\n53.750000\n30\n0.0\n11\n67.250000\n21\n49.750000\n31\n0.0\n0\nLINE\n8\nOUTER_PROFILES\n10\n67.250000\n20\n49.750000\n30\n0.0\n11\n63.250000\n21\n49.750000\n31\n0.0\n0\nLINE\n8\nOUTER_PROFILES\n10\n63.250000\n20\n54.250000\n30\n0.0\n11\n63.250000\n21\n58.250000\n31\n0.0\n0\nLINE\n8\nOUTER_PROFILES\n10\n63.250000\n20\n58.250000\n30\n0.0\n11\n67.250000\n21\n58.250000\n31\n0.0\n0\nLINE\n8\nOUTER_PROFILES\n10\n67.250000\n20\n58.250000\n30\n0.0\n11\n67.250000\n21\n54.250000\n31\n0.0\n0\nLINE\n8\nOUTER_PROFILES\n10\n67.250000\n20\n54.250000\n30\n0.0\n11\n63.250000\n21\n54.250000\n31\n0.0\n0\nLINE\n8\nOUTER_PROFILES\n10\n67.250000\n20\n40.750000\n30\n0.0\n11\n67.250000\n21\n44.750000\n31\n0.0\n0\nLINE\n8\nOUTER_PROFILES\n10\n67.250000\n20\n44.750000\n30\n0.0\n11\n71.250000\n21\n44.750000\n31\n0.0\n0\nLINE\n8\nOUTER_PROFILES\n10\n71.250000\n20\n44.750000\n30\n0.0\n11\n71.250000\n21\n40.750000\n31\n0.0\n0\nLINE\n8\nOUTER_PROFILES\n10\n71.250000\n20\n40.750000\n30\n0.0\n11\n67.250000\n21\n40.750000\n31\n0.0\n0\nLINE\n8\nOUTER_PROFILES\n10\n67.250000\n20\n45.250000\n30\n0.0\n11\n67.250000\n21\n49.250000\n31\n0.0\n0\nLINE\n8\nOUTER_PROFILES\n10\n67.250000\n20\n49.250000\n30\n0.0\n11\n71.250000\n21\n49.250000\n31\n0.0\n0\nLINE\n8\nOUTER_PROFILES\n10\n71.250000\n20\n49.250000\n30\n0.0\n11\n71.250000\n21\n45.250000\n31\n0.0\n0\nLINE\n8\nOUTER_PROFILES\n10\n71.250000\n20\n45.250000\n30\n0.0\n11\n67.250000\n21\n45.250000\n31\n0.0\n0\nLINE\n8\nOUTER_PROFILES\n10\n67.750000\n20\n49.750000\n30\n0.0\n11\n67.750000\n21\n53.750000\n31\n0.0\n0\nLINE\n8\nOUTER_PROFILES\n10\n67.750000\n20\n53.750000\n30\n0.0\n11\n71.750000\n21\n53.750000\n31\n0.0\n0\nLINE\n8\nOUTER_PROFILES\n10\n71.750000\n20\n53.750000\n30\n0.0\n11\n71.750000\n21\n49.750000\n31\n0.0\n0\nLINE\n8\nOUTER_PROFILES\n10\n71.750000\n20\n49.750000\n30\n0.0\n11\n67.750000\n21\n49.750000\n31\n0.0\n0\nLINE\n8\nOUTER_PROFILES\n10\n67.750000\n20\n54.250000\n30\n0.0\n11\n67.750000\n21\n58.250000\n31\n0.0\n0\nLINE\n8\nOUTER_PROFILES\n10\n67.750000\n20\n58.250000\n30\n0.0\n11\n71.750000\n21\n58.250000\n31\n0.0\n0\nLINE\n8\nOUTER_PROFILES\n10\n71.750000\n20\n58.250000\n30\n0.0\n11\n71.750000\n21\n54.250000\n31\n0.0\n0\nLINE\n8\nOUTER_PROFILES\n10\n71.750000\n20\n54.250000\n30\n0.0\n11\n67.750000\n21\n54.250000\n31\n0.0\n0\nLINE\n8\nOUTER_PROFILES\n10\n71.750000\n20\n40.750000\n30\n0.0\n11\n71.750000\n21\n44.750000\n31\n0.0\n0\nLINE\n8\nOUTER_PROFILES\n10\n71.750000\n20\n44.750000\n30\n0.0\n11\n75.750000\n21\n44.750000\n31\n0.0\n0\nLINE\n8\nOUTER_PROFILES\n10\n75.750000\n20\n44.750000\n30\n0.0\n11\n75.750000\n21\n40.750000\n31\n0.0\n0\nLINE\n8\nOUTER_PROFILES\n10\n75.750000\n20\n40.750000\n30\n0.0\n11\n71.750000\n21\n40.750000\n31\n0.0\n0\nLINE\n8\nOUTER_PROFILES\n10\n71.750000\n20\n45.250000\n30\n0.0\n11\n71.750000\n21\n49.250000\n31\n0.0\n0\nLINE\n8\nOUTER_PROFILES\n10\n71.750000\n20\n49.250000\n30\n0.0\n11\n75.750000\n21\n49.250000\n31\n0.0\n0\nLINE\n8\nOUTER_PROFILES\n10\n75.750000\n20\n49.250000\n30\n0.0\n11\n75.750000\n21\n45.250000\n31\n0.0\n0\nLINE\n8\nOUTER_PROFILES\n10\n75.750000\n20\n45.250000\n30\n0.0\n11\n71.750000\n21\n45.250000\n31\n0.0\n0\nLINE\n8\nOUTER_PROFILES\n10\n72.250000\n20\n49.750000\n30\n0.0\n11\n72.250000\n21\n53.750000\n31\n0.0\n0\nLINE\n8\nOUTER_PROFILES\n10\n72.250000\n20\n53.750000\n30\n0.0\n11\n76.250000\n21\n53.750000\n31\n0.0\n0\nLINE\n8\nOUTER_PROFILES\n10\n76.250000\n20\n53.750000\n30\n0.0\n11\n76.250000\n21\n49.750000\n31\n0.0\n0\nLINE\n8\nOUTER_PROFILES\n10\n76.250000\n20\n49.750000\n30\n0.0\n11\n72.250000\n21\n49.750000\n31\n0.0\n0\nLINE\n8\nOUTER_PROFILES\n10\n72.250000\n20\n54.250000\n30\n0.0\n11\n72.250000\n21\n58.250000\n31\n0.0\n0\nLINE\n8\nOUTER_PROFILES\n10\n72.250000\n20\n58.250000\n30\n0.0\n11\n76.250000\n21\n58.250000\n31\n0.0\n0\nLINE\n8\nOUTER_PROFILES\n10\n76.250000\n20\n58.250000\n30\n0.0\n11\n76.250000\n21\n54.250000\n31\n0.0\n0\nLINE\n8\nOUTER_PROFILES\n10\n76.250000\n20\n54.250000\n30\n0.0\n11\n72.250000\n21\n54.250000\n31\n0.0\n0\nLINE\n8\nOUTER_PROFILES\n10\n76.250000\n20\n40.750000\n30\n0.0\n11\n76.250000\n21\n44.750000\n31\n0.0\n0\nLINE\n8\nOUTER_PROFILES\n10\n76.250000\n20\n44.750000\n30\n0.0\n11\n80.250000\n21\n44.750000\n31\n0.0\n0\nLINE\n8\nOUTER_PROFILES\n10\n80.250000\n20\n44.750000\n30\n0.0\n11\n80.250000\n21\n40.750000\n31\n0.0\n0\nLINE\n8\nOUTER_PROFILES\n10\n80.250000\n20\n40.750000\n30\n0.0\n11\n76.250000\n21\n40.750000\n31\n0.0\n0\nENDSEC\n0\nEOF\n",
+   "0\nSECTION\n2\nHEADER\n9\n$ACADVER\n1\nAC1009\n9\n$INSUNITS\n70\n1\n9\n$MEASUREMENT\n70\n0\n9\n$EXTMIN\n10\n0.125000\n20\n0.125000\n30\n0.0\n9\n$EXTMAX\n10\n17.375000\n20\n59.250000\n30\n0.0\n0\nENDSEC\n0\nSECTION\n2\nTABLES\n0\nTABLE\n2\nLAYER\n70\n6\n0\nLAYER\n2\nOUTER_PROFILES\n70\n0\n62\n7\n6\nCONTINUOUS\n0\nLAYER\n2\nINTERIOR_PROFILES\n70\n0\n62\n1\n6\nCONTINUOUS\n0\nLAYER\n2\nBEND_UP\n70\n0\n62\n3\n6\nCONTINUOUS\n0\nLAYER\n2\nBEND_DOWN\n70\n0\n62\n5\n6\nCONTINUOUS\n0\nLAYER\n2\nETCH\n70\n0\n62\n6\n6\nCONTINUOUS\n0\nLAYER\n2\nTEXT\n70\n0\n62\n2\n6\nCONTINUOUS\n0\nENDTAB\n0\nENDSEC\n0\nSECTION\n2\nENTITIES\n0\nLINE\n8\nOUTER_PROFILES\n10\n0.125000\n20\n1.517949\n30\n0.0\n11\n0.125000\n21\n23.732051\n31\n0.0\n0\nLINE\n8\nOUTER_PROFILES\n10\n0.125000\n20\n23.732051\n30\n0.0\n11\n1.125000\n21\n24.000000\n31\n0.0\n0\nLINE\n8\nOUTER_PROFILES\n10\n1.125000\n20\n24.000000\n30\n0.0\n11\n1.136325\n21\n24.625000\n31\n0.0\n0\nLINE\n8\nOUTER_PROFILES\n10\n1.136325\n20\n24.625000\n30\n0.0\n11\n1.425000\n21\n25.125000\n31\n0.0\n0\nLINE\n8\nOUTER_PROFILES\n10\n1.425000\n20\n25.125000\n30\n0.0\n11\n10.991025\n21\n25.125000\n31\n0.0\n0\nLINE\n8\nOUTER_PROFILES\n10\n10.991025\n20\n25.125000\n30\n0.0\n11\n11.125000\n21\n24.625000\n31\n0.0\n0\nLINE\n8\nOUTER_PROFILES\n10\n11.125000\n20\n24.625000\n30\n0.0\n11\n11.258975\n21\n25.125000\n31\n0.0\n0\nLINE\n8\nOUTER_PROFILES\n10\n11.258975\n20\n25.125000\n30\n0.0\n11\n16.825000\n21\n25.125000\n31\n0.0\n0\nLINE\n8\nOUTER_PROFILES\n10\n16.825000\n20\n25.125000\n30\n0.0\n11\n17.113675\n21\n24.625000\n31\n0.0\n0\nLINE\n8\nOUTER_PROFILES\n10\n17.113675\n20\n24.625000\n30\n0.0\n11\n17.125000\n21\n24.000000\n31\n0.0\n0\nLINE\n8\nOUTER_PROFILES\n10\n17.125000\n20\n24.000000\n30\n0.0\n11\n17.375000\n21\n23.933013\n31\n0.0\n0\nLINE\n8\nOUTER_PROFILES\n10\n17.375000\n20\n23.933013\n30\n0.0\n11\n17.375000\n21\n1.316987\n31\n0.0\n0\nLINE\n8\nOUTER_PROFILES\n10\n17.375000\n20\n1.316987\n30\n0.0\n11\n17.125000\n21\n1.250000\n31\n0.0\n0\nLINE\n8\nOUTER_PROFILES\n10\n17.125000\n20\n1.250000\n30\n0.0\n11\n17.113675\n21\n0.625000\n31\n0.0\n0\nLINE\n8\nOUTER_PROFILES\n10\n17.113675\n20\n0.625000\n30\n0.0\n11\n16.825000\n21\n0.125000\n31\n0.0\n0\nLINE\n8\nOUTER_PROFILES\n10\n16.825000\n20\n0.125000\n30\n0.0\n11\n11.258975\n21\n0.125000\n31\n0.0\n0\nLINE\n8\nOUTER_PROFILES\n10\n11.258975\n20\n0.125000\n30\n0.0\n11\n11.125000\n21\n0.625000\n31\n0.0\n0\nLINE\n8\nOUTER_PROFILES\n10\n11.125000\n20\n0.625000\n30\n0.0\n11\n10.991025\n21\n0.125000\n31\n0.0\n0\nLINE\n8\nOUTER_PROFILES\n10\n10.991025\n20\n0.125000\n30\n0.0\n11\n1.425000\n21\n0.125000\n31\n0.0\n0\nLINE\n8\nOUTER_PROFILES\n10\n1.425000\n20\n0.125000\n30\n0.0\n11\n1.136325\n21\n0.625000\n31\n0.0\n0\nLINE\n8\nOUTER_PROFILES\n10\n1.136325\n20\n0.625000\n30\n0.0\n11\n1.125000\n21\n1.250000\n31\n0.0\n0\nLINE\n8\nOUTER_PROFILES\n10\n1.125000\n20\n1.250000\n30\n0.0\n11\n0.125000\n21\n1.517949\n31\n0.0\n0\nLINE\n8\nBEND_UP\n10\n11.125000\n20\n0.625000\n30\n0.0\n11\n11.125000\n21\n24.625000\n31\n0.0\n0\nLINE\n8\nOUTER_PROFILES\n10\n0.125000\n20\n26.767949\n30\n0.0\n11\n0.125000\n21\n48.982051\n31\n0.0\n0\nLINE\n8\nOUTER_PROFILES\n10\n0.125000\n20\n48.982051\n30\n0.0\n11\n1.125000\n21\n49.250000\n31\n0.0\n0\nLINE\n8\nOUTER_PROFILES\n10\n1.125000\n20\n49.250000\n30\n0.0\n11\n1.136325\n21\n49.875000\n31\n0.0\n0\nLINE\n8\nOUTER_PROFILES\n10\n1.136325\n20\n49.875000\n30\n0.0\n11\n1.425000\n21\n50.375000\n31\n0.0\n0\nLINE\n8\nOUTER_PROFILES\n10\n1.425000\n20\n50.375000\n30\n0.0\n11\n10.991025\n21\n50.375000\n31\n0.0\n0\nLINE\n8\nOUTER_PROFILES\n10\n10.991025\n20\n50.375000\n30\n0.0\n11\n11.125000\n21\n49.875000\n31\n0.0\n0\nLINE\n8\nOUTER_PROFILES\n10\n11.125000\n20\n49.875000\n30\n0.0\n11\n11.258975\n21\n50.375000\n31\n0.0\n0\nLINE\n8\nOUTER_PROFILES\n10\n11.258975\n20\n50.375000\n30\n0.0\n11\n16.825000\n21\n50.375000\n31\n0.0\n0\nLINE\n8\nOUTER_PROFILES\n10\n16.825000\n20\n50.375000\n30\n0.0\n11\n17.113675\n21\n49.875000\n31\n0.0\n0\nLINE\n8\nOUTER_PROFILES\n10\n17.113675\n20\n49.875000\n30\n0.0\n11\n17.125000\n21\n49.250000\n31\n0.0\n0\nLINE\n8\nOUTER_PROFILES\n10\n17.125000\n20\n49.250000\n30\n0.0\n11\n17.375000\n21\n49.183013\n31\n0.0\n0\nLINE\n8\nOUTER_PROFILES\n10\n17.375000\n20\n49.183013\n30\n0.0\n11\n17.375000\n21\n26.566987\n31\n0.0\n0\nLINE\n8\nOUTER_PROFILES\n10\n17.375000\n20\n26.566987\n30\n0.0\n11\n17.125000\n21\n26.500000\n31\n0.0\n0\nLINE\n8\nOUTER_PROFILES\n10\n17.125000\n20\n26.500000\n30\n0.0\n11\n17.113675\n21\n25.875000\n31\n0.0\n0\nLINE\n8\nOUTER_PROFILES\n10\n17.113675\n20\n25.875000\n30\n0.0\n11\n16.825000\n21\n25.375000\n31\n0.0\n0\nLINE\n8\nOUTER_PROFILES\n10\n16.825000\n20\n25.375000\n30\n0.0\n11\n11.258975\n21\n25.375000\n31\n0.0\n0\nLINE\n8\nOUTER_PROFILES\n10\n11.258975\n20\n25.375000\n30\n0.0\n11\n11.125000\n21\n25.875000\n31\n0.0\n0\nLINE\n8\nOUTER_PROFILES\n10\n11.125000\n20\n25.875000\n30\n0.0\n11\n10.991025\n21\n25.375000\n31\n0.0\n0\nLINE\n8\nOUTER_PROFILES\n10\n10.991025\n20\n25.375000\n30\n0.0\n11\n1.425000\n21\n25.375000\n31\n0.0\n0\nLINE\n8\nOUTER_PROFILES\n10\n1.425000\n20\n25.375000\n30\n0.0\n11\n1.136325\n21\n25.875000\n31\n0.0\n0\nLINE\n8\nOUTER_PROFILES\n10\n1.136325\n20\n25.875000\n30\n0.0\n11\n1.125000\n21\n26.500000\n31\n0.0\n0\nLINE\n8\nOUTER_PROFILES\n10\n1.125000\n20\n26.500000\n30\n0.0\n11\n0.125000\n21\n26.767949\n31\n0.0\n0\nLINE\n8\nBEND_UP\n10\n11.125000\n20\n25.875000\n30\n0.0\n11\n11.125000\n21\n49.875000\n31\n0.0\n0\nLINE\n8\nOUTER_PROFILES\n10\n0.250000\n20\n50.750000\n30\n0.0\n11\n0.250000\n21\n54.750000\n31\n0.0\n0\nLINE\n8\nOUTER_PROFILES\n10\n0.250000\n20\n54.750000\n30\n0.0\n11\n4.250000\n21\n54.750000\n31\n0.0\n0\nLINE\n8\nOUTER_PROFILES\n10\n4.250000\n20\n54.750000\n30\n0.0\n11\n4.250000\n21\n50.750000\n31\n0.0\n0\nLINE\n8\nOUTER_PROFILES\n10\n4.250000\n20\n50.750000\n30\n0.0\n11\n0.250000\n21\n50.750000\n31\n0.0\n0\nLINE\n8\nOUTER_PROFILES\n10\n0.250000\n20\n55.250000\n30\n0.0\n11\n0.250000\n21\n59.250000\n31\n0.0\n0\nLINE\n8\nOUTER_PROFILES\n10\n0.250000\n20\n59.250000\n30\n0.0\n11\n4.250000\n21\n59.250000\n31\n0.0\n0\nLINE\n8\nOUTER_PROFILES\n10\n4.250000\n20\n59.250000\n30\n0.0\n11\n4.250000\n21\n55.250000\n31\n0.0\n0\nLINE\n8\nOUTER_PROFILES\n10\n4.250000\n20\n55.250000\n30\n0.0\n11\n0.250000\n21\n55.250000\n31\n0.0\n0\nLINE\n8\nOUTER_PROFILES\n10\n4.750000\n20\n50.750000\n30\n0.0\n11\n4.750000\n21\n54.750000\n31\n0.0\n0\nLINE\n8\nOUTER_PROFILES\n10\n4.750000\n20\n54.750000\n30\n0.0\n11\n8.750000\n21\n54.750000\n31\n0.0\n0\nLINE\n8\nOUTER_PROFILES\n10\n8.750000\n20\n54.750000\n30\n0.0\n11\n8.750000\n21\n50.750000\n31\n0.0\n0\nLINE\n8\nOUTER_PROFILES\n10\n8.750000\n20\n50.750000\n30\n0.0\n11\n4.750000\n21\n50.750000\n31\n0.0\n0\nLINE\n8\nOUTER_PROFILES\n10\n4.750000\n20\n55.250000\n30\n0.0\n11\n4.750000\n21\n59.250000\n31\n0.0\n0\nLINE\n8\nOUTER_PROFILES\n10\n4.750000\n20\n59.250000\n30\n0.0\n11\n8.750000\n21\n59.250000\n31\n0.0\n0\nLINE\n8\nOUTER_PROFILES\n10\n8.750000\n20\n59.250000\n30\n0.0\n11\n8.750000\n21\n55.250000\n31\n0.0\n0\nLINE\n8\nOUTER_PROFILES\n10\n8.750000\n20\n55.250000\n30\n0.0\n11\n4.750000\n21\n55.250000\n31\n0.0\n0\nLINE\n8\nOUTER_PROFILES\n10\n9.250000\n20\n50.750000\n30\n0.0\n11\n9.250000\n21\n54.750000\n31\n0.0\n0\nLINE\n8\nOUTER_PROFILES\n10\n9.250000\n20\n54.750000\n30\n0.0\n11\n13.250000\n21\n54.750000\n31\n0.0\n0\nLINE\n8\nOUTER_PROFILES\n10\n13.250000\n20\n54.750000\n30\n0.0\n11\n13.250000\n21\n50.750000\n31\n0.0\n0\nLINE\n8\nOUTER_PROFILES\n10\n13.250000\n20\n50.750000\n30\n0.0\n11\n9.250000\n21\n50.750000\n31\n0.0\n0\nLINE\n8\nOUTER_PROFILES\n10\n9.250000\n20\n55.250000\n30\n0.0\n11\n9.250000\n21\n59.250000\n31\n0.0\n0\nLINE\n8\nOUTER_PROFILES\n10\n9.250000\n20\n59.250000\n30\n0.0\n11\n13.250000\n21\n59.250000\n31\n0.0\n0\nLINE\n8\nOUTER_PROFILES\n10\n13.250000\n20\n59.250000\n30\n0.0\n11\n13.250000\n21\n55.250000\n31\n0.0\n0\nLINE\n8\nOUTER_PROFILES\n10\n13.250000\n20\n55.250000\n30\n0.0\n11\n9.250000\n21\n55.250000\n31\n0.0\n0\nLINE\n8\nOUTER_PROFILES\n10\n13.750000\n20\n50.750000\n30\n0.0\n11\n13.750000\n21\n52.750000\n31\n0.0\n0\nLINE\n8\nOUTER_PROFILES\n10\n13.750000\n20\n52.750000\n30\n0.0\n11\n16.750000\n21\n52.750000\n31\n0.0\n0\nLINE\n8\nOUTER_PROFILES\n10\n16.750000\n20\n52.750000\n30\n0.0\n11\n16.750000\n21\n50.750000\n31\n0.0\n0\nLINE\n8\nOUTER_PROFILES\n10\n16.750000\n20\n50.750000\n30\n0.0\n11\n13.750000\n21\n50.750000\n31\n0.0\n0\nLINE\n8\nOUTER_PROFILES\n10\n13.750000\n20\n53.250000\n30\n0.0\n11\n13.750000\n21\n55.250000\n31\n0.0\n0\nLINE\n8\nOUTER_PROFILES\n10\n13.750000\n20\n55.250000\n30\n0.0\n11\n16.750000\n21\n55.250000\n31\n0.0\n0\nLINE\n8\nOUTER_PROFILES\n10\n16.750000\n20\n55.250000\n30\n0.0\n11\n16.750000\n21\n53.250000\n31\n0.0\n0\nLINE\n8\nOUTER_PROFILES\n10\n16.750000\n20\n53.250000\n30\n0.0\n11\n13.750000\n21\n53.250000\n31\n0.0\n0\nLINE\n8\nOUTER_PROFILES\n10\n13.750000\n20\n55.750000\n30\n0.0\n11\n13.750000\n21\n57.750000\n31\n0.0\n0\nLINE\n8\nOUTER_PROFILES\n10\n13.750000\n20\n57.750000\n30\n0.0\n11\n16.750000\n21\n57.750000\n31\n0.0\n0\nLINE\n8\nOUTER_PROFILES\n10\n16.750000\n20\n57.750000\n30\n0.0\n11\n16.750000\n21\n55.750000\n31\n0.0\n0\nLINE\n8\nOUTER_PROFILES\n10\n16.750000\n20\n55.750000\n30\n0.0\n11\n13.750000\n21\n55.750000\n31\n0.0\n0\nENDSEC\n0\nEOF\n"
+  ]
+ }
+}

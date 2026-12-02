@@ -1,0 +1,13 @@
+{"job": "G2-27", "dxf": true, "notes": true,
+ "items": [
+  {"type": "filter_box", "name": "FB1", "width": 24, "depth": 20, "length": 16, "fit_params": {"slot_w": 20, "slot_h": 1.25, "collars": [{"face": "left", "dia": 10}, {"face": "right", "dia": 10}]}},
+  {"type": "filter_box", "name": "FB2", "width": 30, "depth": 16, "length": 14, "fit_params": {"slot_face": "right", "slot_w": 12, "slot_h": 2, "slot_y": 4, "collars": [{"face": "top", "shape": "rect", "w": 12, "h": 8, "x": 20}, {"face": "bottom", "dia": 8, "x": 8, "length": 3}]}},
+  {"type": "filter_box", "name": "FB3", "width": 20, "depth": 20, "length": 12, "qty": 2, "fit_params": {"slot_face": "back", "slot_w": 16, "slot_h": 1, "slot_x": 9, "collars": [{"face": "front", "dia": 8}, {"face": "top", "dia": 8}]}},
+  {"type": "filter_box", "name": "FB4", "width": 24, "depth": 20, "length": 16, "fit_params": {"slot_face": "top", "slot_w": 20, "slot_h": 1, "collars": [{"face": "left", "dia": 10}, {"face": "right", "dia": 10}]}},
+  {"type": "filter_box", "name": "FB5", "width": 24, "depth": 20, "length": 16, "fit_params": {"slot_w": 20, "slot_h": 1, "collars": [{"face": "left", "dia": 10}]}},
+  {"type": "filter_box", "name": "FB6", "width": 24, "depth": 20, "length": 16, "fit_params": {"slot_h": 1, "collars": [{"face": "left", "dia": 10}, {"face": "right", "dia": 10}]}},
+  {"type": "filter_box", "name": "FB7", "width": 24, "depth": 20, "length": 16, "fit_params": {"slot_w": 23, "slot_h": 1, "collars": [{"face": "left", "dia": 10}, {"face": "right", "dia": 10}]}},
+  {"type": "filter_box", "name": "FB8", "width": 24, "depth": 20, "length": 16, "fit_params": {"slot_w": 20, "slot_h": 2, "slot_y": 8, "collars": [{"face": "front", "dia": 6}, {"face": "right", "dia": 10}]}},
+  {"type": "filter_box", "name": "FB9", "width": 24, "depth": 2, "length": 16, "fit_params": {"slot_w": 20, "slot_h": 1, "collars": [{"face": "left", "dia": 0.5, "y": 8}, {"face": "right", "dia": 0.5, "y": 8}]}},
+  {"type": "filter_box", "name": "FB10", "width": 24, "depth": 20, "length": 16, "fit_params": {"slot_w": 20, "slot_h": "thin", "collars": [{"face": "left", "dia": 10}, {"face": "right", "dia": 10}]}}
+ ]}

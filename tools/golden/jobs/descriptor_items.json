@@ -1,0 +1,12 @@
+{"job": "DI-1", "notes": true, "items": [
+  {"type": "boot_rect", "name": "D-01", "width": 16, "depth": 10, "depth2": 6, "length": 12},
+  {"type": "boot_rect", "name": "D-02", "width": 16, "depth": 10, "length": 12},
+  {"type": "boot_rect", "name": "D-03", "width": 16, "depth": 10, "length": 4, "offset_x": 14},
+  {"type": "boot_rect", "name": "D-04", "width": 70, "depth": 40, "depth2": 30, "length": 30},
+  {"type": "transition_rect", "name": "D-05", "width": 20, "depth": 12, "width2": 14, "depth2": 10, "length": 0.75},
+  {"type": "transition_rect", "name": "D-06", "width": 20, "depth": 12, "width2": 20, "depth2": 12, "length": 24, "offset_y": 3},
+  {"type": "transition_rect", "name": "D-07", "width": 20, "depth": 12, "length": 24, "offset_y": 3, "piece_construction": "spiral"},
+  {"type": "transition_rect", "name": "D-08", "width": 20, "depth": 12, "length": 24, "width2": 10, "piece_construction": "panels_cheeks"},
+  {"type": "boot_rect", "name": "D-09", "width": 16, "depth": 10, "depth2": 6, "length": 12, "back_flat": 0, "piece_construction": "two_piece_u"},
+  {"type": "transition_rect", "name": "D-10", "width": 20, "depth": 12, "width2": 14, "depth2": 10, "length": 16, "fitting_id": "no_such_descriptor", "piece_construction": "four_piece"}
+]}

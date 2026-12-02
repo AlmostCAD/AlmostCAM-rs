@@ -1,0 +1,4 @@
+{"job": "T-992", "post": "dxf", "run": {}, "items": [
+ {"type": "tee_rect", "name": "D1", "width": 14, "depth": 10, "length": 20, "fit_params": {"branch_width": 8, "branch_depth": 6, "branch_length": 6}},
+ {"type": "radius_elbow", "name": "D2", "width": 16, "depth": 10, "gauge": "22", "fit_params": {"throat": 6, "angle": 90}}
+]}

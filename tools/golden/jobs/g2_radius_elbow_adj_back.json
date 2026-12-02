@@ -1,0 +1,13 @@
+{"job": "G2-36", "dxf": true, "notes": true,
+ "standards": {"ends": {"s_and_drive": {"allow": 1.125}, "tdc": {"design_inset": 1.0}}},
+ "items": [
+  {"type": "radius_elbow_adj_back", "name": "AB1", "width": 16, "depth": 10, "fit_params": {"throat": 6, "heel_radius": 26}},
+  {"type": "radius_elbow_adj_back", "name": "AB2", "width": 20, "depth": 12, "fit_params": {"throat": 4, "heel_radius": 30, "angle": 45, "throat_leg": 2}},
+  {"type": "radius_elbow_adj_back", "name": "AB3", "width": 14, "depth": 10, "upper_width": 10, "end_a": "tdc", "end_b": "raw", "fit_params": {"throat": 2, "throat_leg": 4, "throat_leg_b": 3}},
+  {"type": "radius_elbow_adj_back", "name": "AB4", "width": 14, "depth": 8, "seam": "butt_weld", "qty": 2, "fit_params": {"throat": 5}},
+  {"type": "radius_elbow_adj_back", "name": "AB5", "width": 14, "depth": 8, "fit_params": {"throat": 5, "heel_radius": 10}},
+  {"type": "radius_elbow_adj_back", "name": "AB6", "width": 14, "depth": 8, "fit_params": {"throat": 15, "heel_radius": 20}},
+  {"type": "radius_elbow_adj_back", "name": "AB7", "width": 14, "depth": 8, "fit_params": {"throat": -1}},
+  {"type": "radius_elbow_adj_back", "name": "AB8", "width": 14, "depth": 8, "end_a": "tdc", "fit_params": {"throat": 4, "throat_leg": 0.5}},
+  {"type": "radius_elbow_adj_back", "name": "AB9", "width": 18, "depth": 8, "fit_params": {"heel_radius": 22, "angle": 30}}
+ ]}

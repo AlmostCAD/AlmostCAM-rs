@@ -1,0 +1,11 @@
+{"job": "G2-77", "dxf": true, "notes": true,
+ "items": [
+  {"type": "s2r_twisted_offset", "name": "TW1", "width": 20, "depth": 12, "length": 14, "fit_params": {"dia": 10, "twist_deg": 15}},
+  {"type": "s2r_twisted_offset", "name": "TW2", "width": 16, "depth": 16, "length": 12, "end_a": "s_and_drive", "fit_params": {"dia": 12, "twist_deg": -30, "offset_x": 2, "offset_y": -1}},
+  {"type": "s2r_twisted_offset", "name": "TW3", "width": 24, "depth": 14, "length": 16, "end_a": "s_and_drive", "offset_x": 3, "fit_params": {"dia": 10, "twist_deg": 45}},
+  {"type": "s2r_twisted_offset", "name": "TW4", "width": 18, "depth": 12, "length": 10, "qty": 2, "fit_params": {"dia": 8}},
+  {"type": "s2r_twisted_offset", "name": "TW5", "width": 20, "depth": 12, "length": 14, "fit_params": {"dia": 10, "twist_deg": 46}},
+  {"type": "s2r_twisted_offset", "name": "TW6", "width": 40, "depth": 10, "length": 1, "end_a": "s_and_drive", "fit_params": {"dia": 36, "twist_deg": -30, "offset_x": 15, "offset_y": 5}},
+  {"type": "s2r_twisted_offset", "name": "TW7", "width": 20, "depth": 12, "length": 14, "fit_params": {"dia": 10, "twist_deg": "half"}},
+  {"type": "s2r_twisted_offset", "name": "TW8", "width": -20, "depth": 12, "length": 14, "fit_params": {"dia": 10}}
+ ]}

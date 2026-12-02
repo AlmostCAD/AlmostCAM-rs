@@ -1,0 +1,8 @@
+{"job": "T-1700", "items": [
+ {"type": "elbow_sq_throat_heel", "name": "V1", "width": 20, "depth": 12, "fit_params": {"throat_vertical": 6, "throat_horizontal": 6, "vanes": true, "vane_count": 3}},
+ {"type": "radius_elbow", "name": "V2", "width": 16, "depth": 10, "fit_params": {"throat": 6, "angle": 90, "vanes": true, "vane_count": 2}},
+ {"type": "radius_elbow", "name": "V3", "width": 24, "depth": 40, "fit_params": {"throat": 8, "angle": 45, "vanes": true, "vane_count": 4}, "qty": 2},
+ {"type": "radius_elbow", "name": "V4", "width": 16, "depth": 10, "fit_params": {"throat": 6, "vanes": true}},
+ {"type": "elbow_sq_throat_heel", "name": "V5", "width": 18, "depth": 10, "fit_params": {"throat_vertical": 4, "throat_horizontal": 8, "vanes": true, "vane_count": 0}},
+ {"type": "radius_elbow", "name": "V6", "width": 16, "depth": 10, "fit_params": {"throat": 6, "vanes": false, "vane_count": 3}}
+]}

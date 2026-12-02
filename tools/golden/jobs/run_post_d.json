@@ -1,0 +1,12 @@
+{"job": "PD-1", "machine": "shop-d", "stock": "line", "run": {},
+ "standards": {"machines": {"shop-d": {"extends": "plasma-b", "comments": {"on": false},
+   "full_circle": null, "shear": {"mode": "never"},
+   "codes": {"sheet_start": [], "sheet_end": null, "footer": ["{park}", "M30"]},
+   "cut": {"lead_in": {"type": "line", "length": 1.0, "angle_deg": 45}, "lead_out": {"type": "none"},
+           "lead_placement": {"clearance": 0.1}, "pierce_dwell_s": 0, "segment_speed": [{"shorter_than": 2, "factor": 0.5}]},
+   "kerf": {"mode": "controller", "side": "right"}}}},
+ "items": [
+  {"type": "straight_rect", "name": "D-01", "width": 12, "depth": 8, "length": 24, "construction": "two_L", "gauge": "24", "qty": 2},
+  {"type": "blank", "name": "D-02", "width": 10, "length": 12, "gauge": "24", "cutouts": [
+    {"shape": "circle", "x": 5, "y": 6, "dia": 2}, {"shape": "circle", "x": 8, "y": 6, "dia": 0.5}]}
+ ]}

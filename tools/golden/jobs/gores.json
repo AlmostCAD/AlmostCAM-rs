@@ -1,0 +1,12 @@
+{"job": "T-1010", "items": [
+ {"type": "gore_elbow", "name": "G1", "diameter": 12, "fit_params": {"throat": 9, "angle": 90}},
+ {"type": "gore_elbow", "name": "G2", "dia": 8, "gauge": 22, "fit_params": {"throat": 6, "angle": 45, "pieces": 3, "n_prof": 48}, "qty": 2},
+ {"type": "gore_elbow", "name": "G3", "diameter": 10, "seam": "lap_weld", "end_a": "s_and_drive", "fit_params": {"throat": 10, "angle": 60, "pieces": 4, "n_prof": 72}},
+ {"type": "gore_elbow", "name": "G4", "diameter": 24, "fit_params": {"throat": 18, "angle": 90, "pieces": 5, "n_prof": 96, "girth_pieces": 2}},
+ {"type": "gore_elbow", "name": "G5", "diameter": 30, "fit_params": {"throat": 20, "angle": 90, "n_prof": 96}},
+ {"type": "gore_elbow", "name": "G6", "diameter": 12, "fit_params": {"throat": 0, "angle": 90}},
+ {"type": "gore_elbow", "name": "G7", "diameter": 12, "fit_params": {"throat": 9, "angle": 90, "pieces": 2}},
+ {"type": "gore_elbow", "name": "G8", "diameter": 12, "fit_params": {"throat": 9, "angle": 200}},
+ {"type": "gore_elbow", "name": "G10", "diameter": 40, "fit_params": {"throat": 30, "angle": 90, "n_prof": 96}},
+ {"type": "gore_elbow", "diameter": 6, "gauge": " 26 ", "fit_params": {"throat": 4, "angle": 30, "pieces": 3, "n_prof": 24}}
+]}

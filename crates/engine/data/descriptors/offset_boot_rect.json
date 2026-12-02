@@ -1,0 +1,235 @@
+{
+ "schema_version": 1,
+ "id": "offset_boot_rect",
+ "family": "offset",
+ "engine": {
+  "supported_type": "transition_rect"
+ },
+ "inputs": [
+  {
+   "key": "width",
+   "letter": "A",
+   "label": "Width, end A",
+   "units": "in",
+   "required": true
+  },
+  {
+   "key": "depth",
+   "letter": "B",
+   "label": "Depth, end A",
+   "units": "in",
+   "required": true
+  },
+  {
+   "key": "width2",
+   "letter": "C",
+   "label": "Width, end B",
+   "units": "in",
+   "required": false,
+   "default": 0
+  },
+  {
+   "key": "depth2",
+   "letter": "D",
+   "label": "Depth, end B",
+   "units": "in",
+   "required": false,
+   "default": 0
+  },
+  {
+   "key": "offset_x",
+   "letter": "X",
+   "label": "Offset, width axis",
+   "units": "in",
+   "required": false,
+   "default": 0
+  },
+  {
+   "key": "offset_y",
+   "letter": "Y",
+   "label": "Offset, depth axis",
+   "units": "in",
+   "required": false,
+   "default": 0
+  },
+  {
+   "key": "length",
+   "letter": "L",
+   "label": "Length",
+   "units": "in",
+   "required": true
+  },
+  {
+   "key": "back_flat",
+   "letter": "",
+   "label": "Back side is flat",
+   "units": "bool",
+   "required": false,
+   "default": 1
+  },
+  {
+   "key": "u_open_face",
+   "letter": "",
+   "label": "Which face is the flat back",
+   "units": "enum",
+   "required": false,
+   "default": "TOP",
+   "allowed": [
+    "BTM",
+    "RGT",
+    "TOP",
+    "LFT"
+   ]
+  },
+  {
+   "key": "boot_blank_fits_stock",
+   "letter": "",
+   "label": "Three-sided blank fits usable stock",
+   "units": "bool",
+   "required": false,
+   "default": 0,
+   "computed": true
+  },
+  {
+   "key": "straight",
+   "letter": "STR",
+   "label": "Straight collar (design, from the collar edge)",
+   "units": "in",
+   "required": false,
+   "default": 0
+  }
+ ],
+ "constraints": [
+  {
+   "expr": "width > 0 and depth > 0 and length > 0",
+   "level": "error",
+   "message": "Width, depth and length must all be positive."
+  },
+  {
+   "expr": "abs(offset_x) > 0 or abs(offset_y) > 0 or width2 > 0 or depth2 > 0",
+   "level": "warn",
+   "message": "No offset and no end-B size given — this is a straight piece of duct, not an offset. Use straight_rect."
+  },
+  {
+   "expr": "length > 0 and (abs(offset_x) + abs(offset_y)) / max(length, 0.001) <= 3.0",
+   "level": "warn",
+   "message": "VERIFY: offset is more than 3x the length. Very steep offsets can bowtie — the strip-aware taper clamp is ticket U19 and is not implemented. The 3.0 figure is a sanity rail, NOT a measured shop limit."
+  }
+ ],
+ "connectors": {
+  "end_a": {
+   "key": "end_a",
+   "default": "s_and_drive",
+   "allowed": [
+    "s_and_drive",
+    "tdf",
+    "tdc",
+    "raw"
+   ]
+  },
+  "end_b": {
+   "key": "end_b",
+   "default": "s_and_drive",
+   "allowed": [
+    "s_and_drive",
+    "tdf",
+    "tdc",
+    "raw"
+   ]
+  }
+ },
+ "constructions": [
+  {
+   "id": "two_piece_u_str",
+   "label": "Boot: U strip + plumb/scoop plate (straight collar, Pittsburgh)",
+   "pieces": 2,
+   "piece_names": [
+    "U-PIECE",
+    "PLATE"
+   ],
+   "piece_shapes": [
+    "U",
+    "plate"
+   ],
+   "bends_per_piece": [
+    2,
+    1
+   ],
+   "seam": "pittsburgh",
+   "seam_count": 2,
+   "applies_when": "straight > 0 and depth2 != 0 and depth2 < depth and (width2 == 0 or width2 == width) and back_flat == 1 and boot_blank_fits_stock == 1",
+   "applies_when_message": "Straight-collar boot: STR > 0, the taper on depth -> depth2 (W1 -> W2, the legs), width == width2 (the flat back, D), and the strip fits usable stock.",
+   "default": false
+  },
+  {
+   "id": "two_piece_u_scoop",
+   "label": "Boot: U body + 45-deg scoop (tapered)",
+   "pieces": 2,
+   "piece_names": [
+    "U-PIECE",
+    "SCOOP"
+   ],
+   "piece_shapes": [
+    "U",
+    "scoop"
+   ],
+   "bends_per_piece": [
+    2,
+    0
+   ],
+   "seam": "pittsburgh",
+   "seam_count": 2,
+   "applies_when": "((depth2 != 0 and depth2 != depth) or (width2 != 0 and width2 != width)) and back_flat == 1 and boot_blank_fits_stock == 1",
+   "applies_when_message": "Tapered boot: the second piece is the measured 45-deg scoop, not a flat back.",
+   "default": false
+  },
+  {
+   "id": "two_piece_u",
+   "label": "2 piece — U + flat back (boot)",
+   "pieces": 2,
+   "piece_names": [
+    "U-PIECE",
+    "BACK"
+   ],
+   "piece_shapes": [
+    "U",
+    "flat"
+   ],
+   "bends_per_piece": [
+    2,
+    0
+   ],
+   "seam": "pittsburgh",
+   "seam_count": 2,
+   "applies_when": "back_flat == 1 and boot_blank_fits_stock == 1",
+   "applies_when_message": "A boot is 2 pieces only when the back is flat AND the three-sided blank fits usable stock; otherwise it falls back to four panels.",
+   "default": false
+  },
+  {
+   "id": "four_piece",
+   "label": "4 piece — four flat panels, corner seams",
+   "pieces": 4,
+   "piece_names": [
+    "BTM",
+    "RGT",
+    "TOP",
+    "LFT"
+   ],
+   "piece_shapes": [
+    "flat",
+    "flat",
+    "flat",
+    "flat"
+   ],
+   "bends_per_piece": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "seam": "pittsburgh",
+   "seam_count": 4,
+   "default": true
+  }
+ ]
+}

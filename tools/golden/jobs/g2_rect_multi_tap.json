@@ -1,0 +1,16 @@
+{"job": "G2-2", "dxf": true, "notes": true,
+ "items": [
+  {"type": "rect_multi_tap", "name": "RM1", "width": 20, "depth": 12, "fit_params": {"tap_count": 2, "tap_w": 6, "tap_d": 4}},
+  {"type": "rect_multi_tap", "name": "RM2", "width": 24, "depth": 14, "length": 60, "fit_params": {"taps": [
+     {"shape": "rect", "w": 8, "d": 6, "z": 12, "face": "width1"},
+     {"shape": "round", "dia": 6, "z": 30, "face": "depth1", "angle": 60},
+     {"shape": "shoe", "dia": 6, "z": 46, "face": "width2"}]}},
+  {"type": "rect_multi_tap", "name": "RM3", "width": 30, "depth": 10, "fit_params": {"taps": [{"shape": "oval", "w": 8, "d": 5, "face": "width1", "offset": 3}, {"shape": "round", "dia": 5, "face": "width1", "offset": -6}], "branch_end": "s_and_drive"}},
+  {"type": "rect_multi_tap", "name": "RM4", "width": 16, "depth": 10, "fit_params": {"tap_count": 3, "tap_shape": "round", "tap_dia": 5, "tap_face": "depth2", "pitch": 9, "first": 6}},
+  {"type": "rect_multi_tap", "name": "RM5", "width": 12, "depth": 8, "fit_params": {"taps": [{"shape": "rect", "w": 6, "d": 11, "face": "width1"}]}},
+  {"type": "rect_multi_tap", "name": "RM6", "width": 12, "depth": 8, "length": 10, "fit_params": {"taps": [{"shape": "rect", "w": 6, "d": 4, "z": 9}]}},
+  {"type": "rect_multi_tap", "name": "RM7", "width": 20, "depth": 12, "fit_params": {"taps": [{"shape": "rect", "w": 6, "d": 4, "z": 10}, {"shape": "rect", "w": 6, "d": 4, "z": 14}]}},
+  {"type": "rect_multi_tap", "name": "RM8", "depth": 12, "fit_params": {"tap_count": 1, "tap_w": 6, "tap_d": 4}},
+  {"type": "rect_multi_tap", "name": "RM9", "width": 20, "depth": 12, "fit_params": {"taps": [{"shape": "rect", "w": 6, "d": 4, "angle": 45}]}},
+  {"type": "rect_multi_tap", "name": "RM10", "width": 20, "depth": 12, "qty": 2, "seam": "pittsburgh", "end_a": "tdc", "end_b": "raw", "fit_params": {"taps": [{"shape": "rect", "w": 5, "d": 4, "z": 8, "face": "depth1"}, {"shape": "rect", "w": 5, "d": 4, "z": 8, "face": "depth2"}], "branch_end": "raw"}}
+ ]}

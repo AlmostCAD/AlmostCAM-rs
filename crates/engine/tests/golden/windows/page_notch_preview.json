@@ -1,0 +1,218 @@
+{
+ "job": "NP-1",
+ "items": [],
+ "page": {
+  "notch_preview": [
+   {
+    "name": "s_and_drive/",
+    "status": 200,
+    "answer": "{\"key\": \"s_and_drive\", \"allow\": 0.5, \"seam\": \"pittsburgh\", \"pocket\": 1.0, \"tab\": 0.25, \"kinds\": {\"female\": {\"s\": 1.0, \"coded\": [[0.0, 1.392949], [1.0, 1.125], [1.011325, 0.5], [1.3, 0.0]], \"coded_design\": {\"cut_depth\": 1.125, \"seam\": [{\"angle\": 15.000000000000005, \"pct\": 100.0}], \"lines\": [{\"angle\": 1.0380735869230637, \"length\": 0.6251025936407923}, {\"angle\": 29.999999999999996, \"length\": 0.5773502691896257}]}, \"design\": null, \"designed\": null}, \"male\": {\"s\": 0.25, \"coded\": [[0.0, 1.191987], [0.25, 1.125], [0.261325, 0.5], [0.55, 0.0]], \"coded_design\": {\"cut_depth\": 1.125, \"seam\": [{\"angle\": 14.999999999999982, \"pct\": 100.0}], \"lines\": [{\"angle\": 1.0380735869230637, \"length\": 0.6251025936407923}, {\"angle\": 29.999999999999996, \"length\": 0.5773502691896257}]}, \"design\": null, \"designed\": null}, \"plain\": {\"s\": 0.0, \"coded\": [[0.0, 1.125], [0.0, 1.125], [0.011325, 0.5], [0.3, 0.0]], \"coded_design\": {\"cut_depth\": 1.125, \"seam\": [], \"lines\": [{\"angle\": 1.0380735869230586, \"length\": 0.6251025936407923}, {\"angle\": 29.999999999999996, \"length\": 0.5773502691896257}]}, \"design\": null, \"designed\": null}}, \"vnotch\": [[-0.133975, 0.0], [0.0, 0.5], [0.133975, 0.0]]}"
+   },
+   {
+    "name": "tdf/",
+    "status": 200,
+    "answer": "{\"key\": \"tdf\", \"allow\": 1.25, \"seam\": \"pittsburgh\", \"pocket\": 1.0, \"tab\": 0.25, \"kinds\": {\"female\": {\"s\": 1.0, \"coded\": [[0.0, 2.221695], [1.0, 2.0], [1.0, 1.25], [1.081977, 0.313], [1.394977, 0.0]], \"coded_design\": {\"cut_depth\": 2.0, \"seam\": [{\"angle\": 12.500000000000002, \"pct\": 100.0}], \"lines\": [{\"angle\": 0.0, \"length\": 0.75}, {\"angle\": 5.000000000000001, \"length\": 0.9405791877781166}, {\"angle\": 44.99999999999999, \"length\": 0.44264884502277874}]}, \"design\": null, \"designed\": null}, \"male\": {\"s\": 0.25, \"coded\": [[0.0, 2.055424], [0.25, 2.0], [0.25, 1.25], [0.331977, 0.313], [0.644977, 0.0]], \"coded_design\": {\"cut_depth\": 2.0, \"seam\": [{\"angle\": 12.499999999999952, \"pct\": 100.0}], \"lines\": [{\"angle\": 0.0, \"length\": 0.75}, {\"angle\": 5.000000000000001, \"length\": 0.9405791877781166}, {\"angle\": 44.99999999999999, \"length\": 0.44264884502277874}]}, \"design\": null, \"designed\": null}, \"plain\": {\"s\": 0.0, \"coded\": [[0.0, 1.25], [2.0, 1.25], [2.277118, 0.0]], \"coded_design\": {\"cut_depth\": 1.25, \"seam\": [], \"lines\": [{\"angle\": 90.0, \"length\": 2.0}, {\"angle\": 12.499999999999991, \"length\": 1.2803493928931364}]}, \"design\": null, \"designed\": null}}, \"vnotch\": [[-0.394977, 0.0], [-0.081977, 0.313], [0.0, 1.25], [0.081977, 0.313], [0.394977, 0.0]]}"
+   },
+   {
+    "name": "pocket_2/",
+    "status": 200,
+    "answer": "{\"key\": \"pocket_2\", \"allow\": 2.0, \"seam\": \"pittsburgh\", \"pocket\": 1.0, \"tab\": 0.25, \"kinds\": {\"female\": {\"s\": 1.0, \"coded\": [[0.0, 2.221695], [1.0, 2.0], [1.0, 0.0]], \"coded_design\": {\"cut_depth\": 2.0, \"seam\": [{\"angle\": 12.500000000000002, \"pct\": 100.0}], \"lines\": [{\"angle\": 0.0, \"length\": 2.0}]}, \"design\": null, \"designed\": null}, \"male\": {\"s\": 0.25, \"coded\": [[0.0, 2.055424], [0.25, 2.0], [0.25, 0.0]], \"coded_design\": {\"cut_depth\": 2.0, \"seam\": [{\"angle\": 12.499999999999952, \"pct\": 100.0}], \"lines\": [{\"angle\": 0.0, \"length\": 2.0}]}, \"design\": null, \"designed\": null}, \"plain\": {\"s\": 0.0, \"coded\": [[0.0, 2.0], [0.443389, 0.0]], \"coded_design\": {\"cut_depth\": 2.0, \"seam\": [], \"lines\": [{\"angle\": 12.5, \"length\": 2.0485590286290183}]}, \"design\": null, \"designed\": null}}, \"vnotch\": [[-0.069842, 0.0], [0.0, 2.0], [0.069842, 0.0]]}"
+   },
+   {
+    "name": "edge_3_4/",
+    "status": 200,
+    "answer": "{\"key\": \"edge_3_4\", \"allow\": 0.75, \"seam\": \"pittsburgh\", \"pocket\": 1.0, \"tab\": 0.25, \"kinds\": {\"female\": {\"s\": 1.0, \"coded\": [[0.0, 0.971695], [1.0, 0.75], [1.0, 0.0]], \"coded_design\": {\"cut_depth\": 0.75, \"seam\": [{\"angle\": 12.500000000000002, \"pct\": 100.0}], \"lines\": [{\"angle\": 0.0, \"length\": 0.75}]}, \"design\": null, \"designed\": null}, \"male\": {\"s\": 0.25, \"coded\": [[0.0, 0.805424], [0.25, 0.75], [0.25, 0.0]], \"coded_design\": {\"cut_depth\": 0.75, \"seam\": [{\"angle\": 12.500000000000002, \"pct\": 100.0}], \"lines\": [{\"angle\": 0.0, \"length\": 0.75}]}, \"design\": null, \"designed\": null}, \"plain\": {\"s\": 0.0, \"coded\": [[0.0, 0.75], [0.166271, 0.0]], \"coded_design\": {\"cut_depth\": 0.75, \"seam\": [], \"lines\": [{\"angle\": 12.499999999999998, \"length\": 0.768209635735882}]}, \"design\": null, \"designed\": null}}, \"vnotch\": [[-0.026191, 0.0], [0.0, 0.75], [0.026191, 0.0]]}"
+   },
+   {
+    "name": "raw/",
+    "status": 200,
+    "answer": "{\"key\": \"raw\", \"allow\": 0.0, \"seam\": \"pittsburgh\", \"pocket\": 1.0, \"tab\": 0.25, \"kinds\": {\"female\": {\"s\": 1.0, \"coded\": [[0.0, 0.221695], [1.0, 0.0]], \"coded_design\": {\"cut_depth\": 0.0, \"seam\": [{\"angle\": 12.5, \"pct\": 100.0}], \"lines\": []}, \"design\": null, \"designed\": null}, \"male\": {\"s\": 0.25, \"coded\": [[0.0, 0.055424], [0.25, 0.0]], \"coded_design\": {\"cut_depth\": 0.0, \"seam\": [{\"angle\": 12.5, \"pct\": 100.0}], \"lines\": []}, \"design\": null, \"designed\": null}, \"plain\": {\"s\": 0.0, \"coded\": [[0.0, 0.0]], \"coded_design\": {\"cut_depth\": 0.0, \"seam\": [], \"lines\": []}, \"design\": null, \"designed\": null}}, \"vnotch\": []}"
+   },
+   {
+    "name": "drive/",
+    "status": 200,
+    "answer": "{\"key\": \"drive\", \"allow\": 0.5, \"seam\": \"pittsburgh\", \"pocket\": 1.0, \"tab\": 0.25, \"kinds\": {\"female\": {\"s\": 1.0, \"coded\": [[0.0, 1.392949], [1.0, 1.125], [1.011325, 0.5], [1.3, 0.0]], \"coded_design\": {\"cut_depth\": 1.125, \"seam\": [{\"angle\": 15.000000000000005, \"pct\": 100.0}], \"lines\": [{\"angle\": 1.0380735869230637, \"length\": 0.6251025936407923}, {\"angle\": 29.999999999999996, \"length\": 0.5773502691896257}]}, \"design\": null, \"designed\": null}, \"male\": {\"s\": 0.25, \"coded\": [[0.0, 1.191987], [0.25, 1.125], [0.261325, 0.5], [0.55, 0.0]], \"coded_design\": {\"cut_depth\": 1.125, \"seam\": [{\"angle\": 14.999999999999982, \"pct\": 100.0}], \"lines\": [{\"angle\": 1.0380735869230637, \"length\": 0.6251025936407923}, {\"angle\": 29.999999999999996, \"length\": 0.5773502691896257}]}, \"design\": null, \"designed\": null}, \"plain\": {\"s\": 0.0, \"coded\": [[0.0, 1.125], [0.0, 1.125], [0.011325, 0.5], [0.3, 0.0]], \"coded_design\": {\"cut_depth\": 1.125, \"seam\": [], \"lines\": [{\"angle\": 1.0380735869230586, \"length\": 0.6251025936407923}, {\"angle\": 29.999999999999996, \"length\": 0.5773502691896257}]}, \"design\": null, \"designed\": null}}, \"vnotch\": [[-0.133975, 0.0], [0.0, 0.5], [0.133975, 0.0]]}"
+   },
+   {
+    "name": "s_slip/",
+    "status": 200,
+    "answer": "{\"key\": \"s_slip\", \"allow\": 0.0, \"seam\": \"pittsburgh\", \"pocket\": 1.0, \"tab\": 0.25, \"kinds\": {\"female\": {\"s\": 1.0, \"coded\": [[0.0, 0.221695], [1.0, 0.0]], \"coded_design\": {\"cut_depth\": 0.0, \"seam\": [{\"angle\": 12.5, \"pct\": 100.0}], \"lines\": []}, \"design\": null, \"designed\": null}, \"male\": {\"s\": 0.25, \"coded\": [[0.0, 0.055424], [0.25, 0.0]], \"coded_design\": {\"cut_depth\": 0.0, \"seam\": [{\"angle\": 12.5, \"pct\": 100.0}], \"lines\": []}, \"design\": null, \"designed\": null}, \"plain\": {\"s\": 0.0, \"coded\": [[0.0, 0.0]], \"coded_design\": {\"cut_depth\": 0.0, \"seam\": [], \"lines\": []}, \"design\": null, \"designed\": null}}, \"vnotch\": []}"
+   },
+   {
+    "name": "tdc/",
+    "status": 200,
+    "answer": "{\"key\": \"tdc\", \"allow\": 1.875, \"seam\": \"pittsburgh\", \"pocket\": 1.0, \"tab\": 0.25, \"kinds\": {\"female\": {\"s\": 1.0, \"coded\": [[0.0, 2.221695], [1.0, 2.0], [1.0, 1.875], [1.136657, 0.313], [1.449657, 0.0]], \"coded_design\": {\"cut_depth\": 2.0, \"seam\": [{\"angle\": 12.500000000000002, \"pct\": 100.0}], \"lines\": [{\"angle\": 0.0, \"length\": 0.125}, {\"angle\": 5.000000000000003, \"length\": 1.5679665862427088}, {\"angle\": 44.99999999999999, \"length\": 0.44264884502277874}]}, \"design\": null, \"designed\": null}, \"male\": {\"s\": 0.25, \"coded\": [[0.0, 2.055424], [0.25, 2.0], [0.25, 1.875], [0.386657, 0.313], [0.699657, 0.0]], \"coded_design\": {\"cut_depth\": 2.0, \"seam\": [{\"angle\": 12.499999999999952, \"pct\": 100.0}], \"lines\": [{\"angle\": 0.0, \"length\": 0.125}, {\"angle\": 5.000000000000001, \"length\": 1.5679665862427086}, {\"angle\": 45.0, \"length\": 0.44264884502277874}]}, \"design\": null, \"designed\": null}, \"plain\": {\"s\": 0.0, \"coded\": [[0.0, 1.875], [2.0, 1.875], [2.415677, 0.0]], \"coded_design\": {\"cut_depth\": 1.875, \"seam\": [], \"lines\": [{\"angle\": 90.0, \"length\": 2.0}, {\"angle\": 12.500000000000005, \"length\": 1.9205240893397049}]}, \"design\": null, \"designed\": null}}, \"vnotch\": [[-0.449657, 0.0], [-0.136657, 0.313], [0.0, 1.875], [0.136657, 0.313], [0.449657, 0.0]]}"
+   },
+   {
+    "name": "crimp/",
+    "status": 200,
+    "answer": "{\"key\": \"crimp\", \"allow\": 0.0, \"seam\": \"pittsburgh\", \"pocket\": 1.0, \"tab\": 0.25, \"kinds\": {\"female\": {\"s\": 1.0, \"coded\": [[0.0, 0.221695], [1.0, 0.0]], \"coded_design\": {\"cut_depth\": 0.0, \"seam\": [{\"angle\": 12.5, \"pct\": 100.0}], \"lines\": []}, \"design\": null, \"designed\": null}, \"male\": {\"s\": 0.25, \"coded\": [[0.0, 0.055424], [0.25, 0.0]], \"coded_design\": {\"cut_depth\": 0.0, \"seam\": [{\"angle\": 12.5, \"pct\": 100.0}], \"lines\": []}, \"design\": null, \"designed\": null}, \"plain\": {\"s\": 0.0, \"coded\": [[0.0, 0.0]], \"coded_design\": {\"cut_depth\": 0.0, \"seam\": [], \"lines\": []}, \"design\": null, \"designed\": null}}, \"vnotch\": []}"
+   },
+   {
+    "name": "flange_angle/",
+    "status": 200,
+    "answer": "{\"key\": \"flange_angle\", \"allow\": 0.0, \"seam\": \"pittsburgh\", \"pocket\": 1.0, \"tab\": 0.25, \"kinds\": {\"female\": {\"s\": 1.0, \"coded\": [[0.0, 0.221695], [1.0, 0.0]], \"coded_design\": {\"cut_depth\": 0.0, \"seam\": [{\"angle\": 12.5, \"pct\": 100.0}], \"lines\": []}, \"design\": null, \"designed\": null}, \"male\": {\"s\": 0.25, \"coded\": [[0.0, 0.055424], [0.25, 0.0]], \"coded_design\": {\"cut_depth\": 0.0, \"seam\": [{\"angle\": 12.5, \"pct\": 100.0}], \"lines\": []}, \"design\": null, \"designed\": null}, \"plain\": {\"s\": 0.0, \"coded\": [[0.0, 0.0]], \"coded_design\": {\"cut_depth\": 0.0, \"seam\": [], \"lines\": []}, \"design\": null, \"designed\": null}}, \"vnotch\": []}"
+   },
+   {
+    "name": "bar_slip/",
+    "status": 200,
+    "answer": "{\"key\": \"bar_slip\", \"allow\": 0.625, \"seam\": \"pittsburgh\", \"pocket\": 1.0, \"tab\": 0.25, \"kinds\": {\"female\": {\"s\": 1.0, \"coded\": [[0.0, 0.846695], [1.0, 0.625], [1.0, 0.0]], \"coded_design\": {\"cut_depth\": 0.625, \"seam\": [{\"angle\": 12.500000000000002, \"pct\": 100.0}], \"lines\": [{\"angle\": 0.0, \"length\": 0.625}]}, \"design\": null, \"designed\": null}, \"male\": {\"s\": 0.25, \"coded\": [[0.0, 0.680424], [0.25, 0.625], [0.25, 0.0]], \"coded_design\": {\"cut_depth\": 0.625, \"seam\": [{\"angle\": 12.500000000000002, \"pct\": 100.0}], \"lines\": [{\"angle\": 0.0, \"length\": 0.625}]}, \"design\": null, \"designed\": null}, \"plain\": {\"s\": 0.0, \"coded\": [[0.0, 0.625], [0.138559, 0.0]], \"coded_design\": {\"cut_depth\": 0.625, \"seam\": [], \"lines\": [{\"angle\": 12.499999999999998, \"length\": 0.6401746964465682}]}, \"design\": null, \"designed\": null}}, \"vnotch\": [[-0.167468, 0.0], [0.0, 0.625], [0.167468, 0.0]]}"
+   },
+   {
+    "name": "pocket_lock/",
+    "status": 200,
+    "answer": "{\"key\": \"pocket_lock\", \"allow\": 1.0, \"seam\": \"pittsburgh\", \"pocket\": 1.0, \"tab\": 0.25, \"kinds\": {\"female\": {\"s\": 1.0, \"coded\": [[0.0, 1.221695], [1.0, 1.0], [1.0, 0.0]], \"coded_design\": {\"cut_depth\": 1.0, \"seam\": [{\"angle\": 12.500000000000002, \"pct\": 100.0}], \"lines\": [{\"angle\": 0.0, \"length\": 1.0}]}, \"design\": null, \"designed\": null}, \"male\": {\"s\": 0.25, \"coded\": [[0.0, 1.055424], [0.25, 1.0], [0.25, 0.0]], \"coded_design\": {\"cut_depth\": 1.0, \"seam\": [{\"angle\": 12.500000000000002, \"pct\": 100.0}], \"lines\": [{\"angle\": 0.0, \"length\": 1.0}]}, \"design\": null, \"designed\": null}, \"plain\": {\"s\": 0.0, \"coded\": [[0.0, 1.0], [0.221695, 0.0]], \"coded_design\": {\"cut_depth\": 1.0, \"seam\": [], \"lines\": [{\"angle\": 12.5, \"length\": 1.0242795143145091}]}, \"design\": null, \"designed\": null}}, \"vnotch\": [[-0.034921, 0.0], [0.0, 1.0], [0.034921, 0.0]]}"
+   },
+   {
+    "name": "hammer_lock/",
+    "status": 200,
+    "answer": "{\"key\": \"hammer_lock\", \"allow\": 2.0, \"seam\": \"pittsburgh\", \"pocket\": 1.0, \"tab\": 0.25, \"kinds\": {\"female\": {\"s\": 1.0, \"coded\": [[0.0, 2.221695], [1.0, 2.0], [1.0, 0.0]], \"coded_design\": {\"cut_depth\": 2.0, \"seam\": [{\"angle\": 12.500000000000002, \"pct\": 100.0}], \"lines\": [{\"angle\": 0.0, \"length\": 2.0}]}, \"design\": null, \"designed\": null}, \"male\": {\"s\": 0.25, \"coded\": [[0.0, 2.055424], [0.25, 2.0], [0.25, 0.0]], \"coded_design\": {\"cut_depth\": 2.0, \"seam\": [{\"angle\": 12.499999999999952, \"pct\": 100.0}], \"lines\": [{\"angle\": 0.0, \"length\": 2.0}]}, \"design\": null, \"designed\": null}, \"plain\": {\"s\": 0.0, \"coded\": [[0.0, 2.0], [0.443389, 0.0]], \"coded_design\": {\"cut_depth\": 2.0, \"seam\": [], \"lines\": [{\"angle\": 12.5, \"length\": 2.0485590286290183}]}, \"design\": null, \"designed\": null}}, \"vnotch\": [[-0.069842, 0.0], [0.0, 2.0], [0.069842, 0.0]]}"
+   },
+   {
+    "name": "clinch_lock/",
+    "status": 200,
+    "answer": "{\"key\": \"clinch_lock\", \"allow\": 2.25, \"seam\": \"pittsburgh\", \"pocket\": 1.0, \"tab\": 0.25, \"kinds\": {\"female\": {\"s\": 1.0, \"coded\": [[0.0, 2.471695], [1.0, 2.25], [1.0, 0.0]], \"coded_design\": {\"cut_depth\": 2.25, \"seam\": [{\"angle\": 12.500000000000002, \"pct\": 100.0}], \"lines\": [{\"angle\": 0.0, \"length\": 2.25}]}, \"design\": null, \"designed\": null}, \"male\": {\"s\": 0.25, \"coded\": [[0.0, 2.305424], [0.25, 2.25], [0.25, 0.0]], \"coded_design\": {\"cut_depth\": 2.25, \"seam\": [{\"angle\": 12.499999999999952, \"pct\": 100.0}], \"lines\": [{\"angle\": 0.0, \"length\": 2.25}]}, \"design\": null, \"designed\": null}, \"plain\": {\"s\": 0.0, \"coded\": [[0.0, 2.25], [0.498813, 0.0]], \"coded_design\": {\"cut_depth\": 2.25, \"seam\": [], \"lines\": [{\"angle\": 12.5, \"length\": 2.3046289072076456}]}, \"design\": null, \"designed\": null}}, \"vnotch\": [[-0.078572, 0.0], [0.0, 2.25], [0.078572, 0.0]]}"
+   },
+   {
+    "name": "hem_half/",
+    "status": 200,
+    "answer": "{\"key\": \"hem_half\", \"allow\": 0.5, \"seam\": \"pittsburgh\", \"pocket\": 1.0, \"tab\": 0.25, \"kinds\": {\"female\": {\"s\": 1.0, \"coded\": [[0.0, 0.721695], [1.0, 0.5], [1.0, 0.0]], \"coded_design\": {\"cut_depth\": 0.5, \"seam\": [{\"angle\": 12.500000000000002, \"pct\": 100.0}], \"lines\": [{\"angle\": 0.0, \"length\": 0.5}]}, \"design\": null, \"designed\": null}, \"male\": {\"s\": 0.25, \"coded\": [[0.0, 0.555424], [0.25, 0.5], [0.25, 0.0]], \"coded_design\": {\"cut_depth\": 0.5, \"seam\": [{\"angle\": 12.500000000000002, \"pct\": 100.0}], \"lines\": [{\"angle\": 0.0, \"length\": 0.5}]}, \"design\": null, \"designed\": null}, \"plain\": {\"s\": 0.0, \"coded\": [[0.0, 0.5], [0.110847, 0.0]], \"coded_design\": {\"cut_depth\": 0.5, \"seam\": [], \"lines\": [{\"angle\": 12.5, \"length\": 0.5121397571572546}]}, \"design\": null, \"designed\": null}}, \"vnotch\": [[-0.088163, 0.0], [0.0, 0.5], [0.088163, 0.0]]}"
+   },
+   {
+    "name": "flange_relief/",
+    "status": 200,
+    "answer": "{\"key\": \"flange_relief\", \"allow\": 1.25, \"seam\": \"pittsburgh\", \"pocket\": 1.0, \"tab\": 0.25, \"kinds\": {\"female\": {\"s\": 1.0, \"coded\": [[0.0, 1.471695], [1.0, 1.25], [1.082021, 0.3125], [1.394521, 0.0]], \"coded_design\": {\"cut_depth\": 1.25, \"seam\": [{\"angle\": 12.500000000000002, \"pct\": 100.0}], \"lines\": [{\"angle\": 4.999999999999997, \"length\": 0.9410810976968882}, {\"angle\": 45.0, \"length\": 0.4419417382415922}]}, \"design\": null, \"designed\": null}, \"male\": {\"s\": 0.25, \"coded\": [[0.0, 1.305424], [0.25, 1.25], [0.332021, 0.3125], [0.644521, 0.0]], \"coded_design\": {\"cut_depth\": 1.25, \"seam\": [{\"angle\": 12.500000000000002, \"pct\": 100.0}], \"lines\": [{\"angle\": 5.000000000000002, \"length\": 0.9410810976968882}, {\"angle\": 44.99999999999999, \"length\": 0.44194173824159216}]}, \"design\": null, \"designed\": null}, \"plain\": {\"s\": 0.0, \"coded\": [[0.0, 1.594631], [0.562917, 1.269631], [1.125074, 1.25], [1.46001, 0.0]], \"coded_design\": {\"cut_depth\": 1.5946309668951568, \"seam\": [], \"lines\": [{\"angle\": 60.00000000000001, \"length\": 0.65}, {\"angle\": 88.0, \"length\": 0.5625}, {\"angle\": 15.000000000000002, \"length\": 1.294095225512604}]}, \"design\": null, \"designed\": null}}, \"vnotch\": [[-0.394521, 0.0], [-0.082021, 0.3125], [0.0, 1.25], [0.082021, 0.3125], [0.394521, 0.0]]}"
+   },
+   {
+    "name": "lap_weld/",
+    "status": 200,
+    "answer": "{\"key\": \"lap_weld\", \"allow\": 1.0, \"seam\": \"pittsburgh\", \"pocket\": 1.0, \"tab\": 0.25, \"kinds\": {\"female\": {\"s\": 1.0, \"coded\": [[0.0, 1.221695], [1.0, 1.0], [1.0, 0.0]], \"coded_design\": {\"cut_depth\": 1.0, \"seam\": [{\"angle\": 12.500000000000002, \"pct\": 100.0}], \"lines\": [{\"angle\": 0.0, \"length\": 1.0}]}, \"design\": null, \"designed\": null}, \"male\": {\"s\": 0.25, \"coded\": [[0.0, 1.055424], [0.25, 1.0], [0.25, 0.0]], \"coded_design\": {\"cut_depth\": 1.0, \"seam\": [{\"angle\": 12.500000000000002, \"pct\": 100.0}], \"lines\": [{\"angle\": 0.0, \"length\": 1.0}]}, \"design\": null, \"designed\": null}, \"plain\": {\"s\": 0.0, \"coded\": [[0.0, 1.0], [0.221695, 0.0]], \"coded_design\": {\"cut_depth\": 1.0, \"seam\": [], \"lines\": [{\"angle\": 12.5, \"length\": 1.0242795143145091}]}, \"design\": null, \"designed\": null}}, \"vnotch\": [[0.0, 0.0], [0.0, 1.0], [0.0, 0.0]]}"
+   },
+   {
+    "name": "flange_out/",
+    "status": 200,
+    "answer": "{\"key\": \"flange_out\", \"allow\": 1.0, \"seam\": \"pittsburgh\", \"pocket\": 1.0, \"tab\": 0.25, \"kinds\": {\"female\": {\"s\": 1.0, \"coded\": [[0.0, 1.221695], [1.0, 1.0], [1.176327, 0.0]], \"coded_design\": {\"cut_depth\": 1.0, \"seam\": [{\"angle\": 12.500000000000002, \"pct\": 100.0}], \"lines\": [{\"angle\": 10.000000000000005, \"length\": 1.015426611885745}]}, \"design\": null, \"designed\": null}, \"male\": {\"s\": 0.25, \"coded\": [[0.0, 1.055424], [0.25, 1.0], [0.426327, 0.0]], \"coded_design\": {\"cut_depth\": 1.0, \"seam\": [{\"angle\": 12.500000000000002, \"pct\": 100.0}], \"lines\": [{\"angle\": 10.0, \"length\": 1.015426611885745}]}, \"design\": null, \"designed\": null}, \"plain\": {\"s\": 0.0, \"coded\": [[0.0, 1.0], [1.0, 0.0]], \"coded_design\": {\"cut_depth\": 1.0, \"seam\": [], \"lines\": [{\"angle\": 45.0, \"length\": 1.4142135623730951}]}, \"design\": null, \"designed\": null}}, \"vnotch\": [[-0.034921, 0.0], [0.0, 1.0], [0.034921, 0.0]]}"
+   },
+   {
+    "name": "flange_in/",
+    "status": 200,
+    "answer": "{\"key\": \"flange_in\", \"allow\": 1.0, \"seam\": \"pittsburgh\", \"pocket\": 1.0, \"tab\": 0.25, \"kinds\": {\"female\": {\"s\": 1.0, \"coded\": [[0.0, 1.221695], [1.0, 1.0], [1.0, 0.0]], \"coded_design\": {\"cut_depth\": 1.0, \"seam\": [{\"angle\": 12.500000000000002, \"pct\": 100.0}], \"lines\": [{\"angle\": 0.0, \"length\": 1.0}]}, \"design\": null, \"designed\": null}, \"male\": {\"s\": 0.25, \"coded\": [[0.0, 1.055424], [0.25, 1.0], [0.25, 0.0]], \"coded_design\": {\"cut_depth\": 1.0, \"seam\": [{\"angle\": 12.500000000000002, \"pct\": 100.0}], \"lines\": [{\"angle\": 0.0, \"length\": 1.0}]}, \"design\": null, \"designed\": null}, \"plain\": {\"s\": 0.0, \"coded\": [[0.0, 1.0], [1.0, 0.0]], \"coded_design\": {\"cut_depth\": 1.0, \"seam\": [], \"lines\": [{\"angle\": 45.0, \"length\": 1.4142135623730951}]}, \"design\": null, \"designed\": null}}, \"vnotch\": [[-0.034921, 0.0], [0.0, 1.0], [0.034921, 0.0]]}"
+   },
+   {
+    "name": "tdc/button_punch",
+    "status": 200,
+    "answer": "{\"key\": \"tdc\", \"allow\": 1.875, \"seam\": \"button_punch\", \"pocket\": 1.0, \"tab\": 1.0, \"kinds\": {\"female\": {\"s\": 1.0, \"coded\": [[0.0, 2.221695], [1.0, 2.0], [1.0, 1.875], [1.136657, 0.313], [1.449657, 0.0]], \"coded_design\": {\"cut_depth\": 2.0, \"seam\": [{\"angle\": 12.500000000000002, \"pct\": 100.0}], \"lines\": [{\"angle\": 0.0, \"length\": 0.125}, {\"angle\": 5.000000000000003, \"length\": 1.5679665862427088}, {\"angle\": 44.99999999999999, \"length\": 0.44264884502277874}]}, \"design\": null, \"designed\": null}, \"male\": {\"s\": 1.0, \"coded\": [[0.0, 2.221695], [1.0, 2.0], [1.0, 1.875], [1.136657, 0.313], [1.449657, 0.0]], \"coded_design\": {\"cut_depth\": 2.0, \"seam\": [{\"angle\": 12.500000000000002, \"pct\": 100.0}], \"lines\": [{\"angle\": 0.0, \"length\": 0.125}, {\"angle\": 5.000000000000003, \"length\": 1.5679665862427088}, {\"angle\": 44.99999999999999, \"length\": 0.44264884502277874}]}, \"design\": null, \"designed\": null}, \"plain\": {\"s\": 0.0, \"coded\": [[0.0, 1.875], [2.0, 1.875], [2.415677, 0.0]], \"coded_design\": {\"cut_depth\": 1.875, \"seam\": [], \"lines\": [{\"angle\": 90.0, \"length\": 2.0}, {\"angle\": 12.500000000000005, \"length\": 1.9205240893397049}]}, \"design\": null, \"designed\": null}}, \"vnotch\": [[-0.449657, 0.0], [-0.136657, 0.313], [0.0, 1.875], [0.136657, 0.313], [0.449657, 0.0]]}"
+   },
+   {
+    "name": "s_and_drive/grooved",
+    "status": 200,
+    "answer": "{\"key\": \"s_and_drive\", \"allow\": 0.5, \"seam\": \"grooved\", \"pocket\": 0.375, \"tab\": 0.375, \"kinds\": {\"female\": {\"s\": 0.375, \"coded\": [[0.0, 1.225481], [0.375, 1.125], [0.386325, 0.5], [0.675, 0.0]], \"coded_design\": {\"cut_depth\": 1.125, \"seam\": [{\"angle\": 14.999999999999998, \"pct\": 100.0}], \"lines\": [{\"angle\": 1.0380735869230637, \"length\": 0.6251025936407923}, {\"angle\": 29.999999999999996, \"length\": 0.5773502691896257}]}, \"design\": null, \"designed\": null}, \"male\": {\"s\": 0.375, \"coded\": [[0.0, 1.225481], [0.375, 1.125], [0.386325, 0.5], [0.675, 0.0]], \"coded_design\": {\"cut_depth\": 1.125, \"seam\": [{\"angle\": 14.999999999999998, \"pct\": 100.0}], \"lines\": [{\"angle\": 1.0380735869230637, \"length\": 0.6251025936407923}, {\"angle\": 29.999999999999996, \"length\": 0.5773502691896257}]}, \"design\": null, \"designed\": null}, \"plain\": {\"s\": 0.0, \"coded\": [[0.0, 1.125], [0.0, 1.125], [0.011325, 0.5], [0.3, 0.0]], \"coded_design\": {\"cut_depth\": 1.125, \"seam\": [], \"lines\": [{\"angle\": 1.0380735869230586, \"length\": 0.6251025936407923}, {\"angle\": 29.999999999999996, \"length\": 0.5773502691896257}]}, \"design\": null, \"designed\": null}}, \"vnotch\": [[-0.133975, 0.0], [0.0, 0.5], [0.133975, 0.0]]}"
+   },
+   {
+    "name": "tdf/butt_weld",
+    "status": 200,
+    "answer": "{\"key\": \"tdf\", \"allow\": 1.25, \"seam\": \"butt_weld\", \"pocket\": 0.0, \"tab\": 0.0, \"kinds\": {\"female\": {\"s\": 0.0, \"coded\": [[0.0, 1.25], [2.0, 1.25], [2.277118, 0.0]], \"coded_design\": {\"cut_depth\": 1.25, \"seam\": [], \"lines\": [{\"angle\": 90.0, \"length\": 2.0}, {\"angle\": 12.499999999999991, \"length\": 1.2803493928931364}]}, \"design\": null, \"designed\": null}, \"male\": {\"s\": 0.0, \"coded\": [[0.0, 1.25], [2.0, 1.25], [2.277118, 0.0]], \"coded_design\": {\"cut_depth\": 1.25, \"seam\": [], \"lines\": [{\"angle\": 90.0, \"length\": 2.0}, {\"angle\": 12.499999999999991, \"length\": 1.2803493928931364}]}, \"design\": null, \"designed\": null}, \"plain\": {\"s\": 0.0, \"coded\": [[0.0, 1.25], [2.0, 1.25], [2.277118, 0.0]], \"coded_design\": {\"cut_depth\": 1.25, \"seam\": [], \"lines\": [{\"angle\": 90.0, \"length\": 2.0}, {\"angle\": 12.499999999999991, \"length\": 1.2803493928931364}]}, \"design\": null, \"designed\": null}}, \"vnotch\": [[-0.394977, 0.0], [-0.081977, 0.313], [0.0, 1.25], [0.081977, 0.313], [0.394977, 0.0]]}"
+   },
+   {
+    "name": "flange_out/lg_pittsburgh",
+    "status": 200,
+    "answer": "{\"key\": \"flange_out\", \"allow\": 1.0, \"seam\": \"lg_pittsburgh\", \"pocket\": 1.375, \"tab\": 0.375, \"kinds\": {\"female\": {\"s\": 1.375, \"coded\": [[0.0, 1.30483], [1.375, 1.0], [1.551327, 0.0]], \"coded_design\": {\"cut_depth\": 1.0, \"seam\": [{\"angle\": 12.499999999999996, \"pct\": 100.0}], \"lines\": [{\"angle\": 10.000000000000005, \"length\": 1.015426611885745}]}, \"design\": null, \"designed\": null}, \"male\": {\"s\": 0.375, \"coded\": [[0.0, 1.083135], [0.375, 1.0], [0.551327, 0.0]], \"coded_design\": {\"cut_depth\": 1.0, \"seam\": [{\"angle\": 12.499999999999984, \"pct\": 100.0}], \"lines\": [{\"angle\": 10.0, \"length\": 1.015426611885745}]}, \"design\": null, \"designed\": null}, \"plain\": {\"s\": 0.0, \"coded\": [[0.0, 1.0], [1.0, 0.0]], \"coded_design\": {\"cut_depth\": 1.0, \"seam\": [], \"lines\": [{\"angle\": 45.0, \"length\": 1.4142135623730951}]}, \"design\": null, \"designed\": null}}, \"vnotch\": [[-0.034921, 0.0], [0.0, 1.0], [0.034921, 0.0]]}"
+   },
+   {
+    "name": "lap_weld/lap_weld",
+    "status": 200,
+    "answer": "{\"key\": \"lap_weld\", \"allow\": 1.0, \"seam\": \"lap_weld\", \"pocket\": 1.0, \"tab\": 0.0, \"kinds\": {\"female\": {\"s\": 1.0, \"coded\": [[0.0, 1.221695], [1.0, 1.0], [1.0, 0.0]], \"coded_design\": {\"cut_depth\": 1.0, \"seam\": [{\"angle\": 12.500000000000002, \"pct\": 100.0}], \"lines\": [{\"angle\": 0.0, \"length\": 1.0}]}, \"design\": null, \"designed\": null}, \"male\": {\"s\": 0.0, \"coded\": [[0.0, 1.0], [0.221695, 0.0]], \"coded_design\": {\"cut_depth\": 1.0, \"seam\": [], \"lines\": [{\"angle\": 12.5, \"length\": 1.0242795143145091}]}, \"design\": null, \"designed\": null}, \"plain\": {\"s\": 0.0, \"coded\": [[0.0, 1.0], [0.221695, 0.0]], \"coded_design\": {\"cut_depth\": 1.0, \"seam\": [], \"lines\": [{\"angle\": 12.5, \"length\": 1.0242795143145091}]}, \"design\": null, \"designed\": null}}, \"vnotch\": [[0.0, 0.0], [0.0, 1.0], [0.0, 0.0]]}"
+   },
+   {
+    "name": "pocket_lock/nope",
+    "status": 200,
+    "answer": "{\"key\": \"pocket_lock\", \"allow\": 1.0, \"seam\": \"pittsburgh\", \"pocket\": 1.0, \"tab\": 0.25, \"kinds\": {\"female\": {\"s\": 1.0, \"coded\": [[0.0, 1.221695], [1.0, 1.0], [1.0, 0.0]], \"coded_design\": {\"cut_depth\": 1.0, \"seam\": [{\"angle\": 12.500000000000002, \"pct\": 100.0}], \"lines\": [{\"angle\": 0.0, \"length\": 1.0}]}, \"design\": null, \"designed\": null}, \"male\": {\"s\": 0.25, \"coded\": [[0.0, 1.055424], [0.25, 1.0], [0.25, 0.0]], \"coded_design\": {\"cut_depth\": 1.0, \"seam\": [{\"angle\": 12.500000000000002, \"pct\": 100.0}], \"lines\": [{\"angle\": 0.0, \"length\": 1.0}]}, \"design\": null, \"designed\": null}, \"plain\": {\"s\": 0.0, \"coded\": [[0.0, 1.0], [0.221695, 0.0]], \"coded_design\": {\"cut_depth\": 1.0, \"seam\": [], \"lines\": [{\"angle\": 12.5, \"length\": 1.0242795143145091}]}, \"design\": null, \"designed\": null}}, \"vnotch\": [[-0.034921, 0.0], [0.0, 1.0], [0.034921, 0.0]]}"
+   },
+   {
+    "name": "hem_half/7",
+    "status": 200,
+    "answer": "{\"key\": \"hem_half\", \"allow\": 0.5, \"seam\": \"pittsburgh\", \"pocket\": 1.0, \"tab\": 0.25, \"kinds\": {\"female\": {\"s\": 1.0, \"coded\": [[0.0, 0.721695], [1.0, 0.5], [1.0, 0.0]], \"coded_design\": {\"cut_depth\": 0.5, \"seam\": [{\"angle\": 12.500000000000002, \"pct\": 100.0}], \"lines\": [{\"angle\": 0.0, \"length\": 0.5}]}, \"design\": null, \"designed\": null}, \"male\": {\"s\": 0.25, \"coded\": [[0.0, 0.555424], [0.25, 0.5], [0.25, 0.0]], \"coded_design\": {\"cut_depth\": 0.5, \"seam\": [{\"angle\": 12.500000000000002, \"pct\": 100.0}], \"lines\": [{\"angle\": 0.0, \"length\": 0.5}]}, \"design\": null, \"designed\": null}, \"plain\": {\"s\": 0.0, \"coded\": [[0.0, 0.5], [0.110847, 0.0]], \"coded_design\": {\"cut_depth\": 0.5, \"seam\": [], \"lines\": [{\"angle\": 12.5, \"length\": 0.5121397571572546}]}, \"design\": null, \"designed\": null}}, \"vnotch\": [[-0.088163, 0.0], [0.0, 0.5], [0.088163, 0.0]]}"
+   },
+   {
+    "name": "flange_relief/sq2r_half_lap",
+    "status": 200,
+    "answer": "{\"key\": \"flange_relief\", \"allow\": 1.25, \"seam\": \"sq2r_half_lap\", \"pocket\": 0.5, \"tab\": 0.0, \"kinds\": {\"female\": {\"s\": 0.5, \"coded\": [[0.0, 1.360847], [0.5, 1.25], [0.582021, 0.3125], [0.894521, 0.0]], \"coded_design\": {\"cut_depth\": 1.25, \"seam\": [{\"angle\": 12.500000000000002, \"pct\": 100.0}], \"lines\": [{\"angle\": 4.999999999999997, \"length\": 0.9410810976968882}, {\"angle\": 45.0, \"length\": 0.4419417382415922}]}, \"design\": null, \"designed\": null}, \"male\": {\"s\": 0.0, \"coded\": [[0.0, 1.594631], [0.562917, 1.269631], [1.125074, 1.25], [1.46001, 0.0]], \"coded_design\": {\"cut_depth\": 1.5946309668951568, \"seam\": [], \"lines\": [{\"angle\": 60.00000000000001, \"length\": 0.65}, {\"angle\": 88.0, \"length\": 0.5625}, {\"angle\": 15.000000000000002, \"length\": 1.294095225512604}]}, \"design\": null, \"designed\": null}, \"plain\": {\"s\": 0.0, \"coded\": [[0.0, 1.594631], [0.562917, 1.269631], [1.125074, 1.25], [1.46001, 0.0]], \"coded_design\": {\"cut_depth\": 1.5946309668951568, \"seam\": [], \"lines\": [{\"angle\": 60.00000000000001, \"length\": 0.65}, {\"angle\": 88.0, \"length\": 0.5625}, {\"angle\": 15.000000000000002, \"length\": 1.294095225512604}]}, \"design\": null, \"designed\": null}}, \"vnotch\": [[-0.394521, 0.0], [-0.082021, 0.3125], [0.0, 1.25], [0.082021, 0.3125], [0.394521, 0.0]]}"
+   },
+   {
+    "name": "tdc/",
+    "status": 200,
+    "answer": "{\"key\": \"tdc\", \"allow\": 1.875, \"seam\": \"pittsburgh\", \"pocket\": 1.0, \"tab\": 0.25, \"kinds\": {\"female\": {\"s\": 1.0, \"coded\": [[0.0, 2.221695], [1.0, 2.0], [1.0, 1.875], [1.136657, 0.313], [1.449657, 0.0]], \"coded_design\": {\"cut_depth\": 2.0, \"seam\": [{\"angle\": 12.500000000000002, \"pct\": 100.0}], \"lines\": [{\"angle\": 0.0, \"length\": 0.125}, {\"angle\": 5.000000000000003, \"length\": 1.5679665862427088}, {\"angle\": 44.99999999999999, \"length\": 0.44264884502277874}]}, \"design\": {\"cut_depth\": 1.125, \"seam\": [{\"angle\": 15, \"pct\": 60}, {\"angle\": -10, \"pct\": \"25\"}], \"lines\": [{\"angle\": 0, \"length\": 0.5}, {\"angle\": 30, \"length\": 0}, {\"angle\": -20, \"length\": 0.25}]}, \"designed\": [[0.0, 1.241688], [0.6, 1.080918], [0.85, 1.125], [1.0, 1.125], [1.0, 0.625], [1.360844, 0.0]]}, \"male\": {\"s\": 0.25, \"coded\": [[0.0, 2.055424], [0.25, 2.0], [0.25, 1.875], [0.386657, 0.313], [0.699657, 0.0]], \"coded_design\": {\"cut_depth\": 2.0, \"seam\": [{\"angle\": 12.499999999999952, \"pct\": 100.0}], \"lines\": [{\"angle\": 0.0, \"length\": 0.125}, {\"angle\": 5.000000000000001, \"length\": 1.5679665862427086}, {\"angle\": 45.0, \"length\": 0.44264884502277874}]}, \"design\": {\"cut_depth\": 0.75, \"seam\": [{\"angle\": 45, \"pct\": 100}], \"lines\": [{\"angle\": 10, \"length\": 5}]}, \"designed\": [[0.0, 1.0], [0.25, 0.75], [0.382245, 0.0]]}, \"plain\": {\"s\": 0.0, \"coded\": [[0.0, 1.875], [2.0, 1.875], [2.415677, 0.0]], \"coded_design\": {\"cut_depth\": 1.875, \"seam\": [], \"lines\": [{\"angle\": 90.0, \"length\": 2.0}, {\"angle\": 12.500000000000005, \"length\": 1.9205240893397049}]}, \"design\": {\"cut_depth\": 2, \"lines\": [{\"angle\": -45, \"length\": 0.5}, {\"angle\": 90, \"length\": 0}, {\"angle\": 0}]}, \"designed\": [[0.0, 2.0], [-0.353553, 1.646447], [-0.353553, 0.0]]}}, \"vnotch\": [[-0.449657, 0.0], [-0.136657, 0.313], [0.0, 1.875], [0.136657, 0.313], [0.449657, 0.0]]}"
+   },
+   {
+    "name": "made_up_drawn/button_punch",
+    "status": 200,
+    "answer": "{\"key\": \"made_up_drawn\", \"allow\": 0.875, \"seam\": \"button_punch\", \"pocket\": 1.0, \"tab\": 1.0, \"kinds\": {\"female\": {\"s\": 1.0, \"coded\": [[0.0, 1.721695], [1.0, 1.5], [1.0, 0.0]], \"coded_design\": {\"cut_depth\": 1.5, \"seam\": [{\"angle\": 12.500000000000002, \"pct\": 100.0}], \"lines\": [{\"angle\": 0.0, \"length\": 1.5}]}, \"design\": null, \"designed\": null}, \"male\": {\"s\": 1.0, \"coded\": [[0.0, 1.721695], [1.0, 1.5], [1.0, 0.0]], \"coded_design\": {\"cut_depth\": 1.5, \"seam\": [{\"angle\": 12.500000000000002, \"pct\": 100.0}], \"lines\": [{\"angle\": 0.0, \"length\": 1.5}]}, \"design\": {\"cut_depth\": 0.5, \"seam\": [{\"angle\": 0, \"pct\": 40}, {\"angle\": 20, \"pct\": 40}, {\"angle\": 5, \"pct\": 40}], \"lines\": []}, \"designed\": [[0.0, 0.663086], [0.4, 0.663086], [0.8, 0.517498], [1.0, 0.5], [1.0, 0.0]]}, \"plain\": {\"s\": 0.0, \"coded\": [[0.0, 0.875], [0.193983, 0.0]], \"coded_design\": {\"cut_depth\": 0.875, \"seam\": [], \"lines\": [{\"angle\": 12.499999999999998, \"length\": 0.8962445750251956}]}, \"design\": null, \"designed\": null}}, \"vnotch\": [[-0.01746, 0.0], [0.0, 0.5], [0.01746, 0.0]]}"
+   },
+   {
+    "name": "made_up_bare/",
+    "status": 200,
+    "answer": "{\"key\": \"made_up_bare\", \"allow\": 0.0, \"seam\": \"pittsburgh\", \"pocket\": 1.0, \"tab\": 0.25, \"kinds\": {\"female\": {\"s\": 1.0, \"coded\": [[0.0, 0.221695], [1.0, 0.0]], \"coded_design\": {\"cut_depth\": 0.0, \"seam\": [{\"angle\": 12.5, \"pct\": 100.0}], \"lines\": []}, \"design\": null, \"designed\": null}, \"male\": {\"s\": 0.25, \"coded\": [[0.0, 0.055424], [0.25, 0.0]], \"coded_design\": {\"cut_depth\": 0.0, \"seam\": [{\"angle\": 12.5, \"pct\": 100.0}], \"lines\": []}, \"design\": null, \"designed\": null}, \"plain\": {\"s\": 0.0, \"coded\": [[0.0, 0.0]], \"coded_design\": {\"cut_depth\": 0.0, \"seam\": [], \"lines\": []}, \"design\": null, \"designed\": null}}, \"vnotch\": []}"
+   },
+   {
+    "name": "made_up_list/",
+    "status": 200,
+    "answer": "{\"key\": \"made_up_list\", \"allow\": 1.0, \"seam\": \"pittsburgh\", \"pocket\": 1.0, \"tab\": 0.25, \"kinds\": {\"female\": {\"s\": 1.0, \"coded\": [[0.0, 1.276191], [0.25, 1.026191], [1.0, 1.0], [1.026191, 0.25], [1.276191, 0.0]], \"coded_design\": {\"cut_depth\": 1.0, \"seam\": [{\"angle\": 44.99999999999997, \"pct\": 25.0}, {\"angle\": 2.0000000000000075, \"pct\": 75.0}], \"lines\": [{\"angle\": 2.0000000000000075, \"length\": 0.7504571582241163}, {\"angle\": 44.99999999999997, \"length\": 0.3535533905932736}]}, \"design\": null, \"designed\": null}, \"male\": {\"s\": 0.25, \"coded\": [[0.0, 1.055424], [0.25, 1.0], [0.276191, 0.25], [0.526191, 0.0]], \"coded_design\": {\"cut_depth\": 1.0, \"seam\": [{\"angle\": 12.500000000000002, \"pct\": 100.0}], \"lines\": [{\"angle\": 1.9999999999999993, \"length\": 0.7504571582241163}, {\"angle\": 45.0, \"length\": 0.3535533905932738}]}, \"design\": null, \"designed\": null}, \"plain\": {\"s\": 0.0, \"coded\": [[0.0, 1.0], [0.221695, 0.0]], \"coded_design\": {\"cut_depth\": 1.0, \"seam\": [], \"lines\": [{\"angle\": 12.5, \"length\": 1.0242795143145091}]}, \"design\": null, \"designed\": null}}, \"vnotch\": [[-0.276191, 0.0], [-0.026191, 0.25], [0.0, 1.0], [0.026191, 0.25], [0.276191, 0.0]]}"
+   },
+   {
+    "name": "made_up_pockets/lg_pittsburgh",
+    "status": 200,
+    "answer": "{\"key\": \"made_up_pockets\", \"allow\": 1.25, \"seam\": \"lg_pittsburgh\", \"pocket\": 1.375, \"tab\": 0.375, \"kinds\": {\"female\": {\"s\": 1.375, \"coded\": [[0.0, 2.845238], [0.3125, 2.532738], [1.375, 2.5], [1.375, 1.25], [1.407738, 0.3125], [1.720238, 0.0]], \"coded_design\": {\"cut_depth\": 2.5, \"seam\": [{\"angle\": 45.0, \"pct\": 22.727272727272727}, {\"angle\": 1.7648645953151938, \"pct\": 77.27272727272727}], \"lines\": [{\"angle\": 0.0, \"length\": 1.25}, {\"angle\": 1.9999999999999976, \"length\": 0.9380714477801454}, {\"angle\": 45.0, \"length\": 0.4419417382415922}]}, \"design\": null, \"designed\": null}, \"male\": {\"s\": 0.375, \"coded\": [[0.0, 1.333135], [0.375, 1.25], [0.407738, 0.3125], [0.720238, 0.0]], \"coded_design\": {\"cut_depth\": 1.25, \"seam\": [{\"angle\": 12.499999999999984, \"pct\": 100.0}], \"lines\": [{\"angle\": 2.000000000000001, \"length\": 0.9380714477801454}, {\"angle\": 44.99999999999999, \"length\": 0.44194173824159216}]}, \"design\": null, \"designed\": null}, \"plain\": {\"s\": 0.0, \"coded\": [[0.0, 1.25], [1.5, 1.25], [1.777118, 0.0]], \"coded_design\": {\"cut_depth\": 1.25, \"seam\": [], \"lines\": [{\"angle\": 90.0, \"length\": 1.5}, {\"angle\": 12.5, \"length\": 1.2803493928931367}]}, \"design\": null, \"designed\": null}}, \"vnotch\": [[-0.345238, 0.0], [-0.032738, 0.3125], [0.0, 1.25], [0.032738, 0.3125], [0.345238, 0.0]]}"
+   },
+   {
+    "name": "made_up_clip/standing_seam",
+    "status": 200,
+    "answer": "{\"key\": \"made_up_clip\", \"allow\": 1.5, \"seam\": \"standing_seam\", \"pocket\": 1.0, \"tab\": 1.0, \"kinds\": {\"female\": {\"s\": 1.0, \"coded\": [[0.0, 1.721695], [1.0, 1.5], [1.26449, 0.0]], \"coded_design\": {\"cut_depth\": 1.5, \"seam\": [{\"angle\": 12.500000000000002, \"pct\": 100.0}], \"lines\": [{\"angle\": 9.999999999999998, \"length\": 1.5231399178286176}]}, \"design\": null, \"designed\": null}, \"male\": {\"s\": 1.0, \"coded\": [[0.0, 1.721695], [1.0, 1.5], [1.26449, 0.0]], \"coded_design\": {\"cut_depth\": 1.5, \"seam\": [{\"angle\": 12.500000000000002, \"pct\": 100.0}], \"lines\": [{\"angle\": 9.999999999999998, \"length\": 1.5231399178286176}]}, \"design\": null, \"designed\": null}, \"plain\": {\"s\": 0.0, \"coded\": [[0.0, 1.5], [1.5, 0.0]], \"coded_design\": {\"cut_depth\": 1.5, \"seam\": [], \"lines\": [{\"angle\": 45.0, \"length\": 2.1213203435596424}]}, \"design\": null, \"designed\": null}}, \"vnotch\": [[-0.052381, 0.0], [0.0, 1.5], [0.052381, 0.0]]}"
+   },
+   {
+    "name": "made_up_relief/",
+    "status": 200,
+    "answer": "{\"key\": \"made_up_relief\", \"allow\": 0.75, \"seam\": \"pittsburgh\", \"pocket\": 1.0, \"tab\": 0.25, \"kinds\": {\"female\": {\"s\": 1.0, \"coded\": [[0.0, 1.212557], [1.0, 1.0], [1.075135, 0.375], [1.25, 0.0]], \"coded_design\": {\"cut_depth\": 1.0, \"seam\": [{\"angle\": 12.000000000000005, \"pct\": 100.0}], \"lines\": [{\"angle\": 6.85493970684366, \"length\": 0.629499970098118}, {\"angle\": 25.000000000000014, \"length\": 0.4137667196109344}]}, \"design\": null, \"designed\": null}, \"male\": {\"s\": 0.25, \"coded\": [[0.0, 1.053139], [0.25, 1.0], [0.325135, 0.375], [0.5, 0.0]], \"coded_design\": {\"cut_depth\": 1.0, \"seam\": [{\"angle\": 11.999999999999982, \"pct\": 100.0}], \"lines\": [{\"angle\": 6.85493970684367, \"length\": 0.629499970098118}, {\"angle\": 24.999999999999996, \"length\": 0.4137667196109344}]}, \"design\": null, \"designed\": null}, \"plain\": {\"s\": 0.0, \"coded\": [[0.0, 1.0], [0.0, 1.0], [0.075135, 0.375], [0.25, 0.0]], \"coded_design\": {\"cut_depth\": 1.0, \"seam\": [], \"lines\": [{\"angle\": 6.854939706843667, \"length\": 0.629499970098118}, {\"angle\": 25.0, \"length\": 0.4137667196109344}]}, \"design\": null, \"designed\": null}}, \"vnotch\": [[-0.159417, 0.0], [0.0, 0.75], [0.159417, 0.0]]}"
+   },
+   {
+    "name": "tdf/open",
+    "status": 200,
+    "answer": "{\"key\": \"tdf\", \"allow\": 1.25, \"seam\": \"open\", \"pocket\": 0.0, \"tab\": 0.0, \"kinds\": {\"female\": {\"s\": 0.0, \"coded\": [[0.0, 1.25], [2.0, 1.25], [2.277118, 0.0]], \"coded_design\": {\"cut_depth\": 1.25, \"seam\": [], \"lines\": [{\"angle\": 90.0, \"length\": 2.0}, {\"angle\": 12.499999999999991, \"length\": 1.2803493928931364}]}, \"design\": null, \"designed\": null}, \"male\": {\"s\": 0.0, \"coded\": [[0.0, 1.25], [2.0, 1.25], [2.277118, 0.0]], \"coded_design\": {\"cut_depth\": 1.25, \"seam\": [], \"lines\": [{\"angle\": 90.0, \"length\": 2.0}, {\"angle\": 12.499999999999991, \"length\": 1.2803493928931364}]}, \"design\": null, \"designed\": null}, \"plain\": {\"s\": 0.0, \"coded\": [[0.0, 1.25], [2.0, 1.25], [2.277118, 0.0]], \"coded_design\": {\"cut_depth\": 1.25, \"seam\": [], \"lines\": [{\"angle\": 90.0, \"length\": 2.0}, {\"angle\": 12.499999999999991, \"length\": 1.2803493928931364}]}, \"design\": null, \"designed\": null}}, \"vnotch\": [[-0.394977, 0.0], [-0.081977, 0.313], [0.0, 1.25], [0.081977, 0.313], [0.394977, 0.0]]}"
+   },
+   {
+    "name": "5/",
+    "status": 400,
+    "answer": "{\"error\": \"/api/notch_preview needs {key: <connector>}\", \"kind\": \"job\"}"
+   },
+   {
+    "name": "None/pittsburgh",
+    "status": 400,
+    "answer": "{\"error\": \"/api/notch_preview needs {key: <connector>}\", \"kind\": \"job\"}"
+   },
+   {
+    "name": "",
+    "status": 400,
+    "answer": "{\"error\": \"/api/notch_preview needs a set of named values, not a list\", \"kind\": \"job\"}"
+   },
+   {
+    "name": "",
+    "status": 400,
+    "answer": "{\"error\": \"/api/notch_preview needs {key: <connector>}\", \"kind\": \"job\"}"
+   },
+   {
+    "name": "nope/",
+    "status": 400,
+    "answer": "{\"error\": \"connector 'nope' is not in the library\", \"kind\": \"job\"}"
+   },
+   {
+    "name": "o'neil/",
+    "status": 400,
+    "answer": "{\"error\": \"connector \\\"o'neil\\\" is not in the library\", \"kind\": \"job\"}"
+   },
+   {
+    "name": "tdc/",
+    "status": 200,
+    "answer": "{\"key\": \"tdc\", \"allow\": 1.875, \"seam\": \"pittsburgh\", \"pocket\": 1.0, \"tab\": 0.25, \"kinds\": {\"female\": {\"s\": 1.0, \"coded\": [[0.0, 2.221695], [1.0, 2.0], [1.0, 1.875], [1.136657, 0.313], [1.449657, 0.0]], \"coded_design\": {\"cut_depth\": 2.0, \"seam\": [{\"angle\": 12.500000000000002, \"pct\": 100.0}], \"lines\": [{\"angle\": 0.0, \"length\": 0.125}, {\"angle\": 5.000000000000003, \"length\": 1.5679665862427088}, {\"angle\": 44.99999999999999, \"length\": 0.44264884502277874}]}, \"design\": null, \"designed\": null}, \"male\": {\"s\": 0.25, \"coded\": [[0.0, 2.055424], [0.25, 2.0], [0.25, 1.875], [0.386657, 0.313], [0.699657, 0.0]], \"coded_design\": {\"cut_depth\": 2.0, \"seam\": [{\"angle\": 12.499999999999952, \"pct\": 100.0}], \"lines\": [{\"angle\": 0.0, \"length\": 0.125}, {\"angle\": 5.000000000000001, \"length\": 1.5679665862427086}, {\"angle\": 45.0, \"length\": 0.44264884502277874}]}, \"design\": null, \"designed\": null}, \"plain\": {\"s\": 0.0, \"coded\": [[0.0, 1.875], [2.0, 1.875], [2.415677, 0.0]], \"coded_design\": {\"cut_depth\": 1.875, \"seam\": [], \"lines\": [{\"angle\": 90.0, \"length\": 2.0}, {\"angle\": 12.500000000000005, \"length\": 1.9205240893397049}]}, \"design\": null, \"designed\": null}}, \"vnotch\": [[-0.449657, 0.0], [-0.136657, 0.313], [0.0, 1.875], [0.136657, 0.313], [0.449657, 0.0]]}"
+   }
+  ]
+ }
+}

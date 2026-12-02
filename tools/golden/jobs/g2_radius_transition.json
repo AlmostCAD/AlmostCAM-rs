@@ -1,0 +1,13 @@
+{"job": "G2-39", "dxf": true, "notes": true,
+ "standards": {"ends": {"s_and_drive": {"allow": 1.125}, "tdc": {"design_inset": 1.0}}},
+ "items": [
+  {"type": "radius_transition", "name": "RX1", "width": 24, "depth": 12, "length": 20, "fit_params": {"width_b": 16}},
+  {"type": "radius_transition", "name": "RX2", "width": 20, "depth": 10, "length": 24, "fit_params": {"width_b": 28, "curve": "arc", "offset_x": 3}},
+  {"type": "radius_transition", "name": "RX3", "width": 18, "depth": 10, "length": 30, "end_a": "tdc", "end_b": "raw", "fit_params": {"width_b": 12, "offset": -4, "straight_a": 4, "straight_b": 3}},
+  {"type": "radius_transition", "name": "RX4", "width": 18, "depth": 8, "length": 16, "seam": "butt_weld", "qty": 2, "fit_params": {"width_b": 14, "curve": "arc", "straight_a": 2}},
+  {"type": "radius_transition", "name": "RX5", "width": 18, "depth": 8, "length": 16, "fit_params": {"width_b": 14, "curve": "spline"}},
+  {"type": "radius_transition", "name": "RX6", "width": 18, "depth": 8, "length": 16, "fit_params": {"width_b": 14, "straight_a": 10, "straight_b": 6}},
+  {"type": "radius_transition", "name": "RX7", "width": 18, "depth": 8, "length": 16, "fit_params": {"offset_x": 5}},
+  {"type": "radius_transition", "name": "RX8", "width": 18, "depth": 8, "fit_params": {"width_b": 14}},
+  {"type": "radius_transition", "name": "RX9", "width": 30, "depth": 8, "length": 3, "fit_params": {"width_b": 6, "curve": "arc"}}
+ ]}

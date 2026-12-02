@@ -1,0 +1,8 @@
+{"job": "G2-55", "dxf": true, "notes": true,
+ "items": [
+  {"type": "transition_twisted", "name": "TW1", "width": 20, "depth": 12, "length": 24, "fit_params": {"twist_deg": 15}},
+  {"type": "transition_twisted", "name": "TW2", "width": 24, "depth": 14, "width2": 18, "depth2": 12, "length": 20, "offset_y": 2, "fit_params": {"twist_deg": -8}},
+  {"type": "transition_twisted", "name": "TW3", "width": 16, "depth": 16, "length": 18, "qty": 2, "fit_params": {"twist_deg": 0}},
+  {"type": "transition_twisted", "name": "TW4", "width": 20, "depth": 12, "length": 4, "fit_params": {"twist_deg": 80}},
+  {"type": "transition_twisted", "name": "TW5", "width": 20, "depth": 12, "length": 24, "fit_params": {"twist_deg": "lots"}}
+ ]}

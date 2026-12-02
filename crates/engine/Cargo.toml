@@ -1,0 +1,17 @@
+[package]
+name = "almostcam-engine"
+description = "AlmostCAM's duct engine: reads a job of fittings and develops their flat patterns (inches inside)"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+rust-version.workspace = true
+publish.workspace = true
+
+[lints]
+workspace = true
+
+[dependencies]
+serde_json = { workspace = true }
+
+[dev-dependencies]
+almostcam-golden = { workspace = true }

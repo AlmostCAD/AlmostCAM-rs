@@ -1,0 +1,14 @@
+{"job": "T-200", "dxf": true, "items": [
+ {"type": "radius_elbow", "name": "E1", "width": 16, "depth": 10, "fit_params": {"throat": 6, "angle": 90}},
+ {"type": "radius_elbow", "name": "E2", "width": 24, "depth": 12, "fit_params": {"throat": 8, "angle": 45}, "end_a": "tdc", "end_b": "s_and_drive", "qty": 2},
+ {"type": "radius_elbow", "name": "E3", "width": 12, "depth": 8, "fit_params": {"throat": 0, "angle": 90}},
+ {"type": "radius_elbow", "name": "E4", "width": 20, "depth": 14, "fit_params": {"throat": 10, "angle": 60}, "seam": "butt_weld", "end_a": "hem_half", "end_b": "raw"},
+ {"type": "radius_elbow", "name": "E5", "width": 18, "depth": 10, "fit_params": {"throat": 9, "angle": 90}, "seam": "butt_weld", "end_a": "flange_out", "end_b": "flange_in", "end_a_flange": 0.75},
+ {"type": "radius_elbow", "name": "E6", "width": 14, "depth": 10, "fit_params": {"throat": 6, "angle": 90}, "end_a": "flange_out", "end_b": "pocket_2", "seam": "lg_pittsburgh"},
+ {"type": "radius_elbow", "name": "E7", "width": 16, "depth": 12, "fit_params": {"throat": 8, "angle": 90, "wrapper_breaks": 3}},
+ {"type": "radius_elbow", "name": "E8", "width": 10, "depth": 8, "fit_params": {"throat": 4, "angle": 30}, "gauge": "22", "drive_on": "width"},
+ {"type": "radius_elbow", "name": "E9", "width": 10, "depth": 8, "fit_params": {"throat": 0.2, "angle": 90}},
+ {"type": "radius_elbow", "name": "E10", "width": 10, "depth": 8, "fit_params": {"throat": 4, "angle": 200}},
+ {"type": "radius_elbow", "name": "E11", "depth": 8, "fit_params": {"throat": 4}},
+ {"type": "radius_elbow", "name": "E12", "width": 30, "depth": 20, "fit_params": {"throat": 12, "angle": 135}, "seam": "button_punch", "end_a": "bar_slip", "end_b": "edge_3_4"}
+]}

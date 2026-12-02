@@ -1,0 +1,11 @@
+{"job": "G2-75", "dxf": true, "notes": true,
+ "items": [
+  {"type": "s2r_shoed", "name": "SH1", "width": 20, "depth": 12, "length": 14, "fit_params": {"dia": 10}},
+  {"type": "s2r_shoed", "name": "SH2", "width": 16, "depth": 16, "length": 12, "end_a": "s_and_drive", "fit_params": {"dia": 10, "rake_deg": 25}},
+  {"type": "s2r_shoed", "name": "SH3", "width": 24, "depth": 14, "length": 16, "end_a": "s_and_drive", "offset_y": 1.5, "fit_params": {"dia": 12, "lead": 8}},
+  {"type": "s2r_shoed", "name": "SH4", "width": 18, "depth": 12, "length": 10, "qty": 2, "fit_params": {"dia": 8, "rake_deg": 45, "lead": 0}},
+  {"type": "s2r_shoed", "name": "SH5", "width": 20, "depth": 12, "length": 14, "fit_params": {"dia": 10, "rake_deg": 0}},
+  {"type": "s2r_shoed", "name": "SH6", "width": 20, "depth": 12, "length": 14, "fit_params": {"dia": 10, "rake_deg": 81}},
+  {"type": "s2r_shoed", "name": "SH7", "width": 20, "depth": 12, "length": 14, "fit_params": {"dia": 10, "lead": -2}},
+  {"type": "s2r_shoed", "name": "SH8", "width": 20, "depth": 12, "length": 3, "fit_params": {"dia": 10, "rake_deg": 60}}
+ ]}

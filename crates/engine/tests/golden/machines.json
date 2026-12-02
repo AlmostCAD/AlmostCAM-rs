@@ -1,0 +1,7061 @@
+{
+ "job": "M-1",
+ "items": [],
+ "machines": [
+  {
+   "machines": [
+    [
+     "dxf-a",
+     {
+      "id": "dxf-a",
+      "label": "Any table that reads DXF (one DXF per sheet)",
+      "process": "any",
+      "_verify": true,
+      "_note": "A stand-in: geometry only, at nominal size - the table's own software adds leads and kerf. Outlines CW, holes CCW, bend lines on their own layer.",
+      "output": "dxf",
+      "file_ext": ".dxf",
+      "stock": {
+       "default": "sheet_48x120",
+       "margin": 0.3,
+       "part_gap": 0.3,
+       "options": [
+        {
+         "id": "sheet_48x120",
+         "mode": "sheet",
+         "width": 48,
+         "length": 120,
+         "label": "48 x 120 sheet (4' x 10')"
+        },
+        {
+         "id": "coil",
+         "mode": "coil"
+        }
+       ]
+      },
+      "shear": {
+       "mode": null,
+       "_note": "null = the coil gets its separation line, a fixed sheet none"
+      },
+      "kerf": {
+       "mode": "off"
+      },
+      "_source": "builtin"
+     }
+    ],
+    [
+     "plasma-a",
+     {
+      "id": "plasma-a",
+      "label": "Plasma table A (coil)",
+      "process": "plasma",
+      "_verify": true,
+      "_note": "A stand-in coil table: the table post's own words, every shop number read from the standards' cam block.",
+      "output": "gcode",
+      "file_ext": ".cnc",
+      "units": "inch",
+      "positioning": "absolute",
+      "arc_centers": "incremental",
+      "full_circle": "one_block",
+      "line_numbers": {
+       "on": false
+      },
+      "comments": {
+       "on": false
+      },
+      "codes": {
+       "header": [
+        "G90",
+        "G70",
+        "F{feed}"
+       ],
+       "footer": [
+        "{park}",
+        "M30"
+       ],
+       "rapid": "G00X{x}Y{y}",
+       "line": "G01X{x}Y{y}",
+       "arc_cw": "G02X{x}Y{y}I{i}J{j}",
+       "arc_ccw": "G03X{x}Y{y}I{i}J{j}",
+       "circle_ccw": "G03I{i}J{j}",
+       "beam_on": "M03",
+       "beam_off": "M05",
+       "feed": "F{feed}"
+      },
+      "stock": {
+       "default": "coil",
+       "options": [
+        {
+         "id": "coil",
+         "mode": "coil"
+        },
+        {
+         "id": "sheet_48x96",
+         "mode": "sheet",
+         "width": 48,
+         "length": 96,
+         "label": "48 x 96 sheet (4' x 8')"
+        }
+       ]
+      },
+      "shear": {
+       "mode": null,
+       "_note": "null = the coil gets its separation cut, a fixed sheet none"
+      },
+      "cut": {
+       "order": "part",
+       "lead_in": {
+        "type": "none"
+       },
+       "lead_out": {
+        "type": "none"
+       },
+       "hole_speed_factor": 1.0,
+       "segment_speed": []
+      },
+      "kerf": {
+       "mode": "off"
+      },
+      "_source": "builtin"
+     }
+    ],
+    [
+     "plasma-b",
+     {
+      "id": "plasma-b",
+      "label": "Plasma table B (sheets)",
+      "process": "plasma",
+      "_verify": true,
+      "_note": "A stand-in sheet table: every word and number here is made up. Check each against the controller's manual before cutting.",
+      "output": "gcode",
+      "file_ext": ".tap",
+      "units": "inch",
+      "decimals": 4,
+      "positioning": "absolute",
+      "arc_centers": "incremental",
+      "full_circle": "two_halves",
+      "line_numbers": {
+       "on": true,
+       "prefix": "N",
+       "start": 5,
+       "step": 5,
+       "sep": ""
+      },
+      "comments": {
+       "on": true
+      },
+      "codes": {
+       "header": [
+        "%",
+        "G90",
+        "G20",
+        "F{feed}"
+       ],
+       "footer": [
+        "{park}",
+        "M02",
+        "%"
+       ],
+       "sheet_start": [
+        "(STOCK {stock} - SHEET {sheet})"
+       ],
+       "sheet_end": [
+        "M09"
+       ],
+       "rapid": "G00 X{x} Y{y}",
+       "line": "G01 X{x} Y{y}",
+       "arc_cw": "G02 X{x} Y{y} I{i} J{j}",
+       "arc_ccw": "G03 X{x} Y{y} I{i} J{j}",
+       "beam_on": "M07",
+       "beam_off": "M08",
+       "kerf_left": "G41",
+       "kerf_right": "G42",
+       "kerf_off": "G40",
+       "feed": "F{feed}",
+       "dwell": "G04 P{sec}",
+       "comment": "({text})"
+      },
+      "park": {
+       "x": 2.0,
+       "y": 3.0
+      },
+      "feeds": {
+       "galvanized": {
+        "24": 140,
+        "22": 120
+       },
+       "default": 100
+      },
+      "stock": {
+       "default": "sheet_48x96",
+       "margin": 0.375,
+       "part_gap": 0.3,
+       "options": [
+        {
+         "id": "sheet_48x96",
+         "mode": "sheet",
+         "width": 48,
+         "length": 96,
+         "label": "48 x 96 sheet (4' x 8')",
+         "sizes": [
+          {
+           "materials": [
+            "stainless"
+           ],
+           "width": 36,
+           "length": 72
+          },
+          {
+           "gauges": [
+            "16",
+            "14"
+           ],
+           "width": 40
+          }
+         ]
+        },
+        {
+         "id": "sheet_48x144",
+         "mode": "sheet",
+         "width": 48,
+         "length": 144
+        },
+        {
+         "id": "line",
+         "mode": "coil_sheet",
+         "width": 48,
+         "max_length": 150,
+         "round_up": 0.5,
+         "trim": 0.375,
+         "label": "Coil line - each sheet cut to the nest's length (max 150)"
+        }
+       ]
+      },
+      "shear": {
+       "mode": "conditional",
+       "min_remaining": 12
+      },
+      "cut": {
+       "order": "holes_first",
+       "lead_in": {
+        "type": "line",
+        "length": 0.2,
+        "angle_deg": 60
+       },
+       "lead_out": {
+        "type": "arc",
+        "length": 0.15,
+        "angle_deg": 45
+       },
+       "lead_placement": {
+        "start": "mid_longest",
+        "clearance": 0.05
+       },
+       "hole_speed_factor": 0.6,
+       "pierce_dwell_s": 0.4,
+       "segment_speed": [
+        {
+         "arc_radius_below": 1.5,
+         "factor": 0.7
+        },
+        {
+         "shorter_than": 0.5,
+         "factor": 0.8
+        }
+       ]
+      },
+      "kerf": {
+       "mode": "controller",
+       "side": "left",
+       "width": 0.06
+      },
+      "_source": "builtin"
+     }
+    ]
+   ],
+   "list": [
+    {
+     "id": "dxf-a",
+     "label": "Any table that reads DXF (one DXF per sheet)",
+     "process": "any",
+     "output": "dxf",
+     "file_ext": ".dxf",
+     "default_stock": "sheet_48x120",
+     "stocks": [
+      {
+       "id": "sheet_48x120",
+       "label": "48 x 120 sheet (4' x 10')",
+       "mode": "sheet",
+       "width": 48.0,
+       "length": 120.0
+      },
+      {
+       "id": "coil",
+       "label": "60\" coil",
+       "mode": "coil",
+       "width": 60.0,
+       "length": 118.0
+      }
+     ],
+     "lead_in": "none",
+     "lead_out": "none",
+     "order": "part",
+     "kerf": "off",
+     "hole_speed_factor": 1.0,
+     "shear": null,
+     "verify": true,
+     "note": "A stand-in: geometry only, at nominal size - the table's own software adds leads and kerf. Outlines CW, holes CCW, bend lines on their own layer."
+    },
+    {
+     "id": "plasma-a",
+     "label": "Plasma table A (coil)",
+     "process": "plasma",
+     "output": "gcode",
+     "file_ext": ".cnc",
+     "default_stock": "coil",
+     "stocks": [
+      {
+       "id": "coil",
+       "label": "60\" coil",
+       "mode": "coil",
+       "width": 60.0,
+       "length": 118.0
+      },
+      {
+       "id": "sheet_48x96",
+       "label": "48 x 96 sheet (4' x 8')",
+       "mode": "sheet",
+       "width": 48.0,
+       "length": 96.0
+      }
+     ],
+     "lead_in": "none",
+     "lead_out": "none",
+     "order": "part",
+     "kerf": "off",
+     "hole_speed_factor": 1.0,
+     "shear": null,
+     "verify": true,
+     "note": "A stand-in coil table: the table post's own words, every shop number read from the standards' cam block."
+    },
+    {
+     "id": "plasma-b",
+     "label": "Plasma table B (sheets)",
+     "process": "plasma",
+     "output": "gcode",
+     "file_ext": ".tap",
+     "default_stock": "sheet_48x96",
+     "stocks": [
+      {
+       "id": "sheet_48x96",
+       "label": "48 x 96 sheet (4' x 8')",
+       "mode": "sheet",
+       "width": 48.0,
+       "length": 96.0
+      },
+      {
+       "id": "sheet_48x144",
+       "label": "48 x 144 sheet",
+       "mode": "sheet",
+       "width": 48.0,
+       "length": 144.0
+      },
+      {
+       "id": "line",
+       "label": "Coil line - each sheet cut to the nest's length (max 150)",
+       "mode": "coil_sheet",
+       "width": 48.0,
+       "length": 150.0
+      }
+     ],
+     "lead_in": "line",
+     "lead_out": "arc",
+     "order": "holes_first",
+     "kerf": "controller",
+     "hole_speed_factor": 0.6,
+     "shear": "conditional",
+     "verify": true,
+     "note": "A stand-in sheet table: every word and number here is made up. Check each against the controller's manual before cutting."
+    }
+   ],
+   "applied": null
+  },
+  {
+   "machines": [
+    [
+     "dxf-a",
+     {
+      "id": "dxf-a",
+      "label": "Any table that reads DXF (one DXF per sheet)",
+      "process": "any",
+      "_verify": true,
+      "_note": "A stand-in: geometry only, at nominal size - the table's own software adds leads and kerf. Outlines CW, holes CCW, bend lines on their own layer.",
+      "output": "dxf",
+      "file_ext": ".dxf",
+      "stock": {
+       "default": "sheet_48x120",
+       "margin": 0.3,
+       "part_gap": 0.3,
+       "options": [
+        {
+         "id": "sheet_48x120",
+         "mode": "sheet",
+         "width": 48,
+         "length": 120,
+         "label": "48 x 120 sheet (4' x 10')"
+        },
+        {
+         "id": "coil",
+         "mode": "coil"
+        }
+       ]
+      },
+      "shear": {
+       "mode": null,
+       "_note": "null = the coil gets its separation line, a fixed sheet none"
+      },
+      "kerf": {
+       "mode": "off"
+      },
+      "_source": "builtin"
+     }
+    ],
+    [
+     "plasma-a",
+     {
+      "id": "plasma-a",
+      "label": "Plasma table A (coil)",
+      "process": "plasma",
+      "_verify": true,
+      "_note": "A stand-in coil table: the table post's own words, every shop number read from the standards' cam block.",
+      "output": "gcode",
+      "file_ext": ".cnc",
+      "units": "inch",
+      "positioning": "absolute",
+      "arc_centers": "incremental",
+      "full_circle": "one_block",
+      "line_numbers": {
+       "on": false
+      },
+      "comments": {
+       "on": false
+      },
+      "codes": {
+       "header": [
+        "G90",
+        "G70",
+        "F{feed}"
+       ],
+       "footer": [
+        "{park}",
+        "M30"
+       ],
+       "rapid": "G00X{x}Y{y}",
+       "line": "G01X{x}Y{y}",
+       "arc_cw": "G02X{x}Y{y}I{i}J{j}",
+       "arc_ccw": "G03X{x}Y{y}I{i}J{j}",
+       "circle_ccw": "G03I{i}J{j}",
+       "beam_on": "M03",
+       "beam_off": "M05",
+       "feed": "F{feed}"
+      },
+      "stock": {
+       "default": "coil",
+       "options": [
+        {
+         "id": "coil",
+         "mode": "coil"
+        },
+        {
+         "id": "sheet_48x96",
+         "mode": "sheet",
+         "width": 48,
+         "length": 96,
+         "label": "48 x 96 sheet (4' x 8')"
+        }
+       ]
+      },
+      "shear": {
+       "mode": null,
+       "_note": "null = the coil gets its separation cut, a fixed sheet none"
+      },
+      "cut": {
+       "order": "part",
+       "lead_in": {
+        "type": "none"
+       },
+       "lead_out": {
+        "type": "none"
+       },
+       "hole_speed_factor": 1.0,
+       "segment_speed": []
+      },
+      "kerf": {
+       "mode": "off"
+      },
+      "_source": "builtin"
+     }
+    ],
+    [
+     "plasma-b",
+     {
+      "id": "plasma-b",
+      "label": "Plasma table B (sheets)",
+      "process": "plasma",
+      "_verify": true,
+      "_note": "A stand-in sheet table: every word and number here is made up. Check each against the controller's manual before cutting.",
+      "output": "gcode",
+      "file_ext": ".tap",
+      "units": "inch",
+      "decimals": 4,
+      "positioning": "absolute",
+      "arc_centers": "incremental",
+      "full_circle": "two_halves",
+      "line_numbers": {
+       "on": true,
+       "prefix": "N",
+       "start": 5,
+       "step": 5,
+       "sep": ""
+      },
+      "comments": {
+       "on": true
+      },
+      "codes": {
+       "header": [
+        "%",
+        "G90",
+        "G20",
+        "F{feed}"
+       ],
+       "footer": [
+        "{park}",
+        "M02",
+        "%"
+       ],
+       "sheet_start": [
+        "(STOCK {stock} - SHEET {sheet})"
+       ],
+       "sheet_end": [
+        "M09"
+       ],
+       "rapid": "G00 X{x} Y{y}",
+       "line": "G01 X{x} Y{y}",
+       "arc_cw": "G02 X{x} Y{y} I{i} J{j}",
+       "arc_ccw": "G03 X{x} Y{y} I{i} J{j}",
+       "beam_on": "M07",
+       "beam_off": "M08",
+       "kerf_left": "G41",
+       "kerf_right": "G42",
+       "kerf_off": "G40",
+       "feed": "F{feed}",
+       "dwell": "G04 P{sec}",
+       "comment": "({text})"
+      },
+      "park": {
+       "x": 2.0,
+       "y": 3.0
+      },
+      "feeds": {
+       "galvanized": {
+        "24": 140,
+        "22": 120
+       },
+       "default": 100
+      },
+      "stock": {
+       "default": "sheet_48x96",
+       "margin": 0.375,
+       "part_gap": 0.3,
+       "options": [
+        {
+         "id": "sheet_48x96",
+         "mode": "sheet",
+         "width": 48,
+         "length": 96,
+         "label": "48 x 96 sheet (4' x 8')",
+         "sizes": [
+          {
+           "materials": [
+            "stainless"
+           ],
+           "width": 36,
+           "length": 72
+          },
+          {
+           "gauges": [
+            "16",
+            "14"
+           ],
+           "width": 40
+          }
+         ]
+        },
+        {
+         "id": "sheet_48x144",
+         "mode": "sheet",
+         "width": 48,
+         "length": 144
+        },
+        {
+         "id": "line",
+         "mode": "coil_sheet",
+         "width": 48,
+         "max_length": 150,
+         "round_up": 0.5,
+         "trim": 0.375,
+         "label": "Coil line - each sheet cut to the nest's length (max 150)"
+        }
+       ]
+      },
+      "shear": {
+       "mode": "conditional",
+       "min_remaining": 12
+      },
+      "cut": {
+       "order": "holes_first",
+       "lead_in": {
+        "type": "line",
+        "length": 0.2,
+        "angle_deg": 60
+       },
+       "lead_out": {
+        "type": "arc",
+        "length": 0.15,
+        "angle_deg": 45
+       },
+       "lead_placement": {
+        "start": "mid_longest",
+        "clearance": 0.05
+       },
+       "hole_speed_factor": 0.6,
+       "pierce_dwell_s": 0.4,
+       "segment_speed": [
+        {
+         "arc_radius_below": 1.5,
+         "factor": 0.7
+        },
+        {
+         "shorter_than": 0.5,
+         "factor": 0.8
+        }
+       ]
+      },
+      "kerf": {
+       "mode": "controller",
+       "side": "left",
+       "width": 0.06
+      },
+      "_source": "builtin"
+     }
+    ]
+   ],
+   "list": [
+    {
+     "id": "dxf-a",
+     "label": "Any table that reads DXF (one DXF per sheet)",
+     "process": "any",
+     "output": "dxf",
+     "file_ext": ".dxf",
+     "default_stock": "sheet_48x120",
+     "stocks": [
+      {
+       "id": "sheet_48x120",
+       "label": "48 x 120 sheet (4' x 10')",
+       "mode": "sheet",
+       "width": 48.0,
+       "length": 120.0
+      },
+      {
+       "id": "coil",
+       "label": "60\" coil",
+       "mode": "coil",
+       "width": 60.0,
+       "length": 118.0
+      }
+     ],
+     "lead_in": "none",
+     "lead_out": "none",
+     "order": "part",
+     "kerf": "off",
+     "hole_speed_factor": 1.0,
+     "shear": null,
+     "verify": true,
+     "note": "A stand-in: geometry only, at nominal size - the table's own software adds leads and kerf. Outlines CW, holes CCW, bend lines on their own layer."
+    },
+    {
+     "id": "plasma-a",
+     "label": "Plasma table A (coil)",
+     "process": "plasma",
+     "output": "gcode",
+     "file_ext": ".cnc",
+     "default_stock": "coil",
+     "stocks": [
+      {
+       "id": "coil",
+       "label": "60\" coil",
+       "mode": "coil",
+       "width": 60.0,
+       "length": 118.0
+      },
+      {
+       "id": "sheet_48x96",
+       "label": "48 x 96 sheet (4' x 8')",
+       "mode": "sheet",
+       "width": 48.0,
+       "length": 96.0
+      }
+     ],
+     "lead_in": "none",
+     "lead_out": "none",
+     "order": "part",
+     "kerf": "off",
+     "hole_speed_factor": 1.0,
+     "shear": null,
+     "verify": true,
+     "note": "A stand-in coil table: the table post's own words, every shop number read from the standards' cam block."
+    },
+    {
+     "id": "plasma-b",
+     "label": "Plasma table B (sheets)",
+     "process": "plasma",
+     "output": "gcode",
+     "file_ext": ".tap",
+     "default_stock": "sheet_48x96",
+     "stocks": [
+      {
+       "id": "sheet_48x96",
+       "label": "48 x 96 sheet (4' x 8')",
+       "mode": "sheet",
+       "width": 48.0,
+       "length": 96.0
+      },
+      {
+       "id": "sheet_48x144",
+       "label": "48 x 144 sheet",
+       "mode": "sheet",
+       "width": 48.0,
+       "length": 144.0
+      },
+      {
+       "id": "line",
+       "label": "Coil line - each sheet cut to the nest's length (max 150)",
+       "mode": "coil_sheet",
+       "width": 48.0,
+       "length": 150.0
+      }
+     ],
+     "lead_in": "line",
+     "lead_out": "arc",
+     "order": "holes_first",
+     "kerf": "controller",
+     "hole_speed_factor": 0.6,
+     "shear": "conditional",
+     "verify": true,
+     "note": "A stand-in sheet table: every word and number here is made up. Check each against the controller's manual before cutting."
+    }
+   ],
+   "applied": {
+    "cam": {
+     "coil_width": 60.0,
+     "sheet_margin": 0.125,
+     "coil_edge_margin": 0.125,
+     "part_gap": 0.25,
+     "max_nest_x": 118.0,
+     "park_x": 120.0,
+     "park_y": 0.0
+    },
+    "stock": "coil",
+    "nums": {
+     "mode": "coil",
+     "width": 60.0,
+     "length": 118.0,
+     "margin": 0.125,
+     "edge_margin": 0.125,
+     "part_gap": 0.25,
+     "max_nest_x": 118.0,
+     "round_up": 0.0625,
+     "trim": 0.0
+    },
+    "word": "coil"
+   },
+   "groups": []
+  },
+  {
+   "machines": [
+    [
+     "dxf-a",
+     {
+      "id": "dxf-a",
+      "label": "Any table that reads DXF (one DXF per sheet)",
+      "process": "any",
+      "_verify": true,
+      "_note": "A stand-in: geometry only, at nominal size - the table's own software adds leads and kerf. Outlines CW, holes CCW, bend lines on their own layer.",
+      "output": "dxf",
+      "file_ext": ".dxf",
+      "stock": {
+       "default": "sheet_48x120",
+       "margin": 0.3,
+       "part_gap": 0.3,
+       "options": [
+        {
+         "id": "sheet_48x120",
+         "mode": "sheet",
+         "width": 48,
+         "length": 120,
+         "label": "48 x 120 sheet (4' x 10')"
+        },
+        {
+         "id": "coil",
+         "mode": "coil"
+        }
+       ]
+      },
+      "shear": {
+       "mode": null,
+       "_note": "null = the coil gets its separation line, a fixed sheet none"
+      },
+      "kerf": {
+       "mode": "off"
+      },
+      "_source": "builtin"
+     }
+    ],
+    [
+     "plasma-a",
+     {
+      "id": "plasma-a",
+      "label": "Plasma table A (coil)",
+      "process": "plasma",
+      "_verify": true,
+      "_note": "A stand-in coil table: the table post's own words, every shop number read from the standards' cam block.",
+      "output": "gcode",
+      "file_ext": ".cnc",
+      "units": "inch",
+      "positioning": "absolute",
+      "arc_centers": "incremental",
+      "full_circle": "one_block",
+      "line_numbers": {
+       "on": false
+      },
+      "comments": {
+       "on": false
+      },
+      "codes": {
+       "header": [
+        "G90",
+        "G70",
+        "F{feed}"
+       ],
+       "footer": [
+        "{park}",
+        "M30"
+       ],
+       "rapid": "G00X{x}Y{y}",
+       "line": "G01X{x}Y{y}",
+       "arc_cw": "G02X{x}Y{y}I{i}J{j}",
+       "arc_ccw": "G03X{x}Y{y}I{i}J{j}",
+       "circle_ccw": "G03I{i}J{j}",
+       "beam_on": "M03",
+       "beam_off": "M05",
+       "feed": "F{feed}"
+      },
+      "stock": {
+       "default": "coil",
+       "options": [
+        {
+         "id": "coil",
+         "mode": "coil"
+        },
+        {
+         "id": "sheet_48x96",
+         "mode": "sheet",
+         "width": 48,
+         "length": 96,
+         "label": "48 x 96 sheet (4' x 8')"
+        }
+       ]
+      },
+      "shear": {
+       "mode": null,
+       "_note": "null = the coil gets its separation cut, a fixed sheet none"
+      },
+      "cut": {
+       "order": "part",
+       "lead_in": {
+        "type": "none"
+       },
+       "lead_out": {
+        "type": "none"
+       },
+       "hole_speed_factor": 1.0,
+       "segment_speed": []
+      },
+      "kerf": {
+       "mode": "off"
+      },
+      "_source": "builtin"
+     }
+    ],
+    [
+     "plasma-b",
+     {
+      "id": "plasma-b",
+      "label": "Plasma table B (sheets)",
+      "process": "plasma",
+      "_verify": true,
+      "_note": "A stand-in sheet table: every word and number here is made up. Check each against the controller's manual before cutting.",
+      "output": "gcode",
+      "file_ext": ".tap",
+      "units": "inch",
+      "decimals": 4,
+      "positioning": "absolute",
+      "arc_centers": "incremental",
+      "full_circle": "two_halves",
+      "line_numbers": {
+       "on": true,
+       "prefix": "N",
+       "start": 5,
+       "step": 5,
+       "sep": ""
+      },
+      "comments": {
+       "on": true
+      },
+      "codes": {
+       "header": [
+        "%",
+        "G90",
+        "G20",
+        "F{feed}"
+       ],
+       "footer": [
+        "{park}",
+        "M02",
+        "%"
+       ],
+       "sheet_start": [
+        "(STOCK {stock} - SHEET {sheet})"
+       ],
+       "sheet_end": [
+        "M09"
+       ],
+       "rapid": "G00 X{x} Y{y}",
+       "line": "G01 X{x} Y{y}",
+       "arc_cw": "G02 X{x} Y{y} I{i} J{j}",
+       "arc_ccw": "G03 X{x} Y{y} I{i} J{j}",
+       "beam_on": "M07",
+       "beam_off": "M08",
+       "kerf_left": "G41",
+       "kerf_right": "G42",
+       "kerf_off": "G40",
+       "feed": "F{feed}",
+       "dwell": "G04 P{sec}",
+       "comment": "({text})"
+      },
+      "park": {
+       "x": 2.0,
+       "y": 3.0
+      },
+      "feeds": {
+       "galvanized": {
+        "24": 140,
+        "22": 120
+       },
+       "default": 100
+      },
+      "stock": {
+       "default": "sheet_48x96",
+       "margin": 0.375,
+       "part_gap": 0.3,
+       "options": [
+        {
+         "id": "sheet_48x96",
+         "mode": "sheet",
+         "width": 48,
+         "length": 96,
+         "label": "48 x 96 sheet (4' x 8')",
+         "sizes": [
+          {
+           "materials": [
+            "stainless"
+           ],
+           "width": 36,
+           "length": 72
+          },
+          {
+           "gauges": [
+            "16",
+            "14"
+           ],
+           "width": 40
+          }
+         ]
+        },
+        {
+         "id": "sheet_48x144",
+         "mode": "sheet",
+         "width": 48,
+         "length": 144
+        },
+        {
+         "id": "line",
+         "mode": "coil_sheet",
+         "width": 48,
+         "max_length": 150,
+         "round_up": 0.5,
+         "trim": 0.375,
+         "label": "Coil line - each sheet cut to the nest's length (max 150)"
+        }
+       ]
+      },
+      "shear": {
+       "mode": "conditional",
+       "min_remaining": 12
+      },
+      "cut": {
+       "order": "holes_first",
+       "lead_in": {
+        "type": "line",
+        "length": 0.2,
+        "angle_deg": 60
+       },
+       "lead_out": {
+        "type": "arc",
+        "length": 0.15,
+        "angle_deg": 45
+       },
+       "lead_placement": {
+        "start": "mid_longest",
+        "clearance": 0.05
+       },
+       "hole_speed_factor": 0.6,
+       "pierce_dwell_s": 0.4,
+       "segment_speed": [
+        {
+         "arc_radius_below": 1.5,
+         "factor": 0.7
+        },
+        {
+         "shorter_than": 0.5,
+         "factor": 0.8
+        }
+       ]
+      },
+      "kerf": {
+       "mode": "controller",
+       "side": "left",
+       "width": 0.06
+      },
+      "_source": "builtin"
+     }
+    ]
+   ],
+   "list": [
+    {
+     "id": "dxf-a",
+     "label": "Any table that reads DXF (one DXF per sheet)",
+     "process": "any",
+     "output": "dxf",
+     "file_ext": ".dxf",
+     "default_stock": "sheet_48x120",
+     "stocks": [
+      {
+       "id": "sheet_48x120",
+       "label": "48 x 120 sheet (4' x 10')",
+       "mode": "sheet",
+       "width": 48.0,
+       "length": 120.0
+      },
+      {
+       "id": "coil",
+       "label": "60\" coil",
+       "mode": "coil",
+       "width": 60.0,
+       "length": 118.0
+      }
+     ],
+     "lead_in": "none",
+     "lead_out": "none",
+     "order": "part",
+     "kerf": "off",
+     "hole_speed_factor": 1.0,
+     "shear": null,
+     "verify": true,
+     "note": "A stand-in: geometry only, at nominal size - the table's own software adds leads and kerf. Outlines CW, holes CCW, bend lines on their own layer."
+    },
+    {
+     "id": "plasma-a",
+     "label": "Plasma table A (coil)",
+     "process": "plasma",
+     "output": "gcode",
+     "file_ext": ".cnc",
+     "default_stock": "coil",
+     "stocks": [
+      {
+       "id": "coil",
+       "label": "60\" coil",
+       "mode": "coil",
+       "width": 60.0,
+       "length": 118.0
+      },
+      {
+       "id": "sheet_48x96",
+       "label": "48 x 96 sheet (4' x 8')",
+       "mode": "sheet",
+       "width": 48.0,
+       "length": 96.0
+      }
+     ],
+     "lead_in": "none",
+     "lead_out": "none",
+     "order": "part",
+     "kerf": "off",
+     "hole_speed_factor": 1.0,
+     "shear": null,
+     "verify": true,
+     "note": "A stand-in coil table: the table post's own words, every shop number read from the standards' cam block."
+    },
+    {
+     "id": "plasma-b",
+     "label": "Plasma table B (sheets)",
+     "process": "plasma",
+     "output": "gcode",
+     "file_ext": ".tap",
+     "default_stock": "sheet_48x96",
+     "stocks": [
+      {
+       "id": "sheet_48x96",
+       "label": "48 x 96 sheet (4' x 8')",
+       "mode": "sheet",
+       "width": 48.0,
+       "length": 96.0
+      },
+      {
+       "id": "sheet_48x144",
+       "label": "48 x 144 sheet",
+       "mode": "sheet",
+       "width": 48.0,
+       "length": 144.0
+      },
+      {
+       "id": "line",
+       "label": "Coil line - each sheet cut to the nest's length (max 150)",
+       "mode": "coil_sheet",
+       "width": 48.0,
+       "length": 150.0
+      }
+     ],
+     "lead_in": "line",
+     "lead_out": "arc",
+     "order": "holes_first",
+     "kerf": "controller",
+     "hole_speed_factor": 0.6,
+     "shear": "conditional",
+     "verify": true,
+     "note": "A stand-in sheet table: every word and number here is made up. Check each against the controller's manual before cutting."
+    }
+   ],
+   "applied": {
+    "cam": {
+     "coil_width": 48.0,
+     "sheet_margin": 0.125,
+     "coil_edge_margin": 0.125,
+     "part_gap": 0.25,
+     "max_nest_x": 95.875,
+     "park_x": 120.0,
+     "park_y": 0.0
+    },
+    "stock": "sheet_48x96",
+    "nums": {
+     "mode": "sheet",
+     "width": 48.0,
+     "length": 96.0,
+     "margin": 0.125,
+     "edge_margin": 0.125,
+     "part_gap": 0.25,
+     "max_nest_x": 95.875,
+     "round_up": 0.0625,
+     "trim": 0.0
+    },
+    "word": "48\" x 96\" sheets"
+   },
+   "groups": []
+  },
+  {
+   "machines": [
+    [
+     "dxf-a",
+     {
+      "id": "dxf-a",
+      "label": "Any table that reads DXF (one DXF per sheet)",
+      "process": "any",
+      "_verify": true,
+      "_note": "A stand-in: geometry only, at nominal size - the table's own software adds leads and kerf. Outlines CW, holes CCW, bend lines on their own layer.",
+      "output": "dxf",
+      "file_ext": ".dxf",
+      "stock": {
+       "default": "sheet_48x120",
+       "margin": 0.3,
+       "part_gap": 0.3,
+       "options": [
+        {
+         "id": "sheet_48x120",
+         "mode": "sheet",
+         "width": 48,
+         "length": 120,
+         "label": "48 x 120 sheet (4' x 10')"
+        },
+        {
+         "id": "coil",
+         "mode": "coil"
+        }
+       ]
+      },
+      "shear": {
+       "mode": null,
+       "_note": "null = the coil gets its separation line, a fixed sheet none"
+      },
+      "kerf": {
+       "mode": "off"
+      },
+      "_source": "builtin"
+     }
+    ],
+    [
+     "plasma-a",
+     {
+      "id": "plasma-a",
+      "label": "Plasma table A (coil)",
+      "process": "plasma",
+      "_verify": true,
+      "_note": "A stand-in coil table: the table post's own words, every shop number read from the standards' cam block.",
+      "output": "gcode",
+      "file_ext": ".cnc",
+      "units": "inch",
+      "positioning": "absolute",
+      "arc_centers": "incremental",
+      "full_circle": "one_block",
+      "line_numbers": {
+       "on": false
+      },
+      "comments": {
+       "on": false
+      },
+      "codes": {
+       "header": [
+        "G90",
+        "G70",
+        "F{feed}"
+       ],
+       "footer": [
+        "{park}",
+        "M30"
+       ],
+       "rapid": "G00X{x}Y{y}",
+       "line": "G01X{x}Y{y}",
+       "arc_cw": "G02X{x}Y{y}I{i}J{j}",
+       "arc_ccw": "G03X{x}Y{y}I{i}J{j}",
+       "circle_ccw": "G03I{i}J{j}",
+       "beam_on": "M03",
+       "beam_off": "M05",
+       "feed": "F{feed}"
+      },
+      "stock": {
+       "default": "coil",
+       "options": [
+        {
+         "id": "coil",
+         "mode": "coil"
+        },
+        {
+         "id": "sheet_48x96",
+         "mode": "sheet",
+         "width": 48,
+         "length": 96,
+         "label": "48 x 96 sheet (4' x 8')"
+        }
+       ]
+      },
+      "shear": {
+       "mode": null,
+       "_note": "null = the coil gets its separation cut, a fixed sheet none"
+      },
+      "cut": {
+       "order": "part",
+       "lead_in": {
+        "type": "none"
+       },
+       "lead_out": {
+        "type": "none"
+       },
+       "hole_speed_factor": 1.0,
+       "segment_speed": []
+      },
+      "kerf": {
+       "mode": "off"
+      },
+      "_source": "builtin"
+     }
+    ],
+    [
+     "plasma-b",
+     {
+      "id": "plasma-b",
+      "label": "Plasma table B (sheets)",
+      "process": "plasma",
+      "_verify": true,
+      "_note": "A stand-in sheet table: every word and number here is made up. Check each against the controller's manual before cutting.",
+      "output": "gcode",
+      "file_ext": ".tap",
+      "units": "inch",
+      "decimals": 4,
+      "positioning": "absolute",
+      "arc_centers": "incremental",
+      "full_circle": "two_halves",
+      "line_numbers": {
+       "on": true,
+       "prefix": "N",
+       "start": 5,
+       "step": 5,
+       "sep": ""
+      },
+      "comments": {
+       "on": true
+      },
+      "codes": {
+       "header": [
+        "%",
+        "G90",
+        "G20",
+        "F{feed}"
+       ],
+       "footer": [
+        "{park}",
+        "M02",
+        "%"
+       ],
+       "sheet_start": [
+        "(STOCK {stock} - SHEET {sheet})"
+       ],
+       "sheet_end": [
+        "M09"
+       ],
+       "rapid": "G00 X{x} Y{y}",
+       "line": "G01 X{x} Y{y}",
+       "arc_cw": "G02 X{x} Y{y} I{i} J{j}",
+       "arc_ccw": "G03 X{x} Y{y} I{i} J{j}",
+       "beam_on": "M07",
+       "beam_off": "M08",
+       "kerf_left": "G41",
+       "kerf_right": "G42",
+       "kerf_off": "G40",
+       "feed": "F{feed}",
+       "dwell": "G04 P{sec}",
+       "comment": "({text})"
+      },
+      "park": {
+       "x": 2.0,
+       "y": 3.0
+      },
+      "feeds": {
+       "galvanized": {
+        "24": 140,
+        "22": 120
+       },
+       "default": 100
+      },
+      "stock": {
+       "default": "sheet_48x96",
+       "margin": 0.375,
+       "part_gap": 0.3,
+       "options": [
+        {
+         "id": "sheet_48x96",
+         "mode": "sheet",
+         "width": 48,
+         "length": 96,
+         "label": "48 x 96 sheet (4' x 8')",
+         "sizes": [
+          {
+           "materials": [
+            "stainless"
+           ],
+           "width": 36,
+           "length": 72
+          },
+          {
+           "gauges": [
+            "16",
+            "14"
+           ],
+           "width": 40
+          }
+         ]
+        },
+        {
+         "id": "sheet_48x144",
+         "mode": "sheet",
+         "width": 48,
+         "length": 144
+        },
+        {
+         "id": "line",
+         "mode": "coil_sheet",
+         "width": 48,
+         "max_length": 150,
+         "round_up": 0.5,
+         "trim": 0.375,
+         "label": "Coil line - each sheet cut to the nest's length (max 150)"
+        }
+       ]
+      },
+      "shear": {
+       "mode": "conditional",
+       "min_remaining": 12
+      },
+      "cut": {
+       "order": "holes_first",
+       "lead_in": {
+        "type": "line",
+        "length": 0.2,
+        "angle_deg": 60
+       },
+       "lead_out": {
+        "type": "arc",
+        "length": 0.15,
+        "angle_deg": 45
+       },
+       "lead_placement": {
+        "start": "mid_longest",
+        "clearance": 0.05
+       },
+       "hole_speed_factor": 0.6,
+       "pierce_dwell_s": 0.4,
+       "segment_speed": [
+        {
+         "arc_radius_below": 1.5,
+         "factor": 0.7
+        },
+        {
+         "shorter_than": 0.5,
+         "factor": 0.8
+        }
+       ]
+      },
+      "kerf": {
+       "mode": "controller",
+       "side": "left",
+       "width": 0.06
+      },
+      "_source": "builtin"
+     }
+    ]
+   ],
+   "list": [
+    {
+     "id": "dxf-a",
+     "label": "Any table that reads DXF (one DXF per sheet)",
+     "process": "any",
+     "output": "dxf",
+     "file_ext": ".dxf",
+     "default_stock": "sheet_48x120",
+     "stocks": [
+      {
+       "id": "sheet_48x120",
+       "label": "48 x 120 sheet (4' x 10')",
+       "mode": "sheet",
+       "width": 48.0,
+       "length": 120.0
+      },
+      {
+       "id": "coil",
+       "label": "60\" coil",
+       "mode": "coil",
+       "width": 60.0,
+       "length": 118.0
+      }
+     ],
+     "lead_in": "none",
+     "lead_out": "none",
+     "order": "part",
+     "kerf": "off",
+     "hole_speed_factor": 1.0,
+     "shear": null,
+     "verify": true,
+     "note": "A stand-in: geometry only, at nominal size - the table's own software adds leads and kerf. Outlines CW, holes CCW, bend lines on their own layer."
+    },
+    {
+     "id": "plasma-a",
+     "label": "Plasma table A (coil)",
+     "process": "plasma",
+     "output": "gcode",
+     "file_ext": ".cnc",
+     "default_stock": "coil",
+     "stocks": [
+      {
+       "id": "coil",
+       "label": "60\" coil",
+       "mode": "coil",
+       "width": 60.0,
+       "length": 118.0
+      },
+      {
+       "id": "sheet_48x96",
+       "label": "48 x 96 sheet (4' x 8')",
+       "mode": "sheet",
+       "width": 48.0,
+       "length": 96.0
+      }
+     ],
+     "lead_in": "none",
+     "lead_out": "none",
+     "order": "part",
+     "kerf": "off",
+     "hole_speed_factor": 1.0,
+     "shear": null,
+     "verify": true,
+     "note": "A stand-in coil table: the table post's own words, every shop number read from the standards' cam block."
+    },
+    {
+     "id": "plasma-b",
+     "label": "Plasma table B (sheets)",
+     "process": "plasma",
+     "output": "gcode",
+     "file_ext": ".tap",
+     "default_stock": "sheet_48x96",
+     "stocks": [
+      {
+       "id": "sheet_48x96",
+       "label": "48 x 96 sheet (4' x 8')",
+       "mode": "sheet",
+       "width": 48.0,
+       "length": 96.0
+      },
+      {
+       "id": "sheet_48x144",
+       "label": "48 x 144 sheet",
+       "mode": "sheet",
+       "width": 48.0,
+       "length": 144.0
+      },
+      {
+       "id": "line",
+       "label": "Coil line - each sheet cut to the nest's length (max 150)",
+       "mode": "coil_sheet",
+       "width": 48.0,
+       "length": 150.0
+      }
+     ],
+     "lead_in": "line",
+     "lead_out": "arc",
+     "order": "holes_first",
+     "kerf": "controller",
+     "hole_speed_factor": 0.6,
+     "shear": "conditional",
+     "verify": true,
+     "note": "A stand-in sheet table: every word and number here is made up. Check each against the controller's manual before cutting."
+    }
+   ],
+   "applied": {
+    "cam": {
+     "coil_width": 48.0,
+     "sheet_margin": 0.375,
+     "coil_edge_margin": 0.375,
+     "part_gap": 0.3,
+     "max_nest_x": 95.625,
+     "park_x": 2.0,
+     "park_y": 3.0
+    },
+    "stock": "sheet_48x96",
+    "nums": {
+     "mode": "sheet",
+     "width": 48.0,
+     "length": 96.0,
+     "margin": 0.375,
+     "edge_margin": 0.375,
+     "part_gap": 0.3,
+     "max_nest_x": 95.625,
+     "round_up": 0.0625,
+     "trim": 0.0
+    },
+    "word": "48\" x 96\" sheets"
+   },
+   "groups": [
+    {
+     "mode": "sheet",
+     "width": 48.0,
+     "length": 96.0,
+     "margin": 0.375,
+     "edge_margin": 0.375,
+     "part_gap": 0.3,
+     "max_nest_x": 95.625,
+     "round_up": 0.0625,
+     "trim": 0.0
+    },
+    {
+     "mode": "sheet",
+     "width": 36.0,
+     "length": 72.0,
+     "margin": 0.375,
+     "edge_margin": 0.375,
+     "part_gap": 0.3,
+     "max_nest_x": 71.625,
+     "round_up": 0.0625,
+     "trim": 0.0
+    },
+    {
+     "mode": "sheet",
+     "width": 40.0,
+     "length": 96.0,
+     "margin": 0.375,
+     "edge_margin": 0.375,
+     "part_gap": 0.3,
+     "max_nest_x": 95.625,
+     "round_up": 0.0625,
+     "trim": 0.0
+    },
+    {
+     "mode": "sheet",
+     "width": 36.0,
+     "length": 72.0,
+     "margin": 0.375,
+     "edge_margin": 0.375,
+     "part_gap": 0.3,
+     "max_nest_x": 71.625,
+     "round_up": 0.0625,
+     "trim": 0.0
+    },
+    {
+     "mode": "sheet",
+     "width": 40.0,
+     "length": 96.0,
+     "margin": 0.375,
+     "edge_margin": 0.375,
+     "part_gap": 0.3,
+     "max_nest_x": 95.625,
+     "round_up": 0.0625,
+     "trim": 0.0
+    }
+   ]
+  },
+  {
+   "machines": [
+    [
+     "dxf-a",
+     {
+      "id": "dxf-a",
+      "label": "Any table that reads DXF (one DXF per sheet)",
+      "process": "any",
+      "_verify": true,
+      "_note": "A stand-in: geometry only, at nominal size - the table's own software adds leads and kerf. Outlines CW, holes CCW, bend lines on their own layer.",
+      "output": "dxf",
+      "file_ext": ".dxf",
+      "stock": {
+       "default": "sheet_48x120",
+       "margin": 0.3,
+       "part_gap": 0.3,
+       "options": [
+        {
+         "id": "sheet_48x120",
+         "mode": "sheet",
+         "width": 48,
+         "length": 120,
+         "label": "48 x 120 sheet (4' x 10')"
+        },
+        {
+         "id": "coil",
+         "mode": "coil"
+        }
+       ]
+      },
+      "shear": {
+       "mode": null,
+       "_note": "null = the coil gets its separation line, a fixed sheet none"
+      },
+      "kerf": {
+       "mode": "off"
+      },
+      "_source": "builtin"
+     }
+    ],
+    [
+     "plasma-a",
+     {
+      "id": "plasma-a",
+      "label": "Plasma table A (coil)",
+      "process": "plasma",
+      "_verify": true,
+      "_note": "A stand-in coil table: the table post's own words, every shop number read from the standards' cam block.",
+      "output": "gcode",
+      "file_ext": ".cnc",
+      "units": "inch",
+      "positioning": "absolute",
+      "arc_centers": "incremental",
+      "full_circle": "one_block",
+      "line_numbers": {
+       "on": false
+      },
+      "comments": {
+       "on": false
+      },
+      "codes": {
+       "header": [
+        "G90",
+        "G70",
+        "F{feed}"
+       ],
+       "footer": [
+        "{park}",
+        "M30"
+       ],
+       "rapid": "G00X{x}Y{y}",
+       "line": "G01X{x}Y{y}",
+       "arc_cw": "G02X{x}Y{y}I{i}J{j}",
+       "arc_ccw": "G03X{x}Y{y}I{i}J{j}",
+       "circle_ccw": "G03I{i}J{j}",
+       "beam_on": "M03",
+       "beam_off": "M05",
+       "feed": "F{feed}"
+      },
+      "stock": {
+       "default": "coil",
+       "options": [
+        {
+         "id": "coil",
+         "mode": "coil"
+        },
+        {
+         "id": "sheet_48x96",
+         "mode": "sheet",
+         "width": 48,
+         "length": 96,
+         "label": "48 x 96 sheet (4' x 8')"
+        }
+       ]
+      },
+      "shear": {
+       "mode": null,
+       "_note": "null = the coil gets its separation cut, a fixed sheet none"
+      },
+      "cut": {
+       "order": "part",
+       "lead_in": {
+        "type": "none"
+       },
+       "lead_out": {
+        "type": "none"
+       },
+       "hole_speed_factor": 1.0,
+       "segment_speed": []
+      },
+      "kerf": {
+       "mode": "off"
+      },
+      "_source": "builtin"
+     }
+    ],
+    [
+     "plasma-b",
+     {
+      "id": "plasma-b",
+      "label": "Plasma table B (sheets)",
+      "process": "plasma",
+      "_verify": true,
+      "_note": "A stand-in sheet table: every word and number here is made up. Check each against the controller's manual before cutting.",
+      "output": "gcode",
+      "file_ext": ".tap",
+      "units": "inch",
+      "decimals": 4,
+      "positioning": "absolute",
+      "arc_centers": "incremental",
+      "full_circle": "two_halves",
+      "line_numbers": {
+       "on": true,
+       "prefix": "N",
+       "start": 5,
+       "step": 5,
+       "sep": ""
+      },
+      "comments": {
+       "on": true
+      },
+      "codes": {
+       "header": [
+        "%",
+        "G90",
+        "G20",
+        "F{feed}"
+       ],
+       "footer": [
+        "{park}",
+        "M02",
+        "%"
+       ],
+       "sheet_start": [
+        "(STOCK {stock} - SHEET {sheet})"
+       ],
+       "sheet_end": [
+        "M09"
+       ],
+       "rapid": "G00 X{x} Y{y}",
+       "line": "G01 X{x} Y{y}",
+       "arc_cw": "G02 X{x} Y{y} I{i} J{j}",
+       "arc_ccw": "G03 X{x} Y{y} I{i} J{j}",
+       "beam_on": "M07",
+       "beam_off": "M08",
+       "kerf_left": "G41",
+       "kerf_right": "G42",
+       "kerf_off": "G40",
+       "feed": "F{feed}",
+       "dwell": "G04 P{sec}",
+       "comment": "({text})"
+      },
+      "park": {
+       "x": 2.0,
+       "y": 3.0
+      },
+      "feeds": {
+       "galvanized": {
+        "24": 140,
+        "22": 120
+       },
+       "default": 100
+      },
+      "stock": {
+       "default": "sheet_48x96",
+       "margin": 0.375,
+       "part_gap": 0.3,
+       "options": [
+        {
+         "id": "sheet_48x96",
+         "mode": "sheet",
+         "width": 48,
+         "length": 96,
+         "label": "48 x 96 sheet (4' x 8')",
+         "sizes": [
+          {
+           "materials": [
+            "stainless"
+           ],
+           "width": 36,
+           "length": 72
+          },
+          {
+           "gauges": [
+            "16",
+            "14"
+           ],
+           "width": 40
+          }
+         ]
+        },
+        {
+         "id": "sheet_48x144",
+         "mode": "sheet",
+         "width": 48,
+         "length": 144
+        },
+        {
+         "id": "line",
+         "mode": "coil_sheet",
+         "width": 48,
+         "max_length": 150,
+         "round_up": 0.5,
+         "trim": 0.375,
+         "label": "Coil line - each sheet cut to the nest's length (max 150)"
+        }
+       ]
+      },
+      "shear": {
+       "mode": "conditional",
+       "min_remaining": 12
+      },
+      "cut": {
+       "order": "holes_first",
+       "lead_in": {
+        "type": "line",
+        "length": 0.2,
+        "angle_deg": 60
+       },
+       "lead_out": {
+        "type": "arc",
+        "length": 0.15,
+        "angle_deg": 45
+       },
+       "lead_placement": {
+        "start": "mid_longest",
+        "clearance": 0.05
+       },
+       "hole_speed_factor": 0.6,
+       "pierce_dwell_s": 0.4,
+       "segment_speed": [
+        {
+         "arc_radius_below": 1.5,
+         "factor": 0.7
+        },
+        {
+         "shorter_than": 0.5,
+         "factor": 0.8
+        }
+       ]
+      },
+      "kerf": {
+       "mode": "controller",
+       "side": "left",
+       "width": 0.06
+      },
+      "_source": "builtin"
+     }
+    ]
+   ],
+   "list": [
+    {
+     "id": "dxf-a",
+     "label": "Any table that reads DXF (one DXF per sheet)",
+     "process": "any",
+     "output": "dxf",
+     "file_ext": ".dxf",
+     "default_stock": "sheet_48x120",
+     "stocks": [
+      {
+       "id": "sheet_48x120",
+       "label": "48 x 120 sheet (4' x 10')",
+       "mode": "sheet",
+       "width": 48.0,
+       "length": 120.0
+      },
+      {
+       "id": "coil",
+       "label": "60\" coil",
+       "mode": "coil",
+       "width": 60.0,
+       "length": 118.0
+      }
+     ],
+     "lead_in": "none",
+     "lead_out": "none",
+     "order": "part",
+     "kerf": "off",
+     "hole_speed_factor": 1.0,
+     "shear": null,
+     "verify": true,
+     "note": "A stand-in: geometry only, at nominal size - the table's own software adds leads and kerf. Outlines CW, holes CCW, bend lines on their own layer."
+    },
+    {
+     "id": "plasma-a",
+     "label": "Plasma table A (coil)",
+     "process": "plasma",
+     "output": "gcode",
+     "file_ext": ".cnc",
+     "default_stock": "coil",
+     "stocks": [
+      {
+       "id": "coil",
+       "label": "60\" coil",
+       "mode": "coil",
+       "width": 60.0,
+       "length": 118.0
+      },
+      {
+       "id": "sheet_48x96",
+       "label": "48 x 96 sheet (4' x 8')",
+       "mode": "sheet",
+       "width": 48.0,
+       "length": 96.0
+      }
+     ],
+     "lead_in": "none",
+     "lead_out": "none",
+     "order": "part",
+     "kerf": "off",
+     "hole_speed_factor": 1.0,
+     "shear": null,
+     "verify": true,
+     "note": "A stand-in coil table: the table post's own words, every shop number read from the standards' cam block."
+    },
+    {
+     "id": "plasma-b",
+     "label": "Plasma table B (sheets)",
+     "process": "plasma",
+     "output": "gcode",
+     "file_ext": ".tap",
+     "default_stock": "sheet_48x96",
+     "stocks": [
+      {
+       "id": "sheet_48x96",
+       "label": "48 x 96 sheet (4' x 8')",
+       "mode": "sheet",
+       "width": 48.0,
+       "length": 96.0
+      },
+      {
+       "id": "sheet_48x144",
+       "label": "48 x 144 sheet",
+       "mode": "sheet",
+       "width": 48.0,
+       "length": 144.0
+      },
+      {
+       "id": "line",
+       "label": "Coil line - each sheet cut to the nest's length (max 150)",
+       "mode": "coil_sheet",
+       "width": 48.0,
+       "length": 150.0
+      }
+     ],
+     "lead_in": "line",
+     "lead_out": "arc",
+     "order": "holes_first",
+     "kerf": "controller",
+     "hole_speed_factor": 0.6,
+     "shear": "conditional",
+     "verify": true,
+     "note": "A stand-in sheet table: every word and number here is made up. Check each against the controller's manual before cutting."
+    }
+   ],
+   "applied": {
+    "cam": {
+     "coil_width": 48.0,
+     "sheet_margin": 0.375,
+     "coil_edge_margin": 0.375,
+     "part_gap": 0.3,
+     "max_nest_x": 149.625,
+     "park_x": 2.0,
+     "park_y": 3.0
+    },
+    "stock": "line",
+    "nums": {
+     "mode": "coil_sheet",
+     "width": 48.0,
+     "length": 150.0,
+     "margin": 0.375,
+     "edge_margin": 0.375,
+     "part_gap": 0.3,
+     "max_nest_x": 149.625,
+     "round_up": 0.5,
+     "trim": 0.375
+    },
+    "word": "coil-line sheets"
+   },
+   "groups": [
+    {
+     "mode": "coil_sheet",
+     "width": 48.0,
+     "length": 150.0,
+     "margin": 0.375,
+     "edge_margin": 0.375,
+     "part_gap": 0.3,
+     "max_nest_x": 149.625,
+     "round_up": 0.5,
+     "trim": 0.375
+    }
+   ]
+  },
+  {
+   "machines": [
+    [
+     "dxf-a",
+     {
+      "id": "dxf-a",
+      "label": "Any table that reads DXF (one DXF per sheet)",
+      "process": "any",
+      "_verify": true,
+      "_note": "A stand-in: geometry only, at nominal size - the table's own software adds leads and kerf. Outlines CW, holes CCW, bend lines on their own layer.",
+      "output": "dxf",
+      "file_ext": ".dxf",
+      "stock": {
+       "default": "sheet_48x120",
+       "margin": 0.3,
+       "part_gap": 0.3,
+       "options": [
+        {
+         "id": "sheet_48x120",
+         "mode": "sheet",
+         "width": 48,
+         "length": 120,
+         "label": "48 x 120 sheet (4' x 10')"
+        },
+        {
+         "id": "coil",
+         "mode": "coil"
+        }
+       ]
+      },
+      "shear": {
+       "mode": null,
+       "_note": "null = the coil gets its separation line, a fixed sheet none"
+      },
+      "kerf": {
+       "mode": "off"
+      },
+      "_source": "builtin"
+     }
+    ],
+    [
+     "plasma-a",
+     {
+      "id": "plasma-a",
+      "label": "Plasma table A (coil)",
+      "process": "plasma",
+      "_verify": true,
+      "_note": "A stand-in coil table: the table post's own words, every shop number read from the standards' cam block.",
+      "output": "gcode",
+      "file_ext": ".cnc",
+      "units": "inch",
+      "positioning": "absolute",
+      "arc_centers": "incremental",
+      "full_circle": "one_block",
+      "line_numbers": {
+       "on": false
+      },
+      "comments": {
+       "on": false
+      },
+      "codes": {
+       "header": [
+        "G90",
+        "G70",
+        "F{feed}"
+       ],
+       "footer": [
+        "{park}",
+        "M30"
+       ],
+       "rapid": "G00X{x}Y{y}",
+       "line": "G01X{x}Y{y}",
+       "arc_cw": "G02X{x}Y{y}I{i}J{j}",
+       "arc_ccw": "G03X{x}Y{y}I{i}J{j}",
+       "circle_ccw": "G03I{i}J{j}",
+       "beam_on": "M03",
+       "beam_off": "M05",
+       "feed": "F{feed}"
+      },
+      "stock": {
+       "default": "coil",
+       "options": [
+        {
+         "id": "coil",
+         "mode": "coil"
+        },
+        {
+         "id": "sheet_48x96",
+         "mode": "sheet",
+         "width": 48,
+         "length": 96,
+         "label": "48 x 96 sheet (4' x 8')"
+        }
+       ]
+      },
+      "shear": {
+       "mode": null,
+       "_note": "null = the coil gets its separation cut, a fixed sheet none"
+      },
+      "cut": {
+       "order": "part",
+       "lead_in": {
+        "type": "none"
+       },
+       "lead_out": {
+        "type": "none"
+       },
+       "hole_speed_factor": 1.0,
+       "segment_speed": []
+      },
+      "kerf": {
+       "mode": "off"
+      },
+      "_source": "builtin"
+     }
+    ],
+    [
+     "plasma-b",
+     {
+      "id": "plasma-b",
+      "label": "Plasma table B (sheets)",
+      "process": "plasma",
+      "_verify": true,
+      "_note": "A stand-in sheet table: every word and number here is made up. Check each against the controller's manual before cutting.",
+      "output": "gcode",
+      "file_ext": ".tap",
+      "units": "inch",
+      "decimals": 4,
+      "positioning": "absolute",
+      "arc_centers": "incremental",
+      "full_circle": "two_halves",
+      "line_numbers": {
+       "on": true,
+       "prefix": "N",
+       "start": 5,
+       "step": 5,
+       "sep": ""
+      },
+      "comments": {
+       "on": true
+      },
+      "codes": {
+       "header": [
+        "%",
+        "G90",
+        "G20",
+        "F{feed}"
+       ],
+       "footer": [
+        "{park}",
+        "M02",
+        "%"
+       ],
+       "sheet_start": [
+        "(STOCK {stock} - SHEET {sheet})"
+       ],
+       "sheet_end": [
+        "M09"
+       ],
+       "rapid": "G00 X{x} Y{y}",
+       "line": "G01 X{x} Y{y}",
+       "arc_cw": "G02 X{x} Y{y} I{i} J{j}",
+       "arc_ccw": "G03 X{x} Y{y} I{i} J{j}",
+       "beam_on": "M07",
+       "beam_off": "M08",
+       "kerf_left": "G41",
+       "kerf_right": "G42",
+       "kerf_off": "G40",
+       "feed": "F{feed}",
+       "dwell": "G04 P{sec}",
+       "comment": "({text})"
+      },
+      "park": {
+       "x": 2.0,
+       "y": 3.0
+      },
+      "feeds": {
+       "galvanized": {
+        "24": 140,
+        "22": 120
+       },
+       "default": 100
+      },
+      "stock": {
+       "default": "sheet_48x96",
+       "margin": 0.375,
+       "part_gap": 0.3,
+       "options": [
+        {
+         "id": "sheet_48x96",
+         "mode": "sheet",
+         "width": 48,
+         "length": 96,
+         "label": "48 x 96 sheet (4' x 8')",
+         "sizes": [
+          {
+           "materials": [
+            "stainless"
+           ],
+           "width": 36,
+           "length": 72
+          },
+          {
+           "gauges": [
+            "16",
+            "14"
+           ],
+           "width": 40
+          }
+         ]
+        },
+        {
+         "id": "sheet_48x144",
+         "mode": "sheet",
+         "width": 48,
+         "length": 144
+        },
+        {
+         "id": "line",
+         "mode": "coil_sheet",
+         "width": 48,
+         "max_length": 150,
+         "round_up": 0.5,
+         "trim": 0.375,
+         "label": "Coil line - each sheet cut to the nest's length (max 150)"
+        }
+       ]
+      },
+      "shear": {
+       "mode": "conditional",
+       "min_remaining": 12
+      },
+      "cut": {
+       "order": "holes_first",
+       "lead_in": {
+        "type": "line",
+        "length": 0.2,
+        "angle_deg": 60
+       },
+       "lead_out": {
+        "type": "arc",
+        "length": 0.15,
+        "angle_deg": 45
+       },
+       "lead_placement": {
+        "start": "mid_longest",
+        "clearance": 0.05
+       },
+       "hole_speed_factor": 0.6,
+       "pierce_dwell_s": 0.4,
+       "segment_speed": [
+        {
+         "arc_radius_below": 1.5,
+         "factor": 0.7
+        },
+        {
+         "shorter_than": 0.5,
+         "factor": 0.8
+        }
+       ]
+      },
+      "kerf": {
+       "mode": "controller",
+       "side": "left",
+       "width": 0.06
+      },
+      "_source": "builtin"
+     }
+    ]
+   ],
+   "list": [
+    {
+     "id": "dxf-a",
+     "label": "Any table that reads DXF (one DXF per sheet)",
+     "process": "any",
+     "output": "dxf",
+     "file_ext": ".dxf",
+     "default_stock": "sheet_48x120",
+     "stocks": [
+      {
+       "id": "sheet_48x120",
+       "label": "48 x 120 sheet (4' x 10')",
+       "mode": "sheet",
+       "width": 48.0,
+       "length": 120.0
+      },
+      {
+       "id": "coil",
+       "label": "60\" coil",
+       "mode": "coil",
+       "width": 60.0,
+       "length": 118.0
+      }
+     ],
+     "lead_in": "none",
+     "lead_out": "none",
+     "order": "part",
+     "kerf": "off",
+     "hole_speed_factor": 1.0,
+     "shear": null,
+     "verify": true,
+     "note": "A stand-in: geometry only, at nominal size - the table's own software adds leads and kerf. Outlines CW, holes CCW, bend lines on their own layer."
+    },
+    {
+     "id": "plasma-a",
+     "label": "Plasma table A (coil)",
+     "process": "plasma",
+     "output": "gcode",
+     "file_ext": ".cnc",
+     "default_stock": "coil",
+     "stocks": [
+      {
+       "id": "coil",
+       "label": "60\" coil",
+       "mode": "coil",
+       "width": 60.0,
+       "length": 118.0
+      },
+      {
+       "id": "sheet_48x96",
+       "label": "48 x 96 sheet (4' x 8')",
+       "mode": "sheet",
+       "width": 48.0,
+       "length": 96.0
+      }
+     ],
+     "lead_in": "none",
+     "lead_out": "none",
+     "order": "part",
+     "kerf": "off",
+     "hole_speed_factor": 1.0,
+     "shear": null,
+     "verify": true,
+     "note": "A stand-in coil table: the table post's own words, every shop number read from the standards' cam block."
+    },
+    {
+     "id": "plasma-b",
+     "label": "Plasma table B (sheets)",
+     "process": "plasma",
+     "output": "gcode",
+     "file_ext": ".tap",
+     "default_stock": "sheet_48x96",
+     "stocks": [
+      {
+       "id": "sheet_48x96",
+       "label": "48 x 96 sheet (4' x 8')",
+       "mode": "sheet",
+       "width": 48.0,
+       "length": 96.0
+      },
+      {
+       "id": "sheet_48x144",
+       "label": "48 x 144 sheet",
+       "mode": "sheet",
+       "width": 48.0,
+       "length": 144.0
+      },
+      {
+       "id": "line",
+       "label": "Coil line - each sheet cut to the nest's length (max 150)",
+       "mode": "coil_sheet",
+       "width": 48.0,
+       "length": 150.0
+      }
+     ],
+     "lead_in": "line",
+     "lead_out": "arc",
+     "order": "holes_first",
+     "kerf": "controller",
+     "hole_speed_factor": 0.6,
+     "shear": "conditional",
+     "verify": true,
+     "note": "A stand-in sheet table: every word and number here is made up. Check each against the controller's manual before cutting."
+    }
+   ],
+   "applied": {
+    "cam": {
+     "coil_width": 48.0,
+     "sheet_margin": 0.375,
+     "coil_edge_margin": 0.375,
+     "part_gap": 0.3,
+     "max_nest_x": 143.625,
+     "park_x": 2.0,
+     "park_y": 3.0
+    },
+    "stock": "sheet_48x144",
+    "nums": {
+     "mode": "sheet",
+     "width": 48.0,
+     "length": 144.0,
+     "margin": 0.375,
+     "edge_margin": 0.375,
+     "part_gap": 0.3,
+     "max_nest_x": 143.625,
+     "round_up": 0.0625,
+     "trim": 0.0
+    },
+    "word": "48\" x 144\" sheets"
+   },
+   "groups": []
+  },
+  {
+   "machines": [
+    [
+     "dxf-a",
+     {
+      "id": "dxf-a",
+      "label": "Any table that reads DXF (one DXF per sheet)",
+      "process": "any",
+      "_verify": true,
+      "_note": "A stand-in: geometry only, at nominal size - the table's own software adds leads and kerf. Outlines CW, holes CCW, bend lines on their own layer.",
+      "output": "dxf",
+      "file_ext": ".dxf",
+      "stock": {
+       "default": "sheet_48x120",
+       "margin": 0.3,
+       "part_gap": 0.3,
+       "options": [
+        {
+         "id": "sheet_48x120",
+         "mode": "sheet",
+         "width": 48,
+         "length": 120,
+         "label": "48 x 120 sheet (4' x 10')"
+        },
+        {
+         "id": "coil",
+         "mode": "coil"
+        }
+       ]
+      },
+      "shear": {
+       "mode": null,
+       "_note": "null = the coil gets its separation line, a fixed sheet none"
+      },
+      "kerf": {
+       "mode": "off"
+      },
+      "_source": "builtin"
+     }
+    ],
+    [
+     "plasma-a",
+     {
+      "id": "plasma-a",
+      "label": "Plasma table A (coil)",
+      "process": "plasma",
+      "_verify": true,
+      "_note": "A stand-in coil table: the table post's own words, every shop number read from the standards' cam block.",
+      "output": "gcode",
+      "file_ext": ".cnc",
+      "units": "inch",
+      "positioning": "absolute",
+      "arc_centers": "incremental",
+      "full_circle": "one_block",
+      "line_numbers": {
+       "on": false
+      },
+      "comments": {
+       "on": false
+      },
+      "codes": {
+       "header": [
+        "G90",
+        "G70",
+        "F{feed}"
+       ],
+       "footer": [
+        "{park}",
+        "M30"
+       ],
+       "rapid": "G00X{x}Y{y}",
+       "line": "G01X{x}Y{y}",
+       "arc_cw": "G02X{x}Y{y}I{i}J{j}",
+       "arc_ccw": "G03X{x}Y{y}I{i}J{j}",
+       "circle_ccw": "G03I{i}J{j}",
+       "beam_on": "M03",
+       "beam_off": "M05",
+       "feed": "F{feed}"
+      },
+      "stock": {
+       "default": "coil",
+       "options": [
+        {
+         "id": "coil",
+         "mode": "coil"
+        },
+        {
+         "id": "sheet_48x96",
+         "mode": "sheet",
+         "width": 48,
+         "length": 96,
+         "label": "48 x 96 sheet (4' x 8')"
+        }
+       ]
+      },
+      "shear": {
+       "mode": null,
+       "_note": "null = the coil gets its separation cut, a fixed sheet none"
+      },
+      "cut": {
+       "order": "part",
+       "lead_in": {
+        "type": "none"
+       },
+       "lead_out": {
+        "type": "none"
+       },
+       "hole_speed_factor": 1.0,
+       "segment_speed": []
+      },
+      "kerf": {
+       "mode": "off"
+      },
+      "_source": "builtin"
+     }
+    ],
+    [
+     "plasma-b",
+     {
+      "id": "plasma-b",
+      "label": "Plasma table B (sheets)",
+      "process": "plasma",
+      "_verify": true,
+      "_note": "A stand-in sheet table: every word and number here is made up. Check each against the controller's manual before cutting.",
+      "output": "gcode",
+      "file_ext": ".tap",
+      "units": "inch",
+      "decimals": 4,
+      "positioning": "absolute",
+      "arc_centers": "incremental",
+      "full_circle": "two_halves",
+      "line_numbers": {
+       "on": true,
+       "prefix": "N",
+       "start": 5,
+       "step": 5,
+       "sep": ""
+      },
+      "comments": {
+       "on": true
+      },
+      "codes": {
+       "header": [
+        "%",
+        "G90",
+        "G20",
+        "F{feed}"
+       ],
+       "footer": [
+        "{park}",
+        "M02",
+        "%"
+       ],
+       "sheet_start": [
+        "(STOCK {stock} - SHEET {sheet})"
+       ],
+       "sheet_end": [
+        "M09"
+       ],
+       "rapid": "G00 X{x} Y{y}",
+       "line": "G01 X{x} Y{y}",
+       "arc_cw": "G02 X{x} Y{y} I{i} J{j}",
+       "arc_ccw": "G03 X{x} Y{y} I{i} J{j}",
+       "beam_on": "M07",
+       "beam_off": "M08",
+       "kerf_left": "G41",
+       "kerf_right": "G42",
+       "kerf_off": "G40",
+       "feed": "F{feed}",
+       "dwell": "G04 P{sec}",
+       "comment": "({text})"
+      },
+      "park": {
+       "x": 2.0,
+       "y": 3.0
+      },
+      "feeds": {
+       "galvanized": {
+        "24": 140,
+        "22": 120
+       },
+       "default": 100
+      },
+      "stock": {
+       "default": "sheet_48x96",
+       "margin": 0.375,
+       "part_gap": 0.3,
+       "options": [
+        {
+         "id": "sheet_48x96",
+         "mode": "sheet",
+         "width": 48,
+         "length": 96,
+         "label": "48 x 96 sheet (4' x 8')",
+         "sizes": [
+          {
+           "materials": [
+            "stainless"
+           ],
+           "width": 36,
+           "length": 72
+          },
+          {
+           "gauges": [
+            "16",
+            "14"
+           ],
+           "width": 40
+          }
+         ]
+        },
+        {
+         "id": "sheet_48x144",
+         "mode": "sheet",
+         "width": 48,
+         "length": 144
+        },
+        {
+         "id": "line",
+         "mode": "coil_sheet",
+         "width": 48,
+         "max_length": 150,
+         "round_up": 0.5,
+         "trim": 0.375,
+         "label": "Coil line - each sheet cut to the nest's length (max 150)"
+        }
+       ]
+      },
+      "shear": {
+       "mode": "conditional",
+       "min_remaining": 12
+      },
+      "cut": {
+       "order": "holes_first",
+       "lead_in": {
+        "type": "line",
+        "length": 0.2,
+        "angle_deg": 60
+       },
+       "lead_out": {
+        "type": "arc",
+        "length": 0.15,
+        "angle_deg": 45
+       },
+       "lead_placement": {
+        "start": "mid_longest",
+        "clearance": 0.05
+       },
+       "hole_speed_factor": 0.6,
+       "pierce_dwell_s": 0.4,
+       "segment_speed": [
+        {
+         "arc_radius_below": 1.5,
+         "factor": 0.7
+        },
+        {
+         "shorter_than": 0.5,
+         "factor": 0.8
+        }
+       ]
+      },
+      "kerf": {
+       "mode": "controller",
+       "side": "left",
+       "width": 0.06
+      },
+      "_source": "builtin"
+     }
+    ]
+   ],
+   "list": [
+    {
+     "id": "dxf-a",
+     "label": "Any table that reads DXF (one DXF per sheet)",
+     "process": "any",
+     "output": "dxf",
+     "file_ext": ".dxf",
+     "default_stock": "sheet_48x120",
+     "stocks": [
+      {
+       "id": "sheet_48x120",
+       "label": "48 x 120 sheet (4' x 10')",
+       "mode": "sheet",
+       "width": 48.0,
+       "length": 120.0
+      },
+      {
+       "id": "coil",
+       "label": "60\" coil",
+       "mode": "coil",
+       "width": 60.0,
+       "length": 118.0
+      }
+     ],
+     "lead_in": "none",
+     "lead_out": "none",
+     "order": "part",
+     "kerf": "off",
+     "hole_speed_factor": 1.0,
+     "shear": null,
+     "verify": true,
+     "note": "A stand-in: geometry only, at nominal size - the table's own software adds leads and kerf. Outlines CW, holes CCW, bend lines on their own layer."
+    },
+    {
+     "id": "plasma-a",
+     "label": "Plasma table A (coil)",
+     "process": "plasma",
+     "output": "gcode",
+     "file_ext": ".cnc",
+     "default_stock": "coil",
+     "stocks": [
+      {
+       "id": "coil",
+       "label": "60\" coil",
+       "mode": "coil",
+       "width": 60.0,
+       "length": 118.0
+      },
+      {
+       "id": "sheet_48x96",
+       "label": "48 x 96 sheet (4' x 8')",
+       "mode": "sheet",
+       "width": 48.0,
+       "length": 96.0
+      }
+     ],
+     "lead_in": "none",
+     "lead_out": "none",
+     "order": "part",
+     "kerf": "off",
+     "hole_speed_factor": 1.0,
+     "shear": null,
+     "verify": true,
+     "note": "A stand-in coil table: the table post's own words, every shop number read from the standards' cam block."
+    },
+    {
+     "id": "plasma-b",
+     "label": "Plasma table B (sheets)",
+     "process": "plasma",
+     "output": "gcode",
+     "file_ext": ".tap",
+     "default_stock": "sheet_48x96",
+     "stocks": [
+      {
+       "id": "sheet_48x96",
+       "label": "48 x 96 sheet (4' x 8')",
+       "mode": "sheet",
+       "width": 48.0,
+       "length": 96.0
+      },
+      {
+       "id": "sheet_48x144",
+       "label": "48 x 144 sheet",
+       "mode": "sheet",
+       "width": 48.0,
+       "length": 144.0
+      },
+      {
+       "id": "line",
+       "label": "Coil line - each sheet cut to the nest's length (max 150)",
+       "mode": "coil_sheet",
+       "width": 48.0,
+       "length": 150.0
+      }
+     ],
+     "lead_in": "line",
+     "lead_out": "arc",
+     "order": "holes_first",
+     "kerf": "controller",
+     "hole_speed_factor": 0.6,
+     "shear": "conditional",
+     "verify": true,
+     "note": "A stand-in sheet table: every word and number here is made up. Check each against the controller's manual before cutting."
+    }
+   ],
+   "applied": {
+    "cam": {
+     "coil_width": 48.0,
+     "sheet_margin": 0.3,
+     "coil_edge_margin": 0.3,
+     "part_gap": 0.3,
+     "max_nest_x": 119.7,
+     "park_x": 120.0,
+     "park_y": 0.0
+    },
+    "stock": "sheet_48x120",
+    "nums": {
+     "mode": "sheet",
+     "width": 48.0,
+     "length": 120.0,
+     "margin": 0.3,
+     "edge_margin": 0.3,
+     "part_gap": 0.3,
+     "max_nest_x": 119.7,
+     "round_up": 0.0625,
+     "trim": 0.0
+    },
+    "word": "48\" x 120\" sheets"
+   },
+   "groups": []
+  },
+  {
+   "machines": [
+    [
+     "dxf-a",
+     {
+      "id": "dxf-a",
+      "label": "Any table that reads DXF (one DXF per sheet)",
+      "process": "any",
+      "_verify": true,
+      "_note": "A stand-in: geometry only, at nominal size - the table's own software adds leads and kerf. Outlines CW, holes CCW, bend lines on their own layer.",
+      "output": "dxf",
+      "file_ext": ".dxf",
+      "stock": {
+       "default": "sheet_48x120",
+       "margin": 0.3,
+       "part_gap": 0.3,
+       "options": [
+        {
+         "id": "sheet_48x120",
+         "mode": "sheet",
+         "width": 48,
+         "length": 120,
+         "label": "48 x 120 sheet (4' x 10')"
+        },
+        {
+         "id": "coil",
+         "mode": "coil"
+        }
+       ]
+      },
+      "shear": {
+       "mode": null,
+       "_note": "null = the coil gets its separation line, a fixed sheet none"
+      },
+      "kerf": {
+       "mode": "off"
+      },
+      "_source": "builtin"
+     }
+    ],
+    [
+     "plasma-a",
+     {
+      "id": "plasma-a",
+      "label": "Plasma table A (coil)",
+      "process": "plasma",
+      "_verify": true,
+      "_note": "A stand-in coil table: the table post's own words, every shop number read from the standards' cam block.",
+      "output": "gcode",
+      "file_ext": ".cnc",
+      "units": "inch",
+      "positioning": "absolute",
+      "arc_centers": "incremental",
+      "full_circle": "one_block",
+      "line_numbers": {
+       "on": false
+      },
+      "comments": {
+       "on": false
+      },
+      "codes": {
+       "header": [
+        "G90",
+        "G70",
+        "F{feed}"
+       ],
+       "footer": [
+        "{park}",
+        "M30"
+       ],
+       "rapid": "G00X{x}Y{y}",
+       "line": "G01X{x}Y{y}",
+       "arc_cw": "G02X{x}Y{y}I{i}J{j}",
+       "arc_ccw": "G03X{x}Y{y}I{i}J{j}",
+       "circle_ccw": "G03I{i}J{j}",
+       "beam_on": "M03",
+       "beam_off": "M05",
+       "feed": "F{feed}"
+      },
+      "stock": {
+       "default": "coil",
+       "options": [
+        {
+         "id": "coil",
+         "mode": "coil"
+        },
+        {
+         "id": "sheet_48x96",
+         "mode": "sheet",
+         "width": 48,
+         "length": 96,
+         "label": "48 x 96 sheet (4' x 8')"
+        }
+       ]
+      },
+      "shear": {
+       "mode": null,
+       "_note": "null = the coil gets its separation cut, a fixed sheet none"
+      },
+      "cut": {
+       "order": "part",
+       "lead_in": {
+        "type": "none"
+       },
+       "lead_out": {
+        "type": "none"
+       },
+       "hole_speed_factor": 1.0,
+       "segment_speed": []
+      },
+      "kerf": {
+       "mode": "off"
+      },
+      "_source": "builtin"
+     }
+    ],
+    [
+     "plasma-b",
+     {
+      "id": "plasma-b",
+      "label": "Plasma table B (sheets)",
+      "process": "plasma",
+      "_verify": true,
+      "_note": "A stand-in sheet table: every word and number here is made up. Check each against the controller's manual before cutting.",
+      "output": "gcode",
+      "file_ext": ".tap",
+      "units": "inch",
+      "decimals": 4,
+      "positioning": "absolute",
+      "arc_centers": "incremental",
+      "full_circle": "two_halves",
+      "line_numbers": {
+       "on": true,
+       "prefix": "N",
+       "start": 5,
+       "step": 5,
+       "sep": ""
+      },
+      "comments": {
+       "on": true
+      },
+      "codes": {
+       "header": [
+        "%",
+        "G90",
+        "G20",
+        "F{feed}"
+       ],
+       "footer": [
+        "{park}",
+        "M02",
+        "%"
+       ],
+       "sheet_start": [
+        "(STOCK {stock} - SHEET {sheet})"
+       ],
+       "sheet_end": [
+        "M09"
+       ],
+       "rapid": "G00 X{x} Y{y}",
+       "line": "G01 X{x} Y{y}",
+       "arc_cw": "G02 X{x} Y{y} I{i} J{j}",
+       "arc_ccw": "G03 X{x} Y{y} I{i} J{j}",
+       "beam_on": "M07",
+       "beam_off": "M08",
+       "kerf_left": "G41",
+       "kerf_right": "G42",
+       "kerf_off": "G40",
+       "feed": "F{feed}",
+       "dwell": "G04 P{sec}",
+       "comment": "({text})"
+      },
+      "park": {
+       "x": 2.0,
+       "y": 3.0
+      },
+      "feeds": {
+       "galvanized": {
+        "24": 140,
+        "22": 120
+       },
+       "default": 100
+      },
+      "stock": {
+       "default": "sheet_48x96",
+       "margin": 0.375,
+       "part_gap": 0.3,
+       "options": [
+        {
+         "id": "sheet_48x96",
+         "mode": "sheet",
+         "width": 48,
+         "length": 96,
+         "label": "48 x 96 sheet (4' x 8')",
+         "sizes": [
+          {
+           "materials": [
+            "stainless"
+           ],
+           "width": 36,
+           "length": 72
+          },
+          {
+           "gauges": [
+            "16",
+            "14"
+           ],
+           "width": 40
+          }
+         ]
+        },
+        {
+         "id": "sheet_48x144",
+         "mode": "sheet",
+         "width": 48,
+         "length": 144
+        },
+        {
+         "id": "line",
+         "mode": "coil_sheet",
+         "width": 48,
+         "max_length": 150,
+         "round_up": 0.5,
+         "trim": 0.375,
+         "label": "Coil line - each sheet cut to the nest's length (max 150)"
+        }
+       ]
+      },
+      "shear": {
+       "mode": "conditional",
+       "min_remaining": 12
+      },
+      "cut": {
+       "order": "holes_first",
+       "lead_in": {
+        "type": "line",
+        "length": 0.2,
+        "angle_deg": 60
+       },
+       "lead_out": {
+        "type": "arc",
+        "length": 0.15,
+        "angle_deg": 45
+       },
+       "lead_placement": {
+        "start": "mid_longest",
+        "clearance": 0.05
+       },
+       "hole_speed_factor": 0.6,
+       "pierce_dwell_s": 0.4,
+       "segment_speed": [
+        {
+         "arc_radius_below": 1.5,
+         "factor": 0.7
+        },
+        {
+         "shorter_than": 0.5,
+         "factor": 0.8
+        }
+       ]
+      },
+      "kerf": {
+       "mode": "controller",
+       "side": "left",
+       "width": 0.06
+      },
+      "_source": "builtin"
+     }
+    ]
+   ],
+   "list": [
+    {
+     "id": "dxf-a",
+     "label": "Any table that reads DXF (one DXF per sheet)",
+     "process": "any",
+     "output": "dxf",
+     "file_ext": ".dxf",
+     "default_stock": "sheet_48x120",
+     "stocks": [
+      {
+       "id": "sheet_48x120",
+       "label": "48 x 120 sheet (4' x 10')",
+       "mode": "sheet",
+       "width": 48.0,
+       "length": 120.0
+      },
+      {
+       "id": "coil",
+       "label": "60\" coil",
+       "mode": "coil",
+       "width": 60.0,
+       "length": 110.0
+      }
+     ],
+     "lead_in": "none",
+     "lead_out": "none",
+     "order": "part",
+     "kerf": "off",
+     "hole_speed_factor": 1.0,
+     "shear": null,
+     "verify": true,
+     "note": "A stand-in: geometry only, at nominal size - the table's own software adds leads and kerf. Outlines CW, holes CCW, bend lines on their own layer."
+    },
+    {
+     "id": "plasma-a",
+     "label": "Plasma table A (coil)",
+     "process": "plasma",
+     "output": "gcode",
+     "file_ext": ".cnc",
+     "default_stock": "coil",
+     "stocks": [
+      {
+       "id": "coil",
+       "label": "60\" coil",
+       "mode": "coil",
+       "width": 60.0,
+       "length": 110.0
+      },
+      {
+       "id": "sheet_48x96",
+       "label": "48 x 96 sheet (4' x 8')",
+       "mode": "sheet",
+       "width": 48.0,
+       "length": 96.0
+      }
+     ],
+     "lead_in": "none",
+     "lead_out": "none",
+     "order": "part",
+     "kerf": "off",
+     "hole_speed_factor": 1.0,
+     "shear": null,
+     "verify": true,
+     "note": "A stand-in coil table: the table post's own words, every shop number read from the standards' cam block."
+    },
+    {
+     "id": "plasma-b",
+     "label": "Plasma table B (sheets)",
+     "process": "plasma",
+     "output": "gcode",
+     "file_ext": ".tap",
+     "default_stock": "sheet_48x96",
+     "stocks": [
+      {
+       "id": "sheet_48x96",
+       "label": "48 x 96 sheet (4' x 8')",
+       "mode": "sheet",
+       "width": 48.0,
+       "length": 96.0
+      },
+      {
+       "id": "sheet_48x144",
+       "label": "48 x 144 sheet",
+       "mode": "sheet",
+       "width": 48.0,
+       "length": 144.0
+      },
+      {
+       "id": "line",
+       "label": "Coil line - each sheet cut to the nest's length (max 150)",
+       "mode": "coil_sheet",
+       "width": 48.0,
+       "length": 150.0
+      }
+     ],
+     "lead_in": "line",
+     "lead_out": "arc",
+     "order": "holes_first",
+     "kerf": "controller",
+     "hole_speed_factor": 0.6,
+     "shear": "conditional",
+     "verify": true,
+     "note": "A stand-in sheet table: every word and number here is made up. Check each against the controller's manual before cutting."
+    }
+   ],
+   "applied": {
+    "cam": {
+     "coil_width": 60.0,
+     "sheet_margin": 0.3,
+     "coil_edge_margin": 0.3,
+     "part_gap": 0.3,
+     "max_nest_x": 110.0,
+     "park_x": 120.0,
+     "park_y": 0.0
+    },
+    "stock": "coil",
+    "nums": {
+     "mode": "coil",
+     "width": 60.0,
+     "length": 110.0,
+     "margin": 0.3,
+     "edge_margin": 0.3,
+     "part_gap": 0.3,
+     "max_nest_x": 110.0,
+     "round_up": 0.0625,
+     "trim": 0.0
+    },
+    "word": "coil"
+   },
+   "groups": []
+  },
+  {
+   "machines": [
+    [
+     "dxf-a",
+     {
+      "id": "dxf-a",
+      "label": "Any table that reads DXF (one DXF per sheet)",
+      "process": "any",
+      "_verify": true,
+      "_note": "A stand-in: geometry only, at nominal size - the table's own software adds leads and kerf. Outlines CW, holes CCW, bend lines on their own layer.",
+      "output": "dxf",
+      "file_ext": ".dxf",
+      "stock": {
+       "default": "sheet_48x120",
+       "margin": 0.3,
+       "part_gap": 0.3,
+       "options": [
+        {
+         "id": "sheet_48x120",
+         "mode": "sheet",
+         "width": 48,
+         "length": 120,
+         "label": "48 x 120 sheet (4' x 10')"
+        },
+        {
+         "id": "coil",
+         "mode": "coil"
+        }
+       ]
+      },
+      "shear": {
+       "mode": null,
+       "_note": "null = the coil gets its separation line, a fixed sheet none"
+      },
+      "kerf": {
+       "mode": "off"
+      },
+      "_source": "builtin"
+     }
+    ],
+    [
+     "plasma-a",
+     {
+      "id": "plasma-a",
+      "label": "Plasma A, the shop's copy",
+      "process": "plasma",
+      "_verify": true,
+      "_note": "A stand-in coil table: the table post's own words, every shop number read from the standards' cam block.",
+      "output": "gcode",
+      "file_ext": ".cnc",
+      "units": "inch",
+      "positioning": "absolute",
+      "arc_centers": "incremental",
+      "full_circle": "one_block",
+      "line_numbers": {
+       "on": false
+      },
+      "comments": {
+       "on": false
+      },
+      "codes": {
+       "header": [
+        "G90",
+        "G70",
+        "F{feed}"
+       ],
+       "footer": [
+        "{park}",
+        "M30"
+       ],
+       "rapid": "G00X{x}Y{y}",
+       "line": "G01X{x}Y{y}",
+       "arc_cw": "G02X{x}Y{y}I{i}J{j}",
+       "arc_ccw": "G03X{x}Y{y}I{i}J{j}",
+       "circle_ccw": "G03I{i}J{j}",
+       "beam_on": "M03",
+       "beam_off": "M05",
+       "feed": "F{feed}"
+      },
+      "stock": {
+       "default": "coil",
+       "options": [
+        {
+         "id": "coil",
+         "mode": "coil"
+        },
+        {
+         "id": "sheet_48x96",
+         "mode": "sheet",
+         "width": 48,
+         "length": 96,
+         "label": "48 x 96 sheet (4' x 8')"
+        }
+       ]
+      },
+      "shear": {
+       "mode": null,
+       "_note": "null = the coil gets its separation cut, a fixed sheet none"
+      },
+      "cut": {
+       "order": "part",
+       "lead_in": {
+        "type": "none"
+       },
+       "lead_out": {
+        "type": "none"
+       },
+       "hole_speed_factor": 1.0,
+       "segment_speed": []
+      },
+      "kerf": {
+       "mode": "off"
+      },
+      "_source": "standards",
+      "park": {
+       "x": 100,
+       "y": 1.5
+      }
+     }
+    ],
+    [
+     "plasma-b",
+     {
+      "id": "plasma-b",
+      "label": "Plasma table B (sheets)",
+      "process": "plasma",
+      "_verify": true,
+      "_note": "A stand-in sheet table: every word and number here is made up. Check each against the controller's manual before cutting.",
+      "output": "gcode",
+      "file_ext": ".tap",
+      "units": "inch",
+      "decimals": 4,
+      "positioning": "absolute",
+      "arc_centers": "incremental",
+      "full_circle": "two_halves",
+      "line_numbers": {
+       "on": true,
+       "prefix": "N",
+       "start": 5,
+       "step": 5,
+       "sep": ""
+      },
+      "comments": {
+       "on": true
+      },
+      "codes": {
+       "header": [
+        "%",
+        "G90",
+        "G20",
+        "F{feed}"
+       ],
+       "footer": [
+        "{park}",
+        "M02",
+        "%"
+       ],
+       "sheet_start": [
+        "(STOCK {stock} - SHEET {sheet})"
+       ],
+       "sheet_end": [
+        "M09"
+       ],
+       "rapid": "G00 X{x} Y{y}",
+       "line": "G01 X{x} Y{y}",
+       "arc_cw": "G02 X{x} Y{y} I{i} J{j}",
+       "arc_ccw": "G03 X{x} Y{y} I{i} J{j}",
+       "beam_on": "M07",
+       "beam_off": "M08",
+       "kerf_left": "G41",
+       "kerf_right": "G42",
+       "kerf_off": "G40",
+       "feed": "F{feed}",
+       "dwell": "G04 P{sec}",
+       "comment": "({text})"
+      },
+      "park": {
+       "x": 2.0,
+       "y": 3.0
+      },
+      "feeds": {
+       "galvanized": {
+        "24": 140,
+        "22": 120
+       },
+       "default": 100
+      },
+      "stock": {
+       "default": "sheet_48x96",
+       "margin": 0.375,
+       "part_gap": 0.3,
+       "options": [
+        {
+         "id": "sheet_48x96",
+         "mode": "sheet",
+         "width": 48,
+         "length": 96,
+         "label": "48 x 96 sheet (4' x 8')",
+         "sizes": [
+          {
+           "materials": [
+            "stainless"
+           ],
+           "width": 36,
+           "length": 72
+          },
+          {
+           "gauges": [
+            "16",
+            "14"
+           ],
+           "width": 40
+          }
+         ]
+        },
+        {
+         "id": "sheet_48x144",
+         "mode": "sheet",
+         "width": 48,
+         "length": 144
+        },
+        {
+         "id": "line",
+         "mode": "coil_sheet",
+         "width": 48,
+         "max_length": 150,
+         "round_up": 0.5,
+         "trim": 0.375,
+         "label": "Coil line - each sheet cut to the nest's length (max 150)"
+        }
+       ]
+      },
+      "shear": {
+       "mode": "conditional",
+       "min_remaining": 12
+      },
+      "cut": {
+       "order": "holes_first",
+       "lead_in": {
+        "type": "line",
+        "length": 0.2,
+        "angle_deg": 60
+       },
+       "lead_out": {
+        "type": "arc",
+        "length": 0.15,
+        "angle_deg": 45
+       },
+       "lead_placement": {
+        "start": "mid_longest",
+        "clearance": 0.05
+       },
+       "hole_speed_factor": 0.6,
+       "pierce_dwell_s": 0.4,
+       "segment_speed": [
+        {
+         "arc_radius_below": 1.5,
+         "factor": 0.7
+        },
+        {
+         "shorter_than": 0.5,
+         "factor": 0.8
+        }
+       ]
+      },
+      "kerf": {
+       "mode": "controller",
+       "side": "left",
+       "width": 0.06
+      },
+      "_source": "builtin"
+     }
+    ],
+    [
+     "shop-x",
+     {
+      "id": "shop-x",
+      "label": "Shop X",
+      "process": "plasma",
+      "_verify": true,
+      "_note": "A stand-in sheet table: every word and number here is made up. Check each against the controller's manual before cutting.",
+      "output": "gcode",
+      "file_ext": ".tap",
+      "units": "inch",
+      "decimals": 4,
+      "positioning": "absolute",
+      "arc_centers": "incremental",
+      "full_circle": "two_halves",
+      "line_numbers": {
+       "on": true,
+       "prefix": "N",
+       "start": 5,
+       "step": 5,
+       "sep": ""
+      },
+      "comments": {
+       "on": true
+      },
+      "codes": {
+       "header": [
+        "%",
+        "G90",
+        "G20",
+        "F{feed}"
+       ],
+       "footer": [
+        "{park}",
+        "M02",
+        "%"
+       ],
+       "sheet_start": [
+        "(STOCK {stock} - SHEET {sheet})"
+       ],
+       "sheet_end": [
+        "M09"
+       ],
+       "rapid": "G00 X{x} Y{y}",
+       "line": "G01 X{x} Y{y}",
+       "arc_cw": "G02 X{x} Y{y} I{i} J{j}",
+       "arc_ccw": "G03 X{x} Y{y} I{i} J{j}",
+       "beam_on": "M07",
+       "beam_off": "M08",
+       "kerf_left": "G41",
+       "kerf_right": "G42",
+       "kerf_off": "G40",
+       "feed": "F{feed}",
+       "dwell": "G04 P{sec}",
+       "comment": "({text})"
+      },
+      "park": {
+       "x": 2.0,
+       "y": 3.0
+      },
+      "feeds": {
+       "galvanized": {
+        "24": 140,
+        "22": 120
+       },
+       "default": 100
+      },
+      "stock": {
+       "default": "sheet_48x144",
+       "margin": 0.5,
+       "part_gap": 0.3,
+       "options": [
+        {
+         "id": "sheet_48x96",
+         "mode": "sheet",
+         "width": 48,
+         "length": 96,
+         "label": "48 x 96 sheet (4' x 8')",
+         "sizes": [
+          {
+           "materials": [
+            "stainless"
+           ],
+           "width": 36,
+           "length": 72
+          },
+          {
+           "gauges": [
+            "16",
+            "14"
+           ],
+           "width": 40
+          }
+         ]
+        },
+        {
+         "id": "sheet_48x144",
+         "mode": "sheet",
+         "width": 48,
+         "length": 144
+        },
+        {
+         "id": "line",
+         "mode": "coil_sheet",
+         "width": 48,
+         "max_length": 150,
+         "round_up": 0.5,
+         "trim": 0.375,
+         "label": "Coil line - each sheet cut to the nest's length (max 150)"
+        }
+       ]
+      },
+      "shear": {
+       "mode": "conditional",
+       "min_remaining": 12
+      },
+      "cut": {
+       "order": "holes_first",
+       "lead_in": {
+        "type": "line",
+        "length": 0.2,
+        "angle_deg": 60
+       },
+       "lead_out": {
+        "type": "arc",
+        "length": 0.15,
+        "angle_deg": 45
+       },
+       "lead_placement": {
+        "start": "mid_longest",
+        "clearance": 0.05
+       },
+       "hole_speed_factor": 0.6,
+       "pierce_dwell_s": 0.4,
+       "segment_speed": [
+        {
+         "arc_radius_below": 1.5,
+         "factor": 0.7
+        },
+        {
+         "shorter_than": 0.5,
+         "factor": 0.8
+        }
+       ]
+      },
+      "kerf": {
+       "mode": "controller",
+       "side": "left",
+       "width": 0.06
+      },
+      "_source": "standards",
+      "_extends": "plasma-b"
+     }
+    ],
+    [
+     "shop-y",
+     {
+      "id": "shop-y",
+      "label": "Shop X",
+      "process": "plasma",
+      "_verify": true,
+      "_note": "A stand-in sheet table: every word and number here is made up. Check each against the controller's manual before cutting.",
+      "output": "gcode",
+      "file_ext": ".tap",
+      "units": "inch",
+      "decimals": 4,
+      "positioning": "absolute",
+      "arc_centers": "incremental",
+      "full_circle": "two_halves",
+      "line_numbers": {
+       "on": true,
+       "prefix": "N",
+       "start": 5,
+       "step": 5,
+       "sep": ""
+      },
+      "comments": {
+       "on": true
+      },
+      "codes": {
+       "header": [
+        "%",
+        "G90",
+        "G20",
+        "F{feed}"
+       ],
+       "footer": [
+        "{park}",
+        "M02",
+        "%"
+       ],
+       "sheet_start": [
+        "(STOCK {stock} - SHEET {sheet})"
+       ],
+       "sheet_end": [
+        "M09"
+       ],
+       "rapid": "G00 X{x} Y{y}",
+       "line": "G01 X{x} Y{y}",
+       "arc_cw": "G02 X{x} Y{y} I{i} J{j}",
+       "arc_ccw": "G03 X{x} Y{y} I{i} J{j}",
+       "beam_on": "M07",
+       "beam_off": "M08",
+       "kerf_left": "G41",
+       "kerf_right": "G42",
+       "kerf_off": "G40",
+       "feed": "F{feed}",
+       "dwell": "G04 P{sec}",
+       "comment": "({text})"
+      },
+      "park": {
+       "x": 1,
+       "y": 3.0
+      },
+      "feeds": {
+       "galvanized": {
+        "24": 140,
+        "22": 120
+       },
+       "default": 100
+      },
+      "stock": {
+       "default": "sheet_48x144",
+       "margin": 0.5,
+       "part_gap": 0.3,
+       "options": [
+        {
+         "id": "cl",
+         "mode": "coil_sheet",
+         "max_length": 200,
+         "width": 50
+        },
+        {
+         "id": "c",
+         "mode": "coil",
+         "edge_margin": 0.2
+        }
+       ]
+      },
+      "shear": {
+       "mode": "conditional",
+       "min_remaining": 12
+      },
+      "cut": {
+       "order": "holes_first",
+       "lead_in": {
+        "type": "line",
+        "length": 0.2,
+        "angle_deg": 60
+       },
+       "lead_out": {
+        "type": "arc",
+        "length": 0.15,
+        "angle_deg": 45
+       },
+       "lead_placement": {
+        "start": "mid_longest",
+        "clearance": 0.05
+       },
+       "hole_speed_factor": 0.6,
+       "pierce_dwell_s": 0.4,
+       "segment_speed": [
+        {
+         "arc_radius_below": 1.5,
+         "factor": 0.7
+        },
+        {
+         "shorter_than": 0.5,
+         "factor": 0.8
+        }
+       ]
+      },
+      "kerf": {
+       "mode": "controller",
+       "side": "left",
+       "width": 0.06
+      },
+      "_source": "standards",
+      "_extends": "shop-x"
+     }
+    ],
+    [
+     "zz-new",
+     {
+      "label": "A machine of its own",
+      "output": "dxf",
+      "id": "zz-new",
+      "_source": "standards"
+     }
+    ]
+   ],
+   "list": [
+    {
+     "id": "dxf-a",
+     "label": "Any table that reads DXF (one DXF per sheet)",
+     "process": "any",
+     "output": "dxf",
+     "file_ext": ".dxf",
+     "default_stock": "sheet_48x120",
+     "stocks": [
+      {
+       "id": "sheet_48x120",
+       "label": "48 x 120 sheet (4' x 10')",
+       "mode": "sheet",
+       "width": 48.0,
+       "length": 120.0
+      },
+      {
+       "id": "coil",
+       "label": "60\" coil",
+       "mode": "coil",
+       "width": 60.0,
+       "length": 118.0
+      }
+     ],
+     "lead_in": "none",
+     "lead_out": "none",
+     "order": "part",
+     "kerf": "off",
+     "hole_speed_factor": 1.0,
+     "shear": null,
+     "verify": true,
+     "note": "A stand-in: geometry only, at nominal size - the table's own software adds leads and kerf. Outlines CW, holes CCW, bend lines on their own layer."
+    },
+    {
+     "id": "plasma-a",
+     "label": "Plasma A, the shop's copy",
+     "process": "plasma",
+     "output": "gcode",
+     "file_ext": ".cnc",
+     "default_stock": "coil",
+     "stocks": [
+      {
+       "id": "coil",
+       "label": "60\" coil",
+       "mode": "coil",
+       "width": 60.0,
+       "length": 118.0
+      },
+      {
+       "id": "sheet_48x96",
+       "label": "48 x 96 sheet (4' x 8')",
+       "mode": "sheet",
+       "width": 48.0,
+       "length": 96.0
+      }
+     ],
+     "lead_in": "none",
+     "lead_out": "none",
+     "order": "part",
+     "kerf": "off",
+     "hole_speed_factor": 1.0,
+     "shear": null,
+     "verify": true,
+     "note": "A stand-in coil table: the table post's own words, every shop number read from the standards' cam block."
+    },
+    {
+     "id": "plasma-b",
+     "label": "Plasma table B (sheets)",
+     "process": "plasma",
+     "output": "gcode",
+     "file_ext": ".tap",
+     "default_stock": "sheet_48x96",
+     "stocks": [
+      {
+       "id": "sheet_48x96",
+       "label": "48 x 96 sheet (4' x 8')",
+       "mode": "sheet",
+       "width": 48.0,
+       "length": 96.0
+      },
+      {
+       "id": "sheet_48x144",
+       "label": "48 x 144 sheet",
+       "mode": "sheet",
+       "width": 48.0,
+       "length": 144.0
+      },
+      {
+       "id": "line",
+       "label": "Coil line - each sheet cut to the nest's length (max 150)",
+       "mode": "coil_sheet",
+       "width": 48.0,
+       "length": 150.0
+      }
+     ],
+     "lead_in": "line",
+     "lead_out": "arc",
+     "order": "holes_first",
+     "kerf": "controller",
+     "hole_speed_factor": 0.6,
+     "shear": "conditional",
+     "verify": true,
+     "note": "A stand-in sheet table: every word and number here is made up. Check each against the controller's manual before cutting."
+    },
+    {
+     "id": "shop-x",
+     "label": "Shop X",
+     "process": "plasma",
+     "output": "gcode",
+     "file_ext": ".tap",
+     "default_stock": "sheet_48x144",
+     "stocks": [
+      {
+       "id": "sheet_48x96",
+       "label": "48 x 96 sheet (4' x 8')",
+       "mode": "sheet",
+       "width": 48.0,
+       "length": 96.0
+      },
+      {
+       "id": "sheet_48x144",
+       "label": "48 x 144 sheet",
+       "mode": "sheet",
+       "width": 48.0,
+       "length": 144.0
+      },
+      {
+       "id": "line",
+       "label": "Coil line - each sheet cut to the nest's length (max 150)",
+       "mode": "coil_sheet",
+       "width": 48.0,
+       "length": 150.0
+      }
+     ],
+     "lead_in": "line",
+     "lead_out": "arc",
+     "order": "holes_first",
+     "kerf": "controller",
+     "hole_speed_factor": 0.6,
+     "shear": "conditional",
+     "verify": true,
+     "note": "A stand-in sheet table: every word and number here is made up. Check each against the controller's manual before cutting."
+    },
+    {
+     "id": "shop-y",
+     "label": "Shop X",
+     "process": "plasma",
+     "output": "gcode",
+     "file_ext": ".tap",
+     "default_stock": "sheet_48x144",
+     "stocks": [
+      {
+       "id": "cl",
+       "label": "50\" coil, sheets cut to length (max 200\")",
+       "mode": "coil_sheet",
+       "width": 50.0,
+       "length": 200.0
+      },
+      {
+       "id": "c",
+       "label": "60\" coil",
+       "mode": "coil",
+       "width": 60.0,
+       "length": 118.0
+      }
+     ],
+     "lead_in": "line",
+     "lead_out": "arc",
+     "order": "holes_first",
+     "kerf": "controller",
+     "hole_speed_factor": 0.6,
+     "shear": "conditional",
+     "verify": true,
+     "note": "A stand-in sheet table: every word and number here is made up. Check each against the controller's manual before cutting."
+    },
+    {
+     "id": "zz-new",
+     "label": "A machine of its own",
+     "process": "",
+     "output": "dxf",
+     "file_ext": ".dxf",
+     "default_stock": null,
+     "stocks": [],
+     "lead_in": "none",
+     "lead_out": "none",
+     "order": "part",
+     "kerf": "off",
+     "hole_speed_factor": 1.0,
+     "shear": "always",
+     "verify": false,
+     "note": ""
+    }
+   ],
+   "applied": {
+    "cam": {
+     "coil_width": 50.0,
+     "sheet_margin": 0.5,
+     "coil_edge_margin": 0.5,
+     "part_gap": 0.3,
+     "max_nest_x": 199.5,
+     "park_x": 1.0,
+     "park_y": 3.0
+    },
+    "stock": "cl",
+    "nums": {
+     "mode": "coil_sheet",
+     "width": 50.0,
+     "length": 200.0,
+     "margin": 0.5,
+     "edge_margin": 0.5,
+     "part_gap": 0.3,
+     "max_nest_x": 199.5,
+     "round_up": 0.0625,
+     "trim": 0.0
+    },
+    "word": "coil-line sheets"
+   },
+   "groups": []
+  },
+  {
+   "machines": [
+    [
+     "dxf-a",
+     {
+      "id": "dxf-a",
+      "label": "Any table that reads DXF (one DXF per sheet)",
+      "process": "any",
+      "_verify": true,
+      "_note": "A stand-in: geometry only, at nominal size - the table's own software adds leads and kerf. Outlines CW, holes CCW, bend lines on their own layer.",
+      "output": "dxf",
+      "file_ext": ".dxf",
+      "stock": {
+       "default": "sheet_48x120",
+       "margin": 0.3,
+       "part_gap": 0.3,
+       "options": [
+        {
+         "id": "sheet_48x120",
+         "mode": "sheet",
+         "width": 48,
+         "length": 120,
+         "label": "48 x 120 sheet (4' x 10')"
+        },
+        {
+         "id": "coil",
+         "mode": "coil"
+        }
+       ]
+      },
+      "shear": {
+       "mode": null,
+       "_note": "null = the coil gets its separation line, a fixed sheet none"
+      },
+      "kerf": {
+       "mode": "off"
+      },
+      "_source": "builtin"
+     }
+    ],
+    [
+     "plasma-a",
+     {
+      "id": "plasma-a",
+      "label": "Plasma table A (coil)",
+      "process": "plasma",
+      "_verify": true,
+      "_note": "A stand-in coil table: the table post's own words, every shop number read from the standards' cam block.",
+      "output": "gcode",
+      "file_ext": ".cnc",
+      "units": "inch",
+      "positioning": "absolute",
+      "arc_centers": "incremental",
+      "full_circle": "one_block",
+      "line_numbers": {
+       "on": false
+      },
+      "comments": {
+       "on": false
+      },
+      "codes": {
+       "header": [
+        "G90",
+        "G70",
+        "F{feed}"
+       ],
+       "footer": [
+        "{park}",
+        "M30"
+       ],
+       "rapid": "G00X{x}Y{y}",
+       "line": "G01X{x}Y{y}",
+       "arc_cw": "G02X{x}Y{y}I{i}J{j}",
+       "arc_ccw": "G03X{x}Y{y}I{i}J{j}",
+       "circle_ccw": "G03I{i}J{j}",
+       "beam_on": "M03",
+       "beam_off": "M05",
+       "feed": "F{feed}"
+      },
+      "stock": {
+       "default": "coil",
+       "options": [
+        {
+         "id": "coil",
+         "mode": "coil"
+        },
+        {
+         "id": "sheet_48x96",
+         "mode": "sheet",
+         "width": 48,
+         "length": 96,
+         "label": "48 x 96 sheet (4' x 8')"
+        }
+       ]
+      },
+      "shear": {
+       "mode": null,
+       "_note": "null = the coil gets its separation cut, a fixed sheet none"
+      },
+      "cut": {
+       "order": "part",
+       "lead_in": {
+        "type": "none"
+       },
+       "lead_out": {
+        "type": "none"
+       },
+       "hole_speed_factor": 1.0,
+       "segment_speed": []
+      },
+      "kerf": {
+       "mode": "off"
+      },
+      "_source": "builtin"
+     }
+    ],
+    [
+     "plasma-b",
+     {
+      "id": "plasma-b",
+      "label": "Plasma table B (sheets)",
+      "process": "plasma",
+      "_verify": true,
+      "_note": "A stand-in sheet table: every word and number here is made up. Check each against the controller's manual before cutting.",
+      "output": "gcode",
+      "file_ext": ".tap",
+      "units": "inch",
+      "decimals": 4,
+      "positioning": "absolute",
+      "arc_centers": "incremental",
+      "full_circle": "two_halves",
+      "line_numbers": {
+       "on": true,
+       "prefix": "N",
+       "start": 5,
+       "step": 5,
+       "sep": ""
+      },
+      "comments": {
+       "on": true
+      },
+      "codes": {
+       "header": [
+        "%",
+        "G90",
+        "G20",
+        "F{feed}"
+       ],
+       "footer": [
+        "{park}",
+        "M02",
+        "%"
+       ],
+       "sheet_start": [
+        "(STOCK {stock} - SHEET {sheet})"
+       ],
+       "sheet_end": [
+        "M09"
+       ],
+       "rapid": "G00 X{x} Y{y}",
+       "line": "G01 X{x} Y{y}",
+       "arc_cw": "G02 X{x} Y{y} I{i} J{j}",
+       "arc_ccw": "G03 X{x} Y{y} I{i} J{j}",
+       "beam_on": "M07",
+       "beam_off": "M08",
+       "kerf_left": "G41",
+       "kerf_right": "G42",
+       "kerf_off": "G40",
+       "feed": "F{feed}",
+       "dwell": "G04 P{sec}",
+       "comment": "({text})"
+      },
+      "park": {
+       "x": 2.0,
+       "y": 3.0
+      },
+      "feeds": {
+       "galvanized": {
+        "24": 140,
+        "22": 120
+       },
+       "default": 100
+      },
+      "stock": {
+       "default": "sheet_48x96",
+       "margin": 0.375,
+       "part_gap": 0.3,
+       "options": [
+        {
+         "id": "sheet_48x96",
+         "mode": "sheet",
+         "width": 48,
+         "length": 96,
+         "label": "48 x 96 sheet (4' x 8')",
+         "sizes": [
+          {
+           "materials": [
+            "stainless"
+           ],
+           "width": 36,
+           "length": 72
+          },
+          {
+           "gauges": [
+            "16",
+            "14"
+           ],
+           "width": 40
+          }
+         ]
+        },
+        {
+         "id": "sheet_48x144",
+         "mode": "sheet",
+         "width": 48,
+         "length": 144
+        },
+        {
+         "id": "line",
+         "mode": "coil_sheet",
+         "width": 48,
+         "max_length": 150,
+         "round_up": 0.5,
+         "trim": 0.375,
+         "label": "Coil line - each sheet cut to the nest's length (max 150)"
+        }
+       ]
+      },
+      "shear": {
+       "mode": "conditional",
+       "min_remaining": 12
+      },
+      "cut": {
+       "order": "holes_first",
+       "lead_in": {
+        "type": "line",
+        "length": 0.2,
+        "angle_deg": 60
+       },
+       "lead_out": {
+        "type": "arc",
+        "length": 0.15,
+        "angle_deg": 45
+       },
+       "lead_placement": {
+        "start": "mid_longest",
+        "clearance": 0.05
+       },
+       "hole_speed_factor": 0.6,
+       "pierce_dwell_s": 0.4,
+       "segment_speed": [
+        {
+         "arc_radius_below": 1.5,
+         "factor": 0.7
+        },
+        {
+         "shorter_than": 0.5,
+         "factor": 0.8
+        }
+       ]
+      },
+      "kerf": {
+       "mode": "controller",
+       "side": "left",
+       "width": 0.06
+      },
+      "_source": "builtin"
+     }
+    ],
+    [
+     "shop-x",
+     {
+      "id": "shop-x",
+      "label": "Plasma table B (sheets)",
+      "process": "plasma",
+      "_verify": true,
+      "_note": "A stand-in sheet table: every word and number here is made up. Check each against the controller's manual before cutting.",
+      "output": "gcode",
+      "file_ext": ".tap",
+      "units": "inch",
+      "decimals": 4,
+      "positioning": "absolute",
+      "arc_centers": "incremental",
+      "full_circle": "two_halves",
+      "line_numbers": {
+       "on": true,
+       "prefix": "N",
+       "start": 5,
+       "step": 5,
+       "sep": ""
+      },
+      "comments": {
+       "on": true
+      },
+      "codes": {
+       "header": [
+        "%",
+        "G90",
+        "G20",
+        "F{feed}"
+       ],
+       "footer": [
+        "{park}",
+        "M02",
+        "%"
+       ],
+       "sheet_start": [
+        "(STOCK {stock} - SHEET {sheet})"
+       ],
+       "sheet_end": [
+        "M09"
+       ],
+       "rapid": "G00 X{x} Y{y}",
+       "line": "G01 X{x} Y{y}",
+       "arc_cw": "G02 X{x} Y{y} I{i} J{j}",
+       "arc_ccw": "G03 X{x} Y{y} I{i} J{j}",
+       "beam_on": "M07",
+       "beam_off": "M08",
+       "kerf_left": "G41",
+       "kerf_right": "G42",
+       "kerf_off": "G40",
+       "feed": "F{feed}",
+       "dwell": "G04 P{sec}",
+       "comment": "({text})"
+      },
+      "park": {
+       "x": 2.0,
+       "y": 3.0
+      },
+      "feeds": {
+       "galvanized": {
+        "24": 140,
+        "22": 120
+       },
+       "default": 100
+      },
+      "stock": {
+       "default": "sheet_48x96",
+       "margin": 0.375,
+       "part_gap": 0.3,
+       "options": [
+        {
+         "id": "sheet_48x96",
+         "mode": "sheet",
+         "width": 48,
+         "length": 96,
+         "label": "48 x 96 sheet (4' x 8')",
+         "sizes": [
+          {
+           "materials": [
+            "stainless"
+           ],
+           "width": 36,
+           "length": 72
+          },
+          {
+           "gauges": [
+            "16",
+            "14"
+           ],
+           "width": 40
+          }
+         ]
+        },
+        {
+         "id": "sheet_48x144",
+         "mode": "sheet",
+         "width": 48,
+         "length": 144
+        },
+        {
+         "id": "line",
+         "mode": "coil_sheet",
+         "width": 48,
+         "max_length": 150,
+         "round_up": 0.5,
+         "trim": 0.375,
+         "label": "Coil line - each sheet cut to the nest's length (max 150)"
+        }
+       ]
+      },
+      "shear": {
+       "mode": "conditional",
+       "min_remaining": 12
+      },
+      "cut": {
+       "order": "holes_first",
+       "lead_in": {
+        "type": "line",
+        "length": 0.2,
+        "angle_deg": 60
+       },
+       "lead_out": {
+        "type": "arc",
+        "length": 0.15,
+        "angle_deg": 45
+       },
+       "lead_placement": {
+        "start": "mid_longest",
+        "clearance": 0.05
+       },
+       "hole_speed_factor": 0.6,
+       "pierce_dwell_s": 0.4,
+       "segment_speed": [
+        {
+         "arc_radius_below": 1.5,
+         "factor": 0.7
+        },
+        {
+         "shorter_than": 0.5,
+         "factor": 0.8
+        }
+       ]
+      },
+      "kerf": {
+       "mode": "controller",
+       "side": "left",
+       "width": 0.06
+      },
+      "_source": "standards",
+      "_extends": "plasma-b"
+     }
+    ],
+    [
+     "shop-y",
+     {
+      "id": "shop-y",
+      "label": "Plasma table B (sheets)",
+      "process": "plasma",
+      "_verify": true,
+      "_note": "A stand-in sheet table: every word and number here is made up. Check each against the controller's manual before cutting.",
+      "output": "gcode",
+      "file_ext": ".tap",
+      "units": "inch",
+      "decimals": 4,
+      "positioning": "absolute",
+      "arc_centers": "incremental",
+      "full_circle": "two_halves",
+      "line_numbers": {
+       "on": true,
+       "prefix": "N",
+       "start": 5,
+       "step": 5,
+       "sep": ""
+      },
+      "comments": {
+       "on": true
+      },
+      "codes": {
+       "header": [
+        "%",
+        "G90",
+        "G20",
+        "F{feed}"
+       ],
+       "footer": [
+        "{park}",
+        "M02",
+        "%"
+       ],
+       "sheet_start": [
+        "(STOCK {stock} - SHEET {sheet})"
+       ],
+       "sheet_end": [
+        "M09"
+       ],
+       "rapid": "G00 X{x} Y{y}",
+       "line": "G01 X{x} Y{y}",
+       "arc_cw": "G02 X{x} Y{y} I{i} J{j}",
+       "arc_ccw": "G03 X{x} Y{y} I{i} J{j}",
+       "beam_on": "M07",
+       "beam_off": "M08",
+       "kerf_left": "G41",
+       "kerf_right": "G42",
+       "kerf_off": "G40",
+       "feed": "F{feed}",
+       "dwell": "G04 P{sec}",
+       "comment": "({text})"
+      },
+      "park": {
+       "x": 2.0,
+       "y": 3.0
+      },
+      "feeds": {
+       "galvanized": {
+        "24": 140,
+        "22": 120
+       },
+       "default": 100
+      },
+      "stock": {
+       "default": "sheet_48x96",
+       "margin": 0.375,
+       "part_gap": 0.3,
+       "options": [
+        {
+         "id": "c",
+         "mode": "coil"
+        }
+       ]
+      },
+      "shear": {
+       "mode": "conditional",
+       "min_remaining": 12
+      },
+      "cut": {
+       "order": "holes_first",
+       "lead_in": {
+        "type": "line",
+        "length": 0.2,
+        "angle_deg": 60
+       },
+       "lead_out": {
+        "type": "arc",
+        "length": 0.15,
+        "angle_deg": 45
+       },
+       "lead_placement": {
+        "start": "mid_longest",
+        "clearance": 0.05
+       },
+       "hole_speed_factor": 0.6,
+       "pierce_dwell_s": 0.4,
+       "segment_speed": [
+        {
+         "arc_radius_below": 1.5,
+         "factor": 0.7
+        },
+        {
+         "shorter_than": 0.5,
+         "factor": 0.8
+        }
+       ]
+      },
+      "kerf": {
+       "mode": "controller",
+       "side": "left",
+       "width": 0.06
+      },
+      "_source": "standards",
+      "_extends": "shop-x"
+     }
+    ]
+   ],
+   "list": [
+    {
+     "id": "dxf-a",
+     "label": "Any table that reads DXF (one DXF per sheet)",
+     "process": "any",
+     "output": "dxf",
+     "file_ext": ".dxf",
+     "default_stock": "sheet_48x120",
+     "stocks": [
+      {
+       "id": "sheet_48x120",
+       "label": "48 x 120 sheet (4' x 10')",
+       "mode": "sheet",
+       "width": 48.0,
+       "length": 120.0
+      },
+      {
+       "id": "coil",
+       "label": "60\" coil",
+       "mode": "coil",
+       "width": 60.0,
+       "length": 118.0
+      }
+     ],
+     "lead_in": "none",
+     "lead_out": "none",
+     "order": "part",
+     "kerf": "off",
+     "hole_speed_factor": 1.0,
+     "shear": null,
+     "verify": true,
+     "note": "A stand-in: geometry only, at nominal size - the table's own software adds leads and kerf. Outlines CW, holes CCW, bend lines on their own layer."
+    },
+    {
+     "id": "plasma-a",
+     "label": "Plasma table A (coil)",
+     "process": "plasma",
+     "output": "gcode",
+     "file_ext": ".cnc",
+     "default_stock": "coil",
+     "stocks": [
+      {
+       "id": "coil",
+       "label": "60\" coil",
+       "mode": "coil",
+       "width": 60.0,
+       "length": 118.0
+      },
+      {
+       "id": "sheet_48x96",
+       "label": "48 x 96 sheet (4' x 8')",
+       "mode": "sheet",
+       "width": 48.0,
+       "length": 96.0
+      }
+     ],
+     "lead_in": "none",
+     "lead_out": "none",
+     "order": "part",
+     "kerf": "off",
+     "hole_speed_factor": 1.0,
+     "shear": null,
+     "verify": true,
+     "note": "A stand-in coil table: the table post's own words, every shop number read from the standards' cam block."
+    },
+    {
+     "id": "plasma-b",
+     "label": "Plasma table B (sheets)",
+     "process": "plasma",
+     "output": "gcode",
+     "file_ext": ".tap",
+     "default_stock": "sheet_48x96",
+     "stocks": [
+      {
+       "id": "sheet_48x96",
+       "label": "48 x 96 sheet (4' x 8')",
+       "mode": "sheet",
+       "width": 48.0,
+       "length": 96.0
+      },
+      {
+       "id": "sheet_48x144",
+       "label": "48 x 144 sheet",
+       "mode": "sheet",
+       "width": 48.0,
+       "length": 144.0
+      },
+      {
+       "id": "line",
+       "label": "Coil line - each sheet cut to the nest's length (max 150)",
+       "mode": "coil_sheet",
+       "width": 48.0,
+       "length": 150.0
+      }
+     ],
+     "lead_in": "line",
+     "lead_out": "arc",
+     "order": "holes_first",
+     "kerf": "controller",
+     "hole_speed_factor": 0.6,
+     "shear": "conditional",
+     "verify": true,
+     "note": "A stand-in sheet table: every word and number here is made up. Check each against the controller's manual before cutting."
+    },
+    {
+     "id": "shop-x",
+     "label": "Plasma table B (sheets)",
+     "process": "plasma",
+     "output": "gcode",
+     "file_ext": ".tap",
+     "default_stock": "sheet_48x96",
+     "stocks": [
+      {
+       "id": "sheet_48x96",
+       "label": "48 x 96 sheet (4' x 8')",
+       "mode": "sheet",
+       "width": 48.0,
+       "length": 96.0
+      },
+      {
+       "id": "sheet_48x144",
+       "label": "48 x 144 sheet",
+       "mode": "sheet",
+       "width": 48.0,
+       "length": 144.0
+      },
+      {
+       "id": "line",
+       "label": "Coil line - each sheet cut to the nest's length (max 150)",
+       "mode": "coil_sheet",
+       "width": 48.0,
+       "length": 150.0
+      }
+     ],
+     "lead_in": "line",
+     "lead_out": "arc",
+     "order": "holes_first",
+     "kerf": "controller",
+     "hole_speed_factor": 0.6,
+     "shear": "conditional",
+     "verify": true,
+     "note": "A stand-in sheet table: every word and number here is made up. Check each against the controller's manual before cutting."
+    },
+    {
+     "id": "shop-y",
+     "label": "Plasma table B (sheets)",
+     "process": "plasma",
+     "output": "gcode",
+     "file_ext": ".tap",
+     "default_stock": "sheet_48x96",
+     "stocks": [
+      {
+       "id": "c",
+       "label": "60\" coil",
+       "mode": "coil",
+       "width": 60.0,
+       "length": 118.0
+      }
+     ],
+     "lead_in": "line",
+     "lead_out": "arc",
+     "order": "holes_first",
+     "kerf": "controller",
+     "hole_speed_factor": 0.6,
+     "shear": "conditional",
+     "verify": true,
+     "note": "A stand-in sheet table: every word and number here is made up. Check each against the controller's manual before cutting."
+    }
+   ],
+   "applied": {
+    "cam": {
+     "coil_width": 60.0,
+     "sheet_margin": 0.375,
+     "coil_edge_margin": 0.375,
+     "part_gap": 0.3,
+     "max_nest_x": 118.0,
+     "park_x": 2.0,
+     "park_y": 3.0
+    },
+    "stock": "c",
+    "nums": {
+     "mode": "coil",
+     "width": 60.0,
+     "length": 118.0,
+     "margin": 0.375,
+     "edge_margin": 0.375,
+     "part_gap": 0.3,
+     "max_nest_x": 118.0,
+     "round_up": 0.0625,
+     "trim": 0.0
+    },
+    "word": "coil"
+   },
+   "groups": []
+  },
+  {
+   "machines": [
+    [
+     "dxf-a",
+     {
+      "id": "dxf-a",
+      "label": "Any table that reads DXF (one DXF per sheet)",
+      "process": "any",
+      "_verify": true,
+      "_note": "A stand-in: geometry only, at nominal size - the table's own software adds leads and kerf. Outlines CW, holes CCW, bend lines on their own layer.",
+      "output": "dxf",
+      "file_ext": ".dxf",
+      "stock": {
+       "default": "sheet_48x120",
+       "margin": 0.3,
+       "part_gap": 0.3,
+       "options": [
+        {
+         "id": "sheet_48x120",
+         "mode": "sheet",
+         "width": 48,
+         "length": 120,
+         "label": "48 x 120 sheet (4' x 10')"
+        },
+        {
+         "id": "coil",
+         "mode": "coil"
+        }
+       ]
+      },
+      "shear": {
+       "mode": null,
+       "_note": "null = the coil gets its separation line, a fixed sheet none"
+      },
+      "kerf": {
+       "mode": "off"
+      },
+      "_source": "builtin"
+     }
+    ],
+    [
+     "plasma-a",
+     {
+      "id": "plasma-a",
+      "label": "Plasma table A (coil)",
+      "process": "plasma",
+      "_verify": true,
+      "_note": "A stand-in coil table: the table post's own words, every shop number read from the standards' cam block.",
+      "output": "gcode",
+      "file_ext": ".cnc",
+      "units": "inch",
+      "positioning": "absolute",
+      "arc_centers": "incremental",
+      "full_circle": "one_block",
+      "line_numbers": {
+       "on": false
+      },
+      "comments": {
+       "on": false
+      },
+      "codes": {
+       "header": [
+        "G90",
+        "G70",
+        "F{feed}"
+       ],
+       "footer": [
+        "{park}",
+        "M30"
+       ],
+       "rapid": "G00X{x}Y{y}",
+       "line": "G01X{x}Y{y}",
+       "arc_cw": "G02X{x}Y{y}I{i}J{j}",
+       "arc_ccw": "G03X{x}Y{y}I{i}J{j}",
+       "circle_ccw": "G03I{i}J{j}",
+       "beam_on": "M03",
+       "beam_off": "M05",
+       "feed": "F{feed}"
+      },
+      "stock": {
+       "default": "coil",
+       "options": [
+        {
+         "id": "coil",
+         "mode": "coil"
+        },
+        {
+         "id": "sheet_48x96",
+         "mode": "sheet",
+         "width": 48,
+         "length": 96,
+         "label": "48 x 96 sheet (4' x 8')"
+        }
+       ]
+      },
+      "shear": {
+       "mode": null,
+       "_note": "null = the coil gets its separation cut, a fixed sheet none"
+      },
+      "cut": {
+       "order": "part",
+       "lead_in": {
+        "type": "none"
+       },
+       "lead_out": {
+        "type": "none"
+       },
+       "hole_speed_factor": 1.0,
+       "segment_speed": []
+      },
+      "kerf": {
+       "mode": "off"
+      },
+      "_source": "standards",
+      "park": {
+       "x": 99
+      }
+     }
+    ],
+    [
+     "plasma-b",
+     {
+      "id": "plasma-b",
+      "label": "Plasma table B (sheets)",
+      "process": "plasma",
+      "_verify": true,
+      "_note": "A stand-in sheet table: every word and number here is made up. Check each against the controller's manual before cutting.",
+      "output": "gcode",
+      "file_ext": ".tap",
+      "units": "inch",
+      "decimals": 4,
+      "positioning": "absolute",
+      "arc_centers": "incremental",
+      "full_circle": "two_halves",
+      "line_numbers": {
+       "on": true,
+       "prefix": "N",
+       "start": 5,
+       "step": 5,
+       "sep": ""
+      },
+      "comments": {
+       "on": true
+      },
+      "codes": {
+       "header": [
+        "%",
+        "G90",
+        "G20",
+        "F{feed}"
+       ],
+       "footer": [
+        "{park}",
+        "M02",
+        "%"
+       ],
+       "sheet_start": [
+        "(STOCK {stock} - SHEET {sheet})"
+       ],
+       "sheet_end": [
+        "M09"
+       ],
+       "rapid": "G00 X{x} Y{y}",
+       "line": "G01 X{x} Y{y}",
+       "arc_cw": "G02 X{x} Y{y} I{i} J{j}",
+       "arc_ccw": "G03 X{x} Y{y} I{i} J{j}",
+       "beam_on": "M07",
+       "beam_off": "M08",
+       "kerf_left": "G41",
+       "kerf_right": "G42",
+       "kerf_off": "G40",
+       "feed": "F{feed}",
+       "dwell": "G04 P{sec}",
+       "comment": "({text})"
+      },
+      "park": {
+       "x": 2.0,
+       "y": 3.0
+      },
+      "feeds": {
+       "galvanized": {
+        "24": 140,
+        "22": 120
+       },
+       "default": 100
+      },
+      "stock": {
+       "default": "sheet_48x96",
+       "margin": 0.375,
+       "part_gap": 0.3,
+       "options": [
+        {
+         "id": "sheet_48x96",
+         "mode": "sheet",
+         "width": 48,
+         "length": 96,
+         "label": "48 x 96 sheet (4' x 8')",
+         "sizes": [
+          {
+           "materials": [
+            "stainless"
+           ],
+           "width": 36,
+           "length": 72
+          },
+          {
+           "gauges": [
+            "16",
+            "14"
+           ],
+           "width": 40
+          }
+         ]
+        },
+        {
+         "id": "sheet_48x144",
+         "mode": "sheet",
+         "width": 48,
+         "length": 144
+        },
+        {
+         "id": "line",
+         "mode": "coil_sheet",
+         "width": 48,
+         "max_length": 150,
+         "round_up": 0.5,
+         "trim": 0.375,
+         "label": "Coil line - each sheet cut to the nest's length (max 150)"
+        }
+       ]
+      },
+      "shear": {
+       "mode": "conditional",
+       "min_remaining": 12
+      },
+      "cut": {
+       "order": "holes_first",
+       "lead_in": {
+        "type": "line",
+        "length": 0.2,
+        "angle_deg": 60
+       },
+       "lead_out": {
+        "type": "arc",
+        "length": 0.15,
+        "angle_deg": 45
+       },
+       "lead_placement": {
+        "start": "mid_longest",
+        "clearance": 0.05
+       },
+       "hole_speed_factor": 0.6,
+       "pierce_dwell_s": 0.4,
+       "segment_speed": [
+        {
+         "arc_radius_below": 1.5,
+         "factor": 0.7
+        },
+        {
+         "shorter_than": 0.5,
+         "factor": 0.8
+        }
+       ]
+      },
+      "kerf": {
+       "mode": "controller",
+       "side": "left",
+       "width": 0.06
+      },
+      "_source": "builtin"
+     }
+    ]
+   ],
+   "list": [
+    {
+     "id": "dxf-a",
+     "label": "Any table that reads DXF (one DXF per sheet)",
+     "process": "any",
+     "output": "dxf",
+     "file_ext": ".dxf",
+     "default_stock": "sheet_48x120",
+     "stocks": [
+      {
+       "id": "sheet_48x120",
+       "label": "48 x 120 sheet (4' x 10')",
+       "mode": "sheet",
+       "width": 48.0,
+       "length": 120.0
+      },
+      {
+       "id": "coil",
+       "label": "60\" coil",
+       "mode": "coil",
+       "width": 60.0,
+       "length": 118.0
+      }
+     ],
+     "lead_in": "none",
+     "lead_out": "none",
+     "order": "part",
+     "kerf": "off",
+     "hole_speed_factor": 1.0,
+     "shear": null,
+     "verify": true,
+     "note": "A stand-in: geometry only, at nominal size - the table's own software adds leads and kerf. Outlines CW, holes CCW, bend lines on their own layer."
+    },
+    {
+     "id": "plasma-a",
+     "label": "Plasma table A (coil)",
+     "process": "plasma",
+     "output": "gcode",
+     "file_ext": ".cnc",
+     "default_stock": "coil",
+     "stocks": [
+      {
+       "id": "coil",
+       "label": "60\" coil",
+       "mode": "coil",
+       "width": 60.0,
+       "length": 118.0
+      },
+      {
+       "id": "sheet_48x96",
+       "label": "48 x 96 sheet (4' x 8')",
+       "mode": "sheet",
+       "width": 48.0,
+       "length": 96.0
+      }
+     ],
+     "lead_in": "none",
+     "lead_out": "none",
+     "order": "part",
+     "kerf": "off",
+     "hole_speed_factor": 1.0,
+     "shear": null,
+     "verify": true,
+     "note": "A stand-in coil table: the table post's own words, every shop number read from the standards' cam block."
+    },
+    {
+     "id": "plasma-b",
+     "label": "Plasma table B (sheets)",
+     "process": "plasma",
+     "output": "gcode",
+     "file_ext": ".tap",
+     "default_stock": "sheet_48x96",
+     "stocks": [
+      {
+       "id": "sheet_48x96",
+       "label": "48 x 96 sheet (4' x 8')",
+       "mode": "sheet",
+       "width": 48.0,
+       "length": 96.0
+      },
+      {
+       "id": "sheet_48x144",
+       "label": "48 x 144 sheet",
+       "mode": "sheet",
+       "width": 48.0,
+       "length": 144.0
+      },
+      {
+       "id": "line",
+       "label": "Coil line - each sheet cut to the nest's length (max 150)",
+       "mode": "coil_sheet",
+       "width": 48.0,
+       "length": 150.0
+      }
+     ],
+     "lead_in": "line",
+     "lead_out": "arc",
+     "order": "holes_first",
+     "kerf": "controller",
+     "hole_speed_factor": 0.6,
+     "shear": "conditional",
+     "verify": true,
+     "note": "A stand-in sheet table: every word and number here is made up. Check each against the controller's manual before cutting."
+    }
+   ],
+   "applied": {
+    "cam": {
+     "coil_width": 60.0,
+     "sheet_margin": 0.125,
+     "coil_edge_margin": 0.125,
+     "part_gap": 0.25,
+     "max_nest_x": 118.0,
+     "park_x": 99.0,
+     "park_y": 0.0
+    },
+    "stock": "coil",
+    "nums": {
+     "mode": "coil",
+     "width": 60.0,
+     "length": 118.0,
+     "margin": 0.125,
+     "edge_margin": 0.125,
+     "part_gap": 0.25,
+     "max_nest_x": 118.0,
+     "round_up": 0.0625,
+     "trim": 0.0
+    },
+    "word": "coil"
+   },
+   "groups": []
+  },
+  {
+   "error": "machine file: shop-x (extends 'nowhere'), shop-y (extends 'shop-x') - that machine does not exist; fix the \"extends\" name"
+  },
+  {
+   "machines": [
+    [
+     "dxf-a",
+     {
+      "id": "dxf-a",
+      "label": "Any table that reads DXF (one DXF per sheet)",
+      "process": "any",
+      "_verify": true,
+      "_note": "A stand-in: geometry only, at nominal size - the table's own software adds leads and kerf. Outlines CW, holes CCW, bend lines on their own layer.",
+      "output": "dxf",
+      "file_ext": ".dxf",
+      "stock": {
+       "default": "sheet_48x120",
+       "margin": 0.3,
+       "part_gap": 0.3,
+       "options": [
+        {
+         "id": "sheet_48x120",
+         "mode": "sheet",
+         "width": 48,
+         "length": 120,
+         "label": "48 x 120 sheet (4' x 10')"
+        },
+        {
+         "id": "coil",
+         "mode": "coil"
+        }
+       ]
+      },
+      "shear": {
+       "mode": null,
+       "_note": "null = the coil gets its separation line, a fixed sheet none"
+      },
+      "kerf": {
+       "mode": "off"
+      },
+      "_source": "builtin"
+     }
+    ],
+    [
+     "plasma-a",
+     {
+      "id": "plasma-a",
+      "label": "Plasma table A (coil)",
+      "process": "plasma",
+      "_verify": true,
+      "_note": "A stand-in coil table: the table post's own words, every shop number read from the standards' cam block.",
+      "output": "gcode",
+      "file_ext": ".cnc",
+      "units": "inch",
+      "positioning": "absolute",
+      "arc_centers": "incremental",
+      "full_circle": "one_block",
+      "line_numbers": {
+       "on": false
+      },
+      "comments": {
+       "on": false
+      },
+      "codes": {
+       "header": [
+        "G90",
+        "G70",
+        "F{feed}"
+       ],
+       "footer": [
+        "{park}",
+        "M30"
+       ],
+       "rapid": "G00X{x}Y{y}",
+       "line": "G01X{x}Y{y}",
+       "arc_cw": "G02X{x}Y{y}I{i}J{j}",
+       "arc_ccw": "G03X{x}Y{y}I{i}J{j}",
+       "circle_ccw": "G03I{i}J{j}",
+       "beam_on": "M03",
+       "beam_off": "M05",
+       "feed": "F{feed}"
+      },
+      "stock": {
+       "default": "coil",
+       "options": [
+        {
+         "id": "coil",
+         "mode": "coil"
+        },
+        {
+         "id": "sheet_48x96",
+         "mode": "sheet",
+         "width": 48,
+         "length": 96,
+         "label": "48 x 96 sheet (4' x 8')"
+        }
+       ]
+      },
+      "shear": {
+       "mode": null,
+       "_note": "null = the coil gets its separation cut, a fixed sheet none"
+      },
+      "cut": {
+       "order": "part",
+       "lead_in": {
+        "type": "none"
+       },
+       "lead_out": {
+        "type": "none"
+       },
+       "hole_speed_factor": 1.0,
+       "segment_speed": []
+      },
+      "kerf": {
+       "mode": "off"
+      },
+      "_source": "builtin"
+     }
+    ],
+    [
+     "plasma-b",
+     {
+      "id": "plasma-b",
+      "label": "Plasma table B (sheets)",
+      "process": "plasma",
+      "_verify": true,
+      "_note": "A stand-in sheet table: every word and number here is made up. Check each against the controller's manual before cutting.",
+      "output": "gcode",
+      "file_ext": ".tap",
+      "units": "inch",
+      "decimals": 4,
+      "positioning": "absolute",
+      "arc_centers": "incremental",
+      "full_circle": "two_halves",
+      "line_numbers": {
+       "on": true,
+       "prefix": "N",
+       "start": 5,
+       "step": 5,
+       "sep": ""
+      },
+      "comments": {
+       "on": true
+      },
+      "codes": {
+       "header": [
+        "%",
+        "G90",
+        "G20",
+        "F{feed}"
+       ],
+       "footer": [
+        "{park}",
+        "M02",
+        "%"
+       ],
+       "sheet_start": [
+        "(STOCK {stock} - SHEET {sheet})"
+       ],
+       "sheet_end": [
+        "M09"
+       ],
+       "rapid": "G00 X{x} Y{y}",
+       "line": "G01 X{x} Y{y}",
+       "arc_cw": "G02 X{x} Y{y} I{i} J{j}",
+       "arc_ccw": "G03 X{x} Y{y} I{i} J{j}",
+       "beam_on": "M07",
+       "beam_off": "M08",
+       "kerf_left": "G41",
+       "kerf_right": "G42",
+       "kerf_off": "G40",
+       "feed": "F{feed}",
+       "dwell": "G04 P{sec}",
+       "comment": "({text})"
+      },
+      "park": {
+       "x": 2.0,
+       "y": 3.0
+      },
+      "feeds": {
+       "galvanized": {
+        "24": 140,
+        "22": 120
+       },
+       "default": 100
+      },
+      "stock": {
+       "default": "sheet_48x96",
+       "margin": 0.375,
+       "part_gap": 0.3,
+       "options": [
+        {
+         "id": "sheet_48x96",
+         "mode": "sheet",
+         "width": 48,
+         "length": 96,
+         "label": "48 x 96 sheet (4' x 8')",
+         "sizes": [
+          {
+           "materials": [
+            "stainless"
+           ],
+           "width": 36,
+           "length": 72
+          },
+          {
+           "gauges": [
+            "16",
+            "14"
+           ],
+           "width": 40
+          }
+         ]
+        },
+        {
+         "id": "sheet_48x144",
+         "mode": "sheet",
+         "width": 48,
+         "length": 144
+        },
+        {
+         "id": "line",
+         "mode": "coil_sheet",
+         "width": 48,
+         "max_length": 150,
+         "round_up": 0.5,
+         "trim": 0.375,
+         "label": "Coil line - each sheet cut to the nest's length (max 150)"
+        }
+       ]
+      },
+      "shear": {
+       "mode": "conditional",
+       "min_remaining": 12
+      },
+      "cut": {
+       "order": "holes_first",
+       "lead_in": {
+        "type": "line",
+        "length": 0.2,
+        "angle_deg": 60
+       },
+       "lead_out": {
+        "type": "arc",
+        "length": 0.15,
+        "angle_deg": 45
+       },
+       "lead_placement": {
+        "start": "mid_longest",
+        "clearance": 0.05
+       },
+       "hole_speed_factor": 0.6,
+       "pierce_dwell_s": 0.4,
+       "segment_speed": [
+        {
+         "arc_radius_below": 1.5,
+         "factor": 0.7
+        },
+        {
+         "shorter_than": 0.5,
+         "factor": 0.8
+        }
+       ]
+      },
+      "kerf": {
+       "mode": "controller",
+       "side": "left",
+       "width": 0.06
+      },
+      "_source": "builtin"
+     }
+    ]
+   ],
+   "list": [
+    {
+     "id": "dxf-a",
+     "label": "Any table that reads DXF (one DXF per sheet)",
+     "process": "any",
+     "output": "dxf",
+     "file_ext": ".dxf",
+     "default_stock": "sheet_48x120",
+     "stocks": [
+      {
+       "id": "sheet_48x120",
+       "label": "48 x 120 sheet (4' x 10')",
+       "mode": "sheet",
+       "width": 48.0,
+       "length": 120.0
+      },
+      {
+       "id": "coil",
+       "label": "60\" coil",
+       "mode": "coil",
+       "width": 60.0,
+       "length": 118.0
+      }
+     ],
+     "lead_in": "none",
+     "lead_out": "none",
+     "order": "part",
+     "kerf": "off",
+     "hole_speed_factor": 1.0,
+     "shear": null,
+     "verify": true,
+     "note": "A stand-in: geometry only, at nominal size - the table's own software adds leads and kerf. Outlines CW, holes CCW, bend lines on their own layer."
+    },
+    {
+     "id": "plasma-a",
+     "label": "Plasma table A (coil)",
+     "process": "plasma",
+     "output": "gcode",
+     "file_ext": ".cnc",
+     "default_stock": "coil",
+     "stocks": [
+      {
+       "id": "coil",
+       "label": "60\" coil",
+       "mode": "coil",
+       "width": 60.0,
+       "length": 118.0
+      },
+      {
+       "id": "sheet_48x96",
+       "label": "48 x 96 sheet (4' x 8')",
+       "mode": "sheet",
+       "width": 48.0,
+       "length": 96.0
+      }
+     ],
+     "lead_in": "none",
+     "lead_out": "none",
+     "order": "part",
+     "kerf": "off",
+     "hole_speed_factor": 1.0,
+     "shear": null,
+     "verify": true,
+     "note": "A stand-in coil table: the table post's own words, every shop number read from the standards' cam block."
+    },
+    {
+     "id": "plasma-b",
+     "label": "Plasma table B (sheets)",
+     "process": "plasma",
+     "output": "gcode",
+     "file_ext": ".tap",
+     "default_stock": "sheet_48x96",
+     "stocks": [
+      {
+       "id": "sheet_48x96",
+       "label": "48 x 96 sheet (4' x 8')",
+       "mode": "sheet",
+       "width": 48.0,
+       "length": 96.0
+      },
+      {
+       "id": "sheet_48x144",
+       "label": "48 x 144 sheet",
+       "mode": "sheet",
+       "width": 48.0,
+       "length": 144.0
+      },
+      {
+       "id": "line",
+       "label": "Coil line - each sheet cut to the nest's length (max 150)",
+       "mode": "coil_sheet",
+       "width": 48.0,
+       "length": 150.0
+      }
+     ],
+     "lead_in": "line",
+     "lead_out": "arc",
+     "order": "holes_first",
+     "kerf": "controller",
+     "hole_speed_factor": 0.6,
+     "shear": "conditional",
+     "verify": true,
+     "note": "A stand-in sheet table: every word and number here is made up. Check each against the controller's manual before cutting."
+    }
+   ],
+   "error": "machine 'nope' is not set up - pick one of: dxf-a, plasma-a, plasma-b"
+  },
+  {
+   "machines": [
+    [
+     "dxf-a",
+     {
+      "id": "dxf-a",
+      "label": "Any table that reads DXF (one DXF per sheet)",
+      "process": "any",
+      "_verify": true,
+      "_note": "A stand-in: geometry only, at nominal size - the table's own software adds leads and kerf. Outlines CW, holes CCW, bend lines on their own layer.",
+      "output": "dxf",
+      "file_ext": ".dxf",
+      "stock": {
+       "default": "sheet_48x120",
+       "margin": 0.3,
+       "part_gap": 0.3,
+       "options": [
+        {
+         "id": "sheet_48x120",
+         "mode": "sheet",
+         "width": 48,
+         "length": 120,
+         "label": "48 x 120 sheet (4' x 10')"
+        },
+        {
+         "id": "coil",
+         "mode": "coil"
+        }
+       ]
+      },
+      "shear": {
+       "mode": null,
+       "_note": "null = the coil gets its separation line, a fixed sheet none"
+      },
+      "kerf": {
+       "mode": "off"
+      },
+      "_source": "builtin"
+     }
+    ],
+    [
+     "plasma-a",
+     {
+      "id": "plasma-a",
+      "label": "Plasma table A (coil)",
+      "process": "plasma",
+      "_verify": true,
+      "_note": "A stand-in coil table: the table post's own words, every shop number read from the standards' cam block.",
+      "output": "gcode",
+      "file_ext": ".cnc",
+      "units": "inch",
+      "positioning": "absolute",
+      "arc_centers": "incremental",
+      "full_circle": "one_block",
+      "line_numbers": {
+       "on": false
+      },
+      "comments": {
+       "on": false
+      },
+      "codes": {
+       "header": [
+        "G90",
+        "G70",
+        "F{feed}"
+       ],
+       "footer": [
+        "{park}",
+        "M30"
+       ],
+       "rapid": "G00X{x}Y{y}",
+       "line": "G01X{x}Y{y}",
+       "arc_cw": "G02X{x}Y{y}I{i}J{j}",
+       "arc_ccw": "G03X{x}Y{y}I{i}J{j}",
+       "circle_ccw": "G03I{i}J{j}",
+       "beam_on": "M03",
+       "beam_off": "M05",
+       "feed": "F{feed}"
+      },
+      "stock": {
+       "default": "coil",
+       "options": [
+        {
+         "id": "coil",
+         "mode": "coil"
+        },
+        {
+         "id": "sheet_48x96",
+         "mode": "sheet",
+         "width": 48,
+         "length": 96,
+         "label": "48 x 96 sheet (4' x 8')"
+        }
+       ]
+      },
+      "shear": {
+       "mode": null,
+       "_note": "null = the coil gets its separation cut, a fixed sheet none"
+      },
+      "cut": {
+       "order": "part",
+       "lead_in": {
+        "type": "none"
+       },
+       "lead_out": {
+        "type": "none"
+       },
+       "hole_speed_factor": 1.0,
+       "segment_speed": []
+      },
+      "kerf": {
+       "mode": "off"
+      },
+      "_source": "builtin"
+     }
+    ],
+    [
+     "plasma-b",
+     {
+      "id": "plasma-b",
+      "label": "Plasma table B (sheets)",
+      "process": "plasma",
+      "_verify": true,
+      "_note": "A stand-in sheet table: every word and number here is made up. Check each against the controller's manual before cutting.",
+      "output": "gcode",
+      "file_ext": ".tap",
+      "units": "inch",
+      "decimals": 4,
+      "positioning": "absolute",
+      "arc_centers": "incremental",
+      "full_circle": "two_halves",
+      "line_numbers": {
+       "on": true,
+       "prefix": "N",
+       "start": 5,
+       "step": 5,
+       "sep": ""
+      },
+      "comments": {
+       "on": true
+      },
+      "codes": {
+       "header": [
+        "%",
+        "G90",
+        "G20",
+        "F{feed}"
+       ],
+       "footer": [
+        "{park}",
+        "M02",
+        "%"
+       ],
+       "sheet_start": [
+        "(STOCK {stock} - SHEET {sheet})"
+       ],
+       "sheet_end": [
+        "M09"
+       ],
+       "rapid": "G00 X{x} Y{y}",
+       "line": "G01 X{x} Y{y}",
+       "arc_cw": "G02 X{x} Y{y} I{i} J{j}",
+       "arc_ccw": "G03 X{x} Y{y} I{i} J{j}",
+       "beam_on": "M07",
+       "beam_off": "M08",
+       "kerf_left": "G41",
+       "kerf_right": "G42",
+       "kerf_off": "G40",
+       "feed": "F{feed}",
+       "dwell": "G04 P{sec}",
+       "comment": "({text})"
+      },
+      "park": {
+       "x": 2.0,
+       "y": 3.0
+      },
+      "feeds": {
+       "galvanized": {
+        "24": 140,
+        "22": 120
+       },
+       "default": 100
+      },
+      "stock": {
+       "default": "sheet_48x96",
+       "margin": 0.375,
+       "part_gap": 0.3,
+       "options": [
+        {
+         "id": "sheet_48x96",
+         "mode": "sheet",
+         "width": 48,
+         "length": 96,
+         "label": "48 x 96 sheet (4' x 8')",
+         "sizes": [
+          {
+           "materials": [
+            "stainless"
+           ],
+           "width": 36,
+           "length": 72
+          },
+          {
+           "gauges": [
+            "16",
+            "14"
+           ],
+           "width": 40
+          }
+         ]
+        },
+        {
+         "id": "sheet_48x144",
+         "mode": "sheet",
+         "width": 48,
+         "length": 144
+        },
+        {
+         "id": "line",
+         "mode": "coil_sheet",
+         "width": 48,
+         "max_length": 150,
+         "round_up": 0.5,
+         "trim": 0.375,
+         "label": "Coil line - each sheet cut to the nest's length (max 150)"
+        }
+       ]
+      },
+      "shear": {
+       "mode": "conditional",
+       "min_remaining": 12
+      },
+      "cut": {
+       "order": "holes_first",
+       "lead_in": {
+        "type": "line",
+        "length": 0.2,
+        "angle_deg": 60
+       },
+       "lead_out": {
+        "type": "arc",
+        "length": 0.15,
+        "angle_deg": 45
+       },
+       "lead_placement": {
+        "start": "mid_longest",
+        "clearance": 0.05
+       },
+       "hole_speed_factor": 0.6,
+       "pierce_dwell_s": 0.4,
+       "segment_speed": [
+        {
+         "arc_radius_below": 1.5,
+         "factor": 0.7
+        },
+        {
+         "shorter_than": 0.5,
+         "factor": 0.8
+        }
+       ]
+      },
+      "kerf": {
+       "mode": "controller",
+       "side": "left",
+       "width": 0.06
+      },
+      "_source": "builtin"
+     }
+    ]
+   ],
+   "list": [
+    {
+     "id": "dxf-a",
+     "label": "Any table that reads DXF (one DXF per sheet)",
+     "process": "any",
+     "output": "dxf",
+     "file_ext": ".dxf",
+     "default_stock": "sheet_48x120",
+     "stocks": [
+      {
+       "id": "sheet_48x120",
+       "label": "48 x 120 sheet (4' x 10')",
+       "mode": "sheet",
+       "width": 48.0,
+       "length": 120.0
+      },
+      {
+       "id": "coil",
+       "label": "60\" coil",
+       "mode": "coil",
+       "width": 60.0,
+       "length": 118.0
+      }
+     ],
+     "lead_in": "none",
+     "lead_out": "none",
+     "order": "part",
+     "kerf": "off",
+     "hole_speed_factor": 1.0,
+     "shear": null,
+     "verify": true,
+     "note": "A stand-in: geometry only, at nominal size - the table's own software adds leads and kerf. Outlines CW, holes CCW, bend lines on their own layer."
+    },
+    {
+     "id": "plasma-a",
+     "label": "Plasma table A (coil)",
+     "process": "plasma",
+     "output": "gcode",
+     "file_ext": ".cnc",
+     "default_stock": "coil",
+     "stocks": [
+      {
+       "id": "coil",
+       "label": "60\" coil",
+       "mode": "coil",
+       "width": 60.0,
+       "length": 118.0
+      },
+      {
+       "id": "sheet_48x96",
+       "label": "48 x 96 sheet (4' x 8')",
+       "mode": "sheet",
+       "width": 48.0,
+       "length": 96.0
+      }
+     ],
+     "lead_in": "none",
+     "lead_out": "none",
+     "order": "part",
+     "kerf": "off",
+     "hole_speed_factor": 1.0,
+     "shear": null,
+     "verify": true,
+     "note": "A stand-in coil table: the table post's own words, every shop number read from the standards' cam block."
+    },
+    {
+     "id": "plasma-b",
+     "label": "Plasma table B (sheets)",
+     "process": "plasma",
+     "output": "gcode",
+     "file_ext": ".tap",
+     "default_stock": "sheet_48x96",
+     "stocks": [
+      {
+       "id": "sheet_48x96",
+       "label": "48 x 96 sheet (4' x 8')",
+       "mode": "sheet",
+       "width": 48.0,
+       "length": 96.0
+      },
+      {
+       "id": "sheet_48x144",
+       "label": "48 x 144 sheet",
+       "mode": "sheet",
+       "width": 48.0,
+       "length": 144.0
+      },
+      {
+       "id": "line",
+       "label": "Coil line - each sheet cut to the nest's length (max 150)",
+       "mode": "coil_sheet",
+       "width": 48.0,
+       "length": 150.0
+      }
+     ],
+     "lead_in": "line",
+     "lead_out": "arc",
+     "order": "holes_first",
+     "kerf": "controller",
+     "hole_speed_factor": 0.6,
+     "shear": "conditional",
+     "verify": true,
+     "note": "A stand-in sheet table: every word and number here is made up. Check each against the controller's manual before cutting."
+    }
+   ],
+   "error": "machine 7 is not set up - pick one of: dxf-a, plasma-a, plasma-b"
+  },
+  {
+   "machines": [
+    [
+     "dxf-a",
+     {
+      "id": "dxf-a",
+      "label": "Any table that reads DXF (one DXF per sheet)",
+      "process": "any",
+      "_verify": true,
+      "_note": "A stand-in: geometry only, at nominal size - the table's own software adds leads and kerf. Outlines CW, holes CCW, bend lines on their own layer.",
+      "output": "dxf",
+      "file_ext": ".dxf",
+      "stock": {
+       "default": "sheet_48x120",
+       "margin": 0.3,
+       "part_gap": 0.3,
+       "options": [
+        {
+         "id": "sheet_48x120",
+         "mode": "sheet",
+         "width": 48,
+         "length": 120,
+         "label": "48 x 120 sheet (4' x 10')"
+        },
+        {
+         "id": "coil",
+         "mode": "coil"
+        }
+       ]
+      },
+      "shear": {
+       "mode": null,
+       "_note": "null = the coil gets its separation line, a fixed sheet none"
+      },
+      "kerf": {
+       "mode": "off"
+      },
+      "_source": "builtin"
+     }
+    ],
+    [
+     "plasma-a",
+     {
+      "id": "plasma-a",
+      "label": "Plasma table A (coil)",
+      "process": "plasma",
+      "_verify": true,
+      "_note": "A stand-in coil table: the table post's own words, every shop number read from the standards' cam block.",
+      "output": "gcode",
+      "file_ext": ".cnc",
+      "units": "inch",
+      "positioning": "absolute",
+      "arc_centers": "incremental",
+      "full_circle": "one_block",
+      "line_numbers": {
+       "on": false
+      },
+      "comments": {
+       "on": false
+      },
+      "codes": {
+       "header": [
+        "G90",
+        "G70",
+        "F{feed}"
+       ],
+       "footer": [
+        "{park}",
+        "M30"
+       ],
+       "rapid": "G00X{x}Y{y}",
+       "line": "G01X{x}Y{y}",
+       "arc_cw": "G02X{x}Y{y}I{i}J{j}",
+       "arc_ccw": "G03X{x}Y{y}I{i}J{j}",
+       "circle_ccw": "G03I{i}J{j}",
+       "beam_on": "M03",
+       "beam_off": "M05",
+       "feed": "F{feed}"
+      },
+      "stock": {
+       "default": "coil",
+       "options": [
+        {
+         "id": "coil",
+         "mode": "coil"
+        },
+        {
+         "id": "sheet_48x96",
+         "mode": "sheet",
+         "width": 48,
+         "length": 96,
+         "label": "48 x 96 sheet (4' x 8')"
+        }
+       ]
+      },
+      "shear": {
+       "mode": null,
+       "_note": "null = the coil gets its separation cut, a fixed sheet none"
+      },
+      "cut": {
+       "order": "part",
+       "lead_in": {
+        "type": "none"
+       },
+       "lead_out": {
+        "type": "none"
+       },
+       "hole_speed_factor": 1.0,
+       "segment_speed": []
+      },
+      "kerf": {
+       "mode": "off"
+      },
+      "_source": "builtin"
+     }
+    ],
+    [
+     "plasma-b",
+     {
+      "id": "plasma-b",
+      "label": "Plasma table B (sheets)",
+      "process": "plasma",
+      "_verify": true,
+      "_note": "A stand-in sheet table: every word and number here is made up. Check each against the controller's manual before cutting.",
+      "output": "gcode",
+      "file_ext": ".tap",
+      "units": "inch",
+      "decimals": 4,
+      "positioning": "absolute",
+      "arc_centers": "incremental",
+      "full_circle": "two_halves",
+      "line_numbers": {
+       "on": true,
+       "prefix": "N",
+       "start": 5,
+       "step": 5,
+       "sep": ""
+      },
+      "comments": {
+       "on": true
+      },
+      "codes": {
+       "header": [
+        "%",
+        "G90",
+        "G20",
+        "F{feed}"
+       ],
+       "footer": [
+        "{park}",
+        "M02",
+        "%"
+       ],
+       "sheet_start": [
+        "(STOCK {stock} - SHEET {sheet})"
+       ],
+       "sheet_end": [
+        "M09"
+       ],
+       "rapid": "G00 X{x} Y{y}",
+       "line": "G01 X{x} Y{y}",
+       "arc_cw": "G02 X{x} Y{y} I{i} J{j}",
+       "arc_ccw": "G03 X{x} Y{y} I{i} J{j}",
+       "beam_on": "M07",
+       "beam_off": "M08",
+       "kerf_left": "G41",
+       "kerf_right": "G42",
+       "kerf_off": "G40",
+       "feed": "F{feed}",
+       "dwell": "G04 P{sec}",
+       "comment": "({text})"
+      },
+      "park": {
+       "x": 2.0,
+       "y": 3.0
+      },
+      "feeds": {
+       "galvanized": {
+        "24": 140,
+        "22": 120
+       },
+       "default": 100
+      },
+      "stock": {
+       "default": "sheet_48x96",
+       "margin": 0.375,
+       "part_gap": 0.3,
+       "options": [
+        {
+         "id": "sheet_48x96",
+         "mode": "sheet",
+         "width": 48,
+         "length": 96,
+         "label": "48 x 96 sheet (4' x 8')",
+         "sizes": [
+          {
+           "materials": [
+            "stainless"
+           ],
+           "width": 36,
+           "length": 72
+          },
+          {
+           "gauges": [
+            "16",
+            "14"
+           ],
+           "width": 40
+          }
+         ]
+        },
+        {
+         "id": "sheet_48x144",
+         "mode": "sheet",
+         "width": 48,
+         "length": 144
+        },
+        {
+         "id": "line",
+         "mode": "coil_sheet",
+         "width": 48,
+         "max_length": 150,
+         "round_up": 0.5,
+         "trim": 0.375,
+         "label": "Coil line - each sheet cut to the nest's length (max 150)"
+        }
+       ]
+      },
+      "shear": {
+       "mode": "conditional",
+       "min_remaining": 12
+      },
+      "cut": {
+       "order": "holes_first",
+       "lead_in": {
+        "type": "line",
+        "length": 0.2,
+        "angle_deg": 60
+       },
+       "lead_out": {
+        "type": "arc",
+        "length": 0.15,
+        "angle_deg": 45
+       },
+       "lead_placement": {
+        "start": "mid_longest",
+        "clearance": 0.05
+       },
+       "hole_speed_factor": 0.6,
+       "pierce_dwell_s": 0.4,
+       "segment_speed": [
+        {
+         "arc_radius_below": 1.5,
+         "factor": 0.7
+        },
+        {
+         "shorter_than": 0.5,
+         "factor": 0.8
+        }
+       ]
+      },
+      "kerf": {
+       "mode": "controller",
+       "side": "left",
+       "width": 0.06
+      },
+      "_source": "builtin"
+     }
+    ]
+   ],
+   "list": [
+    {
+     "id": "dxf-a",
+     "label": "Any table that reads DXF (one DXF per sheet)",
+     "process": "any",
+     "output": "dxf",
+     "file_ext": ".dxf",
+     "default_stock": "sheet_48x120",
+     "stocks": [
+      {
+       "id": "sheet_48x120",
+       "label": "48 x 120 sheet (4' x 10')",
+       "mode": "sheet",
+       "width": 48.0,
+       "length": 120.0
+      },
+      {
+       "id": "coil",
+       "label": "60\" coil",
+       "mode": "coil",
+       "width": 60.0,
+       "length": 118.0
+      }
+     ],
+     "lead_in": "none",
+     "lead_out": "none",
+     "order": "part",
+     "kerf": "off",
+     "hole_speed_factor": 1.0,
+     "shear": null,
+     "verify": true,
+     "note": "A stand-in: geometry only, at nominal size - the table's own software adds leads and kerf. Outlines CW, holes CCW, bend lines on their own layer."
+    },
+    {
+     "id": "plasma-a",
+     "label": "Plasma table A (coil)",
+     "process": "plasma",
+     "output": "gcode",
+     "file_ext": ".cnc",
+     "default_stock": "coil",
+     "stocks": [
+      {
+       "id": "coil",
+       "label": "60\" coil",
+       "mode": "coil",
+       "width": 60.0,
+       "length": 118.0
+      },
+      {
+       "id": "sheet_48x96",
+       "label": "48 x 96 sheet (4' x 8')",
+       "mode": "sheet",
+       "width": 48.0,
+       "length": 96.0
+      }
+     ],
+     "lead_in": "none",
+     "lead_out": "none",
+     "order": "part",
+     "kerf": "off",
+     "hole_speed_factor": 1.0,
+     "shear": null,
+     "verify": true,
+     "note": "A stand-in coil table: the table post's own words, every shop number read from the standards' cam block."
+    },
+    {
+     "id": "plasma-b",
+     "label": "Plasma table B (sheets)",
+     "process": "plasma",
+     "output": "gcode",
+     "file_ext": ".tap",
+     "default_stock": "sheet_48x96",
+     "stocks": [
+      {
+       "id": "sheet_48x96",
+       "label": "48 x 96 sheet (4' x 8')",
+       "mode": "sheet",
+       "width": 48.0,
+       "length": 96.0
+      },
+      {
+       "id": "sheet_48x144",
+       "label": "48 x 144 sheet",
+       "mode": "sheet",
+       "width": 48.0,
+       "length": 144.0
+      },
+      {
+       "id": "line",
+       "label": "Coil line - each sheet cut to the nest's length (max 150)",
+       "mode": "coil_sheet",
+       "width": 48.0,
+       "length": 150.0
+      }
+     ],
+     "lead_in": "line",
+     "lead_out": "arc",
+     "order": "holes_first",
+     "kerf": "controller",
+     "hole_speed_factor": 0.6,
+     "shear": "conditional",
+     "verify": true,
+     "note": "A stand-in sheet table: every word and number here is made up. Check each against the controller's manual before cutting."
+    }
+   ],
+   "error": "Plasma table B (sheets) has no stock 'big' - pick one of: sheet_48x96, sheet_48x144, line"
+  },
+  {
+   "machines": [
+    [
+     "dxf-a",
+     {
+      "id": "dxf-a",
+      "label": "Any table that reads DXF (one DXF per sheet)",
+      "process": "any",
+      "_verify": true,
+      "_note": "A stand-in: geometry only, at nominal size - the table's own software adds leads and kerf. Outlines CW, holes CCW, bend lines on their own layer.",
+      "output": "dxf",
+      "file_ext": ".dxf",
+      "stock": {
+       "default": "sheet_48x120",
+       "margin": 0.3,
+       "part_gap": 0.3,
+       "options": [
+        {
+         "id": "sheet_48x120",
+         "mode": "sheet",
+         "width": 48,
+         "length": 120,
+         "label": "48 x 120 sheet (4' x 10')"
+        },
+        {
+         "id": "coil",
+         "mode": "coil"
+        }
+       ]
+      },
+      "shear": {
+       "mode": null,
+       "_note": "null = the coil gets its separation line, a fixed sheet none"
+      },
+      "kerf": {
+       "mode": "off"
+      },
+      "_source": "builtin"
+     }
+    ],
+    [
+     "plasma-a",
+     {
+      "id": "plasma-a",
+      "label": "Plasma table A (coil)",
+      "process": "plasma",
+      "_verify": true,
+      "_note": "A stand-in coil table: the table post's own words, every shop number read from the standards' cam block.",
+      "output": "gcode",
+      "file_ext": ".cnc",
+      "units": "inch",
+      "positioning": "absolute",
+      "arc_centers": "incremental",
+      "full_circle": "one_block",
+      "line_numbers": {
+       "on": false
+      },
+      "comments": {
+       "on": false
+      },
+      "codes": {
+       "header": [
+        "G90",
+        "G70",
+        "F{feed}"
+       ],
+       "footer": [
+        "{park}",
+        "M30"
+       ],
+       "rapid": "G00X{x}Y{y}",
+       "line": "G01X{x}Y{y}",
+       "arc_cw": "G02X{x}Y{y}I{i}J{j}",
+       "arc_ccw": "G03X{x}Y{y}I{i}J{j}",
+       "circle_ccw": "G03I{i}J{j}",
+       "beam_on": "M03",
+       "beam_off": "M05",
+       "feed": "F{feed}"
+      },
+      "stock": {
+       "default": "coil",
+       "options": [
+        {
+         "id": "coil",
+         "mode": "coil"
+        },
+        {
+         "id": "sheet_48x96",
+         "mode": "sheet",
+         "width": 48,
+         "length": 96,
+         "label": "48 x 96 sheet (4' x 8')"
+        }
+       ]
+      },
+      "shear": {
+       "mode": null,
+       "_note": "null = the coil gets its separation cut, a fixed sheet none"
+      },
+      "cut": {
+       "order": "part",
+       "lead_in": {
+        "type": "none"
+       },
+       "lead_out": {
+        "type": "none"
+       },
+       "hole_speed_factor": 1.0,
+       "segment_speed": []
+      },
+      "kerf": {
+       "mode": "off"
+      },
+      "_source": "builtin"
+     }
+    ],
+    [
+     "plasma-b",
+     {
+      "id": "plasma-b",
+      "label": "Plasma table B (sheets)",
+      "process": "plasma",
+      "_verify": true,
+      "_note": "A stand-in sheet table: every word and number here is made up. Check each against the controller's manual before cutting.",
+      "output": "gcode",
+      "file_ext": ".tap",
+      "units": "inch",
+      "decimals": 4,
+      "positioning": "absolute",
+      "arc_centers": "incremental",
+      "full_circle": "two_halves",
+      "line_numbers": {
+       "on": true,
+       "prefix": "N",
+       "start": 5,
+       "step": 5,
+       "sep": ""
+      },
+      "comments": {
+       "on": true
+      },
+      "codes": {
+       "header": [
+        "%",
+        "G90",
+        "G20",
+        "F{feed}"
+       ],
+       "footer": [
+        "{park}",
+        "M02",
+        "%"
+       ],
+       "sheet_start": [
+        "(STOCK {stock} - SHEET {sheet})"
+       ],
+       "sheet_end": [
+        "M09"
+       ],
+       "rapid": "G00 X{x} Y{y}",
+       "line": "G01 X{x} Y{y}",
+       "arc_cw": "G02 X{x} Y{y} I{i} J{j}",
+       "arc_ccw": "G03 X{x} Y{y} I{i} J{j}",
+       "beam_on": "M07",
+       "beam_off": "M08",
+       "kerf_left": "G41",
+       "kerf_right": "G42",
+       "kerf_off": "G40",
+       "feed": "F{feed}",
+       "dwell": "G04 P{sec}",
+       "comment": "({text})"
+      },
+      "park": {
+       "x": 2.0,
+       "y": 3.0
+      },
+      "feeds": {
+       "galvanized": {
+        "24": 140,
+        "22": 120
+       },
+       "default": 100
+      },
+      "stock": {
+       "default": "sheet_48x96",
+       "margin": 0.375,
+       "part_gap": 0.3,
+       "options": [
+        {
+         "id": "sheet_48x96",
+         "mode": "sheet",
+         "width": 48,
+         "length": 96,
+         "label": "48 x 96 sheet (4' x 8')",
+         "sizes": [
+          {
+           "materials": [
+            "stainless"
+           ],
+           "width": 36,
+           "length": 72
+          },
+          {
+           "gauges": [
+            "16",
+            "14"
+           ],
+           "width": 40
+          }
+         ]
+        },
+        {
+         "id": "sheet_48x144",
+         "mode": "sheet",
+         "width": 48,
+         "length": 144
+        },
+        {
+         "id": "line",
+         "mode": "coil_sheet",
+         "width": 48,
+         "max_length": 150,
+         "round_up": 0.5,
+         "trim": 0.375,
+         "label": "Coil line - each sheet cut to the nest's length (max 150)"
+        }
+       ]
+      },
+      "shear": {
+       "mode": "conditional",
+       "min_remaining": 12
+      },
+      "cut": {
+       "order": "holes_first",
+       "lead_in": {
+        "type": "line",
+        "length": 0.2,
+        "angle_deg": 60
+       },
+       "lead_out": {
+        "type": "arc",
+        "length": 0.15,
+        "angle_deg": 45
+       },
+       "lead_placement": {
+        "start": "mid_longest",
+        "clearance": 0.05
+       },
+       "hole_speed_factor": 0.6,
+       "pierce_dwell_s": 0.4,
+       "segment_speed": [
+        {
+         "arc_radius_below": 1.5,
+         "factor": 0.7
+        },
+        {
+         "shorter_than": 0.5,
+         "factor": 0.8
+        }
+       ]
+      },
+      "kerf": {
+       "mode": "controller",
+       "side": "left",
+       "width": 0.06
+      },
+      "_source": "builtin"
+     }
+    ],
+    [
+     "bad",
+     {
+      "id": "bad",
+      "label": "Plasma table A (coil)",
+      "process": "plasma",
+      "_verify": true,
+      "_note": "A stand-in coil table: the table post's own words, every shop number read from the standards' cam block.",
+      "output": "gcode",
+      "file_ext": ".cnc",
+      "units": "inch",
+      "positioning": "absolute",
+      "arc_centers": "incremental",
+      "full_circle": "one_block",
+      "line_numbers": {
+       "on": false
+      },
+      "comments": {
+       "on": false
+      },
+      "codes": {
+       "header": [
+        "G90",
+        "G70",
+        "F{feed}"
+       ],
+       "footer": [
+        "{park}",
+        "M30"
+       ],
+       "rapid": "G00X{x}Y{y}",
+       "line": "G01X{x}Y{y}",
+       "arc_cw": "G02X{x}Y{y}I{i}J{j}",
+       "arc_ccw": "G03X{x}Y{y}I{i}J{j}",
+       "circle_ccw": "G03I{i}J{j}",
+       "beam_on": "M03",
+       "beam_off": "M05",
+       "feed": "F{feed}"
+      },
+      "stock": {
+       "default": "coil",
+       "options": [
+        {
+         "id": "x",
+         "mode": "roll"
+        }
+       ]
+      },
+      "shear": {
+       "mode": null,
+       "_note": "null = the coil gets its separation cut, a fixed sheet none"
+      },
+      "cut": {
+       "order": "part",
+       "lead_in": {
+        "type": "none"
+       },
+       "lead_out": {
+        "type": "none"
+       },
+       "hole_speed_factor": 1.0,
+       "segment_speed": []
+      },
+      "kerf": {
+       "mode": "off"
+      },
+      "_source": "standards",
+      "_extends": "plasma-a"
+     }
+    ]
+   ],
+   "error": "bad: stock mode 'roll' - use one of coil, sheet, coil_sheet"
+  },
+  {
+   "machines": [
+    [
+     "dxf-a",
+     {
+      "id": "dxf-a",
+      "label": "Any table that reads DXF (one DXF per sheet)",
+      "process": "any",
+      "_verify": true,
+      "_note": "A stand-in: geometry only, at nominal size - the table's own software adds leads and kerf. Outlines CW, holes CCW, bend lines on their own layer.",
+      "output": "dxf",
+      "file_ext": ".dxf",
+      "stock": {
+       "default": "sheet_48x120",
+       "margin": 0.3,
+       "part_gap": 0.3,
+       "options": [
+        {
+         "id": "sheet_48x120",
+         "mode": "sheet",
+         "width": 48,
+         "length": 120,
+         "label": "48 x 120 sheet (4' x 10')"
+        },
+        {
+         "id": "coil",
+         "mode": "coil"
+        }
+       ]
+      },
+      "shear": {
+       "mode": null,
+       "_note": "null = the coil gets its separation line, a fixed sheet none"
+      },
+      "kerf": {
+       "mode": "off"
+      },
+      "_source": "builtin"
+     }
+    ],
+    [
+     "plasma-a",
+     {
+      "id": "plasma-a",
+      "label": "Plasma table A (coil)",
+      "process": "plasma",
+      "_verify": true,
+      "_note": "A stand-in coil table: the table post's own words, every shop number read from the standards' cam block.",
+      "output": "gcode",
+      "file_ext": ".cnc",
+      "units": "inch",
+      "positioning": "absolute",
+      "arc_centers": "incremental",
+      "full_circle": "one_block",
+      "line_numbers": {
+       "on": false
+      },
+      "comments": {
+       "on": false
+      },
+      "codes": {
+       "header": [
+        "G90",
+        "G70",
+        "F{feed}"
+       ],
+       "footer": [
+        "{park}",
+        "M30"
+       ],
+       "rapid": "G00X{x}Y{y}",
+       "line": "G01X{x}Y{y}",
+       "arc_cw": "G02X{x}Y{y}I{i}J{j}",
+       "arc_ccw": "G03X{x}Y{y}I{i}J{j}",
+       "circle_ccw": "G03I{i}J{j}",
+       "beam_on": "M03",
+       "beam_off": "M05",
+       "feed": "F{feed}"
+      },
+      "stock": {
+       "default": "coil",
+       "options": [
+        {
+         "id": "coil",
+         "mode": "coil"
+        },
+        {
+         "id": "sheet_48x96",
+         "mode": "sheet",
+         "width": 48,
+         "length": 96,
+         "label": "48 x 96 sheet (4' x 8')"
+        }
+       ]
+      },
+      "shear": {
+       "mode": null,
+       "_note": "null = the coil gets its separation cut, a fixed sheet none"
+      },
+      "cut": {
+       "order": "part",
+       "lead_in": {
+        "type": "none"
+       },
+       "lead_out": {
+        "type": "none"
+       },
+       "hole_speed_factor": 1.0,
+       "segment_speed": []
+      },
+      "kerf": {
+       "mode": "off"
+      },
+      "_source": "builtin"
+     }
+    ],
+    [
+     "plasma-b",
+     {
+      "id": "plasma-b",
+      "label": "Plasma table B (sheets)",
+      "process": "plasma",
+      "_verify": true,
+      "_note": "A stand-in sheet table: every word and number here is made up. Check each against the controller's manual before cutting.",
+      "output": "gcode",
+      "file_ext": ".tap",
+      "units": "inch",
+      "decimals": 4,
+      "positioning": "absolute",
+      "arc_centers": "incremental",
+      "full_circle": "two_halves",
+      "line_numbers": {
+       "on": true,
+       "prefix": "N",
+       "start": 5,
+       "step": 5,
+       "sep": ""
+      },
+      "comments": {
+       "on": true
+      },
+      "codes": {
+       "header": [
+        "%",
+        "G90",
+        "G20",
+        "F{feed}"
+       ],
+       "footer": [
+        "{park}",
+        "M02",
+        "%"
+       ],
+       "sheet_start": [
+        "(STOCK {stock} - SHEET {sheet})"
+       ],
+       "sheet_end": [
+        "M09"
+       ],
+       "rapid": "G00 X{x} Y{y}",
+       "line": "G01 X{x} Y{y}",
+       "arc_cw": "G02 X{x} Y{y} I{i} J{j}",
+       "arc_ccw": "G03 X{x} Y{y} I{i} J{j}",
+       "beam_on": "M07",
+       "beam_off": "M08",
+       "kerf_left": "G41",
+       "kerf_right": "G42",
+       "kerf_off": "G40",
+       "feed": "F{feed}",
+       "dwell": "G04 P{sec}",
+       "comment": "({text})"
+      },
+      "park": {
+       "x": 2.0,
+       "y": 3.0
+      },
+      "feeds": {
+       "galvanized": {
+        "24": 140,
+        "22": 120
+       },
+       "default": 100
+      },
+      "stock": {
+       "default": "sheet_48x96",
+       "margin": 0.375,
+       "part_gap": 0.3,
+       "options": [
+        {
+         "id": "sheet_48x96",
+         "mode": "sheet",
+         "width": 48,
+         "length": 96,
+         "label": "48 x 96 sheet (4' x 8')",
+         "sizes": [
+          {
+           "materials": [
+            "stainless"
+           ],
+           "width": 36,
+           "length": 72
+          },
+          {
+           "gauges": [
+            "16",
+            "14"
+           ],
+           "width": 40
+          }
+         ]
+        },
+        {
+         "id": "sheet_48x144",
+         "mode": "sheet",
+         "width": 48,
+         "length": 144
+        },
+        {
+         "id": "line",
+         "mode": "coil_sheet",
+         "width": 48,
+         "max_length": 150,
+         "round_up": 0.5,
+         "trim": 0.375,
+         "label": "Coil line - each sheet cut to the nest's length (max 150)"
+        }
+       ]
+      },
+      "shear": {
+       "mode": "conditional",
+       "min_remaining": 12
+      },
+      "cut": {
+       "order": "holes_first",
+       "lead_in": {
+        "type": "line",
+        "length": 0.2,
+        "angle_deg": 60
+       },
+       "lead_out": {
+        "type": "arc",
+        "length": 0.15,
+        "angle_deg": 45
+       },
+       "lead_placement": {
+        "start": "mid_longest",
+        "clearance": 0.05
+       },
+       "hole_speed_factor": 0.6,
+       "pierce_dwell_s": 0.4,
+       "segment_speed": [
+        {
+         "arc_radius_below": 1.5,
+         "factor": 0.7
+        },
+        {
+         "shorter_than": 0.5,
+         "factor": 0.8
+        }
+       ]
+      },
+      "kerf": {
+       "mode": "controller",
+       "side": "left",
+       "width": 0.06
+      },
+      "_source": "builtin"
+     }
+    ]
+   ],
+   "list": [
+    {
+     "id": "dxf-a",
+     "label": "Any table that reads DXF (one DXF per sheet)",
+     "process": "any",
+     "output": "dxf",
+     "file_ext": ".dxf",
+     "default_stock": "sheet_48x120",
+     "stocks": [
+      {
+       "id": "sheet_48x120",
+       "label": "48 x 120 sheet (4' x 10')",
+       "mode": "sheet",
+       "width": 48.0,
+       "length": 120.0
+      },
+      {
+       "id": "coil",
+       "label": "72\" coil",
+       "mode": "coil",
+       "width": 72.0,
+       "length": 118.0
+      }
+     ],
+     "lead_in": "none",
+     "lead_out": "none",
+     "order": "part",
+     "kerf": "off",
+     "hole_speed_factor": 1.0,
+     "shear": null,
+     "verify": true,
+     "note": "A stand-in: geometry only, at nominal size - the table's own software adds leads and kerf. Outlines CW, holes CCW, bend lines on their own layer."
+    },
+    {
+     "id": "plasma-a",
+     "label": "Plasma table A (coil)",
+     "process": "plasma",
+     "output": "gcode",
+     "file_ext": ".cnc",
+     "default_stock": "coil",
+     "stocks": [
+      {
+       "id": "coil",
+       "label": "72\" coil",
+       "mode": "coil",
+       "width": 72.0,
+       "length": 118.0
+      },
+      {
+       "id": "sheet_48x96",
+       "label": "48 x 96 sheet (4' x 8')",
+       "mode": "sheet",
+       "width": 48.0,
+       "length": 96.0
+      }
+     ],
+     "lead_in": "none",
+     "lead_out": "none",
+     "order": "part",
+     "kerf": "off",
+     "hole_speed_factor": 1.0,
+     "shear": null,
+     "verify": true,
+     "note": "A stand-in coil table: the table post's own words, every shop number read from the standards' cam block."
+    },
+    {
+     "id": "plasma-b",
+     "label": "Plasma table B (sheets)",
+     "process": "plasma",
+     "output": "gcode",
+     "file_ext": ".tap",
+     "default_stock": "sheet_48x96",
+     "stocks": [
+      {
+       "id": "sheet_48x96",
+       "label": "48 x 96 sheet (4' x 8')",
+       "mode": "sheet",
+       "width": 48.0,
+       "length": 96.0
+      },
+      {
+       "id": "sheet_48x144",
+       "label": "48 x 144 sheet",
+       "mode": "sheet",
+       "width": 48.0,
+       "length": 144.0
+      },
+      {
+       "id": "line",
+       "label": "Coil line - each sheet cut to the nest's length (max 150)",
+       "mode": "coil_sheet",
+       "width": 48.0,
+       "length": 150.0
+      }
+     ],
+     "lead_in": "line",
+     "lead_out": "arc",
+     "order": "holes_first",
+     "kerf": "controller",
+     "hole_speed_factor": 0.6,
+     "shear": "conditional",
+     "verify": true,
+     "note": "A stand-in sheet table: every word and number here is made up. Check each against the controller's manual before cutting."
+    }
+   ],
+   "applied": {
+    "cam": {
+     "coil_width": 72.0,
+     "sheet_margin": 0.2,
+     "coil_edge_margin": 0.125,
+     "part_gap": 0.4,
+     "max_nest_x": 118.0,
+     "park_x": 120.0,
+     "park_y": 0.0
+    },
+    "stock": "coil",
+    "nums": {
+     "mode": "coil",
+     "width": 72.0,
+     "length": 118.0,
+     "margin": 0.2,
+     "edge_margin": 0.125,
+     "part_gap": 0.4,
+     "max_nest_x": 118.0,
+     "round_up": 0.0625,
+     "trim": 0.0
+    },
+    "word": "coil"
+   },
+   "groups": []
+  }
+ ]
+}

@@ -1,0 +1,12 @@
+{"job": "G2-37", "dxf": true, "notes": true,
+ "standards": {"ends": {"s_and_drive": {"allow": 1.125}, "tdc": {"design_inset": 1.0}}},
+ "items": [
+  {"type": "octagonal_elbow", "name": "OC1", "width": 16, "depth": 10, "fit_params": {"throat": 6}},
+  {"type": "octagonal_elbow", "name": "OC2", "width": 20, "depth": 12, "fit_params": {"throat": 4, "heel_radius": 30, "facets": 3}},
+  {"type": "octagonal_elbow", "name": "OC3", "width": 14, "depth": 10, "end_a": "tdc", "end_b": "raw", "fit_params": {"throat": 0, "heel_radius": 18, "angle": 60, "throat_leg": 4}},
+  {"type": "octagonal_elbow", "name": "OC4", "width": 14, "depth": 8, "seam": "butt_weld", "qty": 2, "fit_params": {"throat": 5, "facets": 2}},
+  {"type": "octagonal_elbow", "name": "OC5", "width": 14, "depth": 8, "fit_params": {"throat": 5, "facets": 2.5}},
+  {"type": "octagonal_elbow", "name": "OC6", "width": 14, "depth": 8, "fit_params": {"throat": 5, "facets": 30}},
+  {"type": "octagonal_elbow", "name": "OC7", "width": 14, "depth": 8, "fit_params": {"throat": 5, "angle": 67.5}},
+  {"type": "octagonal_elbow", "name": "OC8", "width": 14, "depth": 8, "upper_width": 9, "fit_params": {"throat": 3, "heel_radius": 14, "facets": 4}}
+ ]}

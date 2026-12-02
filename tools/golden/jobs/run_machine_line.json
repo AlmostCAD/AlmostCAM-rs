@@ -1,0 +1,5 @@
+{"job": "ML-1", "machine": "plasma-b", "stock": "line", "run": {"programs": false},
+ "items": [
+  {"type": "straight_rect", "name": "L-01", "width": 20, "depth": 12, "length": 48, "construction": "two_L", "gauge": "24", "qty": 3},
+  {"type": "radius_elbow", "name": "L-02", "width": 12, "depth": 8, "gauge": "24", "fit_params": {"throat": 4, "angle": 45}}
+ ]}

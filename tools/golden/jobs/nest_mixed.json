@@ -1,0 +1,8 @@
+{"job": "T-951", "gauge": "22", "nest": true, "items": [
+ {"type": "straight_rect", "name": "M1", "width": 24, "depth": 14, "length": 56, "qty": 2},
+ {"type": "radius_elbow", "name": "M2", "width": 12, "depth": 8, "fit_params": {"throat": 4, "angle": 45}, "qty": 2},
+ {"type": "ogee_offset", "name": "M3", "width": 16, "depth": 10, "length": 24, "offset_y": 6},
+ {"type": "transition_rect", "name": "M4", "width": 20, "depth": 12, "length": 16, "offset_y": 3},
+ {"type": "boot_rect", "name": "M5", "width": 14, "depth": 8, "length": 10, "offset_x": 2},
+ {"type": "rect_tap", "name": "M6", "fit_params": {"tap_width": 10, "tap_depth": 6, "insertion_depth": 2}}
+]}

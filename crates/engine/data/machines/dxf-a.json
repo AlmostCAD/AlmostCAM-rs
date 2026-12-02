@@ -1,0 +1,20 @@
+{
+ "id": "dxf-a",
+ "label": "Any table that reads DXF (one DXF per sheet)",
+ "process": "any",
+ "_verify": true,
+ "_note": "A stand-in: geometry only, at nominal size - the table's own software adds leads and kerf. Outlines CW, holes CCW, bend lines on their own layer.",
+ "output": "dxf",
+ "file_ext": ".dxf",
+ "stock": {
+  "default": "sheet_48x120",
+  "margin": 0.3,
+  "part_gap": 0.3,
+  "options": [
+   {"id": "sheet_48x120", "mode": "sheet", "width": 48, "length": 120, "label": "48 x 120 sheet (4' x 10')"},
+   {"id": "coil", "mode": "coil"}
+  ]
+ },
+ "shear": {"mode": null, "_note": "null = the coil gets its separation line, a fixed sheet none"},
+ "kerf": {"mode": "off"}
+}

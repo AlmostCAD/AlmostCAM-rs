@@ -1,0 +1,12 @@
+{"job": "T-520", "dxf": true, "items": [
+ {"type": "transition_rect", "name": "B1", "width": 18, "depth": 46, "length": 21, "end_a": "pocket_2", "end_b": "pocket_2", "piece_construction": "wrap_breaks"},
+ {"type": "transition_rect", "name": "B2", "width": 16, "depth": 10, "length": 24, "end_a": "tdf", "end_b": "tdf", "piece_construction": "wrap_breaks", "wrap_lip_lead": {"depth": 3.25, "direction": "up"}, "wrap_lip_trail": {"depth": 3.25, "direction": "down"}},
+ {"type": "transition_rect", "name": "B3", "width": 20, "depth": 12, "width2": 14, "depth2": 10, "length": 24, "piece_construction": "wrap_breaks"},
+ {"type": "transition_rect", "name": "B4", "width": 20, "depth": 12, "width2": 14, "depth2": 10, "length": 24, "piece_construction": "wrap_breaks", "wrap_lip_lead": {"depth": 2}},
+ {"type": "transition_rect", "name": "B5", "width": 20, "depth": 12, "length": 30, "offset_x": 4, "end_a": "pocket_2", "end_b": "pocket_2", "piece_construction": "wrap_breaks"},
+ {"type": "transition_rect", "name": "B6", "width": 18, "depth": 10, "width2": 38, "depth2": 10, "length": 80, "end_a": "raw", "end_b": "raw", "piece_construction": "wrap_breaks", "wrap_lip_lead": {"depth": 3.25}, "wrap_lip_trail": {"depth": 3.25}},
+ {"type": "transition_rect", "name": "B7", "width": 18, "depth": 10, "width2": 18.0000002, "depth2": 10.0000001, "length": 40, "offset_x": 0.0000001, "end_a": "raw", "end_b": "raw", "piece_construction": "wrap_breaks", "wrap_lip_lead": {"depth": 3.25, "direction": "down"}, "wrap_lip_trail": {"depth": 2}},
+ {"type": "transition_rect", "name": "B8", "width": 24, "depth": 14, "width2": 20, "depth2": 14, "length": 30, "offset_y": 3, "end_a": "raw", "end_b": "raw", "piece_construction": "wrap_breaks", "wrap_lip_trail": {"depth": 2.5}},
+ {"type": "transition_rect", "name": "B9", "width": 20, "depth": 12, "width2": 14, "depth2": 10, "length": 24, "piece_construction": "wrap_breaks", "wrap_lip_lead": {"direction": "up"}},
+ {"type": "transition_rect", "name": "B10", "width": 30, "depth": 16, "width2": 24, "depth2": 12, "length": 20, "offset_x": 2, "end_a": "tdc", "end_b": "s_and_drive", "seam": "button_punch", "qty": 2, "piece_construction": "wrap_breaks"}
+]}

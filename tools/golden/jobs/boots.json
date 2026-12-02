@@ -1,0 +1,13 @@
+{"job": "T-900", "dxf": true, "items": [
+ {"type": "boot_rect", "name": "B1", "width": 16, "depth": 10, "depth2": 6, "length": 12},
+ {"type": "boot_rect", "name": "B2", "width": 14, "depth": 8, "length": 10, "offset_x": 2, "qty": 2},
+ {"type": "boot_rect", "name": "B3", "width": 10, "depth": 10, "depth2": 6, "length": 14, "fit_params": {"straight": 6}, "end_a": "flange_out", "end_b": "s_and_drive", "seam": "lg_pittsburgh"},
+ {"type": "boot_rect", "name": "B4", "width": 16, "depth": 10, "depth2": 6, "length": 12, "back_flat": 0},
+ {"type": "boot_rect", "name": "B5", "width": 60, "depth": 30, "depth2": 20, "length": 40},
+ {"type": "transition_rect", "name": "B6", "fitting_id": "offset_boot_rect", "width": 18, "depth": 10, "width2": 14, "depth2": 10, "length": 14, "piece_construction": "two_piece_u", "u_open_face": "RGT"},
+ {"type": "boot_rect", "name": "B7", "width": 16, "depth": 10, "depth2": 6, "length": 12, "piece_construction": "two_piece_u", "u_gender": "u_female"},
+ {"type": "boot_rect", "name": "B8", "width": 14, "depth": 12, "depth2": 7, "length": 14, "end_a": "lap_weld"},
+ {"type": "boot_rect", "name": "B9", "width": 10, "depth": 10, "depth2": 6, "length": 14, "fit_params": {"straight": 0.5}, "end_a": "flange_out"},
+ {"type": "boot_rect", "name": "B10", "width": 12, "depth": 12, "length": 10, "piece_construction": "two_piece_u_scoop"},
+ {"type": "boot_rect", "name": "B11", "width": 16, "depth": 10, "depth2": 6, "length": 12, "end_a": "tdc", "end_b": "tdf"}
+]}

@@ -1,0 +1,8 @@
+{"job": "CF-2", "proj": "Made-up Annex", "port_standards": true,
+ "write_job": {"skip_failed": true, "date": "11/30/2026", "generated": "2026-11-30T17:05:09+00:00"},
+ "standards": {"coil_line": {"round_up": 0.5, "max_length": 100, "min_length": 20}},
+ "items": [
+  {"type": "straight_rect", "name": "K-01", "width": 20, "depth": 12, "length": 60, "end_a": "raw", "end_b": "raw", "construction": "two_L", "route": "coil_line", "qty": 2, "gauge": "24", "drawing": "M-201"},
+  {"type": "straight_rect", "name": "K-03", "width": 20, "depth": 10, "length": 48, "gauge": "24"},
+  {"type": "straight_rect", "name": "K-05", "width": 14, "depth": 10, "length": 60, "end_a": "raw", "end_b": "raw", "construction": "two_L", "route": "coil_line", "gauge": "22", "material": "stainless"}
+ ]}

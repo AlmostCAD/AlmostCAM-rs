@@ -1,0 +1,1208 @@
+{
+ "job": "T-1000",
+ "items": [
+  {
+   "name": "R1",
+   "blanks": [
+    {
+     "name": "R1 #1 ROLL BLANK",
+     "closed": true,
+     "outline": [
+      {
+       "t": "L",
+       "a": [
+        0.0,
+        0.0
+       ],
+       "b": [
+        37.785819800316595,
+        0.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        37.785819800316595,
+        0.0
+       ],
+       "b": [
+        37.785819800316595,
+        48.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        37.785819800316595,
+        48.0
+       ],
+       "b": [
+        0.0,
+        48.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        0.0,
+        48.0
+       ],
+       "b": [
+        0.0,
+        0.0
+       ]
+      }
+     ],
+     "bend_lines": [],
+     "meta": {
+      "girth": 37.785819800316595,
+      "height": 48.0,
+      "copy": 1,
+      "girth_class": "BODY"
+     },
+     "item": {
+      "name": "R1",
+      "diameter": 12.0,
+      "length": 48.0,
+      "gauge": "24",
+      "gauge_table": "GALVANIZED",
+      "material": "galvanized",
+      "seam": "butt_weld",
+      "qty": 1,
+      "end_a": "raw",
+      "end_b": "raw",
+      "fitting": "Round duct"
+     }
+    }
+   ],
+   "warnings": [
+    "unverified shop standard: ends.raw (Raw edge)",
+    "unverified shop standard: ends.raw (Raw edge)"
+   ]
+  },
+  {
+   "name": "R2",
+   "blanks": [
+    {
+     "name": "R2 #1 ROLL BLANK",
+     "closed": true,
+     "outline": [
+      {
+       "t": "L",
+       "a": [
+        0.0,
+        0.0
+       ],
+       "b": [
+        26.23829874187896,
+        0.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        26.23829874187896,
+        0.0
+       ],
+       "b": [
+        26.23829874187896,
+        36.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        26.23829874187896,
+        36.0
+       ],
+       "b": [
+        0.0,
+        36.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        0.0,
+        36.0
+       ],
+       "b": [
+        0.0,
+        0.0
+       ]
+      }
+     ],
+     "bend_lines": [],
+     "meta": {
+      "girth": 25.23829874187896,
+      "height": 36.0,
+      "copy": 1,
+      "girth_class": "BODY"
+     },
+     "item": {
+      "name": "R2",
+      "diameter": 8.0,
+      "length": 36.0,
+      "gauge": "22",
+      "gauge_table": "GALVANIZED",
+      "material": "galvanized",
+      "seam": "lap_weld",
+      "qty": 2,
+      "end_a": "raw",
+      "end_b": "raw",
+      "fitting": "Round duct"
+     }
+    },
+    {
+     "name": "R2 #2 ROLL BLANK",
+     "closed": true,
+     "outline": [
+      {
+       "t": "L",
+       "a": [
+        0.0,
+        0.0
+       ],
+       "b": [
+        26.23829874187896,
+        0.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        26.23829874187896,
+        0.0
+       ],
+       "b": [
+        26.23829874187896,
+        36.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        26.23829874187896,
+        36.0
+       ],
+       "b": [
+        0.0,
+        36.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        0.0,
+        36.0
+       ],
+       "b": [
+        0.0,
+        0.0
+       ]
+      }
+     ],
+     "bend_lines": [],
+     "meta": {
+      "girth": 25.23829874187896,
+      "height": 36.0,
+      "copy": 2,
+      "girth_class": "BODY"
+     },
+     "item": {
+      "name": "R2",
+      "diameter": 8.0,
+      "length": 36.0,
+      "gauge": "22",
+      "gauge_table": "GALVANIZED",
+      "material": "galvanized",
+      "seam": "lap_weld",
+      "qty": 2,
+      "end_a": "raw",
+      "end_b": "raw",
+      "fitting": "Round duct"
+     }
+    }
+   ],
+   "warnings": [
+    "unverified shop standard: seams.lap_weld (Lap seam (spot welded))",
+    "unverified shop standard: ends.lap_weld (1 in lap edge (spot welded))",
+    "unverified shop standard: ends.raw (Raw edge)",
+    "unverified shop standard: ends.raw (Raw edge)"
+   ]
+  },
+  {
+   "name": "R3",
+   "blanks": [
+    {
+     "name": "R3 #1 ROLL BLANK",
+     "closed": true,
+     "outline": [
+      {
+       "t": "L",
+       "a": [
+        0.0,
+        0.0
+       ],
+       "b": [
+        45.63980143429108,
+        0.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        45.63980143429108,
+        0.0
+       ],
+       "b": [
+        45.63980143429108,
+        24.5
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        45.63980143429108,
+        24.5
+       ],
+       "b": [
+        0.0,
+        24.5
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        0.0,
+        24.5
+       ],
+       "b": [
+        0.0,
+        0.0
+       ]
+      }
+     ],
+     "bend_lines": [],
+     "meta": {
+      "girth": 45.63980143429108,
+      "height": 24.5,
+      "copy": 1,
+      "girth_class": "BODY"
+     },
+     "item": {
+      "name": "R3",
+      "diameter": 14.5,
+      "length": 24.0,
+      "gauge": "24",
+      "gauge_table": "GALVANIZED",
+      "material": "galvanized",
+      "seam": "butt_weld",
+      "qty": 1,
+      "end_a": "s_and_drive",
+      "end_b": "raw",
+      "fitting": "Round duct"
+     }
+    }
+   ],
+   "warnings": [
+    "unverified shop standard: ends.s_and_drive (Slip & Drive)",
+    "unverified shop standard: ends.raw (Raw edge)"
+   ]
+  },
+  {
+   "name": "R4",
+   "blanks": [
+    {
+     "name": "R4 #1 ROLL BLANK",
+     "closed": true,
+     "outline": [
+      {
+       "t": "L",
+       "a": [
+        0.0,
+        0.0
+       ],
+       "b": [
+        94.33448756493287,
+        0.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        94.33448756493287,
+        0.0
+       ],
+       "b": [
+        94.33448756493287,
+        48.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        94.33448756493287,
+        48.0
+       ],
+       "b": [
+        0.0,
+        48.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        0.0,
+        48.0
+       ],
+       "b": [
+        0.0,
+        0.0
+       ]
+      }
+     ],
+     "bend_lines": [],
+     "meta": {
+      "girth": 94.33448756493287,
+      "height": 48.0,
+      "copy": 1,
+      "girth_class": "BODY"
+     },
+     "item": {
+      "name": "R4",
+      "diameter": 30.0,
+      "length": 48.0,
+      "gauge": "24",
+      "gauge_table": "GALVANIZED",
+      "material": "galvanized",
+      "seam": "butt_weld",
+      "qty": 1,
+      "end_a": "raw",
+      "end_b": "raw",
+      "fitting": "Round duct"
+     }
+    }
+   ],
+   "warnings": [
+    "unverified shop standard: ends.raw (Raw edge)",
+    "unverified shop standard: ends.raw (Raw edge)"
+   ]
+  },
+  {
+   "name": "R5",
+   "blanks": [
+    {
+     "name": "R5 #1 ROLL BLANK PC 1/3",
+     "closed": true,
+     "outline": [
+      {
+       "t": "L",
+       "a": [
+        0.0,
+        0.0
+       ],
+       "b": [
+        41.916804700276934,
+        0.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        41.916804700276934,
+        0.0
+       ],
+       "b": [
+        41.916804700276934,
+        60.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        41.916804700276934,
+        60.0
+       ],
+       "b": [
+        0.0,
+        60.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        0.0,
+        60.0
+       ],
+       "b": [
+        0.0,
+        0.0
+       ]
+      }
+     ],
+     "bend_lines": [],
+     "meta": {
+      "girth": 125.7504141008308,
+      "height": 60.0,
+      "copy": 1,
+      "girth_class": "BODY",
+      "girth_piece": 1,
+      "girth_pieces": 3,
+      "girth_net": 41.9168047,
+      "girth_total": 125.750414101
+     },
+     "item": {
+      "name": "R5",
+      "piece": "R5 PC 1/3",
+      "diameter": 40.0,
+      "length": 60.0,
+      "gauge": "24",
+      "gauge_table": "GALVANIZED",
+      "material": "galvanized",
+      "seam": "butt_weld",
+      "qty": 1,
+      "end_a": "raw",
+      "end_b": "raw",
+      "special": "GIRTH PC 1 OF 3 - 3-PC WRAP",
+      "fitting": "Round duct"
+     }
+    },
+    {
+     "name": "R5 #1 ROLL BLANK PC 2/3",
+     "closed": true,
+     "outline": [
+      {
+       "t": "L",
+       "a": [
+        0.0,
+        0.0
+       ],
+       "b": [
+        41.916804700276934,
+        0.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        41.916804700276934,
+        0.0
+       ],
+       "b": [
+        41.916804700276934,
+        60.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        41.916804700276934,
+        60.0
+       ],
+       "b": [
+        0.0,
+        60.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        0.0,
+        60.0
+       ],
+       "b": [
+        0.0,
+        0.0
+       ]
+      }
+     ],
+     "bend_lines": [],
+     "meta": {
+      "girth": 125.7504141008308,
+      "height": 60.0,
+      "copy": 1,
+      "girth_class": "BODY",
+      "girth_piece": 2,
+      "girth_pieces": 3,
+      "girth_net": 41.9168047,
+      "girth_total": 125.750414101
+     },
+     "item": {
+      "name": "R5",
+      "piece": "R5 PC 2/3",
+      "diameter": 40.0,
+      "length": 60.0,
+      "gauge": "24",
+      "gauge_table": "GALVANIZED",
+      "material": "galvanized",
+      "seam": "butt_weld",
+      "qty": 1,
+      "end_a": "raw",
+      "end_b": "raw",
+      "special": "GIRTH PC 2 OF 3 - 3-PC WRAP",
+      "fitting": "Round duct"
+     }
+    },
+    {
+     "name": "R5 #1 ROLL BLANK PC 3/3",
+     "closed": true,
+     "outline": [
+      {
+       "t": "L",
+       "a": [
+        0.0,
+        0.0
+       ],
+       "b": [
+        41.91680470027693,
+        0.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        41.91680470027693,
+        0.0
+       ],
+       "b": [
+        41.91680470027693,
+        60.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        41.91680470027693,
+        60.0
+       ],
+       "b": [
+        0.0,
+        60.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        0.0,
+        60.0
+       ],
+       "b": [
+        0.0,
+        0.0
+       ]
+      }
+     ],
+     "bend_lines": [],
+     "meta": {
+      "girth": 125.7504141008308,
+      "height": 60.0,
+      "copy": 1,
+      "girth_class": "BODY",
+      "girth_piece": 3,
+      "girth_pieces": 3,
+      "girth_net": 41.9168047,
+      "girth_total": 125.750414101
+     },
+     "item": {
+      "name": "R5",
+      "piece": "R5 PC 3/3",
+      "diameter": 40.0,
+      "length": 60.0,
+      "gauge": "24",
+      "gauge_table": "GALVANIZED",
+      "material": "galvanized",
+      "seam": "butt_weld",
+      "qty": 1,
+      "end_a": "raw",
+      "end_b": "raw",
+      "special": "GIRTH PC 3 OF 3 - 3-PC WRAP",
+      "fitting": "Round duct"
+     }
+    }
+   ],
+   "warnings": [
+    "unverified shop standard: ends.raw (Raw edge)",
+    "unverified shop standard: ends.raw (Raw edge)",
+    "FIRST ARTICLE: 3-piece wrap - the girth is split into 3 pieces joined by 3 Butt weld seams (one allowance pair per joint). No reference cut part exists for a multi-piece round / oval wrap - VERIFY the seam positions and the fit on the first article.",
+    "girth split into pieces (BODY 3 pieces): the single development ROLL BLANK is 125-3/4\" x 60\" - the table cuts parts up to 117-7/8\" long and 59-3/4\" across the coil - VERIFY / FIRST ARTICLE"
+   ]
+  },
+  {
+   "name": "R6",
+   "blanks": [
+    {
+     "name": "R6 #1 ROLL BLANK PC 1/3",
+     "closed": true,
+     "outline": [
+      {
+       "t": "L",
+       "a": [
+        0.0,
+        0.0
+       ],
+       "b": [
+        31.44482918831096,
+        0.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        31.44482918831096,
+        0.0
+       ],
+       "b": [
+        31.44482918831096,
+        40.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        31.44482918831096,
+        40.0
+       ],
+       "b": [
+        0.0,
+        40.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        0.0,
+        40.0
+       ],
+       "b": [
+        0.0,
+        0.0
+       ]
+      }
+     ],
+     "bend_lines": [],
+     "meta": {
+      "girth": 94.33448756493287,
+      "height": 40.0,
+      "copy": 1,
+      "girth_class": "BODY",
+      "girth_piece": 1,
+      "girth_pieces": 3,
+      "girth_net": 31.444829188,
+      "girth_total": 94.334487565
+     },
+     "item": {
+      "name": "R6",
+      "piece": "R6 PC 1/3",
+      "diameter": 30.0,
+      "length": 40.0,
+      "gauge": "24",
+      "gauge_table": "GALVANIZED",
+      "material": "galvanized",
+      "seam": "butt_weld",
+      "qty": 1,
+      "end_a": "raw",
+      "end_b": "raw",
+      "special": "GIRTH PC 1 OF 3 - 3-PC WRAP",
+      "fitting": "Round duct"
+     }
+    },
+    {
+     "name": "R6 #1 ROLL BLANK PC 2/3",
+     "closed": true,
+     "outline": [
+      {
+       "t": "L",
+       "a": [
+        0.0,
+        0.0
+       ],
+       "b": [
+        31.44482918831096,
+        0.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        31.44482918831096,
+        0.0
+       ],
+       "b": [
+        31.44482918831096,
+        40.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        31.44482918831096,
+        40.0
+       ],
+       "b": [
+        0.0,
+        40.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        0.0,
+        40.0
+       ],
+       "b": [
+        0.0,
+        0.0
+       ]
+      }
+     ],
+     "bend_lines": [],
+     "meta": {
+      "girth": 94.33448756493287,
+      "height": 40.0,
+      "copy": 1,
+      "girth_class": "BODY",
+      "girth_piece": 2,
+      "girth_pieces": 3,
+      "girth_net": 31.444829188,
+      "girth_total": 94.334487565
+     },
+     "item": {
+      "name": "R6",
+      "piece": "R6 PC 2/3",
+      "diameter": 30.0,
+      "length": 40.0,
+      "gauge": "24",
+      "gauge_table": "GALVANIZED",
+      "material": "galvanized",
+      "seam": "butt_weld",
+      "qty": 1,
+      "end_a": "raw",
+      "end_b": "raw",
+      "special": "GIRTH PC 2 OF 3 - 3-PC WRAP",
+      "fitting": "Round duct"
+     }
+    },
+    {
+     "name": "R6 #1 ROLL BLANK PC 3/3",
+     "closed": true,
+     "outline": [
+      {
+       "t": "L",
+       "a": [
+        0.0,
+        0.0
+       ],
+       "b": [
+        31.444829188310955,
+        0.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        31.444829188310955,
+        0.0
+       ],
+       "b": [
+        31.444829188310955,
+        40.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        31.444829188310955,
+        40.0
+       ],
+       "b": [
+        0.0,
+        40.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        0.0,
+        40.0
+       ],
+       "b": [
+        0.0,
+        0.0
+       ]
+      }
+     ],
+     "bend_lines": [],
+     "meta": {
+      "girth": 94.33448756493287,
+      "height": 40.0,
+      "copy": 1,
+      "girth_class": "BODY",
+      "girth_piece": 3,
+      "girth_pieces": 3,
+      "girth_net": 31.444829188,
+      "girth_total": 94.334487565
+     },
+     "item": {
+      "name": "R6",
+      "piece": "R6 PC 3/3",
+      "diameter": 30.0,
+      "length": 40.0,
+      "gauge": "24",
+      "gauge_table": "GALVANIZED",
+      "material": "galvanized",
+      "seam": "butt_weld",
+      "qty": 1,
+      "end_a": "raw",
+      "end_b": "raw",
+      "special": "GIRTH PC 3 OF 3 - 3-PC WRAP",
+      "fitting": "Round duct"
+     }
+    }
+   ],
+   "warnings": [
+    "unverified shop standard: ends.raw (Raw edge)",
+    "unverified shop standard: ends.raw (Raw edge)",
+    "FIRST ARTICLE: 3-piece wrap - the girth is split into 3 pieces joined by 3 Butt weld seams (one allowance pair per joint). No reference cut part exists for a multi-piece round / oval wrap - VERIFY the seam positions and the fit on the first article.",
+    "girth split into pieces (BODY 3 pieces): piece count set on the item - VERIFY / FIRST ARTICLE"
+   ]
+  },
+  {
+   "name": "R7",
+   "error": "StockError",
+   "message": "R7: cannot be cut - 1 piece(s) round the girth do not fit; pieces round the girth that fit: BODY 3. ROLL BLANK is 125-3/4\" x 60\" - the table cuts parts up to 117-7/8\" long and 59-3/4\" across the coil."
+  },
+  {
+   "name": "R8",
+   "error": "StockError",
+   "message": "R8: cannot be cut - split the run into joints of 117-7/8\" or less (the longest joint this table cuts with these ends; pieces round the girth do not shorten a 120\" length). ROLL BLANK is 120\" x 62-15/16\" - the table cuts parts up to 117-7/8\" long and 59-3/4\" across the coil."
+  },
+  {
+   "name": "R9",
+   "error": "JobError",
+   "message": "R9: diameter must be positive"
+  },
+  {
+   "name": "R10",
+   "blanks": [
+    {
+     "name": "R10 #1 ROLL BLANK PC 1/2",
+     "closed": true,
+     "outline": [
+      {
+       "t": "L",
+       "a": [
+        0.0,
+        0.0
+       ],
+       "b": [
+        109.9990968542623,
+        0.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        109.9990968542623,
+        0.0
+       ],
+       "b": [
+        109.9990968542623,
+        50.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        109.9990968542623,
+        50.0
+       ],
+       "b": [
+        0.0,
+        50.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        0.0,
+        50.0
+       ],
+       "b": [
+        0.0,
+        0.0
+       ]
+      }
+     ],
+     "bend_lines": [],
+     "meta": {
+      "girth": 219.9981937085246,
+      "height": 50.0,
+      "copy": 1,
+      "girth_class": "BODY",
+      "girth_piece": 1,
+      "girth_pieces": 2,
+      "girth_net": 109.999096854,
+      "girth_total": 219.998193709
+     },
+     "item": {
+      "name": "R10",
+      "piece": "R10 PC 1/2",
+      "diameter": 70.0,
+      "length": 50.0,
+      "gauge": "24",
+      "gauge_table": "GALVANIZED",
+      "material": "galvanized",
+      "seam": "butt_weld",
+      "qty": 1,
+      "end_a": "raw",
+      "end_b": "raw",
+      "special": "GIRTH PC 1 OF 2 - 2-PC WRAP",
+      "fitting": "Round duct"
+     }
+    },
+    {
+     "name": "R10 #1 ROLL BLANK PC 2/2",
+     "closed": true,
+     "outline": [
+      {
+       "t": "L",
+       "a": [
+        0.0,
+        0.0
+       ],
+       "b": [
+        109.9990968542623,
+        0.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        109.9990968542623,
+        0.0
+       ],
+       "b": [
+        109.9990968542623,
+        50.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        109.9990968542623,
+        50.0
+       ],
+       "b": [
+        0.0,
+        50.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        0.0,
+        50.0
+       ],
+       "b": [
+        0.0,
+        0.0
+       ]
+      }
+     ],
+     "bend_lines": [],
+     "meta": {
+      "girth": 219.9981937085246,
+      "height": 50.0,
+      "copy": 1,
+      "girth_class": "BODY",
+      "girth_piece": 2,
+      "girth_pieces": 2,
+      "girth_net": 109.999096854,
+      "girth_total": 219.998193709
+     },
+     "item": {
+      "name": "R10",
+      "piece": "R10 PC 2/2",
+      "diameter": 70.0,
+      "length": 50.0,
+      "gauge": "24",
+      "gauge_table": "GALVANIZED",
+      "material": "galvanized",
+      "seam": "butt_weld",
+      "qty": 1,
+      "end_a": "raw",
+      "end_b": "raw",
+      "special": "GIRTH PC 2 OF 2 - 2-PC WRAP",
+      "fitting": "Round duct"
+     }
+    }
+   ],
+   "warnings": [
+    "unverified shop standard: ends.raw (Raw edge)",
+    "unverified shop standard: ends.raw (Raw edge)",
+    "FIRST ARTICLE: 2-piece wrap - the girth is split into 2 pieces joined by 2 Butt weld seams (one allowance pair per joint). No reference cut part exists for a multi-piece round / oval wrap - VERIFY the seam positions and the fit on the first article.",
+    "girth split into pieces (BODY 2 pieces): the single development ROLL BLANK is 220\" x 50\" - the table cuts parts up to 117-7/8\" long and 59-3/4\" across the coil - VERIFY / FIRST ARTICLE"
+   ]
+  },
+  {
+   "name": "R11",
+   "blanks": [
+    {
+     "name": "R11 #1 ROLL BLANK",
+     "closed": true,
+     "outline": [
+      {
+       "t": "L",
+       "a": [
+        0.0,
+        0.0
+       ],
+       "b": [
+        31.533736260407547,
+        0.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        31.533736260407547,
+        0.0
+       ],
+       "b": [
+        31.533736260407547,
+        30.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        31.533736260407547,
+        30.0
+       ],
+       "b": [
+        0.0,
+        30.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        0.0,
+        30.0
+       ],
+       "b": [
+        0.0,
+        0.0
+       ]
+      }
+     ],
+     "bend_lines": [],
+     "meta": {
+      "girth": 31.533736260407547,
+      "height": 30.0,
+      "copy": 1,
+      "girth_class": "BODY"
+     },
+     "item": {
+      "name": "R11",
+      "diameter": 10.0,
+      "length": 30.0,
+      "gauge": "20",
+      "gauge_table": "STAINLESS",
+      "material": "stainless",
+      "seam": "butt_weld",
+      "qty": 1,
+      "end_a": "raw",
+      "end_b": "raw",
+      "fitting": "Round duct"
+     }
+    }
+   ],
+   "warnings": [
+    "unverified shop standard: ends.raw (Raw edge)",
+    "unverified shop standard: ends.raw (Raw edge)"
+   ]
+  },
+  {
+   "name": "",
+   "blanks": [
+    {
+     "name": "6RND #1 ROLL BLANK",
+     "closed": true,
+     "outline": [
+      {
+       "t": "L",
+       "a": [
+        0.0,
+        0.0
+       ],
+       "b": [
+        20.186263878777837,
+        0.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        20.186263878777837,
+        0.0
+       ],
+       "b": [
+        20.186263878777837,
+        20.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        20.186263878777837,
+        20.0
+       ],
+       "b": [
+        0.0,
+        20.0
+       ]
+      },
+      {
+       "t": "L",
+       "a": [
+        0.0,
+        20.0
+       ],
+       "b": [
+        0.0,
+        0.0
+       ]
+      }
+     ],
+     "bend_lines": [],
+     "meta": {
+      "girth": 18.936263878777837,
+      "height": 20.0,
+      "copy": 1,
+      "girth_class": "BODY"
+     },
+     "item": {
+      "name": "",
+      "diameter": 6.0,
+      "length": 20.0,
+      "gauge": "24",
+      "gauge_table": "GALVANIZED",
+      "material": "galvanized",
+      "seam": "pittsburgh",
+      "qty": 1,
+      "end_a": "raw",
+      "end_b": "raw",
+      "fitting": "Round duct"
+     }
+    }
+   ],
+   "warnings": [
+    "unverified shop standard: seams.pittsburgh (Pittsburgh lock)",
+    "unverified shop standard: ends.raw (Raw edge)",
+    "unverified shop standard: ends.raw (Raw edge)"
+   ]
+  }
+ ]
+}

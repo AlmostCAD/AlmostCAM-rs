@@ -1,0 +1,19 @@
+{"job": "G2-1", "dxf": true, "notes": true,
+ "items": [
+  {"type": "round_multi_tap", "name": "MT1", "fit_params": {"main_dia": 14, "tap_count": 2, "tap_dia": 6}},
+  {"type": "round_multi_tap", "name": "MT2", "length": 60, "qty": 2, "fit_params": {"main_dia": 16, "taps": [
+     {"dia": 8, "z": 14}, {"dia": 6, "z": 34, "around": 90, "angle": 45}, {"shape": "rect", "w": 6, "d": 4, "z": 50, "around": 200}]}},
+  {"type": "round_multi_tap", "name": "MT3", "fit_params": {"main_shape": "oval", "main_w": 20, "main_d": 10, "tap_count": 4, "tap_dia": 5, "sides": 2, "pitch": 12, "first": 8}},
+  {"type": "round_multi_tap", "name": "MT4", "fit_params": {"main_dia": 18, "taps": [{"shape": "shoe", "dia": 8, "z": 16}, {"dia": 6, "z": 40, "offset": 3}]}},
+  {"type": "round_multi_tap", "name": "MT5", "end_a": "s_and_drive", "seam": "grooved", "fit_params": {"main_dia": 12, "tap_count": 3, "tap_dia": 5, "branch_end": "s_and_drive", "girth_pieces": 2, "main_seam_around": 90}},
+  {"type": "round_multi_tap", "name": "MT6", "fit_params": {"main_shape": "oval", "main_w": 24, "main_d": 12, "taps": [{"shape": "oval", "w": 8, "d": 5, "z": 12}, {"shape": "shoe", "dia": 6, "z": 30, "around": 180}]}},
+  {"type": "round_multi_tap", "name": "MT7", "fit_params": {"main_dia": 12, "taps": [{"dia": 8, "z": 10}, {"dia": 8, "z": 14}]}},
+  {"type": "round_multi_tap", "name": "MT8", "length": 20, "fit_params": {"main_dia": 12, "taps": [{"dia": 8, "z": 18}]}},
+  {"type": "round_multi_tap", "name": "MT9", "fit_params": {"main_dia": 12}},
+  {"type": "round_multi_tap", "name": "MT10", "fit_params": {"main_dia": 10, "taps": [{"dia": 9}]}},
+  {"type": "round_multi_tap", "name": "MT11", "fit_params": {"main_dia": 12, "tap_count": 2, "tap_dia": 5, "main_seam_around": 0}},
+  {"type": "round_multi_tap", "name": "MT12", "fit_params": {"main_shape": "oval", "main_w": 12, "main_d": 12, "tap_count": 1, "tap_dia": 4}},
+  {"type": "round_multi_tap", "name": "MT13", "fit_params": {"main_dia": 12, "taps": [{"shape": "cone", "dia": 4}]}},
+  {"type": "round_multi_tap", "name": "MT14", "fit_params": {"main_dia": 14, "taps": [{"dia": 5, "length": 3}]}},
+  {"type": "round_multi_tap", "name": "MT15", "fit_params": {"main_dia": 14, "tap_count": 2, "tap_dia": 5, "pitch": 10, "first": 9, "attach": 0.5, "branch_seam_type": "nope"}}
+ ]}

@@ -1,0 +1,11 @@
+{"job": "RD-1", "dxf": true, "notes": true,
+ "items": [
+  {"type": "round_damper", "name": "RD1", "diameter": 11.875},
+  {"type": "round_damper", "name": "RD2", "fit_params": {"duct_diameter": 14}},
+  {"type": "round_damper", "diameter": 8, "qty": 3, "gauge": "20"},
+  {"type": "round_damper", "name": "RD4", "diameter": 0, "fit_params": {"duct_diameter": "9-1/2"}},
+  {"type": "round_damper", "name": "RD5"},
+  {"type": "round_damper", "name": "RD6", "fit_params": {"duct_diameter": 0.1}},
+  {"type": "round_damper", "name": "RD7", "diameter": "abc"},
+  {"type": "round_damper", "name": "RD8", "diameter": -6}
+ ]}

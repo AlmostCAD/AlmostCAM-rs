@@ -1,0 +1,22 @@
+{"job": "G2-25", "dxf": true, "notes": true,
+ "items": [
+  {"type": "plenum_box", "name": "PB1", "width": 24, "depth": 18, "length": 12, "fit_params": {"collars": [{"face": "top", "dia": 8}, {"face": "front", "shape": "rect", "w": 10, "h": 6, "x": 12, "y": 6}]}},
+  {"type": "plenum_box", "name": "PB2", "width": 20, "depth": 16, "length": 10, "fit_params": {"open_face": "bottom", "collars": [{"face": "top", "dia": 6, "x": 6}, {"face": "left", "dia": 4, "length": 3}]}},
+  {"type": "plenum_box", "name": "PB3", "width": 30, "depth": 14, "length": 20, "fit_params": {"open_face": "front", "flange": 1.5, "collars": [{"face": "back", "dia": 10}, {"face": "top", "w": 8, "h": 4, "x": 20, "y": 7, "length": 2}]}},
+  {"type": "plenum_box", "name": "PB4", "width": 16, "depth": 16, "length": 24, "qty": 2, "fit_params": {"open_face": "right"}},
+  {"type": "plenum_box", "name": "PB5", "width": 22, "depth": 14, "length": 9, "end_a": "flange_out", "end_a_flange": 1, "fit_params": {"open_face": "closed", "collars": [{"face": "bottom", "dia": 5, "x": 5, "y": 5}, {"face": "bottom", "dia": 5, "x": 15, "y": 8}, {"face": "right", "shape": "rect", "w": 6, "h": 4}]}},
+  {"type": "plenum_box", "name": "PB6", "width": 18, "depth": 12, "length": 14, "fit_params": {"open_face": "left", "collars": [{"face": "right", "dia": 6}, {"face": "front", "dia": 4, "x": 4, "y": 10}]}},
+  {"type": "plenum_box", "name": "PB7", "width": 20, "depth": 12, "length": 10, "fit_params": {"open_face": "sideways"}},
+  {"type": "plenum_box", "name": "PB8", "width": 20, "depth": 12, "length": 10, "fit_params": {"open_face": "top", "collars": [{"face": "top", "dia": 6}]}},
+  {"type": "plenum_box", "name": "PB9", "width": 20, "depth": 12, "length": 10, "fit_params": {"collars": [{"face": "front", "dia": 9.5}]}},
+  {"type": "plenum_box", "name": "PB10", "width": 20, "depth": 12, "length": 10, "fit_params": {"collars": [{"face": "top", "dia": 6, "x": 6}, {"face": "top", "dia": 6, "x": 12}]}},
+  {"type": "plenum_box", "name": "PB11", "width": 20, "depth": 12, "length": 10, "fit_params": {"collars": 5}},
+  {"type": "plenum_box", "name": "PB12", "width": 20, "depth": 12, "length": 10, "fit_params": {"collars": [3]}},
+  {"type": "plenum_box", "name": "PB13", "width": 20, "depth": 12, "length": 10, "fit_params": {"collars": [{"face": "top", "shape": "oval", "dia": 6}]}},
+  {"type": "plenum_box", "name": "PB14", "width": 20, "depth": 12, "length": 10, "fit_params": {"collars": [{"face": "inside", "dia": 6}]}},
+  {"type": "plenum_box", "name": "PB15", "width": 70, "depth": 64, "length": 30},
+  {"type": "plenum_box", "name": "PB16", "width": 20, "depth": 12, "length": 10, "fit_params": {"collars": [{"face": "top"}]}},
+  {"type": "plenum_box", "name": "PB17", "width": 20, "depth": 12, "length": 10, "fit_params": {"collars": [{"face": "top", "dia": "abc"}]}},
+  {"type": "plenum_box", "name": "PB18", "width": 20, "depth": 12, "length": 10, "fit_params": {"collars": [{"face": "top", "shape": "rect", "w": 6, "h": -2}]}},
+  {"type": "plenum_box", "name": "PB19", "width": 4, "depth": 12, "length": 10}
+ ]}

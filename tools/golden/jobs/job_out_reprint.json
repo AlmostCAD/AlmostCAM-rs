@@ -1,0 +1,9 @@
+{"job": "RP-4", "proj": "Made-up Reprint", "port_standards": true,
+ "write_job": {"reprint": true, "date": "12/02/2026", "generated": "2026-12-02T08:00:00+00:00",
+  "existing": ["RP-4-labels-RP1.pdf", "RP-4-labels-RP2.zpl", "RP-4-labels-RP.pdf"]},
+ "standards": {"company": {"name": "Sample Sheet Metal Co"}},
+ "items": [
+  {"type": "straight_rect", "name": "A", "width": 20, "depth": 10, "length": 48, "gauge": "24", "qty": 2},
+  {"type": "radius_elbow", "name": "B", "width": 16, "depth": 10, "gauge": "24", "fit_params": {"throat": 6, "angle": 90}},
+  {"type": "straight_rect", "name": "C", "width": 20, "depth": 10, "length": -48}],
+ "only": [{"item": "A", "piece": "A #2 L-PIECE 1", "copies": 3}, {"item": "B", "piece": null}]}

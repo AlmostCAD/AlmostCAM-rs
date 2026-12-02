@@ -1,0 +1,4 @@
+{"job": "T-972", "run": {}, "items": [
+ {"type": "straight_rect", "name": "R1", "width": 20, "depth": 12, "length": 48},
+ {"type": "straight_rect", "name": "R2", "width": 12, "depth": 8, "length": 0.5}
+]}
