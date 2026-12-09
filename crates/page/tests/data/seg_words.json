@@ -1,0 +1,478 @@
+[
+ {
+  "case": {
+   "base": [
+    {
+     "H": 40.0,
+     "W": 100.0,
+     "holes": [],
+     "pts": [],
+     "role": "Body"
+    }
+   ],
+   "cuts": {},
+   "items": [
+    {
+     "id": "A-01"
+    }
+   ],
+   "steps": [
+    {
+     "axis": "x",
+     "op": "add",
+     "role": "Body"
+    },
+    {
+     "axis": "x",
+     "op": "add",
+     "role": "Body"
+    },
+    {
+     "axis": "y",
+     "op": "add",
+     "role": "Body"
+    },
+    {
+     "axis": "x",
+     "op": "add",
+     "role": "Nope"
+    }
+   ]
+  },
+  "classic": [
+   {
+    "cuts": {
+     "Body": [
+      {
+       "at": 50,
+       "axis": "x"
+      }
+     ]
+    },
+    "items": [
+     {
+      "id": "A-01",
+      "segCuts": null
+     }
+    ],
+    "layout_dropped": false,
+    "said": ""
+   },
+   {
+    "cuts": {
+     "Body": [
+      {
+       "at": 50,
+       "axis": "x"
+      },
+      {
+       "at": 66.6875,
+       "axis": "x"
+      }
+     ]
+    },
+    "items": [
+     {
+      "id": "A-01",
+      "segCuts": null
+     }
+    ],
+    "layout_dropped": false,
+    "said": ""
+   },
+   {
+    "cuts": {
+     "Body": [
+      {
+       "at": 50,
+       "axis": "x"
+      },
+      {
+       "at": 66.6875,
+       "axis": "x"
+      },
+      {
+       "at": 20,
+       "axis": "y"
+      }
+     ]
+    },
+    "items": [
+     {
+      "id": "A-01",
+      "segCuts": null
+     }
+    ],
+    "layout_dropped": false,
+    "said": ""
+   },
+   {
+    "cuts": {
+     "Body": [
+      {
+       "at": 50,
+       "axis": "x"
+      },
+      {
+       "at": 66.6875,
+       "axis": "x"
+      },
+      {
+       "at": 20,
+       "axis": "y"
+      }
+     ]
+    },
+    "items": [
+     {
+      "id": "A-01",
+      "segCuts": null
+     }
+    ],
+    "layout_dropped": false,
+    "said": ""
+   }
+  ]
+ },
+ {
+  "case": {
+   "base": [
+    {
+     "H": 40.0,
+     "W": 100.0,
+     "holes": [],
+     "pts": [],
+     "role": "Body"
+    }
+   ],
+   "cuts": {
+    "Body": [
+     {
+      "at": 50,
+      "axis": "x"
+     },
+     {
+      "at": 20,
+      "axis": "y"
+     }
+    ]
+   },
+   "items": [
+    {
+     "id": "A-01"
+    }
+   ],
+   "steps": [
+    {
+     "i": 0,
+     "op": "move",
+     "role": "Body",
+     "v": "31 1/2"
+    },
+    {
+     "i": 0,
+     "op": "move",
+     "role": "Body",
+     "v": "0"
+    },
+    {
+     "i": 1,
+     "op": "move",
+     "role": "Body",
+     "v": "abc"
+    },
+    {
+     "i": 1,
+     "op": "move",
+     "role": "Body",
+     "v": "20.03"
+    },
+    {
+     "i": 0,
+     "op": "drop",
+     "role": "Body"
+    },
+    {
+     "i": 0,
+     "op": "drop",
+     "role": "Body"
+    }
+   ]
+  },
+  "classic": [
+   {
+    "cuts": {
+     "Body": [
+      {
+       "at": 31.5,
+       "axis": "x"
+      },
+      {
+       "at": 20,
+       "axis": "y"
+      }
+     ]
+    },
+    "items": [
+     {
+      "id": "A-01",
+      "segCuts": null
+     }
+    ],
+    "layout_dropped": false,
+    "said": ""
+   },
+   {
+    "cuts": {
+     "Body": [
+      {
+       "at": 31.5,
+       "axis": "x"
+      },
+      {
+       "at": 20,
+       "axis": "y"
+      }
+     ]
+    },
+    "items": [
+     {
+      "id": "A-01",
+      "segCuts": null
+     }
+    ],
+    "layout_dropped": false,
+    "said": ""
+   },
+   {
+    "cuts": {
+     "Body": [
+      {
+       "at": 31.5,
+       "axis": "x"
+      },
+      {
+       "at": 20,
+       "axis": "y"
+      }
+     ]
+    },
+    "items": [
+     {
+      "id": "A-01",
+      "segCuts": null
+     }
+    ],
+    "layout_dropped": false,
+    "said": ""
+   },
+   {
+    "cuts": {
+     "Body": [
+      {
+       "at": 31.5,
+       "axis": "x"
+      },
+      {
+       "at": 20,
+       "axis": "y"
+      }
+     ]
+    },
+    "items": [
+     {
+      "id": "A-01",
+      "segCuts": null
+     }
+    ],
+    "layout_dropped": false,
+    "said": ""
+   },
+   {
+    "cuts": {
+     "Body": [
+      {
+       "at": 20,
+       "axis": "y"
+      }
+     ]
+    },
+    "items": [
+     {
+      "id": "A-01",
+      "segCuts": null
+     }
+    ],
+    "layout_dropped": false,
+    "said": ""
+   },
+   {
+    "cuts": {},
+    "items": [
+     {
+      "id": "A-01",
+      "segCuts": null
+     }
+    ],
+    "layout_dropped": false,
+    "said": ""
+   }
+  ]
+ },
+ {
+  "case": {
+   "base": [
+    {
+     "H": 40.0,
+     "W": 100.0,
+     "holes": [],
+     "pts": [],
+     "role": "Body"
+    }
+   ],
+   "cuts": {},
+   "items": [
+    {
+     "id": "A-01"
+    }
+   ],
+   "steps": [
+    {
+     "axis": "x",
+     "op": "add",
+     "role": "Body"
+    },
+    {
+     "op": "save"
+    }
+   ]
+  },
+  "classic": [
+   {
+    "cuts": {
+     "Body": [
+      {
+       "at": 50,
+       "axis": "x"
+      }
+     ]
+    },
+    "items": [
+     {
+      "id": "A-01",
+      "segCuts": null
+     }
+    ],
+    "layout_dropped": false,
+    "said": ""
+   },
+   {
+    "cuts": null,
+    "items": [
+     {
+      "id": "A-01",
+      "segCuts": {
+       "Body": [
+        {
+         "at": 50,
+         "axis": "x"
+        }
+       ]
+      }
+     }
+    ],
+    "layout_dropped": true,
+    "said": "Cut lines saved \u2014 the item is cut along them"
+   }
+  ]
+ },
+ {
+  "case": {
+   "base": [
+    {
+     "H": 40.0,
+     "W": 100.0,
+     "holes": [],
+     "pts": [],
+     "role": "Body"
+    }
+   ],
+   "cuts": {
+    "Body": [
+     {
+      "at": 50,
+      "axis": "x"
+     }
+    ]
+   },
+   "items": [
+    {
+     "id": "A-01",
+     "segCuts": {
+      "Body": [
+       {
+        "at": 50,
+        "axis": "x"
+       }
+      ]
+     }
+    }
+   ],
+   "steps": [
+    {
+     "op": "clear"
+    }
+   ]
+  },
+  "classic": [
+   {
+    "cuts": null,
+    "items": [
+     {
+      "id": "A-01",
+      "segCuts": null
+     }
+    ],
+    "layout_dropped": true,
+    "said": "Cut lines cleared"
+   }
+  ]
+ },
+ {
+  "case": {
+   "base": [
+    {
+     "H": 40.0,
+     "W": 100.0,
+     "holes": [],
+     "pts": [],
+     "role": "Body"
+    }
+   ],
+   "cuts": {},
+   "items": [
+    {
+     "id": "A-01"
+    }
+   ],
+   "steps": [
+    {
+     "op": "save"
+    }
+   ]
+  },
+  "classic": [
+   {
+    "cuts": null,
+    "items": [
+     {
+      "id": "A-01",
+      "segCuts": null
+     }
+    ],
+    "layout_dropped": true,
+    "said": "Cut lines cleared"
+   }
+  ]
+ }
+]

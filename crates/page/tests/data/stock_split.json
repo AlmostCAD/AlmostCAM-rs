@@ -1,0 +1,301 @@
+[
+ {
+  "case": {
+   "ask": {
+    "faces": [
+     {
+      "corner": 1.0,
+      "cut": [
+       112.0,
+       22.0
+      ],
+      "face": "width",
+      "letter": "W",
+      "net": 110.0
+     }
+    ],
+    "field": "face_split",
+    "height": 1.0,
+    "limit": {
+     "across": 60.0,
+     "along": 120.0
+    },
+    "modes": [
+     "equal",
+     "max",
+     "at"
+    ],
+    "preview": {
+     "equal": {
+      "width": [
+       55.0
+      ]
+     },
+     "max": {
+      "width": [
+       58.5
+      ]
+     }
+    },
+    "reason": "the W face is 110 x 20 - table 60 x 120",
+    "standing": 1.0,
+    "value": {
+     "width": {
+      "mode": "equal"
+     }
+    }
+   },
+   "fsplit": null
+  },
+  "classic": {
+   "chosen": {
+    "at": {
+     "width": {
+      "at": [
+       55
+      ],
+      "mode": "at"
+     }
+    },
+    "equal": {
+     "width": {
+      "mode": "equal"
+     }
+    },
+    "max": {
+     "width": {
+      "mode": "max"
+     }
+    }
+   },
+   "draw": [
+    {
+     "bg": "background:linear-gradient(to right,var(--color-neutral-200) 0.00% 49.50%,var(--color-neutral-700) 49.50% 50.00%,var(--color-neutral-200) 50.00% 100.00%)",
+     "label": "W FACE \u00b7 CENTERED",
+     "txt": "55\" + 55\""
+    },
+    {
+     "bg": "background:linear-gradient(to right,var(--color-neutral-200) 0.00% 52.68%,var(--color-neutral-700) 52.68% 53.18%,var(--color-neutral-200) 53.18% 100.00%)",
+     "label": "W FACE \u00b7 FULL SHEET + FILLER",
+     "txt": "58-1/2\" + 51-1/2\""
+    }
+   ]
+  }
+ },
+ {
+  "case": {
+   "ask": {
+    "faces": [
+     {
+      "corner": 1.0,
+      "cut": [
+       112.0,
+       22.0
+      ],
+      "face": "width",
+      "letter": "W",
+      "net": 110.0
+     },
+     {
+      "corner": 1.0,
+      "cut": [
+       98.0,
+       22.0
+      ],
+      "face": "depth",
+      "letter": "D",
+      "net": 96.5
+     }
+    ],
+    "field": "face_split",
+    "height": 1.5,
+    "limit": {
+     "across": 60.0,
+     "along": 120.0
+    },
+    "modes": [
+     "equal",
+     "max",
+     "at"
+    ],
+    "preview": {
+     "equal": {
+      "depth": [
+       48.25
+      ],
+      "width": [
+       55.0
+      ]
+     },
+     "max": {
+      "depth": [
+       58.5
+      ],
+      "width": [
+       58.5
+      ]
+     }
+    },
+    "reason": "the W face is 110 x 20 - table 60 x 120",
+    "standing": 1.0,
+    "value": {
+     "depth": {
+      "mode": "equal"
+     },
+     "width": {
+      "mode": "equal"
+     }
+    }
+   },
+   "fsplit": {
+    "depth": {
+     "mode": "max"
+    },
+    "stands": "up"
+   }
+  },
+  "classic": {
+   "chosen": {
+    "at": {
+     "depth": {
+      "at": [
+       48.25
+      ],
+      "mode": "at"
+     },
+     "stands": "up",
+     "width": {
+      "at": [
+       55
+      ],
+      "mode": "at"
+     }
+    },
+    "equal": {
+     "depth": {
+      "mode": "equal"
+     },
+     "stands": "up",
+     "width": {
+      "mode": "equal"
+     }
+    },
+    "max": {
+     "depth": {
+      "mode": "max"
+     },
+     "stands": "up",
+     "width": {
+      "mode": "max"
+     }
+    }
+   },
+   "draw": [
+    {
+     "bg": "background:linear-gradient(to right,var(--color-neutral-200) 0.00% 49.50%,var(--color-neutral-700) 49.50% 50.00%,var(--color-neutral-200) 50.00% 100.00%)",
+     "label": "W FACE \u00b7 CENTERED",
+     "txt": "55\" + 55\""
+    },
+    {
+     "bg": "background:linear-gradient(to right,var(--color-neutral-200) 0.00% 52.68%,var(--color-neutral-700) 52.68% 53.18%,var(--color-neutral-200) 53.18% 100.00%)",
+     "label": "W FACE \u00b7 FULL SHEET + FILLER",
+     "txt": "58-1/2\" + 51-1/2\""
+    },
+    {
+     "bg": "background:linear-gradient(to right,var(--color-neutral-200) 0.00% 49.50%,var(--color-neutral-700) 49.50% 50.00%,var(--color-neutral-200) 50.00% 100.00%)",
+     "label": "D FACE \u00b7 CENTERED",
+     "txt": "48-1/4\" + 48-1/4\""
+    },
+    {
+     "bg": "background:linear-gradient(to right,var(--color-neutral-200) 0.00% 60.12%,var(--color-neutral-700) 60.12% 60.62%,var(--color-neutral-200) 60.62% 100.00%)",
+     "label": "D FACE \u00b7 FULL SHEET + FILLER",
+     "txt": "58-1/2\" + 38\""
+    }
+   ]
+  }
+ },
+ {
+  "case": {
+   "ask": {
+    "faces": [
+     {
+      "corner": 1.0,
+      "cut": [
+       112.0,
+       22.0
+      ],
+      "face": "width",
+      "letter": "W",
+      "net": 110.0
+     }
+    ],
+    "field": "face_split",
+    "height": 0.75,
+    "limit": {
+     "across": 60.0,
+     "along": 120.0
+    },
+    "modes": [
+     "equal",
+     "max",
+     "at"
+    ],
+    "preview": {
+     "equal": {
+      "width": []
+     },
+     "max": {
+      "width": [
+       40.0,
+       80.0
+      ]
+     }
+    },
+    "reason": "the W face is 110 x 20 - table 60 x 120",
+    "standing": 1.0,
+    "value": {
+     "width": {
+      "mode": "equal"
+     }
+    }
+   },
+   "fsplit": {
+    "width": {
+     "at": [
+      30.0
+     ],
+     "mode": "at"
+    }
+   }
+  },
+  "classic": {
+   "chosen": {
+    "at": {
+     "width": {
+      "at": [
+       55
+      ],
+      "mode": "at"
+     }
+    },
+    "equal": {
+     "width": {
+      "mode": "equal"
+     }
+    },
+    "max": {
+     "width": {
+      "mode": "max"
+     }
+    }
+   },
+   "draw": [
+    {
+     "bg": "background:linear-gradient(to right,var(--color-neutral-200) 0.00% 35.86%,var(--color-neutral-700) 35.86% 36.36%,var(--color-neutral-200) 36.36% 72.23%,var(--color-neutral-700) 72.23% 72.73%,var(--color-neutral-200) 72.73% 100.00%)",
+     "label": "W FACE \u00b7 FULL SHEET + FILLER",
+     "txt": "40\" + 40\" + 30\""
+    }
+   ]
+  }
+ }
+]

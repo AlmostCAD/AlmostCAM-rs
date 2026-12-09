@@ -793,29 +793,7 @@ fn py_int(v: &Value) -> Option<i64> {
 // label stock, the clock, files, the desktop
 // ---------------------------------------------------------------------------------------
 
-/// The label stock the designer offers as a starting point (sizes only; the page uses a
-/// key only to pick one).
-pub fn series_presets() -> Value {
-    json!({
-        "sheet5164": {"name": "5164 sheet - 4 x 3-1/3, 6 per sheet", "width": 4.0, "height": 10.0 / 3.0, "rows": 3, "columns": 2, "left": 0.25, "top": 0.5, "col_gap": 0.0, "row_gap": 0.0},
-        "sheet5163": {"name": "5163 sheet - 4 x 2, 10 per sheet", "width": 4.0, "height": 2.0, "rows": 5, "columns": 2, "left": 0.15625, "top": 0.5, "col_gap": 0.1875, "row_gap": 0.0},
-        "sheet5168": {"name": "5168 sheet - 3-1/2 x 5, 4 per sheet", "width": 3.5, "height": 5.0, "rows": 2, "columns": 2, "left": 0.5, "top": 0.5, "col_gap": 0.5, "row_gap": 0.0},
-        "roll4x6": {"name": "Roll 4 x 6 (thermal)", "width": 4.0, "height": 6.0, "rows": 1, "columns": 1, "roll": true},
-        "roll4x3": {"name": "Roll 4 x 3 (thermal)", "width": 4.0, "height": 3.0, "rows": 1, "columns": 1, "roll": true},
-        "roll4x2": {"name": "Roll 4 x 2 (thermal)", "width": 4.0, "height": 2.0, "rows": 1, "columns": 1, "roll": true},
-    })
-}
-
-/// A new template's label series.
-pub fn series_default() -> Value {
-    json!({
-        "width": 4.0, "height": 10.0 / 3.0, "rows": 3, "columns": 2,
-        "left": 0.25, "top": 0.5, "col_gap": 0.0, "row_gap": 0.0,
-        "page_width": 8.5, "page_height": 11.0, "roll": false, "border": true,
-        "landscape": false, "job_color": "band", "band_height": 0.18,
-        "dpi": 203,
-    })
-}
+pub use almostcam_labels::designer::{series_default, series_presets};
 
 fn dir_names(d: &Path) -> Vec<String> {
     std::fs::read_dir(d).map(|r| r.filter_map(|e| e.ok()?.file_name().into_string().ok()).collect()).unwrap_or_default()

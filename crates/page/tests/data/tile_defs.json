@@ -1,0 +1,2673 @@
+[
+ {
+  "name": "Straight duct",
+  "cat": "STRAIGHT & STOCK",
+  "gen": "straight",
+  "api": "straight_rect",
+  "fields": [
+   [
+    "w",
+    null
+   ],
+   [
+    "d",
+    null
+   ],
+   [
+    "len",
+    null
+   ]
+  ],
+  "preset": {},
+  "chip": null,
+  "est": false,
+  "boot": false,
+  "same_size": false,
+  "corner": null,
+  "shoe_style": false,
+  "conns": true,
+  "conn_b": true,
+  "dxf": false
+ },
+ {
+  "name": "Sleeve / joint",
+  "cat": "STRAIGHT & STOCK",
+  "gen": "straight",
+  "api": "straight_rect",
+  "fields": [
+   [
+    "w",
+    null
+   ],
+   [
+    "d",
+    null
+   ],
+   [
+    "len",
+    null
+   ]
+  ],
+  "preset": {
+   "len": "4",
+   "connIn": "Raw",
+   "connOut": "Raw"
+  },
+  "chip": null,
+  "est": false,
+  "boot": false,
+  "same_size": false,
+  "corner": null,
+  "shoe_style": false,
+  "conns": true,
+  "conn_b": true,
+  "dxf": false
+ },
+ {
+  "name": "Blank",
+  "cat": "STRAIGHT & STOCK",
+  "gen": "blank",
+  "api": "blank",
+  "fields": [
+   [
+    "w",
+    "Width"
+   ],
+   [
+    "len",
+    "Length"
+   ]
+  ],
+  "preset": {},
+  "chip": null,
+  "est": false,
+  "boot": false,
+  "same_size": false,
+  "corner": null,
+  "shoe_style": false,
+  "conns": true,
+  "conn_b": true,
+  "dxf": false
+ },
+ {
+  "name": "Plenum section",
+  "cat": "STRAIGHT & STOCK",
+  "gen": "straight",
+  "api": "straight_rect",
+  "fields": [
+   [
+    "w",
+    null
+   ],
+   [
+    "d",
+    null
+   ],
+   [
+    "len",
+    null
+   ]
+  ],
+  "preset": {
+   "w": "58",
+   "d": "24",
+   "len": "48",
+   "construction": "Two L pieces"
+  },
+  "chip": null,
+  "est": false,
+  "boot": false,
+  "same_size": false,
+  "corner": null,
+  "shoe_style": false,
+  "conns": true,
+  "conn_b": true,
+  "dxf": false
+ },
+ {
+  "name": "Transition",
+  "cat": "TRANSITIONS & OFFSETS",
+  "gen": "trans4",
+  "api": "transition_rect",
+  "fields": [
+   [
+    "w",
+    null
+   ],
+   [
+    "d",
+    null
+   ],
+   [
+    "len",
+    null
+   ],
+   [
+    "w2",
+    null
+   ],
+   [
+    "d2",
+    null
+   ],
+   [
+    "offx",
+    null
+   ],
+   [
+    "offy",
+    null
+   ]
+  ],
+  "preset": {},
+  "chip": null,
+  "est": false,
+  "boot": false,
+  "same_size": false,
+  "corner": null,
+  "shoe_style": false,
+  "conns": true,
+  "conn_b": true,
+  "dxf": false
+ },
+ {
+  "name": "Ecc transition \u2014 flat back",
+  "cat": "TRANSITIONS & OFFSETS",
+  "gen": "trans4",
+  "api": "transition_rect",
+  "fields": [
+   [
+    "w",
+    null
+   ],
+   [
+    "d",
+    null
+   ],
+   [
+    "len",
+    null
+   ],
+   [
+    "w2",
+    null
+   ],
+   [
+    "d2",
+    null
+   ],
+   [
+    "offx",
+    null
+   ]
+  ],
+  "preset": {},
+  "chip": null,
+  "est": false,
+  "boot": false,
+  "same_size": false,
+  "corner": null,
+  "shoe_style": false,
+  "conns": true,
+  "conn_b": true,
+  "dxf": false
+ },
+ {
+  "name": "Ecc transition \u2014 flat side",
+  "cat": "TRANSITIONS & OFFSETS",
+  "gen": "trans4",
+  "api": "transition_rect",
+  "fields": [
+   [
+    "w",
+    null
+   ],
+   [
+    "d",
+    null
+   ],
+   [
+    "len",
+    null
+   ],
+   [
+    "w2",
+    null
+   ],
+   [
+    "d2",
+    null
+   ],
+   [
+    "offy",
+    null
+   ]
+  ],
+  "preset": {},
+  "chip": null,
+  "est": false,
+  "boot": false,
+  "same_size": false,
+  "corner": null,
+  "shoe_style": false,
+  "conns": true,
+  "conn_b": true,
+  "dxf": false
+ },
+ {
+  "name": "Transition + offset",
+  "cat": "TRANSITIONS & OFFSETS",
+  "gen": "trans4",
+  "api": "transition_rect",
+  "fields": [
+   [
+    "w",
+    null
+   ],
+   [
+    "d",
+    null
+   ],
+   [
+    "len",
+    null
+   ],
+   [
+    "w2",
+    null
+   ],
+   [
+    "d2",
+    null
+   ],
+   [
+    "offx",
+    null
+   ],
+   [
+    "offy",
+    null
+   ]
+  ],
+  "preset": {},
+  "chip": null,
+  "est": false,
+  "boot": false,
+  "same_size": false,
+  "corner": null,
+  "shoe_style": false,
+  "conns": true,
+  "conn_b": true,
+  "dxf": false
+ },
+ {
+  "name": "Offset",
+  "cat": "TRANSITIONS & OFFSETS",
+  "gen": "trans4",
+  "api": "transition_rect",
+  "fields": [
+   [
+    "w",
+    null
+   ],
+   [
+    "d",
+    null
+   ],
+   [
+    "len",
+    null
+   ],
+   [
+    "offx",
+    null
+   ],
+   [
+    "offy",
+    null
+   ]
+  ],
+  "preset": {},
+  "chip": null,
+  "est": false,
+  "boot": false,
+  "same_size": true,
+  "corner": null,
+  "shoe_style": false,
+  "conns": true,
+  "conn_b": true,
+  "dxf": false
+ },
+ {
+  "name": "Boot / U-body",
+  "cat": "TRANSITIONS & OFFSETS",
+  "gen": "trans4",
+  "api": "boot_rect",
+  "fields": [
+   [
+    "d",
+    "W1 (base wide)"
+   ],
+   [
+    "w",
+    "D1 (base back)"
+   ],
+   [
+    "d2",
+    "W2 (collar wide)"
+   ],
+   [
+    "w2",
+    "D2 (collar back)"
+   ],
+   [
+    "len",
+    "L (height)"
+   ],
+   [
+    "str",
+    "STR (straight)"
+   ]
+  ],
+  "preset": {
+   "lock": "Large Pittsburgh",
+   "connIn": "Flange out",
+   "connOut": "Slip & Drive",
+   "flangeA": "1"
+  },
+  "chip": null,
+  "est": false,
+  "boot": true,
+  "same_size": false,
+  "corner": null,
+  "shoe_style": false,
+  "conns": true,
+  "conn_b": true,
+  "dxf": false
+ },
+ {
+  "name": "Offset \u00b7 pinwheel TDC",
+  "cat": "TRANSITIONS & OFFSETS",
+  "gen": "trans4",
+  "api": "offset_pinwheel",
+  "fields": [
+   [
+    "w",
+    null
+   ],
+   [
+    "d",
+    null
+   ],
+   [
+    "len",
+    null
+   ],
+   [
+    "offx",
+    "Offset X (along W)"
+   ],
+   [
+    "offy",
+    "Offset Y (along D)"
+   ]
+  ],
+  "preset": {
+   "offx": "0",
+   "offy": "8",
+   "connIn": "TDC",
+   "connOut": "TDC"
+  },
+  "chip": null,
+  "est": false,
+  "boot": false,
+  "same_size": true,
+  "corner": null,
+  "shoe_style": false,
+  "conns": true,
+  "conn_b": true,
+  "dxf": false
+ },
+ {
+  "name": "Ogee offset",
+  "cat": "TRANSITIONS & OFFSETS",
+  "gen": "trans4",
+  "api": "ogee_offset",
+  "fields": [
+   [
+    "w",
+    null
+   ],
+   [
+    "d",
+    null
+   ],
+   [
+    "len",
+    null
+   ],
+   [
+    "offy",
+    null
+   ]
+  ],
+  "preset": {
+   "offy": "8"
+  },
+  "chip": null,
+  "est": false,
+  "boot": false,
+  "same_size": true,
+  "corner": null,
+  "shoe_style": false,
+  "conns": true,
+  "conn_b": true,
+  "dxf": false
+ },
+ {
+  "name": "Radius elbow",
+  "cat": "RECT ELBOWS",
+  "gen": "elbow",
+  "api": "radius_elbow",
+  "fields": [
+   [
+    "w",
+    null
+   ],
+   [
+    "d",
+    null
+   ],
+   [
+    "throat",
+    "Throat radius"
+   ],
+   [
+    "angle",
+    "Turn angle"
+   ]
+  ],
+  "preset": {
+   "angle": "90"
+  },
+  "chip": "2 CHEEKS \u00b7 HEEL + THROAT WRAPS",
+  "est": false,
+  "boot": false,
+  "same_size": false,
+  "corner": null,
+  "shoe_style": false,
+  "conns": true,
+  "conn_b": true,
+  "dxf": false
+ },
+ {
+  "name": "Radius elbow 45\u00b0",
+  "cat": "RECT ELBOWS",
+  "gen": "elbow",
+  "api": "radius_elbow",
+  "fields": [
+   [
+    "w",
+    null
+   ],
+   [
+    "d",
+    null
+   ],
+   [
+    "throat",
+    "Throat radius"
+   ],
+   [
+    "angle",
+    "Turn angle"
+   ]
+  ],
+  "preset": {
+   "angle": "45"
+  },
+  "chip": "2 CHEEKS \u00b7 HEEL + THROAT WRAPS",
+  "est": false,
+  "boot": false,
+  "same_size": false,
+  "corner": null,
+  "shoe_style": false,
+  "conns": true,
+  "conn_b": true,
+  "dxf": false
+ },
+ {
+  "name": "Radius elbow 60\u00b0",
+  "cat": "RECT ELBOWS",
+  "gen": "elbow",
+  "api": "radius_elbow",
+  "fields": [
+   [
+    "w",
+    null
+   ],
+   [
+    "d",
+    null
+   ],
+   [
+    "throat",
+    "Throat radius"
+   ],
+   [
+    "angle",
+    "Turn angle"
+   ]
+  ],
+  "preset": {
+   "angle": "60"
+  },
+  "chip": "2 CHEEKS \u00b7 HEEL + THROAT WRAPS",
+  "est": false,
+  "boot": false,
+  "same_size": false,
+  "corner": null,
+  "shoe_style": false,
+  "conns": true,
+  "conn_b": true,
+  "dxf": false
+ },
+ {
+  "name": "Square throat elbow",
+  "cat": "RECT ELBOWS",
+  "gen": "elbow",
+  "api": "radius_elbow",
+  "fields": [
+   [
+    "w",
+    null
+   ],
+   [
+    "d",
+    null
+   ],
+   [
+    "heelR",
+    "Heel radius"
+   ],
+   [
+    "armA",
+    "Arm A (face to face)"
+   ],
+   [
+    "armB",
+    "Arm B (face to face)"
+   ]
+  ],
+  "preset": {
+   "throat": "0",
+   "angle": "90"
+  },
+  "chip": "2 CHEEKS \u00b7 HEEL WRAP \u00b7 SQUARE THROAT",
+  "est": false,
+  "boot": false,
+  "same_size": false,
+  "corner": null,
+  "shoe_style": false,
+  "conns": true,
+  "conn_b": true,
+  "dxf": false
+ },
+ {
+  "name": "Sq throat & heel elbow",
+  "cat": "RECT ELBOWS",
+  "gen": "elbow",
+  "api": "elbow_sq_throat_heel",
+  "fields": [
+   [
+    "w",
+    "W1 (opening A)"
+   ],
+   [
+    "d",
+    null
+   ],
+   [
+    "w2",
+    "W2 (opening B)"
+   ],
+   [
+    "bc",
+    "Throat leg A"
+   ],
+   [
+    "cd",
+    "Throat leg B"
+   ],
+   [
+    "ang",
+    "Angle"
+   ]
+  ],
+  "preset": {
+   "throat": "0",
+   "angle": "90",
+   "bc": "6",
+   "cd": "6",
+   "ang": "90"
+  },
+  "chip": "2 L-CHEEKS \u00b7 HEEL + THROAT WRAPS",
+  "est": false,
+  "boot": false,
+  "same_size": false,
+  "corner": null,
+  "shoe_style": false,
+  "conns": true,
+  "conn_b": true,
+  "dxf": false
+ },
+ {
+  "name": "Hard 90\u00b0 vaned",
+  "cat": "RECT ELBOWS",
+  "gen": "elbow",
+  "api": "radius_elbow",
+  "fields": [
+   [
+    "w",
+    null
+   ],
+   [
+    "d",
+    null
+   ],
+   [
+    "vaneCount",
+    "Vane count"
+   ]
+  ],
+  "preset": {
+   "throat": "0",
+   "angle": "90",
+   "vaneCount": "3"
+  },
+  "chip": "2 CHEEKS \u00b7 HEEL WRAP \u00b7 VANES",
+  "est": false,
+  "boot": false,
+  "same_size": false,
+  "corner": null,
+  "shoe_style": false,
+  "conns": true,
+  "conn_b": true,
+  "dxf": false
+ },
+ {
+  "name": "Drop cheek elbow",
+  "cat": "RECT ELBOWS",
+  "gen": "elbow",
+  "api": "drop_cheek_elbow",
+  "fields": [
+   [
+    "w",
+    "Width at A"
+   ],
+   [
+    "d",
+    null
+   ],
+   [
+    "w2",
+    "Width at B"
+   ],
+   [
+    "throat",
+    "Throat radius"
+   ],
+   [
+    "angle",
+    "Turn angle"
+   ]
+  ],
+  "preset": {
+   "w2": "14",
+   "angle": "90"
+  },
+  "chip": "2 MIRROR CHEEKS \u00b7 HEEL + THROAT WRAPS",
+  "est": false,
+  "boot": false,
+  "same_size": false,
+  "corner": null,
+  "shoe_style": false,
+  "conns": true,
+  "conn_b": true,
+  "dxf": false
+ },
+ {
+  "name": "Sq-to-round",
+  "cat": "SQ-TO-ROUND",
+  "gen": "s2r",
+  "api": "square_to_round",
+  "fields": [
+   [
+    "w",
+    "Base width"
+   ],
+   [
+    "d",
+    "Base depth"
+   ],
+   [
+    "len",
+    "Height"
+   ],
+   [
+    "dia",
+    "Round dia"
+   ]
+  ],
+  "preset": {
+   "lock": "1/2\u2033 Lap (sq2r)",
+   "len": "12",
+   "connOut": "Raw"
+  },
+  "chip": "2 U HALVES \u00b7 1/2\u2033 LAP \u00b7 ROUND COLLAR",
+  "est": false,
+  "boot": false,
+  "same_size": false,
+  "corner": null,
+  "shoe_style": false,
+  "conns": true,
+  "conn_b": false,
+  "dxf": false
+ },
+ {
+  "name": "Ecc sq-to-round",
+  "cat": "SQ-TO-ROUND",
+  "gen": "s2r",
+  "api": "ecc_square_to_round",
+  "fields": [
+   [
+    "w",
+    "Base width"
+   ],
+   [
+    "d",
+    "Base depth"
+   ],
+   [
+    "len",
+    "Height"
+   ],
+   [
+    "dia",
+    "Round dia"
+   ]
+  ],
+  "preset": {
+   "lock": "1/2\u2033 Lap (sq2r)",
+   "len": "12",
+   "connOut": "Raw",
+   "rxm": "central",
+   "rxe": "0",
+   "rym": "past_back",
+   "rye": "2"
+  },
+  "chip": "2 U HALVES \u00b7 1/2\u2033 LAP \u00b7 ROUND COLLAR",
+  "est": false,
+  "boot": false,
+  "same_size": false,
+  "corner": null,
+  "shoe_style": false,
+  "conns": true,
+  "conn_b": false,
+  "dxf": false
+ },
+ {
+  "name": "Flat-back sq-to-round",
+  "cat": "SQ-TO-ROUND",
+  "gen": "s2r",
+  "api": "ecc_square_to_round",
+  "fields": [
+   [
+    "w",
+    "Base width"
+   ],
+   [
+    "d",
+    "Base depth"
+   ],
+   [
+    "len",
+    "Height"
+   ],
+   [
+    "dia",
+    "Round dia"
+   ]
+  ],
+  "preset": {
+   "lock": "1/2\u2033 Lap (sq2r)",
+   "len": "12",
+   "connOut": "Raw",
+   "rxm": "central",
+   "rxe": "0",
+   "rym": "flat_back",
+   "rye": "0"
+  },
+  "chip": "2 U HALVES \u00b7 1/2\u2033 LAP \u00b7 ROUND COLLAR",
+  "est": false,
+  "boot": false,
+  "same_size": false,
+  "corner": null,
+  "shoe_style": false,
+  "conns": true,
+  "conn_b": false,
+  "dxf": false
+ },
+ {
+  "name": "Tap",
+  "cat": "TAPS & COLLARS",
+  "gen": "tap",
+  "api": "tap_rect",
+  "fields": [
+   [
+    "w",
+    null
+   ],
+   [
+    "d",
+    null
+   ],
+   [
+    "len",
+    "Tap length"
+   ]
+  ],
+  "preset": {},
+  "chip": null,
+  "est": false,
+  "boot": false,
+  "same_size": false,
+  "corner": null,
+  "shoe_style": false,
+  "conns": true,
+  "conn_b": true,
+  "dxf": false
+ },
+ {
+  "name": "Rect tap collar",
+  "cat": "TAPS & COLLARS",
+  "gen": "tap",
+  "api": "rect_tap",
+  "fields": [
+   [
+    "w",
+    "Tap width"
+   ],
+   [
+    "d",
+    "Tap depth"
+   ],
+   [
+    "len",
+    "Insertion depth"
+   ]
+  ],
+  "preset": {
+   "w": "10",
+   "d": "6",
+   "len": "2"
+  },
+  "chip": null,
+  "est": false,
+  "boot": false,
+  "same_size": false,
+  "corner": null,
+  "shoe_style": false,
+  "conns": true,
+  "conn_b": true,
+  "dxf": false
+ },
+ {
+  "name": "Box on round",
+  "cat": "TAPS & COLLARS",
+  "gen": "plate",
+  "api": "box_on_round",
+  "fields": [
+   [
+    "w",
+    "Wall width"
+   ],
+   [
+    "d",
+    "Wall depth"
+   ],
+   [
+    "dia",
+    "Tap dia"
+   ]
+  ],
+  "preset": {
+   "dia": "8"
+  },
+  "chip": null,
+  "est": false,
+  "boot": false,
+  "same_size": false,
+  "corner": null,
+  "shoe_style": false,
+  "conns": true,
+  "conn_b": true,
+  "dxf": false
+ },
+ {
+  "name": "Shoe tap 45\u00b0",
+  "cat": "TAPS & COLLARS",
+  "gen": "tap",
+  "api": "shoe_tap",
+  "fields": [
+   [
+    "dia",
+    "Branch dia"
+   ],
+   [
+    "dia2",
+    "Main dia (0 = flat wall)"
+   ],
+   [
+    "angle",
+    "Shoe angle (tilted)"
+   ],
+   [
+    "len",
+    "Straight extra"
+   ]
+  ],
+  "preset": {
+   "dia": "8",
+   "dia2": "14",
+   "angle": "45",
+   "len": "4",
+   "lock": "Grooved",
+   "connIn": "Raw",
+   "connOut": "Raw"
+  },
+  "chip": null,
+  "est": false,
+  "boot": false,
+  "same_size": false,
+  "corner": null,
+  "shoe_style": true,
+  "conns": true,
+  "conn_b": true,
+  "dxf": false
+ },
+ {
+  "name": "Dovetail tap",
+  "cat": "TAPS & COLLARS",
+  "gen": "tap",
+  "api": "dovetail_tap",
+  "fields": [
+   [
+    "w",
+    null
+   ],
+   [
+    "d",
+    null
+   ],
+   [
+    "len",
+    "Tap length"
+   ]
+  ],
+  "preset": {},
+  "chip": null,
+  "est": true,
+  "boot": false,
+  "same_size": false,
+  "corner": null,
+  "shoe_style": false,
+  "conns": true,
+  "conn_b": true,
+  "dxf": false
+ },
+ {
+  "name": "Round tap collar",
+  "cat": "TAPS & COLLARS",
+  "gen": "rwrap",
+  "api": "round_collar",
+  "fields": [
+   [
+    "dia",
+    "Collar dia"
+   ],
+   [
+    "len",
+    "Collar height"
+   ]
+  ],
+  "preset": {
+   "dia": "8",
+   "len": "4"
+  },
+  "chip": null,
+  "est": false,
+  "boot": false,
+  "same_size": false,
+  "corner": null,
+  "shoe_style": false,
+  "conns": true,
+  "conn_b": true,
+  "dxf": false
+ },
+ {
+  "name": "Saddle tap",
+  "cat": "TAPS & COLLARS",
+  "gen": "fish",
+  "api": "saddle_tap",
+  "fields": [
+   [
+    "dia",
+    "Branch dia"
+   ],
+   [
+    "dia2",
+    "Main dia"
+   ],
+   [
+    "len",
+    "Stub length"
+   ]
+  ],
+  "preset": {
+   "dia": "8",
+   "dia2": "14",
+   "len": "6"
+  },
+  "chip": null,
+  "est": false,
+  "boot": false,
+  "same_size": false,
+  "corner": null,
+  "shoe_style": false,
+  "conns": true,
+  "conn_b": true,
+  "dxf": false
+ },
+ {
+  "name": "Bellmouth",
+  "cat": "TAPS & COLLARS",
+  "gen": "cone",
+  "api": "bellmouth",
+  "fields": [
+   [
+    "dia",
+    "Throat dia"
+   ],
+   [
+    "dia2",
+    "Bell dia"
+   ],
+   [
+    "len",
+    "Height"
+   ]
+  ],
+  "preset": {
+   "dia": "8",
+   "dia2": "12",
+   "len": "3"
+  },
+  "chip": null,
+  "est": true,
+  "boot": false,
+  "same_size": false,
+  "corner": null,
+  "shoe_style": false,
+  "conns": true,
+  "conn_b": true,
+  "dxf": false
+ },
+ {
+  "name": "Pants / breeches",
+  "cat": "BRANCHES",
+  "gen": "pants",
+  "api": "pants_rect",
+  "fields": [
+   [
+    "w",
+    "Inlet width"
+   ],
+   [
+    "d",
+    null
+   ],
+   [
+    "w2",
+    "Leg width"
+   ],
+   [
+    "len",
+    "Height"
+   ]
+  ],
+  "preset": {
+   "w2": "10"
+  },
+  "chip": null,
+  "est": true,
+  "boot": false,
+  "same_size": false,
+  "corner": null,
+  "shoe_style": false,
+  "conns": true,
+  "conn_b": true,
+  "dxf": false
+ },
+ {
+  "name": "Square tee",
+  "cat": "BRANCHES",
+  "gen": "pants",
+  "api": "tee_rect",
+  "fields": [
+   [
+    "w",
+    "Run width"
+   ],
+   [
+    "d",
+    null
+   ],
+   [
+    "w2",
+    "Branch width"
+   ],
+   [
+    "bd",
+    "Branch height"
+   ],
+   [
+    "len",
+    "Trunk length"
+   ],
+   [
+    "bl",
+    "Branch length"
+   ]
+  ],
+  "preset": {
+   "w2": "10",
+   "bl": "12"
+  },
+  "chip": null,
+  "est": false,
+  "boot": false,
+  "same_size": false,
+  "corner": null,
+  "shoe_style": false,
+  "conns": true,
+  "conn_b": true,
+  "dxf": false
+ },
+ {
+  "name": "Y-branch 45\u00b0",
+  "cat": "BRANCHES",
+  "gen": "pants",
+  "api": "y_branch",
+  "fields": [
+   [
+    "w",
+    "Inlet width"
+   ],
+   [
+    "d",
+    null
+   ],
+   [
+    "w2",
+    "Leg width"
+   ],
+   [
+    "len",
+    "Height"
+   ]
+  ],
+  "preset": {},
+  "chip": null,
+  "est": true,
+  "boot": false,
+  "same_size": false,
+  "corner": null,
+  "shoe_style": false,
+  "conns": true,
+  "conn_b": true,
+  "dxf": false
+ },
+ {
+  "name": "Side takeoff",
+  "cat": "BRANCHES",
+  "gen": "pants",
+  "api": "side_takeoff",
+  "fields": [
+   [
+    "w",
+    "Run width"
+   ],
+   [
+    "d",
+    null
+   ],
+   [
+    "w2",
+    "Takeoff width"
+   ],
+   [
+    "len",
+    "Height"
+   ]
+  ],
+  "preset": {},
+  "chip": null,
+  "est": true,
+  "boot": false,
+  "same_size": false,
+  "corner": null,
+  "shoe_style": false,
+  "conns": true,
+  "conn_b": true,
+  "dxf": false
+ },
+ {
+  "name": "Round duct",
+  "cat": "ROUND",
+  "gen": "rwrap",
+  "api": "straight_round",
+  "fields": [
+   [
+    "dia",
+    "Dia"
+   ],
+   [
+    "len",
+    "Length"
+   ]
+  ],
+  "preset": {
+   "dia": "12",
+   "len": "48",
+   "lock": "Butt weld",
+   "connIn": "Raw",
+   "connOut": "Raw"
+  },
+  "chip": null,
+  "est": false,
+  "boot": false,
+  "same_size": false,
+  "corner": null,
+  "shoe_style": false,
+  "conns": true,
+  "conn_b": true,
+  "dxf": false
+ },
+ {
+  "name": "Gored elbow 90\u00b0",
+  "cat": "ROUND",
+  "gen": "gore",
+  "api": "gore_elbow",
+  "fields": [
+   [
+    "dia",
+    "Duct dia"
+   ],
+   [
+    "angle",
+    "Sweep"
+   ],
+   [
+    "gores",
+    "Gores"
+   ],
+   [
+    "throat",
+    "Throat radius"
+   ]
+  ],
+  "preset": {
+   "dia": "12",
+   "angle": "90",
+   "gores": "5",
+   "throat": "6",
+   "lock": "Grooved"
+  },
+  "chip": null,
+  "est": false,
+  "boot": false,
+  "same_size": false,
+  "corner": null,
+  "shoe_style": false,
+  "conns": true,
+  "conn_b": true,
+  "dxf": false
+ },
+ {
+  "name": "Gored elbow 45\u00b0",
+  "cat": "ROUND",
+  "gen": "gore",
+  "api": "gore_elbow",
+  "fields": [
+   [
+    "dia",
+    "Duct dia"
+   ],
+   [
+    "angle",
+    "Sweep"
+   ],
+   [
+    "gores",
+    "Gores"
+   ],
+   [
+    "throat",
+    "Throat radius"
+   ]
+  ],
+  "preset": {
+   "dia": "12",
+   "angle": "45",
+   "gores": "3",
+   "throat": "6",
+   "lock": "Grooved"
+  },
+  "chip": null,
+  "est": false,
+  "boot": false,
+  "same_size": false,
+  "corner": null,
+  "shoe_style": false,
+  "conns": true,
+  "conn_b": true,
+  "dxf": false
+ },
+ {
+  "name": "Round reducer",
+  "cat": "ROUND",
+  "gen": "cone",
+  "api": "cone_reducer",
+  "fields": [
+   [
+    "dia",
+    "Large dia"
+   ],
+   [
+    "dia2",
+    "Small dia"
+   ],
+   [
+    "len",
+    "Length"
+   ]
+  ],
+  "preset": {
+   "dia": "14",
+   "dia2": "10",
+   "len": "8",
+   "lock": "Grooved",
+   "connIn": "Raw",
+   "connOut": "Raw"
+  },
+  "chip": null,
+  "est": false,
+  "boot": false,
+  "same_size": false,
+  "corner": null,
+  "shoe_style": false,
+  "conns": true,
+  "conn_b": true,
+  "dxf": false
+ },
+ {
+  "name": "Round coupling",
+  "cat": "ROUND",
+  "gen": "rwrap",
+  "api": "round_coupling",
+  "fields": [
+   [
+    "dia",
+    "Dia"
+   ],
+   [
+    "len",
+    "Length"
+   ]
+  ],
+  "preset": {
+   "dia": "12",
+   "len": "6",
+   "lock": "Lap weld"
+  },
+  "chip": null,
+  "est": false,
+  "boot": false,
+  "same_size": false,
+  "corner": null,
+  "shoe_style": false,
+  "conns": true,
+  "conn_b": true,
+  "dxf": false
+ },
+ {
+  "name": "Round end cap",
+  "cat": "ROUND",
+  "gen": "disc",
+  "api": "round_cap",
+  "fields": [
+   [
+    "dia",
+    "Dia"
+   ]
+  ],
+  "preset": {
+   "dia": "12"
+  },
+  "chip": null,
+  "est": false,
+  "boot": false,
+  "same_size": false,
+  "corner": null,
+  "shoe_style": false,
+  "conns": true,
+  "conn_b": true,
+  "dxf": false
+ },
+ {
+  "name": "Round damper",
+  "cat": "ROUND",
+  "gen": "disc",
+  "api": "round_damper",
+  "fields": [
+   [
+    "dia",
+    "Blade dia"
+   ]
+  ],
+  "preset": {
+   "dia": "12"
+  },
+  "chip": null,
+  "est": false,
+  "boot": false,
+  "same_size": false,
+  "corner": null,
+  "shoe_style": false,
+  "conns": true,
+  "conn_b": true,
+  "dxf": false
+ },
+ {
+  "name": "Flex connector",
+  "cat": "STRAIGHT & STOCK",
+  "gen": "straight",
+  "api": "flex_section",
+  "fields": [
+   [
+    "w",
+    null
+   ],
+   [
+    "d",
+    null
+   ]
+  ],
+  "preset": {
+   "lock": "Lap weld"
+  },
+  "chip": null,
+  "est": false,
+  "boot": false,
+  "same_size": false,
+  "corner": null,
+  "shoe_style": false,
+  "conns": true,
+  "conn_b": true,
+  "dxf": false
+ },
+ {
+  "name": "Round offset",
+  "cat": "ROUND",
+  "gen": "gore",
+  "api": "round_offset",
+  "fields": [
+   [
+    "dia",
+    "Dia"
+   ],
+   [
+    "angle",
+    "Offset angle"
+   ],
+   [
+    "gores",
+    "Gores"
+   ]
+  ],
+  "preset": {
+   "dia": "12",
+   "angle": "30",
+   "gores": "4"
+  },
+  "chip": null,
+  "est": true,
+  "boot": false,
+  "same_size": false,
+  "corner": null,
+  "shoe_style": false,
+  "conns": true,
+  "conn_b": true,
+  "dxf": false
+ },
+ {
+  "name": "Rain cap",
+  "cat": "ROUND",
+  "gen": "cone",
+  "api": "rain_cap",
+  "fields": [
+   [
+    "dia",
+    "Stack dia"
+   ],
+   [
+    "dia2",
+    "Cap overhang dia"
+   ],
+   [
+    "len",
+    "Height"
+   ]
+  ],
+  "preset": {
+   "dia": "4",
+   "dia2": "18",
+   "len": "5"
+  },
+  "chip": null,
+  "est": true,
+  "boot": false,
+  "same_size": false,
+  "corner": null,
+  "shoe_style": false,
+  "conns": true,
+  "conn_b": true,
+  "dxf": false
+ },
+ {
+  "name": "End cap",
+  "cat": "CAPS & PANELS",
+  "gen": "endcap",
+  "api": "end_cap",
+  "fields": [
+   [
+    "w",
+    null
+   ],
+   [
+    "d",
+    null
+   ]
+  ],
+  "preset": {},
+  "chip": null,
+  "est": false,
+  "boot": false,
+  "same_size": false,
+  "corner": null,
+  "shoe_style": false,
+  "conns": true,
+  "conn_b": true,
+  "dxf": false
+ },
+ {
+  "name": "Flat panel",
+  "cat": "CAPS & PANELS",
+  "gen": "flatpanel",
+  "api": "panel",
+  "fields": [
+   [
+    "w",
+    "Panel width"
+   ],
+   [
+    "len",
+    "Panel length"
+   ],
+   [
+    "breaks",
+    "Breaks @ (in, comma)"
+   ]
+  ],
+  "preset": {},
+  "chip": null,
+  "est": false,
+  "boot": false,
+  "same_size": false,
+  "corner": null,
+  "shoe_style": false,
+  "conns": true,
+  "conn_b": true,
+  "dxf": false
+ },
+ {
+  "name": "Blank-off plate",
+  "cat": "CAPS & PANELS",
+  "gen": "panel",
+  "api": "blank_off",
+  "fields": [
+   [
+    "w",
+    null
+   ],
+   [
+    "d",
+    null
+   ]
+  ],
+  "preset": {},
+  "chip": null,
+  "est": false,
+  "boot": false,
+  "same_size": false,
+  "corner": null,
+  "shoe_style": false,
+  "conns": true,
+  "conn_b": true,
+  "dxf": false
+ },
+ {
+  "name": "Screen frame",
+  "cat": "CAPS & PANELS",
+  "gen": "frame",
+  "api": "screen_frame",
+  "fields": [
+   [
+    "w",
+    "Opening width"
+   ],
+   [
+    "d",
+    "Opening height"
+   ],
+   [
+    "band",
+    "Band width (flat)"
+   ]
+  ],
+  "preset": {
+   "band": "2"
+  },
+  "chip": null,
+  "est": false,
+  "boot": false,
+  "same_size": false,
+  "corner": null,
+  "shoe_style": false,
+  "conns": false,
+  "conn_b": true,
+  "dxf": false
+ },
+ {
+  "name": "Curb",
+  "cat": "CURBS & ADAPTERS",
+  "gen": "curb",
+  "api": "curb",
+  "fields": [
+   [
+    "w",
+    "W (fold line)"
+   ],
+   [
+    "d",
+    "D (fold line)"
+   ],
+   [
+    "wall",
+    "Wall height"
+   ],
+   [
+    "base",
+    "Base flange OUT"
+   ],
+   [
+    "top",
+    "Top flange IN"
+   ],
+   [
+    "ret",
+    "Return UP"
+   ]
+  ],
+  "preset": {
+   "w": "46",
+   "d": "46",
+   "wall": "12",
+   "base": "3",
+   "top": "2",
+   "ret": "1",
+   "lock": "Butt weld",
+   "connIn": "Raw",
+   "connOut": "Raw",
+   "mat": "Black Iron",
+   "gauge": "14"
+  },
+  "chip": null,
+  "est": false,
+  "boot": false,
+  "same_size": false,
+  "corner": null,
+  "shoe_style": false,
+  "conns": false,
+  "conn_b": true,
+  "dxf": false
+ },
+ {
+  "name": "Curb \u2014 no return",
+  "cat": "CURBS & ADAPTERS",
+  "gen": "curb",
+  "api": "curb",
+  "fields": [
+   [
+    "w",
+    "W (fold line)"
+   ],
+   [
+    "d",
+    "D (fold line)"
+   ],
+   [
+    "wall",
+    "Wall height"
+   ],
+   [
+    "base",
+    "Base flange OUT"
+   ],
+   [
+    "top",
+    "Top flange IN"
+   ]
+  ],
+  "preset": {
+   "w": "46",
+   "d": "46",
+   "wall": "12",
+   "base": "3",
+   "top": "2",
+   "ret": "0",
+   "lock": "Butt weld",
+   "connIn": "Raw",
+   "connOut": "Raw",
+   "mat": "Black Iron",
+   "gauge": "14"
+  },
+  "chip": null,
+  "est": false,
+  "boot": false,
+  "same_size": false,
+  "corner": null,
+  "shoe_style": false,
+  "conns": false,
+  "conn_b": true,
+  "dxf": false
+ },
+ {
+  "name": "Curb \u2014 end flange corner",
+  "cat": "CURBS & ADAPTERS",
+  "gen": "curb",
+  "api": "curb",
+  "fields": [
+   [
+    "w",
+    "W (outside)"
+   ],
+   [
+    "d",
+    "D (outside)"
+   ],
+   [
+    "wall",
+    "Wall height"
+   ],
+   [
+    "hem",
+    "Hem (bottom)"
+   ],
+   [
+    "top",
+    "Top flange IN"
+   ],
+   [
+    "endFl",
+    "End flange"
+   ]
+  ],
+  "preset": {
+   "w": "38",
+   "d": "25",
+   "wall": "9",
+   "hem": "0.5",
+   "top": "1",
+   "endFl": "1.125",
+   "base": "0",
+   "ret": "0",
+   "lock": "Butt weld",
+   "connIn": "Raw",
+   "connOut": "Raw",
+   "mat": "Galvanized",
+   "gauge": "22"
+  },
+  "chip": null,
+  "est": false,
+  "boot": false,
+  "same_size": false,
+  "corner": "end_flange",
+  "shoe_style": false,
+  "conns": false,
+  "conn_b": true,
+  "dxf": false
+ },
+ {
+  "name": "Curb adapter",
+  "cat": "CURBS & ADAPTERS",
+  "gen": "curbadp",
+  "api": "curb_adapter",
+  "fields": [
+   [
+    "w",
+    "W1 (outer, skirt)"
+   ],
+   [
+    "d",
+    "D1 (outer)"
+   ],
+   [
+    "w2",
+    "W2 (inner, collar)"
+   ],
+   [
+    "d2",
+    "D2 (inner)"
+   ],
+   [
+    "legOut",
+    "Skirt leg DOWN"
+   ],
+   [
+    "legIn",
+    "Collar leg UP"
+   ],
+   [
+    "rise",
+    "Shelf rise to collar"
+   ]
+  ],
+  "preset": {
+   "w": "46.5",
+   "d": "46.5",
+   "w2": "23.5",
+   "d2": "23.5",
+   "legOut": "2",
+   "legIn": "2",
+   "rise": "0",
+   "lock": "Butt weld",
+   "connIn": "Raw",
+   "connOut": "Raw",
+   "mat": "Black Iron",
+   "gauge": "14"
+  },
+  "chip": null,
+  "est": false,
+  "boot": false,
+  "same_size": false,
+  "corner": null,
+  "shoe_style": false,
+  "conns": false,
+  "conn_b": true,
+  "dxf": false
+ },
+ {
+  "name": "Access panel",
+  "cat": "CAPS & PANELS",
+  "gen": "endcap",
+  "api": "access_panel",
+  "fields": [
+   [
+    "w",
+    null
+   ],
+   [
+    "d",
+    null
+   ]
+  ],
+  "preset": {},
+  "chip": null,
+  "est": true,
+  "boot": false,
+  "same_size": false,
+  "corner": null,
+  "shoe_style": false,
+  "conns": true,
+  "conn_b": true,
+  "dxf": false
+ },
+ {
+  "name": "Access door",
+  "cat": "CAPS & PANELS",
+  "gen": "panel",
+  "api": "access_door",
+  "fields": [
+   [
+    "w",
+    null
+   ],
+   [
+    "d",
+    null
+   ]
+  ],
+  "preset": {},
+  "chip": null,
+  "est": true,
+  "boot": false,
+  "same_size": false,
+  "corner": null,
+  "shoe_style": false,
+  "conns": true,
+  "conn_b": true,
+  "dxf": false
+ },
+ {
+  "name": "Round tee",
+  "cat": "ROUND",
+  "gen": "rtee",
+  "api": "round_tee",
+  "fields": [
+   [
+    "dia",
+    "Branch dia"
+   ],
+   [
+    "dia2",
+    "Main dia"
+   ],
+   [
+    "len",
+    "Main length (0 = auto)"
+   ],
+   [
+    "bl",
+    "Branch length (0 = auto)"
+   ]
+  ],
+  "preset": {
+   "dia": "8",
+   "dia2": "14",
+   "len": "0",
+   "bl": "0",
+   "lock": "Grooved",
+   "connIn": "Raw",
+   "connOut": "Raw"
+  },
+  "chip": null,
+  "est": false,
+  "boot": false,
+  "same_size": false,
+  "corner": null,
+  "shoe_style": false,
+  "conns": true,
+  "conn_b": true,
+  "dxf": false
+ },
+ {
+  "name": "Round cross",
+  "cat": "ROUND",
+  "gen": "rtee",
+  "api": "round_cross",
+  "fields": [
+   [
+    "dia",
+    "Branch dia"
+   ],
+   [
+    "dia2",
+    "Main dia"
+   ],
+   [
+    "len",
+    "Main length (0 = auto)"
+   ],
+   [
+    "bl",
+    "Branch length (0 = auto)"
+   ]
+  ],
+  "preset": {
+   "dia": "8",
+   "dia2": "14",
+   "len": "0",
+   "bl": "0",
+   "lock": "Grooved",
+   "connIn": "Raw",
+   "connOut": "Raw"
+  },
+  "chip": null,
+  "est": false,
+  "boot": false,
+  "same_size": false,
+  "corner": null,
+  "shoe_style": false,
+  "conns": true,
+  "conn_b": true,
+  "dxf": false
+ },
+ {
+  "name": "Round lateral 45\u00b0",
+  "cat": "ROUND",
+  "gen": "fish",
+  "api": "round_lateral",
+  "fields": [
+   [
+    "dia",
+    "Branch dia"
+   ],
+   [
+    "dia2",
+    "Main dia"
+   ],
+   [
+    "len",
+    "Main length (0 = auto)"
+   ],
+   [
+    "angle",
+    "Branch angle"
+   ],
+   [
+    "bl",
+    "Branch length (0 = auto)"
+   ]
+  ],
+  "preset": {
+   "dia": "8",
+   "dia2": "14",
+   "len": "0",
+   "angle": "45",
+   "bl": "0",
+   "lock": "Grooved",
+   "connIn": "Raw",
+   "connOut": "Raw"
+  },
+  "chip": null,
+  "est": false,
+  "boot": false,
+  "same_size": false,
+  "corner": null,
+  "shoe_style": false,
+  "conns": true,
+  "conn_b": true,
+  "dxf": false
+ },
+ {
+  "name": "Ecc round reducer",
+  "cat": "ROUND",
+  "gen": "cone",
+  "api": "ecc_cone_reducer",
+  "fields": [
+   [
+    "dia",
+    "Large dia"
+   ],
+   [
+    "dia2",
+    "Small dia"
+   ],
+   [
+    "len",
+    "Length"
+   ]
+  ],
+  "preset": {
+   "dia": "14",
+   "dia2": "10",
+   "len": "8",
+   "lock": "Grooved",
+   "connIn": "Raw",
+   "connOut": "Raw"
+  },
+  "chip": null,
+  "est": false,
+  "boot": false,
+  "same_size": false,
+  "corner": null,
+  "shoe_style": false,
+  "conns": true,
+  "conn_b": true,
+  "dxf": false
+ },
+ {
+  "name": "Flat oval duct",
+  "cat": "FLAT OVAL",
+  "gen": "oval",
+  "api": "oval_straight",
+  "fields": [
+   [
+    "w",
+    "Width"
+   ],
+   [
+    "d",
+    "Depth"
+   ],
+   [
+    "len",
+    "Length"
+   ]
+  ],
+  "preset": {
+   "w": "24",
+   "d": "12",
+   "len": "48",
+   "lock": "Grooved",
+   "connIn": "Raw",
+   "connOut": "Raw"
+  },
+  "chip": null,
+  "est": false,
+  "boot": false,
+  "same_size": false,
+  "corner": null,
+  "shoe_style": false,
+  "conns": true,
+  "conn_b": true,
+  "dxf": false
+ },
+ {
+  "name": "Flat oval elbow",
+  "cat": "FLAT OVAL",
+  "gen": "oval",
+  "api": "oval_elbow",
+  "fields": [
+   [
+    "w",
+    "Width (turn)"
+   ],
+   [
+    "d",
+    "Depth"
+   ],
+   [
+    "angle",
+    "Turn angle"
+   ],
+   [
+    "gores",
+    "Gores"
+   ],
+   [
+    "throat",
+    "Throat radius (0 = 1.5 W CL)"
+   ]
+  ],
+  "preset": {
+   "w": "24",
+   "d": "12",
+   "angle": "90",
+   "gores": "5",
+   "throat": "0",
+   "lock": "Grooved",
+   "connIn": "Raw",
+   "connOut": "Raw"
+  },
+  "chip": null,
+  "est": false,
+  "boot": false,
+  "same_size": false,
+  "corner": null,
+  "shoe_style": false,
+  "conns": true,
+  "conn_b": true,
+  "dxf": false
+ },
+ {
+  "name": "Flat oval cap",
+  "cat": "FLAT OVAL",
+  "gen": "oval",
+  "api": "oval_cap",
+  "fields": [
+   [
+    "w",
+    "Width"
+   ],
+   [
+    "d",
+    "Depth"
+   ],
+   [
+    "len",
+    "Collar (0 = plate only)"
+   ]
+  ],
+  "preset": {
+   "w": "24",
+   "d": "12",
+   "len": "2",
+   "lock": "Grooved",
+   "connIn": "Raw",
+   "connOut": "Raw"
+  },
+  "chip": null,
+  "est": false,
+  "boot": false,
+  "same_size": false,
+  "corner": null,
+  "shoe_style": false,
+  "conns": true,
+  "conn_b": true,
+  "dxf": false
+ },
+ {
+  "name": "Flat oval tee",
+  "cat": "FLAT OVAL",
+  "gen": "oval",
+  "api": "oval_tee",
+  "fields": [
+   [
+    "w",
+    "Main width"
+   ],
+   [
+    "d",
+    "Main depth"
+   ],
+   [
+    "dia",
+    "Branch dia"
+   ],
+   [
+    "len",
+    "Main length (0 = auto)"
+   ],
+   [
+    "bl",
+    "Branch length (0 = auto)"
+   ]
+  ],
+  "preset": {
+   "w": "30",
+   "d": "12",
+   "dia": "10",
+   "len": "0",
+   "bl": "0",
+   "lock": "Grooved",
+   "connIn": "Raw",
+   "connOut": "Raw"
+  },
+  "chip": null,
+  "est": false,
+  "boot": false,
+  "same_size": false,
+  "corner": null,
+  "shoe_style": false,
+  "conns": true,
+  "conn_b": true,
+  "dxf": false
+ },
+ {
+  "name": "Tap on flat oval",
+  "cat": "FLAT OVAL",
+  "gen": "oval",
+  "api": "oval_tap",
+  "fields": [
+   [
+    "w",
+    "Main width"
+   ],
+   [
+    "d",
+    "Main depth"
+   ],
+   [
+    "dia",
+    "Branch dia"
+   ],
+   [
+    "bl",
+    "Branch length (0 = auto)"
+   ]
+  ],
+  "preset": {
+   "w": "30",
+   "d": "12",
+   "dia": "10",
+   "bl": "0",
+   "lock": "Grooved",
+   "connIn": "Raw",
+   "connOut": "Raw"
+  },
+  "chip": null,
+  "est": false,
+  "boot": false,
+  "same_size": false,
+  "corner": null,
+  "shoe_style": false,
+  "conns": true,
+  "conn_b": true,
+  "dxf": false
+ },
+ {
+  "name": "Oval to round",
+  "cat": "FLAT OVAL",
+  "gen": "oval",
+  "api": "oval_to_round",
+  "fields": [
+   [
+    "w",
+    "Oval width"
+   ],
+   [
+    "d",
+    "Oval depth"
+   ],
+   [
+    "dia",
+    "Round dia"
+   ],
+   [
+    "len",
+    "Length"
+   ]
+  ],
+  "preset": {
+   "w": "24",
+   "d": "12",
+   "dia": "14",
+   "len": "12",
+   "lock": "Grooved",
+   "connIn": "Raw",
+   "connOut": "Raw"
+  },
+  "chip": null,
+  "est": false,
+  "boot": false,
+  "same_size": false,
+  "corner": null,
+  "shoe_style": false,
+  "conns": true,
+  "conn_b": true,
+  "dxf": false
+ },
+ {
+  "name": "Oval reducer",
+  "cat": "FLAT OVAL",
+  "gen": "oval",
+  "api": "oval_reducer",
+  "fields": [
+   [
+    "w",
+    "Width A"
+   ],
+   [
+    "d",
+    "Depth A"
+   ],
+   [
+    "w2",
+    "Width B"
+   ],
+   [
+    "d2",
+    "Depth B"
+   ],
+   [
+    "len",
+    "Length"
+   ]
+  ],
+  "preset": {
+   "w": "30",
+   "d": "12",
+   "w2": "24",
+   "d2": "10",
+   "len": "10",
+   "lock": "Grooved",
+   "connIn": "Raw",
+   "connOut": "Raw"
+  },
+  "chip": null,
+  "est": false,
+  "boot": false,
+  "same_size": false,
+  "corner": null,
+  "shoe_style": false,
+  "conns": true,
+  "conn_b": true,
+  "dxf": false
+ },
+ {
+  "name": "Rect to oval",
+  "cat": "FLAT OVAL",
+  "gen": "oval",
+  "api": "rect_to_oval",
+  "fields": [
+   [
+    "w",
+    "Rect width"
+   ],
+   [
+    "d",
+    "Rect depth"
+   ],
+   [
+    "w2",
+    "Oval width"
+   ],
+   [
+    "d2",
+    "Oval depth"
+   ],
+   [
+    "len",
+    "Length"
+   ]
+  ],
+  "preset": {
+   "w": "24",
+   "d": "12",
+   "w2": "28",
+   "d2": "10",
+   "len": "12",
+   "lock": "Grooved",
+   "connIn": "Slip & Drive",
+   "connOut": "Raw"
+  },
+  "chip": null,
+  "est": false,
+  "boot": false,
+  "same_size": false,
+  "corner": null,
+  "shoe_style": false,
+  "conns": true,
+  "conn_b": false,
+  "dxf": false
+ },
+ {
+  "name": "Branch plate tap",
+  "cat": "TAPS & COLLARS",
+  "gen": "plate",
+  "api": "branch_plate",
+  "fields": [
+   [
+    "w",
+    "Plate width"
+   ],
+   [
+    "d",
+    "Plate depth"
+   ],
+   [
+    "dia",
+    "Collar dia"
+   ]
+  ],
+  "preset": {
+   "dia": "8"
+  },
+  "chip": null,
+  "est": true,
+  "boot": false,
+  "same_size": false,
+  "corner": null,
+  "shoe_style": false,
+  "conns": true,
+  "conn_b": true,
+  "dxf": false
+ },
+ {
+  "name": "Shoe saddle",
+  "cat": "TAPS & COLLARS",
+  "gen": "fish",
+  "api": "shoe_saddle",
+  "fields": [
+   [
+    "dia",
+    "Tap dia"
+   ],
+   [
+    "dia2",
+    "Main dia"
+   ],
+   [
+    "len",
+    "Shoe length"
+   ]
+  ],
+  "preset": {
+   "dia": "10",
+   "dia2": "16",
+   "len": "8"
+  },
+  "chip": null,
+  "est": true,
+  "boot": false,
+  "same_size": false,
+  "corner": null,
+  "shoe_style": false,
+  "conns": true,
+  "conn_b": true,
+  "dxf": false
+ },
+ {
+  "name": "Rect cross",
+  "cat": "BRANCHES",
+  "gen": "pants",
+  "api": "cross_rect",
+  "fields": [
+   [
+    "w",
+    "Run width"
+   ],
+   [
+    "d",
+    null
+   ],
+   [
+    "w2",
+    "Branch width"
+   ],
+   [
+    "bd",
+    "Branch height"
+   ],
+   [
+    "len",
+    "Trunk length"
+   ],
+   [
+    "bl",
+    "Branch length"
+   ]
+  ],
+  "preset": {
+   "w2": "10",
+   "bl": "12"
+  },
+  "chip": null,
+  "est": false,
+  "boot": false,
+  "same_size": false,
+  "corner": null,
+  "shoe_style": false,
+  "conns": true,
+  "conn_b": true,
+  "dxf": false
+ },
+ {
+  "name": "Exhaust hood",
+  "cat": "CAPS & PANELS",
+  "gen": "trans4",
+  "api": "exhaust_hood",
+  "fields": [
+   [
+    "w",
+    null
+   ],
+   [
+    "d",
+    null
+   ],
+   [
+    "len",
+    "Height"
+   ],
+   [
+    "w2",
+    "Hood width"
+   ],
+   [
+    "d2",
+    "Hood depth"
+   ]
+  ],
+  "preset": {
+   "w2": "36",
+   "d2": "24",
+   "len": "14"
+  },
+  "chip": null,
+  "est": true,
+  "boot": false,
+  "same_size": false,
+  "corner": null,
+  "shoe_style": false,
+  "conns": true,
+  "conn_b": true,
+  "dxf": false
+ },
+ {
+  "name": "Custom part (DXF)",
+  "cat": "CUSTOM",
+  "gen": "dxfpart",
+  "api": "dxf_part",
+  "fields": [],
+  "preset": {
+   "w": "24.5",
+   "d": "12",
+   "dxfUnits": "auto",
+   "mirror": "As drawn",
+   "partName": "SAMPLE"
+  },
+  "chip": null,
+  "est": false,
+  "boot": false,
+  "same_size": false,
+  "corner": null,
+  "shoe_style": false,
+  "conns": false,
+  "conn_b": true,
+  "dxf": true
+ }
+]

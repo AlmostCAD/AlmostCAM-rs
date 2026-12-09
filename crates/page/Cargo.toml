@@ -13,7 +13,9 @@ workspace = true
 [dependencies]
 almostcam-engine = { workspace = true }
 almostcam-labels = { workspace = true }
+almostcam-post = { workspace = true }
 serde_json = { workspace = true }
+chrono = { workspace = true }
 egui = { workspace = true, features = ["default_fonts"] }
 
 [dev-dependencies]

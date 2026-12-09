@@ -1,0 +1,2090 @@
+[
+ {
+  "label": "Company name",
+  "group": "COMPANY / SHOP INFO \u2014 HEADER & LABELS",
+  "classic": {
+   "hasThumb": false,
+   "tp": []
+  }
+ },
+ {
+  "label": "Header line (machine)",
+  "group": "COMPANY / SHOP INFO \u2014 HEADER & LABELS",
+  "classic": {
+   "hasThumb": false,
+   "tp": []
+  }
+ },
+ {
+  "label": "Address",
+  "group": "COMPANY / SHOP INFO \u2014 HEADER & LABELS",
+  "classic": {
+   "hasThumb": false,
+   "tp": []
+  }
+ },
+ {
+  "label": "City / State / ZIP",
+  "group": "COMPANY / SHOP INFO \u2014 HEADER & LABELS",
+  "classic": {
+   "hasThumb": false,
+   "tp": []
+  }
+ },
+ {
+  "label": "Phone",
+  "group": "COMPANY / SHOP INFO \u2014 HEADER & LABELS",
+  "classic": {
+   "hasThumb": false,
+   "tp": []
+  }
+ },
+ {
+  "label": "Email",
+  "group": "COMPANY / SHOP INFO \u2014 HEADER & LABELS",
+  "classic": {
+   "hasThumb": false,
+   "tp": []
+  }
+ },
+ {
+  "label": "Website",
+  "group": "COMPANY / SHOP INFO \u2014 HEADER & LABELS",
+  "classic": {
+   "hasThumb": false,
+   "tp": []
+  }
+ },
+ {
+  "label": "Pittsburgh pocket",
+  "group": "SEAM ALLOWANCES",
+  "classic": {
+   "hasThumb": true,
+   "tp": [
+    {
+     "d": "M8,14 h34 M42,14 v12 h-30 v-6 h24",
+     "f": "none",
+     "s": "#1d1f20",
+     "w": 1.8,
+     "da": ""
+    },
+    {
+     "d": "M8,34L42,34",
+     "f": "none",
+     "s": "#1d5c2f",
+     "w": 0.9,
+     "da": ""
+    },
+    {
+     "d": "M8,31V37M42,31V37",
+     "f": "none",
+     "s": "#1d5c2f",
+     "w": 0.9,
+     "da": ""
+    }
+   ]
+  }
+ },
+ {
+  "label": "Pittsburgh tab",
+  "group": "SEAM ALLOWANCES",
+  "classic": {
+   "hasThumb": true,
+   "tp": [
+    {
+     "d": "M8,22 h44 M52,22 l10,-8",
+     "f": "none",
+     "s": "#1d1f20",
+     "w": 1.8,
+     "da": ""
+    },
+    {
+     "d": "M52,32L68,32",
+     "f": "none",
+     "s": "#1d5c2f",
+     "w": 0.9,
+     "da": ""
+    },
+    {
+     "d": "M52,29V35M68,29V35",
+     "f": "none",
+     "s": "#1d5c2f",
+     "w": 0.9,
+     "da": ""
+    }
+   ]
+  }
+ },
+ {
+  "label": "Snaplock female",
+  "group": "SEAM ALLOWANCES",
+  "classic": {
+   "hasThumb": true,
+   "tp": [
+    {
+     "d": "M8,20 h24 v-7 h8 v10 h-8 M40,23 h24",
+     "f": "none",
+     "s": "#1d1f20",
+     "w": 1.8,
+     "da": ""
+    }
+   ]
+  }
+ },
+ {
+  "label": "Snaplock male",
+  "group": "SEAM ALLOWANCES",
+  "classic": {
+   "hasThumb": true,
+   "tp": [
+    {
+     "d": "M8,20 h24 v-7 h8 v10 h-8 M40,23 h24",
+     "f": "none",
+     "s": "#1d1f20",
+     "w": 1.8,
+     "da": ""
+    }
+   ]
+  }
+ },
+ {
+  "label": "LG Pittsburgh pocket",
+  "group": "SEAM ALLOWANCES",
+  "classic": {
+   "hasThumb": true,
+   "tp": [
+    {
+     "d": "M8,14 h34 M42,14 v12 h-30 v-6 h24",
+     "f": "none",
+     "s": "#1d1f20",
+     "w": 1.8,
+     "da": ""
+    },
+    {
+     "d": "M8,34L42,34",
+     "f": "none",
+     "s": "#1d5c2f",
+     "w": 0.9,
+     "da": ""
+    },
+    {
+     "d": "M8,31V37M42,31V37",
+     "f": "none",
+     "s": "#1d5c2f",
+     "w": 0.9,
+     "da": ""
+    }
+   ]
+  }
+ },
+ {
+  "label": "LG Pittsburgh tab",
+  "group": "SEAM ALLOWANCES",
+  "classic": {
+   "hasThumb": true,
+   "tp": [
+    {
+     "d": "M8,22 h44 M52,22 l10,-8",
+     "f": "none",
+     "s": "#1d1f20",
+     "w": 1.8,
+     "da": ""
+    },
+    {
+     "d": "M52,32L68,32",
+     "f": "none",
+     "s": "#1d5c2f",
+     "w": 0.9,
+     "da": ""
+    },
+    {
+     "d": "M52,29V35M68,29V35",
+     "f": "none",
+     "s": "#1d5c2f",
+     "w": 0.9,
+     "da": ""
+    }
+   ]
+  }
+ },
+ {
+  "label": "Slip & Drive edge",
+  "group": "END CONNECTORS",
+  "classic": {
+   "hasThumb": true,
+   "tp": [
+    {
+     "d": "M12,10 v22 M64,10 v22",
+     "f": "none",
+     "s": "#9aa1a8",
+     "w": 1.2,
+     "da": ""
+    },
+    {
+     "d": "M12,14 h52 M12,28 h52",
+     "f": "none",
+     "s": "#1d1f20",
+     "w": 1.8,
+     "da": ""
+    },
+    {
+     "d": "M12,14 h6 v14 h-6 Z",
+     "f": "#d9822b",
+     "s": "none",
+     "w": 0,
+     "da": ""
+    },
+    {
+     "d": "M58,14 h6 v14 h-6 Z",
+     "f": "#d9822b",
+     "s": "none",
+     "w": 0,
+     "da": ""
+    },
+    {
+     "d": "M12,8L18,8",
+     "f": "none",
+     "s": "#1d5c2f",
+     "w": 0.9,
+     "da": ""
+    },
+    {
+     "d": "M12,5V11M18,5V11",
+     "f": "none",
+     "s": "#1d5c2f",
+     "w": 0.9,
+     "da": ""
+    }
+   ]
+  }
+ },
+ {
+  "label": "TDC flange (1-7/8)",
+  "group": "END CONNECTORS",
+  "classic": {
+   "hasThumb": true,
+   "tp": [
+    {
+     "d": "M10,28 h40",
+     "f": "none",
+     "s": "#1d1f20",
+     "w": 1.8,
+     "da": ""
+    },
+    {
+     "d": "M50,28 v-16 h8",
+     "f": "none",
+     "s": "#1d1f20",
+     "w": 1.8,
+     "da": ""
+    },
+    {
+     "d": "M62,12L62,28",
+     "f": "none",
+     "s": "#1d5c2f",
+     "w": 0.9,
+     "da": ""
+    },
+    {
+     "d": "M59,12H65M59,28H65",
+     "f": "none",
+     "s": "#1d5c2f",
+     "w": 0.9,
+     "da": ""
+    }
+   ]
+  }
+ },
+ {
+  "label": "TDF flange (1-1/4)",
+  "group": "END CONNECTORS",
+  "classic": {
+   "hasThumb": true,
+   "tp": [
+    {
+     "d": "M10,28 h40",
+     "f": "none",
+     "s": "#1d1f20",
+     "w": 1.8,
+     "da": ""
+    },
+    {
+     "d": "M50,28 v-16 h8",
+     "f": "none",
+     "s": "#1d1f20",
+     "w": 1.8,
+     "da": ""
+    },
+    {
+     "d": "M62,12L62,28",
+     "f": "none",
+     "s": "#1d5c2f",
+     "w": 0.9,
+     "da": ""
+    },
+    {
+     "d": "M59,12H65M59,28H65",
+     "f": "none",
+     "s": "#1d5c2f",
+     "w": 0.9,
+     "da": ""
+    }
+   ]
+  }
+ },
+ {
+  "label": "2\u2033 pocket",
+  "group": "END CONNECTORS",
+  "classic": {
+   "hasThumb": true,
+   "tp": [
+    {
+     "d": "M8,14 h34 M42,14 v12 h-30 v-6 h24",
+     "f": "none",
+     "s": "#1d1f20",
+     "w": 1.8,
+     "da": ""
+    },
+    {
+     "d": "M8,34L42,34",
+     "f": "none",
+     "s": "#1d5c2f",
+     "w": 0.9,
+     "da": ""
+    },
+    {
+     "d": "M8,31V37M42,31V37",
+     "f": "none",
+     "s": "#1d5c2f",
+     "w": 0.9,
+     "da": ""
+    }
+   ]
+  }
+ },
+ {
+  "label": "3/4\u2033 edge",
+  "group": "END CONNECTORS",
+  "classic": {
+   "hasThumb": true,
+   "tp": [
+    {
+     "d": "M10,26 h36 v-10 h10",
+     "f": "none",
+     "s": "#1d1f20",
+     "w": 1.8,
+     "da": ""
+    },
+    {
+     "d": "M46,32L62,32",
+     "f": "none",
+     "s": "#1d5c2f",
+     "w": 0.9,
+     "da": ""
+    },
+    {
+     "d": "M46,29V35M62,29V35",
+     "f": "none",
+     "s": "#1d5c2f",
+     "w": 0.9,
+     "da": ""
+    }
+   ]
+  }
+ },
+ {
+  "label": "Pocket lock",
+  "group": "END CONNECTORS",
+  "classic": {
+   "hasThumb": true,
+   "tp": [
+    {
+     "d": "M8,14 h34 M42,14 v12 h-30 v-6 h24",
+     "f": "none",
+     "s": "#1d1f20",
+     "w": 1.8,
+     "da": ""
+    },
+    {
+     "d": "M8,34L42,34",
+     "f": "none",
+     "s": "#1d5c2f",
+     "w": 0.9,
+     "da": ""
+    },
+    {
+     "d": "M8,31V37M42,31V37",
+     "f": "none",
+     "s": "#1d5c2f",
+     "w": 0.9,
+     "da": ""
+    }
+   ]
+  }
+ },
+ {
+  "label": "Bar slip",
+  "group": "END CONNECTORS",
+  "classic": {
+   "hasThumb": true,
+   "tp": [
+    {
+     "d": "M10,26 h36 v-10 h10",
+     "f": "none",
+     "s": "#1d1f20",
+     "w": 1.8,
+     "da": ""
+    },
+    {
+     "d": "M46,32L62,32",
+     "f": "none",
+     "s": "#1d5c2f",
+     "w": 0.9,
+     "da": ""
+    },
+    {
+     "d": "M46,29V35M62,29V35",
+     "f": "none",
+     "s": "#1d5c2f",
+     "w": 0.9,
+     "da": ""
+    }
+   ]
+  }
+ },
+ {
+  "label": "Hammer lock",
+  "group": "END CONNECTORS",
+  "classic": {
+   "hasThumb": true,
+   "tp": [
+    {
+     "d": "M10,26 h36 v-10 h10",
+     "f": "none",
+     "s": "#1d1f20",
+     "w": 1.8,
+     "da": ""
+    },
+    {
+     "d": "M46,32L62,32",
+     "f": "none",
+     "s": "#1d5c2f",
+     "w": 0.9,
+     "da": ""
+    },
+    {
+     "d": "M46,29V35M62,29V35",
+     "f": "none",
+     "s": "#1d5c2f",
+     "w": 0.9,
+     "da": ""
+    }
+   ]
+  }
+ },
+ {
+  "label": "Clinch lock",
+  "group": "END CONNECTORS",
+  "classic": {
+   "hasThumb": true,
+   "tp": [
+    {
+     "d": "M10,26 h36 v-10 h10",
+     "f": "none",
+     "s": "#1d1f20",
+     "w": 1.8,
+     "da": ""
+    },
+    {
+     "d": "M46,32L62,32",
+     "f": "none",
+     "s": "#1d5c2f",
+     "w": 0.9,
+     "da": ""
+    },
+    {
+     "d": "M46,29V35M62,29V35",
+     "f": "none",
+     "s": "#1d5c2f",
+     "w": 0.9,
+     "da": ""
+    }
+   ]
+  }
+ },
+ {
+  "label": "1/2\u2033 hem",
+  "group": "END CONNECTORS",
+  "classic": {
+   "hasThumb": true,
+   "tp": [
+    {
+     "d": "M10,22 h40 a5,5 0 0,1 0,-10 h-8",
+     "f": "none",
+     "s": "#1d1f20",
+     "w": 1.8,
+     "da": ""
+    }
+   ]
+  }
+ },
+ {
+  "label": "Flange seam setback \u2014 TDC & TDF (Pittsburgh)",
+  "group": "END CONNECTORS",
+  "classic": {
+   "hasThumb": true,
+   "tp": [
+    {
+     "d": "M8,26 h60",
+     "f": "none",
+     "s": "#1d1f20",
+     "w": 1.8,
+     "da": ""
+    },
+    {
+     "d": "M8,12 h14 v14 h-14 Z",
+     "f": "#8ba7c4",
+     "s": "none",
+     "w": 0,
+     "da": ""
+    },
+    {
+     "d": "M40,12 v14",
+     "f": "none",
+     "s": "#c23b2c",
+     "w": 1.6,
+     "da": ""
+    },
+    {
+     "d": "M22,8L40,8",
+     "f": "none",
+     "s": "#1d5c2f",
+     "w": 0.9,
+     "da": ""
+    },
+    {
+     "d": "M22,5V11M40,5V11",
+     "f": "none",
+     "s": "#1d5c2f",
+     "w": 0.9,
+     "da": ""
+    }
+   ]
+  }
+ },
+ {
+  "label": "S&D notch splay",
+  "group": "NOTCHING",
+  "classic": {
+   "hasThumb": true,
+   "tp": [
+    {
+     "d": "M8,14 h22 l8,14 4,-14 h26",
+     "f": "none",
+     "s": "#1d1f20",
+     "w": 1.8,
+     "da": ""
+    },
+    {
+     "d": "M38,28 v-16",
+     "f": "none",
+     "s": "#1d5c2f",
+     "w": 0.8,
+     "da": "3 2"
+    }
+   ]
+  }
+ },
+ {
+  "label": "Flange entry chamfer \u2014 TDC & TDF",
+  "group": "NOTCHING",
+  "classic": {
+   "hasThumb": true,
+   "tp": [
+    {
+     "d": "M10,30 h30 l14,-14 v-6",
+     "f": "none",
+     "s": "#1d1f20",
+     "w": 1.8,
+     "da": ""
+    },
+    {
+     "d": "M40,30 h14 v-14",
+     "f": "none",
+     "s": "#9aa1a8",
+     "w": 0.8,
+     "da": "3 2"
+    }
+   ]
+  }
+ },
+ {
+  "label": "Seam relief taper",
+  "group": "NOTCHING",
+  "classic": {
+   "hasThumb": true,
+   "tp": [
+    {
+     "d": "M8,14 h34 l20,8 M8,22 h54",
+     "f": "none",
+     "s": "#1d1f20",
+     "w": 1.8,
+     "da": ""
+    }
+   ]
+  }
+ },
+ {
+  "label": "Witness nick depth",
+  "group": "NOTCHING",
+  "classic": {
+   "hasThumb": true,
+   "tp": [
+    {
+     "d": "M8,20 h24 l3,4 3,-4 h24",
+     "f": "none",
+     "s": "#1d1f20",
+     "w": 1.8,
+     "da": ""
+    },
+    {
+     "d": "M35,24 v8",
+     "f": "none",
+     "s": "#1d5c2f",
+     "w": 0.8,
+     "da": ""
+    }
+   ]
+  }
+ },
+ {
+  "label": "Coil width",
+  "group": "NESTING & MACHINE",
+  "classic": {
+   "hasThumb": true,
+   "tp": [
+    {
+     "d": "M14,10 h48 v22 h-48 Z",
+     "f": "#e2e8ee",
+     "s": "none",
+     "w": 0,
+     "da": ""
+    },
+    {
+     "d": "M14,10 h48 v22 h-48 Z",
+     "f": "none",
+     "s": "#1d1f20",
+     "w": 1.4,
+     "da": ""
+    },
+    {
+     "d": "M8,10L8,32",
+     "f": "none",
+     "s": "#1d5c2f",
+     "w": 0.9,
+     "da": ""
+    },
+    {
+     "d": "M5,10H11M5,32H11",
+     "f": "none",
+     "s": "#1d5c2f",
+     "w": 0.9,
+     "da": ""
+    }
+   ]
+  }
+ },
+ {
+  "label": "Table length (longest part)",
+  "group": "NESTING & MACHINE",
+  "classic": {
+   "hasThumb": false,
+   "tp": []
+  }
+ },
+ {
+  "label": "Edge margin",
+  "group": "NESTING & MACHINE",
+  "classic": {
+   "hasThumb": true,
+   "tp": [
+    {
+     "d": "M10,8 h56 v26 h-56 Z",
+     "f": "none",
+     "s": "#1d1f20",
+     "w": 1.4,
+     "da": ""
+    },
+    {
+     "d": "M16,13 h44 v16 h-44 Z",
+     "f": "none",
+     "s": "#0e9594",
+     "w": 1,
+     "da": "3 2"
+    }
+   ]
+  }
+ },
+ {
+  "label": "Coil side hold-off (0 = use the full coil)",
+  "group": "NESTING & MACHINE",
+  "classic": {
+   "hasThumb": false,
+   "tp": []
+  }
+ },
+ {
+  "label": "Part gap",
+  "group": "NESTING & MACHINE",
+  "classic": {
+   "hasThumb": true,
+   "tp": [
+    {
+     "d": "M10,12 h20 v18 h-20 Z",
+     "f": "#cfd9e2",
+     "s": "none",
+     "w": 0,
+     "da": ""
+    },
+    {
+     "d": "M46,12 h20 v18 h-20 Z",
+     "f": "#cfd9e2",
+     "s": "none",
+     "w": 0,
+     "da": ""
+    },
+    {
+     "d": "M30,21L46,21",
+     "f": "none",
+     "s": "#1d5c2f",
+     "w": 0.9,
+     "da": ""
+    },
+    {
+     "d": "M30,18V24M46,18V24",
+     "f": "none",
+     "s": "#1d5c2f",
+     "w": 0.9,
+     "da": ""
+    }
+   ]
+  }
+ },
+ {
+  "label": "Allow rotation (1=on 0=off)",
+  "group": "NESTING & MACHINE",
+  "classic": {
+   "hasThumb": true,
+   "tp": [
+    {
+     "d": "M22,28 h16 v-12",
+     "f": "none",
+     "s": "#1d1f20",
+     "w": 1.6,
+     "da": ""
+    },
+    {
+     "d": "M46,10 a12,12 0 0,1 10,14",
+     "f": "none",
+     "s": "#d9822b",
+     "w": 1.6,
+     "da": ""
+    },
+    {
+     "d": "M54,28 l2,-5 M54,28 l-5,-2",
+     "f": "none",
+     "s": "#d9822b",
+     "w": 1.6,
+     "da": ""
+    }
+   ]
+  }
+ },
+ {
+  "label": "True-shape nesting (1=on 0=column)",
+  "group": "NESTING & MACHINE",
+  "classic": {
+   "hasThumb": false,
+   "tp": []
+  }
+ },
+ {
+  "label": "Free-angle sweep step (0=edges only)",
+  "group": "NESTING & MACHINE",
+  "classic": {
+   "hasThumb": true,
+   "tp": [
+    {
+     "d": "M10,26 h36 v-10 h10",
+     "f": "none",
+     "s": "#1d1f20",
+     "w": 1.8,
+     "da": ""
+    },
+    {
+     "d": "M46,32L62,32",
+     "f": "none",
+     "s": "#1d5c2f",
+     "w": 0.9,
+     "da": ""
+    },
+    {
+     "d": "M46,29V35M62,29V35",
+     "f": "none",
+     "s": "#1d5c2f",
+     "w": 0.9,
+     "da": ""
+    }
+   ]
+  }
+ },
+ {
+  "label": "Kerf (info)",
+  "group": "NESTING & MACHINE",
+  "classic": {
+   "hasThumb": true,
+   "tp": [
+    {
+     "d": "M10,21 h56",
+     "f": "none",
+     "s": "#d9822b",
+     "w": 4,
+     "da": ""
+    },
+    {
+     "d": "M10,21 h56",
+     "f": "none",
+     "s": "#fff",
+     "w": 1.4,
+     "da": ""
+    },
+    {
+     "d": "M30,32L30,10",
+     "f": "none",
+     "s": "#1d5c2f",
+     "w": 0.9,
+     "da": ""
+    },
+    {
+     "d": "M27,32H33M27,10H33",
+     "f": "none",
+     "s": "#1d5c2f",
+     "w": 0.9,
+     "da": ""
+    }
+   ]
+  }
+ },
+ {
+  "label": "SEG A \u2014 male allowance",
+  "group": "NEST \u2014 SEGMENTING SEAM & ACCESSORY STOCK",
+  "classic": {
+   "hasThumb": false,
+   "tp": []
+  }
+ },
+ {
+  "label": "SEG A \u2014 female allowance",
+  "group": "NEST \u2014 SEGMENTING SEAM & ACCESSORY STOCK",
+  "classic": {
+   "hasThumb": false,
+   "tp": []
+  }
+ },
+ {
+  "label": "SEG A \u2014 notch depth",
+  "group": "NEST \u2014 SEGMENTING SEAM & ACCESSORY STOCK",
+  "classic": {
+   "hasThumb": false,
+   "tp": []
+  }
+ },
+ {
+  "label": "Most segmenting cuts each way",
+  "group": "NEST \u2014 SEGMENTING SEAM & ACCESSORY STOCK",
+  "classic": {
+   "hasThumb": false,
+   "tp": []
+  }
+ },
+ {
+  "label": "Angle \u2014 stick length",
+  "group": "NEST \u2014 SEGMENTING SEAM & ACCESSORY STOCK",
+  "classic": {
+   "hasThumb": false,
+   "tp": []
+  }
+ },
+ {
+  "label": "Angle \u2014 kerf",
+  "group": "NEST \u2014 SEGMENTING SEAM & ACCESSORY STOCK",
+  "classic": {
+   "hasThumb": true,
+   "tp": [
+    {
+     "d": "M10,21 h56",
+     "f": "none",
+     "s": "#d9822b",
+     "w": 4,
+     "da": ""
+    },
+    {
+     "d": "M10,21 h56",
+     "f": "none",
+     "s": "#fff",
+     "w": 1.4,
+     "da": ""
+    },
+    {
+     "d": "M30,32L30,10",
+     "f": "none",
+     "s": "#1d5c2f",
+     "w": 0.9,
+     "da": ""
+    },
+    {
+     "d": "M27,32H33M27,10H33",
+     "f": "none",
+     "s": "#1d5c2f",
+     "w": 0.9,
+     "da": ""
+    }
+   ]
+  }
+ },
+ {
+  "label": "Angle \u2014 add per cut",
+  "group": "NEST \u2014 SEGMENTING SEAM & ACCESSORY STOCK",
+  "classic": {
+   "hasThumb": false,
+   "tp": []
+  }
+ },
+ {
+  "label": "Galvanized",
+  "group": "ESTIMATING \u2014 SHOP RATES ($ ESTIMATES ONLY, NEVER CUT GEOMETRY)",
+  "classic": {
+   "hasThumb": false,
+   "tp": []
+  }
+ },
+ {
+  "label": "Stainless",
+  "group": "ESTIMATING \u2014 SHOP RATES ($ ESTIMATES ONLY, NEVER CUT GEOMETRY)",
+  "classic": {
+   "hasThumb": false,
+   "tp": []
+  }
+ },
+ {
+  "label": "Black iron",
+  "group": "ESTIMATING \u2014 SHOP RATES ($ ESTIMATES ONLY, NEVER CUT GEOMETRY)",
+  "classic": {
+   "hasThumb": false,
+   "tp": []
+  }
+ },
+ {
+  "label": "Aluminum",
+  "group": "ESTIMATING \u2014 SHOP RATES ($ ESTIMATES ONLY, NEVER CUT GEOMETRY)",
+  "classic": {
+   "hasThumb": false,
+   "tp": []
+  }
+ },
+ {
+  "label": "Shop labor rate",
+  "group": "ESTIMATING \u2014 SHOP RATES ($ ESTIMATES ONLY, NEVER CUT GEOMETRY)",
+  "classic": {
+   "hasThumb": false,
+   "tp": []
+  }
+ },
+ {
+  "label": "Labor per piece",
+  "group": "ESTIMATING \u2014 SHOP RATES ($ ESTIMATES ONLY, NEVER CUT GEOMETRY)",
+  "classic": {
+   "hasThumb": false,
+   "tp": []
+  }
+ },
+ {
+  "label": "Labor per sq ft",
+  "group": "ESTIMATING \u2014 SHOP RATES ($ ESTIMATES ONLY, NEVER CUT GEOMETRY)",
+  "classic": {
+   "hasThumb": false,
+   "tp": []
+  }
+ },
+ {
+  "label": "Accessories per connector end",
+  "group": "ESTIMATING \u2014 SHOP RATES ($ ESTIMATES ONLY, NEVER CUT GEOMETRY)",
+  "classic": {
+   "hasThumb": false,
+   "tp": []
+  }
+ },
+ {
+  "label": "26 ga",
+  "group": "FEED RATES BY GAUGE \u2014 GALV (VULCAN)",
+  "classic": {
+   "hasThumb": true,
+   "tp": [
+    {
+     "d": "M14,30 h48",
+     "f": "none",
+     "s": "#1d1f20",
+     "w": 2,
+     "da": ""
+    },
+    {
+     "d": "M14,30 L58,12",
+     "f": "none",
+     "s": "#d9822b",
+     "w": 1.6,
+     "da": ""
+    },
+    {
+     "d": "M54,10 L58,12 L56,16",
+     "f": "none",
+     "s": "#d9822b",
+     "w": 1.6,
+     "da": ""
+    }
+   ]
+  }
+ },
+ {
+  "label": "24 ga",
+  "group": "FEED RATES BY GAUGE \u2014 GALV (VULCAN)",
+  "classic": {
+   "hasThumb": true,
+   "tp": [
+    {
+     "d": "M14,30 h48",
+     "f": "none",
+     "s": "#1d1f20",
+     "w": 2,
+     "da": ""
+    },
+    {
+     "d": "M14,30 L58,12",
+     "f": "none",
+     "s": "#d9822b",
+     "w": 1.6,
+     "da": ""
+    },
+    {
+     "d": "M54,10 L58,12 L56,16",
+     "f": "none",
+     "s": "#d9822b",
+     "w": 1.6,
+     "da": ""
+    }
+   ]
+  }
+ },
+ {
+  "label": "20 ga",
+  "group": "FEED RATES BY GAUGE \u2014 GALV (VULCAN)",
+  "classic": {
+   "hasThumb": true,
+   "tp": [
+    {
+     "d": "M14,30 h48",
+     "f": "none",
+     "s": "#1d1f20",
+     "w": 2,
+     "da": ""
+    },
+    {
+     "d": "M14,30 L58,12",
+     "f": "none",
+     "s": "#d9822b",
+     "w": 1.6,
+     "da": ""
+    },
+    {
+     "d": "M54,10 L58,12 L56,16",
+     "f": "none",
+     "s": "#d9822b",
+     "w": 1.6,
+     "da": ""
+    }
+   ]
+  }
+ },
+ {
+  "label": "Stainless 24 ga",
+  "group": "MATERIAL FEEDS",
+  "classic": {
+   "hasThumb": true,
+   "tp": [
+    {
+     "d": "M14,30 h48",
+     "f": "none",
+     "s": "#1d1f20",
+     "w": 2,
+     "da": ""
+    },
+    {
+     "d": "M14,30 L58,12",
+     "f": "none",
+     "s": "#d9822b",
+     "w": 1.6,
+     "da": ""
+    },
+    {
+     "d": "M54,10 L58,12 L56,16",
+     "f": "none",
+     "s": "#d9822b",
+     "w": 1.6,
+     "da": ""
+    }
+   ]
+  }
+ },
+ {
+  "label": "Stainless 22 ga",
+  "group": "MATERIAL FEEDS",
+  "classic": {
+   "hasThumb": true,
+   "tp": [
+    {
+     "d": "M14,30 h48",
+     "f": "none",
+     "s": "#1d1f20",
+     "w": 2,
+     "da": ""
+    },
+    {
+     "d": "M14,30 L58,12",
+     "f": "none",
+     "s": "#d9822b",
+     "w": 1.6,
+     "da": ""
+    },
+    {
+     "d": "M54,10 L58,12 L56,16",
+     "f": "none",
+     "s": "#d9822b",
+     "w": 1.6,
+     "da": ""
+    }
+   ]
+  }
+ },
+ {
+  "label": "Aluminum 22 ga",
+  "group": "MATERIAL FEEDS",
+  "classic": {
+   "hasThumb": true,
+   "tp": [
+    {
+     "d": "M14,30 h48",
+     "f": "none",
+     "s": "#1d1f20",
+     "w": 2,
+     "da": ""
+    },
+    {
+     "d": "M14,30 L58,12",
+     "f": "none",
+     "s": "#d9822b",
+     "w": 1.6,
+     "da": ""
+    },
+    {
+     "d": "M54,10 L58,12 L56,16",
+     "f": "none",
+     "s": "#d9822b",
+     "w": 1.6,
+     "da": ""
+    }
+   ]
+  }
+ },
+ {
+  "label": "Pittsburgh pocket",
+  "group": "SEAMS",
+  "classic": {
+   "hasThumb": true,
+   "tp": [
+    {
+     "d": "M8,14 h34 M42,14 v12 h-30 v-6 h24",
+     "f": "none",
+     "s": "#1d1f20",
+     "w": 1.8,
+     "da": ""
+    },
+    {
+     "d": "M8,34L42,34",
+     "f": "none",
+     "s": "#1d5c2f",
+     "w": 0.9,
+     "da": ""
+    },
+    {
+     "d": "M8,31V37M42,31V37",
+     "f": "none",
+     "s": "#1d5c2f",
+     "w": 0.9,
+     "da": ""
+    }
+   ]
+  }
+ },
+ {
+  "label": "2\u2033 pocket",
+  "group": "ENDS",
+  "classic": {
+   "hasThumb": true,
+   "tp": [
+    {
+     "d": "M8,14 h34 M42,14 v12 h-30 v-6 h24",
+     "f": "none",
+     "s": "#1d1f20",
+     "w": 1.8,
+     "da": ""
+    },
+    {
+     "d": "M8,34L42,34",
+     "f": "none",
+     "s": "#1d5c2f",
+     "w": 0.9,
+     "da": ""
+    },
+    {
+     "d": "M8,31V37M42,31V37",
+     "f": "none",
+     "s": "#1d5c2f",
+     "w": 0.9,
+     "da": ""
+    }
+   ]
+  }
+ },
+ {
+  "label": "Pocket lock",
+  "group": "ENDS",
+  "classic": {
+   "hasThumb": true,
+   "tp": [
+    {
+     "d": "M8,14 h34 M42,14 v12 h-30 v-6 h24",
+     "f": "none",
+     "s": "#1d1f20",
+     "w": 1.8,
+     "da": ""
+    },
+    {
+     "d": "M8,34L42,34",
+     "f": "none",
+     "s": "#1d5c2f",
+     "w": 0.9,
+     "da": ""
+    },
+    {
+     "d": "M8,31V37M42,31V37",
+     "f": "none",
+     "s": "#1d5c2f",
+     "w": 0.9,
+     "da": ""
+    }
+   ]
+  }
+ },
+ {
+  "label": "Snaplock tab",
+  "group": "SEAMS",
+  "classic": {
+   "hasThumb": true,
+   "tp": [
+    {
+     "d": "M8,22 h44 M52,22 l10,-8",
+     "f": "none",
+     "s": "#1d1f20",
+     "w": 1.8,
+     "da": ""
+    },
+    {
+     "d": "M52,32L68,32",
+     "f": "none",
+     "s": "#1d5c2f",
+     "w": 0.9,
+     "da": ""
+    },
+    {
+     "d": "M52,29V35M68,29V35",
+     "f": "none",
+     "s": "#1d5c2f",
+     "w": 0.9,
+     "da": ""
+    }
+   ]
+  }
+ },
+ {
+  "label": "Snaplock female",
+  "group": "SEAMS",
+  "classic": {
+   "hasThumb": true,
+   "tp": [
+    {
+     "d": "M8,20 h24 v-7 h8 v10 h-8 M40,23 h24",
+     "f": "none",
+     "s": "#1d1f20",
+     "w": 1.8,
+     "da": ""
+    }
+   ]
+  }
+ },
+ {
+  "label": "Slip & drive",
+  "group": "ENDS",
+  "classic": {
+   "hasThumb": true,
+   "tp": [
+    {
+     "d": "M12,10 v22 M64,10 v22",
+     "f": "none",
+     "s": "#9aa1a8",
+     "w": 1.2,
+     "da": ""
+    },
+    {
+     "d": "M12,14 h52 M12,28 h52",
+     "f": "none",
+     "s": "#1d1f20",
+     "w": 1.8,
+     "da": ""
+    },
+    {
+     "d": "M12,14 h6 v14 h-6 Z",
+     "f": "#d9822b",
+     "s": "none",
+     "w": 0,
+     "da": ""
+    },
+    {
+     "d": "M58,14 h6 v14 h-6 Z",
+     "f": "#d9822b",
+     "s": "none",
+     "w": 0,
+     "da": ""
+    },
+    {
+     "d": "M12,8L18,8",
+     "f": "none",
+     "s": "#1d5c2f",
+     "w": 0.9,
+     "da": ""
+    },
+    {
+     "d": "M12,5V11M18,5V11",
+     "f": "none",
+     "s": "#1d5c2f",
+     "w": 0.9,
+     "da": ""
+    }
+   ]
+  }
+ },
+ {
+  "label": "S&D edge",
+  "group": "ENDS",
+  "classic": {
+   "hasThumb": true,
+   "tp": [
+    {
+     "d": "M12,10 v22 M64,10 v22",
+     "f": "none",
+     "s": "#9aa1a8",
+     "w": 1.2,
+     "da": ""
+    },
+    {
+     "d": "M12,14 h52 M12,28 h52",
+     "f": "none",
+     "s": "#1d1f20",
+     "w": 1.8,
+     "da": ""
+    },
+    {
+     "d": "M12,14 h6 v14 h-6 Z",
+     "f": "#d9822b",
+     "s": "none",
+     "w": 0,
+     "da": ""
+    },
+    {
+     "d": "M58,14 h6 v14 h-6 Z",
+     "f": "#d9822b",
+     "s": "none",
+     "w": 0,
+     "da": ""
+    },
+    {
+     "d": "M12,8L18,8",
+     "f": "none",
+     "s": "#1d5c2f",
+     "w": 0.9,
+     "da": ""
+    },
+    {
+     "d": "M12,5V11M18,5V11",
+     "f": "none",
+     "s": "#1d5c2f",
+     "w": 0.9,
+     "da": ""
+    }
+   ]
+  }
+ },
+ {
+  "label": "Drive cleat",
+  "group": "ENDS",
+  "classic": {
+   "hasThumb": true,
+   "tp": [
+    {
+     "d": "M12,10 v22 M64,10 v22",
+     "f": "none",
+     "s": "#9aa1a8",
+     "w": 1.2,
+     "da": ""
+    },
+    {
+     "d": "M12,14 h52 M12,28 h52",
+     "f": "none",
+     "s": "#1d1f20",
+     "w": 1.8,
+     "da": ""
+    },
+    {
+     "d": "M12,14 h6 v14 h-6 Z",
+     "f": "#d9822b",
+     "s": "none",
+     "w": 0,
+     "da": ""
+    },
+    {
+     "d": "M58,14 h6 v14 h-6 Z",
+     "f": "#d9822b",
+     "s": "none",
+     "w": 0,
+     "da": ""
+    },
+    {
+     "d": "M12,8L18,8",
+     "f": "none",
+     "s": "#1d5c2f",
+     "w": 0.9,
+     "da": ""
+    },
+    {
+     "d": "M12,5V11M18,5V11",
+     "f": "none",
+     "s": "#1d5c2f",
+     "w": 0.9,
+     "da": ""
+    }
+   ]
+  }
+ },
+ {
+  "label": "TDC flange",
+  "group": "ENDS",
+  "classic": {
+   "hasThumb": true,
+   "tp": [
+    {
+     "d": "M10,28 h40",
+     "f": "none",
+     "s": "#1d1f20",
+     "w": 1.8,
+     "da": ""
+    },
+    {
+     "d": "M50,28 v-16 h8",
+     "f": "none",
+     "s": "#1d1f20",
+     "w": 1.8,
+     "da": ""
+    },
+    {
+     "d": "M62,12L62,28",
+     "f": "none",
+     "s": "#1d5c2f",
+     "w": 0.9,
+     "da": ""
+    },
+    {
+     "d": "M59,12H65M59,28H65",
+     "f": "none",
+     "s": "#1d5c2f",
+     "w": 0.9,
+     "da": ""
+    }
+   ]
+  }
+ },
+ {
+  "label": "TDF flange",
+  "group": "ENDS",
+  "classic": {
+   "hasThumb": true,
+   "tp": [
+    {
+     "d": "M10,28 h40",
+     "f": "none",
+     "s": "#1d1f20",
+     "w": 1.8,
+     "da": ""
+    },
+    {
+     "d": "M50,28 v-16 h8",
+     "f": "none",
+     "s": "#1d1f20",
+     "w": 1.8,
+     "da": ""
+    },
+    {
+     "d": "M62,12L62,28",
+     "f": "none",
+     "s": "#1d5c2f",
+     "w": 0.9,
+     "da": ""
+    },
+    {
+     "d": "M59,12H65M59,28H65",
+     "f": "none",
+     "s": "#1d5c2f",
+     "w": 0.9,
+     "da": ""
+    }
+   ]
+  }
+ },
+ {
+  "label": "Ductmate",
+  "group": "ENDS",
+  "classic": {
+   "hasThumb": true,
+   "tp": [
+    {
+     "d": "M10,28 h40",
+     "f": "none",
+     "s": "#1d1f20",
+     "w": 1.8,
+     "da": ""
+    },
+    {
+     "d": "M50,28 v-16 h8",
+     "f": "none",
+     "s": "#1d1f20",
+     "w": 1.8,
+     "da": ""
+    },
+    {
+     "d": "M62,12L62,28",
+     "f": "none",
+     "s": "#1d5c2f",
+     "w": 0.9,
+     "da": ""
+    },
+    {
+     "d": "M59,12H65M59,28H65",
+     "f": "none",
+     "s": "#1d5c2f",
+     "w": 0.9,
+     "da": ""
+    }
+   ]
+  }
+ },
+ {
+  "label": "Seam setback",
+  "group": "ENDS",
+  "classic": {
+   "hasThumb": true,
+   "tp": [
+    {
+     "d": "M8,26 h60",
+     "f": "none",
+     "s": "#1d1f20",
+     "w": 1.8,
+     "da": ""
+    },
+    {
+     "d": "M8,12 h14 v14 h-14 Z",
+     "f": "#8ba7c4",
+     "s": "none",
+     "w": 0,
+     "da": ""
+    },
+    {
+     "d": "M40,12 v14",
+     "f": "none",
+     "s": "#c23b2c",
+     "w": 1.6,
+     "da": ""
+    },
+    {
+     "d": "M22,8L40,8",
+     "f": "none",
+     "s": "#1d5c2f",
+     "w": 0.9,
+     "da": ""
+    },
+    {
+     "d": "M22,5V11M40,5V11",
+     "f": "none",
+     "s": "#1d5c2f",
+     "w": 0.9,
+     "da": ""
+    }
+   ]
+  }
+ },
+ {
+  "label": "Break notch splay",
+  "group": "SEAMS",
+  "classic": {
+   "hasThumb": true,
+   "tp": [
+    {
+     "d": "M8,14 h22 l8,14 4,-14 h26",
+     "f": "none",
+     "s": "#1d1f20",
+     "w": 1.8,
+     "da": ""
+    },
+    {
+     "d": "M38,28 v-16",
+     "f": "none",
+     "s": "#1d5c2f",
+     "w": 0.8,
+     "da": "3 2"
+    }
+   ]
+  }
+ },
+ {
+  "label": "45 deg entry chamfer",
+  "group": "ENDS",
+  "classic": {
+   "hasThumb": true,
+   "tp": [
+    {
+     "d": "M10,30 h30 l14,-14 v-6",
+     "f": "none",
+     "s": "#1d1f20",
+     "w": 1.8,
+     "da": ""
+    },
+    {
+     "d": "M40,30 h14 v-14",
+     "f": "none",
+     "s": "#9aa1a8",
+     "w": 0.8,
+     "da": "3 2"
+    }
+   ]
+  }
+ },
+ {
+  "label": "Relief taper",
+  "group": "SEAMS",
+  "classic": {
+   "hasThumb": true,
+   "tp": [
+    {
+     "d": "M8,14 h34 l20,8 M8,22 h54",
+     "f": "none",
+     "s": "#1d1f20",
+     "w": 1.8,
+     "da": ""
+    }
+   ]
+  }
+ },
+ {
+  "label": "Witness nick depth",
+  "group": "NESTING",
+  "classic": {
+   "hasThumb": true,
+   "tp": [
+    {
+     "d": "M8,20 h24 l3,4 3,-4 h24",
+     "f": "none",
+     "s": "#1d1f20",
+     "w": 1.8,
+     "da": ""
+    },
+    {
+     "d": "M35,24 v8",
+     "f": "none",
+     "s": "#1d5c2f",
+     "w": 0.8,
+     "da": ""
+    }
+   ]
+  }
+ },
+ {
+  "label": "Coil width",
+  "group": "NESTING",
+  "classic": {
+   "hasThumb": true,
+   "tp": [
+    {
+     "d": "M14,10 h48 v22 h-48 Z",
+     "f": "#e2e8ee",
+     "s": "none",
+     "w": 0,
+     "da": ""
+    },
+    {
+     "d": "M14,10 h48 v22 h-48 Z",
+     "f": "none",
+     "s": "#1d1f20",
+     "w": 1.4,
+     "da": ""
+    },
+    {
+     "d": "M8,10L8,32",
+     "f": "none",
+     "s": "#1d5c2f",
+     "w": 0.9,
+     "da": ""
+    },
+    {
+     "d": "M5,10H11M5,32H11",
+     "f": "none",
+     "s": "#1d5c2f",
+     "w": 0.9,
+     "da": ""
+    }
+   ]
+  }
+ },
+ {
+  "label": "Sheet margin",
+  "group": "NESTING",
+  "classic": {
+   "hasThumb": true,
+   "tp": [
+    {
+     "d": "M10,8 h56 v26 h-56 Z",
+     "f": "none",
+     "s": "#1d1f20",
+     "w": 1.4,
+     "da": ""
+    },
+    {
+     "d": "M16,13 h44 v16 h-44 Z",
+     "f": "none",
+     "s": "#0e9594",
+     "w": 1,
+     "da": "3 2"
+    }
+   ]
+  }
+ },
+ {
+  "label": "Part gap",
+  "group": "NESTING",
+  "classic": {
+   "hasThumb": true,
+   "tp": [
+    {
+     "d": "M10,12 h20 v18 h-20 Z",
+     "f": "#cfd9e2",
+     "s": "none",
+     "w": 0,
+     "da": ""
+    },
+    {
+     "d": "M46,12 h20 v18 h-20 Z",
+     "f": "#cfd9e2",
+     "s": "none",
+     "w": 0,
+     "da": ""
+    },
+    {
+     "d": "M30,21L46,21",
+     "f": "none",
+     "s": "#1d5c2f",
+     "w": 0.9,
+     "da": ""
+    },
+    {
+     "d": "M30,18V24M46,18V24",
+     "f": "none",
+     "s": "#1d5c2f",
+     "w": 0.9,
+     "da": ""
+    }
+   ]
+  }
+ },
+ {
+  "label": "Allow rotation",
+  "group": "NESTING",
+  "classic": {
+   "hasThumb": true,
+   "tp": [
+    {
+     "d": "M22,28 h16 v-12",
+     "f": "none",
+     "s": "#1d1f20",
+     "w": 1.6,
+     "da": ""
+    },
+    {
+     "d": "M46,10 a12,12 0 0,1 10,14",
+     "f": "none",
+     "s": "#d9822b",
+     "w": 1.6,
+     "da": ""
+    },
+    {
+     "d": "M54,28 l2,-5 M54,28 l-5,-2",
+     "f": "none",
+     "s": "#d9822b",
+     "w": 1.6,
+     "da": ""
+    }
+   ]
+  }
+ },
+ {
+  "label": "Kerf",
+  "group": "NESTING",
+  "classic": {
+   "hasThumb": true,
+   "tp": [
+    {
+     "d": "M10,21 h56",
+     "f": "none",
+     "s": "#d9822b",
+     "w": 4,
+     "da": ""
+    },
+    {
+     "d": "M10,21 h56",
+     "f": "none",
+     "s": "#fff",
+     "w": 1.4,
+     "da": ""
+    },
+    {
+     "d": "M30,32L30,10",
+     "f": "none",
+     "s": "#1d5c2f",
+     "w": 0.9,
+     "da": ""
+    },
+    {
+     "d": "M27,32H33M27,10H33",
+     "f": "none",
+     "s": "#1d5c2f",
+     "w": 0.9,
+     "da": ""
+    }
+   ]
+  }
+ },
+ {
+  "label": "Half hem",
+  "group": "ENDS",
+  "classic": {
+   "hasThumb": true,
+   "tp": [
+    {
+     "d": "M10,22 h40 a5,5 0 0,1 0,-10 h-8",
+     "f": "none",
+     "s": "#1d1f20",
+     "w": 1.8,
+     "da": ""
+    }
+   ]
+  }
+ },
+ {
+  "label": "Bar slip",
+  "group": "ENDS",
+  "classic": {
+   "hasThumb": true,
+   "tp": [
+    {
+     "d": "M10,26 h36 v-10 h10",
+     "f": "none",
+     "s": "#1d1f20",
+     "w": 1.8,
+     "da": ""
+    },
+    {
+     "d": "M46,32L62,32",
+     "f": "none",
+     "s": "#1d5c2f",
+     "w": 0.9,
+     "da": ""
+    },
+    {
+     "d": "M46,29V35M62,29V35",
+     "f": "none",
+     "s": "#1d5c2f",
+     "w": 0.9,
+     "da": ""
+    }
+   ]
+  }
+ },
+ {
+  "label": "Hammer lock",
+  "group": "ENDS",
+  "classic": {
+   "hasThumb": true,
+   "tp": [
+    {
+     "d": "M10,26 h36 v-10 h10",
+     "f": "none",
+     "s": "#1d1f20",
+     "w": 1.8,
+     "da": ""
+    },
+    {
+     "d": "M46,32L62,32",
+     "f": "none",
+     "s": "#1d5c2f",
+     "w": 0.9,
+     "da": ""
+    },
+    {
+     "d": "M46,29V35M62,29V35",
+     "f": "none",
+     "s": "#1d5c2f",
+     "w": 0.9,
+     "da": ""
+    }
+   ]
+  }
+ },
+ {
+  "label": "Clinch lock",
+  "group": "ENDS",
+  "classic": {
+   "hasThumb": true,
+   "tp": [
+    {
+     "d": "M10,26 h36 v-10 h10",
+     "f": "none",
+     "s": "#1d1f20",
+     "w": 1.8,
+     "da": ""
+    },
+    {
+     "d": "M46,32L62,32",
+     "f": "none",
+     "s": "#1d5c2f",
+     "w": 0.9,
+     "da": ""
+    },
+    {
+     "d": "M46,29V35M62,29V35",
+     "f": "none",
+     "s": "#1d5c2f",
+     "w": 0.9,
+     "da": ""
+    }
+   ]
+  }
+ },
+ {
+  "label": "Edge 3/4",
+  "group": "ENDS",
+  "classic": {
+   "hasThumb": true,
+   "tp": [
+    {
+     "d": "M10,26 h36 v-10 h10",
+     "f": "none",
+     "s": "#1d1f20",
+     "w": 1.8,
+     "da": ""
+    },
+    {
+     "d": "M46,32L62,32",
+     "f": "none",
+     "s": "#1d5c2f",
+     "w": 0.9,
+     "da": ""
+    },
+    {
+     "d": "M46,29V35M62,29V35",
+     "f": "none",
+     "s": "#1d5c2f",
+     "w": 0.9,
+     "da": ""
+    }
+   ]
+  }
+ },
+ {
+  "label": "20 ga",
+  "group": "FEEDS & SPEEDS",
+  "classic": {
+   "hasThumb": true,
+   "tp": [
+    {
+     "d": "M14,30 h48",
+     "f": "none",
+     "s": "#1d1f20",
+     "w": 2,
+     "da": ""
+    },
+    {
+     "d": "M14,30 L58,12",
+     "f": "none",
+     "s": "#d9822b",
+     "w": 1.6,
+     "da": ""
+    },
+    {
+     "d": "M54,10 L58,12 L56,16",
+     "f": "none",
+     "s": "#d9822b",
+     "w": 1.6,
+     "da": ""
+    }
+   ]
+  }
+ },
+ {
+  "label": "Company name",
+  "group": "COMPANY / SHOP INFO",
+  "classic": {
+   "hasThumb": false,
+   "tp": []
+  }
+ },
+ {
+  "label": "Something else",
+  "group": "OTHER",
+  "classic": {
+   "hasThumb": false,
+   "tp": []
+  }
+ },
+ {
+  "label": "",
+  "group": "",
+  "classic": {
+   "hasThumb": false,
+   "tp": []
+  }
+ }
+]

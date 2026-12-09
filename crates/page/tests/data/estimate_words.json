@@ -1,0 +1,1065 @@
+[
+ {
+  "case": {
+   "estimatingBlock": {
+    "accessory_per_conn_end": 0.0,
+    "labor_min_per_piece": 2.0,
+    "labor_min_per_sf": 0.05,
+    "labor_rate_per_hour": 78.0,
+    "material_per_lb": {
+     "_verify": true,
+     "aluminum": 2.5,
+     "black_iron": 1.2,
+     "galvanized": 1.4,
+     "stainless": 3.5
+    },
+    "verify": true
+   },
+   "items": [
+    {
+     "auto": null,
+     "dims": "",
+     "fit": "Straight duct",
+     "gauge": "24",
+     "id": "A-01",
+     "mat": "Galvanized",
+     "pieces": [
+      {
+       "H": 54,
+       "X": 96
+      }
+     ],
+     "qty": "2"
+    },
+    {
+     "auto": null,
+     "dims": "",
+     "fit": "Elbow",
+     "gauge": "22",
+     "id": "A-02",
+     "mat": "Stainless",
+     "pieces": [
+      {
+       "H": 33,
+       "X": 40,
+       "area": 1100.5
+      },
+      {
+       "H": 12,
+       "X": 20
+      }
+     ],
+     "qty": "1"
+    },
+    {
+     "auto": "22",
+     "dims": "",
+     "fit": "Transition",
+     "gauge": "Auto",
+     "id": "A-03",
+     "mat": "Aluminum",
+     "pieces": [
+      {
+       "H": 30,
+       "X": 30
+      }
+     ],
+     "qty": "4"
+    }
+   ],
+   "lib": null,
+   "rates": {
+    "accessory_per_conn_end": 0.0,
+    "labor_min_per_piece": 2.0,
+    "labor_min_per_sf": 0.05,
+    "labor_rate_per_hour": 78.0,
+    "material_per_lb": {
+     "_verify": true,
+     "aluminum": 2.5,
+     "black_iron": 1.2,
+     "galvanized": 1.4,
+     "stainless": 3.5
+    }
+   },
+   "weights": {
+    "aluminum": {
+     "20": 0.64,
+     "22": 0.5
+    },
+    "black_iron": {
+     "20": 1.7
+    },
+    "galvanized": {
+     "18": 2.156,
+     "20": 1.656,
+     "22": 1.406,
+     "24": 1.156,
+     "26": 0.906
+    },
+    "stainless": {
+     "20": 1.7,
+     "22": 1.45,
+     "24": 1.18
+    }
+   }
+  },
+  "classic": {
+   "est": [
+    {
+     "acc": 0,
+     "labor": 9.879999999999999,
+     "lb": 83.232,
+     "metal": 116.52479999999998,
+     "mins": 7.6,
+     "sf": 72,
+     "total": 126.40479999999998
+    },
+    {
+     "acc": 0,
+     "labor": 3.2050868055555557,
+     "lb": 13.498090277777775,
+     "metal": 47.24331597222221,
+     "mins": 2.465451388888889,
+     "sf": 9.309027777777777,
+     "total": 50.448402777777765
+    },
+    {
+     "acc": 0,
+     "labor": 12.025,
+     "lb": 12.5,
+     "metal": 31.25,
+     "mins": 9.25,
+     "sf": 25,
+     "total": 43.275
+    }
+   ],
+   "job": {
+    "acc": 0,
+    "dOk": true,
+    "labor": 25.110086805555554,
+    "lb": 109.23009027777778,
+    "lbOk": true,
+    "metal": 195.0181159722222,
+    "mins": 19.31545138888889,
+    "qty": 7,
+    "sf": 106.30902777777777,
+    "total": 220.12820277777774
+   },
+   "libAcc": "",
+   "ratesVerify": true,
+   "rows": [
+    {
+     "cost": "$126",
+     "dims": "",
+     "fit": "Straight duct",
+     "id": "A-01",
+     "lb": "83.2",
+     "mat": "24 Galv",
+     "qty": "2",
+     "sf": "72.0"
+    },
+    {
+     "cost": "$50",
+     "dims": "",
+     "fit": "Elbow",
+     "id": "A-02",
+     "lb": "13.5",
+     "mat": "22 Stainless",
+     "qty": "1",
+     "sf": "9.3"
+    },
+    {
+     "cost": "$43",
+     "dims": "",
+     "fit": "Transition",
+     "id": "A-03",
+     "lb": "12.5",
+     "mat": "22 (auto) Aluminum",
+     "qty": "4",
+     "sf": "25.0"
+    }
+   ],
+   "tiles": {
+    "estAcc": "$0.00",
+    "estLabor": "$25.11",
+    "estLine": "106.3 sf \u00b7 109.2 lb",
+    "estMetal": "$195",
+    "estMin": "19 shop min",
+    "estTotal": "$220"
+   },
+   "totCost": "$220",
+   "totLb": "109.2",
+   "totQty": "7",
+   "totSf": "106.3"
+  }
+ },
+ {
+  "case": {
+   "estimatingBlock": {
+    "accessory_per_conn_end": 0.75,
+    "labor_min_per_piece": 3.5,
+    "labor_min_per_sf": 0.4,
+    "labor_rate_per_hour": 64.5,
+    "material_per_lb": {
+     "aluminum": 1.7,
+     "black_iron": 0.55,
+     "galvanized": 0.62,
+     "stainless": 2.9
+    }
+   },
+   "items": [
+    {
+     "auto": null,
+     "dims": "",
+     "fit": "Straight duct",
+     "gauge": "26",
+     "id": "A-01",
+     "mat": "Galvanized",
+     "pieces": [
+      {
+       "H": 48,
+       "X": 60
+      },
+      {
+       "H": 48,
+       "X": 60
+      }
+     ],
+     "qty": "5"
+    },
+    {
+     "auto": null,
+     "dims": "",
+     "fit": "Tap",
+     "gauge": "20",
+     "id": "A-02",
+     "mat": "Black Iron",
+     "pieces": [
+      {
+       "H": 12,
+       "X": 12
+      }
+     ],
+     "qty": "1"
+    },
+    {
+     "auto": null,
+     "dims": "",
+     "fit": "Straight duct",
+     "gauge": "24",
+     "id": "A-03",
+     "mat": "Galvanized",
+     "pieces": [
+      {
+       "H": 40,
+       "X": 48
+      }
+     ],
+     "qty": "12"
+    }
+   ],
+   "lib": {
+    "cost": 12.5,
+    "labor_min": 30,
+    "lines": [
+     {
+      "cost": 4,
+      "name": "Bolt",
+      "qty": 8,
+      "unit": "ea"
+     },
+     {
+      "cost": 1.2,
+      "name": "Gasket",
+      "qty": 25.46,
+      "unit": "ft"
+     },
+     {
+      "cost": 0,
+      "name": "Angle 1-1/2 x 1-1/2 (class H)",
+      "qty": 24.0,
+      "unit": "ft"
+     }
+    ]
+   },
+   "rates": {
+    "accessory_per_conn_end": 0.75,
+    "labor_min_per_piece": 3.5,
+    "labor_min_per_sf": 0.4,
+    "labor_rate_per_hour": 64.5,
+    "material_per_lb": {
+     "aluminum": 1.7,
+     "black_iron": 0.55,
+     "galvanized": 0.62,
+     "stainless": 2.9
+    }
+   },
+   "weights": {
+    "aluminum": {
+     "20": 0.64,
+     "22": 0.5
+    },
+    "black_iron": {
+     "20": 1.7
+    },
+    "galvanized": {
+     "18": 2.156,
+     "20": 1.656,
+     "22": 1.406,
+     "24": 1.156,
+     "26": 0.906
+    },
+    "stainless": {
+     "20": 1.7,
+     "22": 1.45,
+     "24": 1.18
+    }
+   }
+  },
+  "classic": {
+   "est": [
+    {
+     "acc": 7.5,
+     "labor": 104.8125,
+     "lb": 181.20000000000002,
+     "metal": 112.34400000000001,
+     "mins": 97.5,
+     "sf": 200,
+     "total": 224.6565
+    },
+    {
+     "acc": 1.5,
+     "labor": 4.1925,
+     "lb": 1.7,
+     "metal": 0.935,
+     "mins": 3.9,
+     "sf": 1,
+     "total": 6.6274999999999995
+    },
+    {
+     "acc": 18,
+     "labor": 113.95,
+     "lb": 184.95999999999998,
+     "metal": 114.67519999999999,
+     "mins": 106,
+     "sf": 160,
+     "total": 246.6252
+    }
+   ],
+   "job": {
+    "acc": 39.5,
+    "dOk": true,
+    "labor": 255.20499999999998,
+    "lb": 367.86,
+    "lbOk": true,
+    "metal": 227.95420000000001,
+    "mins": 237.4,
+    "qty": 18,
+    "sf": 361,
+    "total": 522.6592
+   },
+   "libAcc": "From the connector library: 8 Bolt \u00b7 25.5 ft Gasket \u00b7 24 ft Angle 1-1/2 x 1-1/2 (class H)",
+   "ratesVerify": false,
+   "rows": [
+    {
+     "cost": "$225",
+     "dims": "",
+     "fit": "Straight duct",
+     "id": "A-01",
+     "lb": "181.2",
+     "mat": "26 Galv",
+     "qty": "5",
+     "sf": "200.0"
+    },
+    {
+     "cost": "$7",
+     "dims": "",
+     "fit": "Tap",
+     "id": "A-02",
+     "lb": "1.7",
+     "mat": "20 Black Iron",
+     "qty": "1",
+     "sf": "1.0"
+    },
+    {
+     "cost": "$247",
+     "dims": "",
+     "fit": "Straight duct",
+     "id": "A-03",
+     "lb": "185.0",
+     "mat": "24 Galv",
+     "qty": "12",
+     "sf": "160.0"
+    }
+   ],
+   "tiles": {
+    "estAcc": "$39.50",
+    "estLabor": "$255",
+    "estLine": "361.0 sf \u00b7 367.9 lb",
+    "estMetal": "$228",
+    "estMin": "237 shop min",
+    "estTotal": "$523"
+   },
+   "totCost": "$523",
+   "totLb": "367.9",
+   "totQty": "18",
+   "totSf": "361.0"
+  }
+ },
+ {
+  "case": {
+   "estimatingBlock": {
+    "accessory_per_conn_end": 0.75,
+    "labor_min_per_piece": 3.5,
+    "labor_min_per_sf": 0.4,
+    "labor_rate_per_hour": 64.5,
+    "material_per_lb": {
+     "aluminum": 1.7,
+     "black_iron": 0.55,
+     "galvanized": 0.62,
+     "stainless": 2.9
+    }
+   },
+   "items": [
+    {
+     "auto": null,
+     "dims": "",
+     "fit": "Straight duct",
+     "gauge": "12",
+     "id": "A-01",
+     "mat": "Stainless",
+     "pieces": [
+      {
+       "H": 48,
+       "X": 48
+      }
+     ],
+     "qty": "3.7"
+    },
+    {
+     "auto": null,
+     "dims": "",
+     "fit": "Not cut",
+     "gauge": "24",
+     "id": "A-02",
+     "mat": "Galvanized",
+     "pieces": [],
+     "qty": "1"
+    },
+    {
+     "auto": null,
+     "dims": "",
+     "fit": "Straight duct",
+     "gauge": "24",
+     "id": "A-03",
+     "mat": "Galvanized",
+     "pieces": [
+      {
+       "H": 24,
+       "X": 24
+      }
+     ],
+     "qty": "0"
+    },
+    {
+     "auto": null,
+     "dims": "",
+     "fit": "Straight duct",
+     "gauge": "24",
+     "id": "A-04",
+     "mat": "Galvanized",
+     "pieces": [
+      {
+       "H": 24,
+       "X": 24
+      }
+     ],
+     "qty": "abc"
+    },
+    {
+     "auto": null,
+     "dims": "",
+     "fit": "Straight duct",
+     "gauge": "Auto",
+     "id": "A-05",
+     "mat": "Galvanized",
+     "pieces": [
+      {
+       "H": 24,
+       "X": 24
+      }
+     ],
+     "qty": ""
+    }
+   ],
+   "lib": {
+    "cost": 0,
+    "labor_min": 0,
+    "lines": [
+     {
+      "cost": 0,
+      "name": "Rod",
+      "qty": 3,
+      "unit": "ea"
+     }
+    ]
+   },
+   "rates": {
+    "accessory_per_conn_end": 0.75,
+    "labor_min_per_piece": 3.5,
+    "labor_min_per_sf": 0.4,
+    "labor_rate_per_hour": 64.5,
+    "material_per_lb": {
+     "aluminum": 1.7,
+     "black_iron": 0.55,
+     "galvanized": 0.62,
+     "stainless": 2.9
+    }
+   },
+   "weights": {
+    "aluminum": {
+     "20": 0.64,
+     "22": 0.5
+    },
+    "black_iron": {
+     "20": 1.7
+    },
+    "galvanized": {
+     "18": 2.156,
+     "20": 1.656,
+     "22": 1.406,
+     "24": 1.156,
+     "26": 0.906
+    },
+    "stainless": {
+     "20": 1.7,
+     "22": 1.45,
+     "24": 1.18
+    }
+   }
+  },
+  "classic": {
+   "est": [
+    null,
+    null,
+    {
+     "acc": 1.5,
+     "labor": 5.4825,
+     "lb": 4.624,
+     "metal": 2.8668799999999997,
+     "mins": 5.1,
+     "sf": 4,
+     "total": 9.84938
+    },
+    {
+     "acc": 1.5,
+     "labor": 5.4825,
+     "lb": 4.624,
+     "metal": 2.8668799999999997,
+     "mins": 5.1,
+     "sf": 4,
+     "total": 9.84938
+    },
+    null
+   ],
+   "job": {
+    "acc": 3,
+    "dOk": false,
+    "labor": 10.965,
+    "lb": 9.248,
+    "lbOk": false,
+    "metal": 5.733759999999999,
+    "mins": 10.2,
+    "qty": 7,
+    "sf": 8,
+    "total": 19.69876
+   },
+   "libAcc": "From the connector library: 3 Rod",
+   "ratesVerify": false,
+   "rows": [
+    {
+     "cost": "\u2014",
+     "dims": "",
+     "fit": "Straight duct",
+     "id": "A-01",
+     "lb": "\u2014",
+     "mat": "12 Stainless",
+     "qty": "3.7",
+     "sf": "48.0"
+    },
+    {
+     "cost": "\u2014",
+     "dims": "",
+     "fit": "Not cut",
+     "id": "A-02",
+     "lb": "\u2014",
+     "mat": "24 Galv",
+     "qty": "1",
+     "sf": "\u2014"
+    },
+    {
+     "cost": "$10",
+     "dims": "",
+     "fit": "Straight duct",
+     "id": "A-03",
+     "lb": "4.6",
+     "mat": "24 Galv",
+     "qty": "0",
+     "sf": "4.0"
+    },
+    {
+     "cost": "$10",
+     "dims": "",
+     "fit": "Straight duct",
+     "id": "A-04",
+     "lb": "4.6",
+     "mat": "24 Galv",
+     "qty": "abc",
+     "sf": "4.0"
+    },
+    {
+     "cost": "\u2014",
+     "dims": "",
+     "fit": "Straight duct",
+     "id": "A-05",
+     "lb": "\u2014",
+     "mat": "Auto Galv",
+     "qty": "1",
+     "sf": "4.0"
+    }
+   ],
+   "tiles": {
+    "estAcc": "$3.00",
+    "estLabor": "$10.96",
+    "estLine": "8.0 sf \u00b7 \u2014 lb",
+    "estMetal": "$5.73",
+    "estMin": "10 shop min",
+    "estTotal": "$19.70"
+   },
+   "totCost": "\u2014",
+   "totLb": "\u2014",
+   "totQty": "7",
+   "totSf": "8.0"
+  }
+ },
+ {
+  "case": {
+   "estimatingBlock": {
+    "accessory_per_conn_end": 0.75,
+    "labor_min_per_piece": 3.5,
+    "labor_min_per_sf": 0.4,
+    "labor_rate_per_hour": 64.5,
+    "material_per_lb": {
+     "aluminum": 1.7,
+     "black_iron": 0.55,
+     "galvanized": 0.62,
+     "stainless": 2.9
+    }
+   },
+   "items": [
+    {
+     "auto": null,
+     "dims": "",
+     "fit": "Not cut",
+     "gauge": "24",
+     "id": "A-01",
+     "mat": "Galvanized",
+     "pieces": [],
+     "qty": "2"
+    }
+   ],
+   "lib": null,
+   "rates": {
+    "accessory_per_conn_end": 0.75,
+    "labor_min_per_piece": 3.5,
+    "labor_min_per_sf": 0.4,
+    "labor_rate_per_hour": 64.5,
+    "material_per_lb": {
+     "aluminum": 1.7,
+     "black_iron": 0.55,
+     "galvanized": 0.62,
+     "stainless": 2.9
+    }
+   },
+   "weights": {
+    "aluminum": {
+     "20": 0.64,
+     "22": 0.5
+    },
+    "black_iron": {
+     "20": 1.7
+    },
+    "galvanized": {
+     "18": 2.156,
+     "20": 1.656,
+     "22": 1.406,
+     "24": 1.156,
+     "26": 0.906
+    },
+    "stainless": {
+     "20": 1.7,
+     "22": 1.45,
+     "24": 1.18
+    }
+   }
+  },
+  "classic": {
+   "est": [
+    null
+   ],
+   "job": {
+    "acc": 0,
+    "dOk": true,
+    "labor": 0,
+    "lb": 0,
+    "lbOk": true,
+    "metal": 0,
+    "mins": 0,
+    "qty": 2,
+    "sf": 0,
+    "total": 0
+   },
+   "libAcc": "",
+   "ratesVerify": false,
+   "rows": [
+    {
+     "cost": "\u2014",
+     "dims": "",
+     "fit": "Not cut",
+     "id": "A-01",
+     "lb": "\u2014",
+     "mat": "24 Galv",
+     "qty": "2",
+     "sf": "\u2014"
+    }
+   ],
+   "tiles": {
+    "estAcc": "$0.00",
+    "estLabor": "$0.00",
+    "estLine": "0.0 sf \u00b7 0.0 lb",
+    "estMetal": "$0.00",
+    "estMin": "0 shop min",
+    "estTotal": "$0.00"
+   },
+   "totCost": "\u2014",
+   "totLb": "\u2014",
+   "totQty": "2",
+   "totSf": "\u2014"
+  }
+ },
+ {
+  "case": {
+   "estimatingBlock": {},
+   "items": [
+    {
+     "auto": null,
+     "dims": "",
+     "fit": "Straight duct",
+     "gauge": "24",
+     "id": "A-01",
+     "mat": "Galvanized",
+     "pieces": [
+      {
+       "H": 54,
+       "X": 96
+      }
+     ],
+     "qty": "2"
+    }
+   ],
+   "lib": null,
+   "rates": {},
+   "weights": {
+    "aluminum": {
+     "20": 0.64,
+     "22": 0.5
+    },
+    "black_iron": {
+     "20": 1.7
+    },
+    "galvanized": {
+     "18": 2.156,
+     "20": 1.656,
+     "22": 1.406,
+     "24": 1.156,
+     "26": 0.906
+    },
+    "stainless": {
+     "20": 1.7,
+     "22": 1.45,
+     "24": 1.18
+    }
+   }
+  },
+  "classic": {
+   "est": [
+    null
+   ],
+   "job": {
+    "acc": 0,
+    "dOk": false,
+    "labor": 0,
+    "lb": 83.232,
+    "lbOk": true,
+    "metal": 0,
+    "mins": 0,
+    "qty": 2,
+    "sf": 0,
+    "total": 0
+   },
+   "libAcc": "",
+   "ratesVerify": false,
+   "rows": [
+    {
+     "cost": "\u2014",
+     "dims": "",
+     "fit": "Straight duct",
+     "id": "A-01",
+     "lb": "83.2",
+     "mat": "24 Galv",
+     "qty": "2",
+     "sf": "72.0"
+    }
+   ],
+   "tiles": {
+    "estAcc": "",
+    "estLabor": "",
+    "estLine": "",
+    "estMetal": "",
+    "estMin": "",
+    "estTotal": ""
+   },
+   "totCost": "\u2014",
+   "totLb": "83.2",
+   "totQty": "2",
+   "totSf": "\u2014"
+  }
+ },
+ {
+  "case": {
+   "estimatingBlock": {
+    "accessory_per_conn_end": 0.75,
+    "labor_min_per_piece": 3.5,
+    "labor_min_per_sf": 0.4,
+    "labor_rate_per_hour": 64.5,
+    "material_per_lb": {
+     "aluminum": 1.7,
+     "black_iron": 0.55,
+     "galvanized": 0.62,
+     "stainless": 2.9
+    }
+   },
+   "items": [],
+   "lib": null,
+   "rates": {
+    "accessory_per_conn_end": 0.75,
+    "labor_min_per_piece": 3.5,
+    "labor_min_per_sf": 0.4,
+    "labor_rate_per_hour": 64.5,
+    "material_per_lb": {
+     "aluminum": 1.7,
+     "black_iron": 0.55,
+     "galvanized": 0.62,
+     "stainless": 2.9
+    }
+   },
+   "weights": {
+    "aluminum": {
+     "20": 0.64,
+     "22": 0.5
+    },
+    "black_iron": {
+     "20": 1.7
+    },
+    "galvanized": {
+     "18": 2.156,
+     "20": 1.656,
+     "22": 1.406,
+     "24": 1.156,
+     "26": 0.906
+    },
+    "stainless": {
+     "20": 1.7,
+     "22": 1.45,
+     "24": 1.18
+    }
+   }
+  },
+  "classic": {
+   "est": [],
+   "job": {
+    "acc": 0,
+    "dOk": true,
+    "labor": 0,
+    "lb": 0,
+    "lbOk": true,
+    "metal": 0,
+    "mins": 0,
+    "qty": 0,
+    "sf": 0,
+    "total": 0
+   },
+   "libAcc": "",
+   "ratesVerify": false,
+   "rows": [],
+   "tiles": {
+    "estAcc": "$0.00",
+    "estLabor": "$0.00",
+    "estLine": "0.0 sf \u00b7 0.0 lb",
+    "estMetal": "$0.00",
+    "estMin": "0 shop min",
+    "estTotal": "$0.00"
+   },
+   "totCost": "\u2014",
+   "totLb": "\u2014",
+   "totQty": "0",
+   "totSf": "\u2014"
+  }
+ },
+ {
+  "case": {
+   "estimatingBlock": {
+    "accessory_per_conn_end": 0,
+    "labor_min_per_piece": 1,
+    "labor_min_per_sf": 0,
+    "labor_rate_per_hour": 60,
+    "material_per_lb": {
+     "galvanized": 0.0125
+    }
+   },
+   "items": [
+    {
+     "auto": null,
+     "dims": "",
+     "fit": "Straight duct",
+     "gauge": "24",
+     "id": "A-01",
+     "mat": "Galvanized",
+     "pieces": [
+      {
+       "H": 12,
+       "X": 12
+      }
+     ],
+     "qty": "1"
+    },
+    {
+     "auto": null,
+     "dims": "",
+     "fit": "Straight duct",
+     "gauge": "24",
+     "id": "A-02",
+     "mat": "Galvanized",
+     "pieces": [
+      {
+       "H": 60,
+       "X": 100
+      }
+     ],
+     "qty": "40"
+    }
+   ],
+   "lib": null,
+   "rates": {
+    "accessory_per_conn_end": 0,
+    "labor_min_per_piece": 1,
+    "labor_min_per_sf": 0,
+    "labor_rate_per_hour": 60,
+    "material_per_lb": {
+     "galvanized": 0.0125
+    }
+   },
+   "weights": {
+    "aluminum": {
+     "20": 0.64,
+     "22": 0.5
+    },
+    "black_iron": {
+     "20": 1.7
+    },
+    "galvanized": {
+     "18": 2.156,
+     "20": 1.656,
+     "22": 1.406,
+     "24": 1.156,
+     "26": 0.906
+    },
+    "stainless": {
+     "20": 1.7,
+     "22": 1.45,
+     "24": 1.18
+    }
+   }
+  },
+  "classic": {
+   "est": [
+    {
+     "acc": 0,
+     "labor": 1,
+     "lb": 1.156,
+     "metal": 0.01445,
+     "mins": 1,
+     "sf": 1,
+     "total": 1.01445
+    },
+    {
+     "acc": 0,
+     "labor": 40,
+     "lb": 1926.6666666666663,
+     "metal": 24.08333333333333,
+     "mins": 40,
+     "sf": 1666.6666666666665,
+     "total": 64.08333333333333
+    }
+   ],
+   "job": {
+    "acc": 0,
+    "dOk": true,
+    "labor": 41,
+    "lb": 1927.8226666666662,
+    "lbOk": true,
+    "metal": 24.09778333333333,
+    "mins": 41,
+    "qty": 41,
+    "sf": 1667.6666666666665,
+    "total": 65.09778333333333
+   },
+   "libAcc": "",
+   "ratesVerify": false,
+   "rows": [
+    {
+     "cost": "$1",
+     "dims": "",
+     "fit": "Straight duct",
+     "id": "A-01",
+     "lb": "1.2",
+     "mat": "24 Galv",
+     "qty": "1",
+     "sf": "1.0"
+    },
+    {
+     "cost": "$64",
+     "dims": "",
+     "fit": "Straight duct",
+     "id": "A-02",
+     "lb": "1926.7",
+     "mat": "24 Galv",
+     "qty": "40",
+     "sf": "1666.7"
+    }
+   ],
+   "tiles": {
+    "estAcc": "$0.00",
+    "estLabor": "$41.00",
+    "estLine": "1667.7 sf \u00b7 1927.8 lb",
+    "estMetal": "$24.10",
+    "estMin": "41 shop min",
+    "estTotal": "$65.10"
+   },
+   "totCost": "$65",
+   "totLb": "1927.8",
+   "totQty": "41",
+   "totSf": "1667.7"
+  }
+ }
+]

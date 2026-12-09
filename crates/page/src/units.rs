@@ -12,7 +12,11 @@ pub fn js_parse_float(s: &str) -> Option<f64> {
         i += 1;
     }
     if t[i..].starts_with("Infinity") {
-        return Some(if t.starts_with('-') { f64::NEG_INFINITY } else { f64::INFINITY });
+        return Some(if t.starts_with('-') {
+            f64::NEG_INFINITY
+        } else {
+            f64::INFINITY
+        });
     }
     let digits = |i: &mut usize| {
         let s = *i;
@@ -111,7 +115,11 @@ pub fn frac(v: f64) -> String {
         r /= 2;
         d /= 2;
     }
-    if w != 0 { format!("{w}-{r}/{d}\"") } else { format!("{r}/{d}\"") }
+    if w != 0 {
+        format!("{w}-{r}/{d}\"")
+    } else {
+        format!("{r}/{d}\"")
+    }
 }
 
 /// A length in feet and inches the way the shop reads a coil (the classic `feetIn`):
@@ -160,9 +168,14 @@ pub fn parse_ft_in(s: &str) -> f64 {
     if s.is_empty() {
         return 0.0;
     }
-    let num_end = s.find(|c: char| !(c.is_ascii_digit() || c == '.')).unwrap_or(s.len());
+    let num_end = s
+        .find(|c: char| !(c.is_ascii_digit() || c == '.'))
+        .unwrap_or(s.len());
     let (num, rest) = s.split_at(num_end);
-    let valid_num = !num.is_empty() && num.chars().next().is_some_and(|c| c.is_ascii_digit()) && num.matches('.').count() <= 1 && !num.ends_with('.');
+    let valid_num = !num.is_empty()
+        && num.chars().next().is_some_and(|c| c.is_ascii_digit())
+        && num.matches('.').count() <= 1
+        && !num.ends_with('.');
     if valid_num {
         let r = rest.trim_start();
         let lower = r.to_ascii_lowercase();

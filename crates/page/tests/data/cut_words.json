@@ -1,0 +1,52 @@
+{
+ "geometry_coil": [
+  [
+   "GC-1-001.cnc",
+   "11 parts \u00b7 108-1/2\" \u00b7 93% util",
+   "24 ga GALVANIZED \u00b7 F250 \u00b7 12 pierces \u00b7 ~3.8 min",
+   "24 ga GALVANIZED \u00b7 feed 250 in/min \u00b7 12 pierces \u00b7 ~3.8 min of torch time"
+  ],
+  [
+   "GC-1-002.cnc",
+   "3 parts \u00b7 16-1/4\" \u00b7 77% util",
+   "24 ga GALVANIZED \u00b7 F250 \u00b7 4 pierces \u00b7 ~1.1 min",
+   "24 ga GALVANIZED \u00b7 feed 250 in/min \u00b7 4 pierces \u00b7 ~1.1 min of torch time"
+  ]
+ ],
+ "geometry_line": [
+  [
+   "GL-1-001.cnc",
+   "2 parts \u00b7 51-1/2\" \u00b7 72% util",
+   "24 ga GALVANIZED \u00b7 F250 \u00b7 3 pierces \u00b7 ~1.1 min",
+   "24 ga GALVANIZED \u00b7 feed 250 in/min \u00b7 3 pierces \u00b7 ~1.1 min of torch time"
+  ],
+  [
+   "GL-1-002.cnc",
+   "6 parts \u00b7 107-7/8\" \u00b7 85% util",
+   "24 ga GALVANIZED \u00b7 F250 \u00b7 7 pierces \u00b7 ~3.1 min",
+   "24 ga GALVANIZED \u00b7 feed 250 in/min \u00b7 7 pierces \u00b7 ~3.1 min of torch time"
+  ]
+ ],
+ "geometry_machine": [
+  [
+   "GM-1-001-24GA.tap",
+   "6 parts \u00b7 51-1/2\" \u00b7 43% util",
+   "24 ga GALVANIZED \u00b7 F140 \u00b7 7 pierces \u00b7 ~3.3 min",
+   "24 ga GALVANIZED \u00b7 feed 140 in/min \u00b7 7 pierces \u00b7 ~3.3 min of torch time \u00b7 Plasma table B (sheets)"
+  ],
+  [
+   "GM-1-002-22GA.tap",
+   "1 parts \u00b7 16-1/2\" \u00b7 7% util",
+   "22 ga GALVANIZED \u00b7 F120 \u00b7 2 pierces \u00b7 ~1.0 min",
+   "22 ga GALVANIZED \u00b7 feed 120 in/min \u00b7 2 pierces \u00b7 ~1.0 min of torch time \u00b7 Plasma table B (sheets)"
+  ]
+ ],
+ "geometry_sheetline": [
+  [
+   "GS-1-001.tap",
+   "3 parts \u00b7 51-5/16\" \u00b7 67% util",
+   "24 ga GALVANIZED \u00b7 F140 \u00b7 4 pierces \u00b7 ~2.4 min",
+   "24 ga GALVANIZED \u00b7 feed 140 in/min \u00b7 4 pierces \u00b7 ~2.4 min of torch time \u00b7 Plasma table B (sheets)"
+  ]
+ ]
+}

@@ -1,0 +1,629 @@
+{
+ "spec": {
+  "data": {
+   "ends": {
+    "slip": {
+     "label": "Slip",
+     "allow": 0.5
+    },
+    "flange": {
+     "label": "Flange",
+     "allow": 1.25
+    },
+    "bare": {
+     "allow": 1
+    }
+   },
+   "seams": {
+    "lock": {
+     "label": "Lock",
+     "allow_a": 0.875,
+     "allow_b": 0.3125
+    },
+    "snap": {
+     "label": "Snap",
+     "allow_a": 1,
+     "allow_b": 0.5
+    }
+   },
+   "specs": {
+    "_default": "spec_a",
+    "spec_a": {
+     "label": "Spec A",
+     "pressure": 1
+    },
+    "spec_b": {
+     "label": "Spec B",
+     "pressure": -0.5
+    },
+    "spec_c": {
+     "pressure": 2
+    },
+    "spec_d": {
+     "label": "Spec D",
+     "pressure": -2
+    },
+    "spec_e": {
+     "label": "Spec E",
+     "pressure": 1
+    },
+    "spec_f": {
+     "label": "Spec F",
+     "pressure": -1
+    }
+   }
+  },
+  "picks": [
+   "Auto \u2014 by pressure class",
+   "None \u2014 the shop\u2019s default spec"
+  ],
+  "lines": [
+   {
+    "item": {
+     "gauge": "24",
+     "lock": "Pittsburgh",
+     "connIn": "Slip & Drive",
+     "connOut": "Slip & Drive",
+     "construction": "Two L pieces"
+    },
+    "auto": {
+     "spec": {
+      "label": "Spec A",
+      "why": "the set up for 1\" wg"
+     },
+     "fields": {
+      "gauge": {
+       "value": 24,
+       "source": "spec",
+       "why": "rect table, 30 over"
+      },
+      "seam": {
+       "value": "lock",
+       "source": "spec",
+       "why": "the spec's seam"
+      },
+      "end_a": {
+       "value": "slip",
+       "source": "spec",
+       "why": "joint"
+      },
+      "end_b": {
+       "value": "bare",
+       "source": "fitting",
+       "why": "no label"
+      },
+      "construction": {
+       "value": null,
+       "source": "fitting",
+       "why": "no rule"
+      },
+      "material": {
+       "value": "galvanized",
+       "source": "item",
+       "why": "typed"
+      },
+      "odd_key": {
+       "value": 2.5,
+       "source": "x",
+       "why": "y"
+      },
+      "end_b2": {
+       "value": "",
+       "source": "x",
+       "why": "empty"
+      }
+     },
+     "reinforcing_words": [
+      "G angle at 48",
+      "tie rod at 60"
+     ]
+    }
+   },
+   {
+    "item": {
+     "gauge": "Auto",
+     "lock": "Pittsburgh",
+     "connIn": "Slip & Drive",
+     "connOut": "Slip & Drive",
+     "construction": "Two L pieces"
+    },
+    "auto": {
+     "spec": {
+      "label": "Spec A",
+      "why": "the set up for 1\" wg"
+     },
+     "fields": {
+      "gauge": {
+       "value": 24,
+       "source": "spec",
+       "why": "rect table, 30 over"
+      },
+      "seam": {
+       "value": "lock",
+       "source": "spec",
+       "why": "the spec's seam"
+      },
+      "end_a": {
+       "value": "slip",
+       "source": "spec",
+       "why": "joint"
+      },
+      "end_b": {
+       "value": "bare",
+       "source": "fitting",
+       "why": "no label"
+      },
+      "construction": {
+       "value": null,
+       "source": "fitting",
+       "why": "no rule"
+      },
+      "material": {
+       "value": "galvanized",
+       "source": "item",
+       "why": "typed"
+      },
+      "odd_key": {
+       "value": 2.5,
+       "source": "x",
+       "why": "y"
+      },
+      "end_b2": {
+       "value": "",
+       "source": "x",
+       "why": "empty"
+      }
+     },
+     "reinforcing_words": [
+      "G angle at 48",
+      "tie rod at 60"
+     ]
+    }
+   },
+   {
+    "item": {
+     "gauge": "Auto",
+     "lock": "Pittsburgh",
+     "connIn": "Slip & Drive",
+     "connOut": "Slip & Drive",
+     "construction": "Two L pieces"
+    },
+    "auto": {
+     "spec": {
+      "label": "Spec A",
+      "why": "the set up for 1\" wg"
+     },
+     "fields": {
+      "gauge": {
+       "value": 24,
+       "source": "spec",
+       "why": "rect table, 30 over"
+      },
+      "seam": {
+       "value": "lock",
+       "source": "spec",
+       "why": "the spec's seam"
+      },
+      "end_a": {
+       "value": "slip",
+       "source": "spec",
+       "why": "joint"
+      },
+      "end_b": {
+       "value": "bare",
+       "source": "fitting",
+       "why": "no label"
+      },
+      "construction": {
+       "value": null,
+       "source": "fitting",
+       "why": "no rule"
+      },
+      "material": {
+       "value": "galvanized",
+       "source": "item",
+       "why": "typed"
+      },
+      "odd_key": {
+       "value": 2.5,
+       "source": "x",
+       "why": "y"
+      },
+      "end_b2": {
+       "value": "",
+       "source": "x",
+       "why": "empty"
+      }
+     },
+     "reinforcing_words": [
+      "G angle at 48",
+      "tie rod at 60"
+     ]
+    },
+    "err": "ignored when there is an answer"
+   },
+   {
+    "item": {
+     "gauge": "24",
+     "lock": "Auto (spec)",
+     "connIn": "Slip & Drive",
+     "connOut": "Slip & Drive",
+     "construction": "Two L pieces"
+    },
+    "auto": null
+   },
+   {
+    "item": {
+     "gauge": "24",
+     "lock": "Auto (spec)",
+     "connIn": "Slip & Drive",
+     "connOut": "Slip & Drive",
+     "construction": "Two L pieces"
+    }
+   },
+   {
+    "item": {
+     "gauge": "24",
+     "lock": "Auto (spec)",
+     "connIn": "Slip & Drive",
+     "connOut": "Slip & Drive",
+     "construction": "Two L pieces"
+    },
+    "err": "a joint too long for the coil"
+   },
+   {
+    "item": {
+     "gauge": "24",
+     "lock": "Pittsburgh",
+     "connIn": "Auto (spec)",
+     "connOut": "Slip & Drive",
+     "construction": "Two L pieces"
+    },
+    "pending": true
+   },
+   {
+    "item": {
+     "gauge": "24",
+     "lock": "Pittsburgh",
+     "connIn": "Slip & Drive",
+     "connOut": "Auto (spec)",
+     "construction": "Two L pieces"
+    },
+    "auto": {
+     "fields": {}
+    }
+   },
+   {
+    "item": {
+     "gauge": "24",
+     "lock": "Pittsburgh",
+     "connIn": "Slip & Drive",
+     "connOut": "Slip & Drive",
+     "construction": "Auto (spec)"
+    },
+    "auto": {
+     "spec": {
+      "label": "Z",
+      "why": "w"
+     }
+    }
+   },
+   {
+    "item": {
+     "gauge": "24",
+     "lock": "Pittsburgh",
+     "connIn": "Slip & Drive",
+     "connOut": "Slip & Drive",
+     "construction": "Two L pieces",
+     "spec": "spec_a"
+    },
+    "auto": {
+     "spec": {
+      "label": "Spec A",
+      "why": "the set up for 1\" wg"
+     },
+     "fields": {
+      "gauge": {
+       "value": 24,
+       "source": "spec",
+       "why": "rect table, 30 over"
+      },
+      "seam": {
+       "value": "lock",
+       "source": "spec",
+       "why": "the spec's seam"
+      },
+      "end_a": {
+       "value": "slip",
+       "source": "spec",
+       "why": "joint"
+      },
+      "end_b": {
+       "value": "bare",
+       "source": "fitting",
+       "why": "no label"
+      },
+      "construction": {
+       "value": null,
+       "source": "fitting",
+       "why": "no rule"
+      },
+      "material": {
+       "value": "galvanized",
+       "source": "item",
+       "why": "typed"
+      },
+      "odd_key": {
+       "value": 2.5,
+       "source": "x",
+       "why": "y"
+      },
+      "end_b2": {
+       "value": "",
+       "source": "x",
+       "why": "empty"
+      }
+     },
+     "reinforcing_words": [
+      "G angle at 48",
+      "tie rod at 60"
+     ]
+    }
+   },
+   {
+    "item": {
+     "gauge": "24",
+     "lock": "Pittsburgh",
+     "connIn": "Slip & Drive",
+     "connOut": "Slip & Drive",
+     "construction": "Two L pieces",
+     "spec": "spec_b"
+    },
+    "auto": null,
+    "err": "x"
+   }
+  ]
+ },
+ "classic": {
+  "picks": [
+   [
+    {
+     "v": "",
+     "t": "Auto \u2014 by pressure class"
+    },
+    {
+     "v": "spec_b",
+     "t": "Spec B"
+    },
+    {
+     "v": "spec_a",
+     "t": "Spec A"
+    },
+    {
+     "v": "spec_e",
+     "t": "Spec E"
+    },
+    {
+     "v": "spec_f",
+     "t": "Spec F"
+    },
+    {
+     "v": "spec_c",
+     "t": "spec_c"
+    },
+    {
+     "v": "spec_d",
+     "t": "Spec D"
+    }
+   ],
+   [
+    {
+     "v": "",
+     "t": "None \u2014 the shop\u2019s default spec"
+    },
+    {
+     "v": "spec_b",
+     "t": "Spec B"
+    },
+    {
+     "v": "spec_a",
+     "t": "Spec A"
+    },
+    {
+     "v": "spec_e",
+     "t": "Spec E"
+    },
+    {
+     "v": "spec_f",
+     "t": "Spec F"
+    },
+    {
+     "v": "spec_c",
+     "t": "spec_c"
+    },
+    {
+     "v": "spec_d",
+     "t": "Spec D"
+    }
+   ]
+  ],
+  "lines": [
+   [],
+   [
+    {
+     "t": "Spec: Spec A \u2014 the set up for 1\" wg",
+     "warn": false
+    },
+    {
+     "t": "Gauge \u2192 24 ga (spec): rect table, 30 over",
+     "warn": false
+    },
+    {
+     "t": "Seam \u2192 Lock (spec): the spec's seam",
+     "warn": false
+    },
+    {
+     "t": "Side A \u2192 Slip (spec): joint",
+     "warn": false
+    },
+    {
+     "t": "Side B \u2192 bare (fitting): no label",
+     "warn": false
+    },
+    {
+     "t": "Construction \u2192 the fitting\u2019s own default (fitting): no rule",
+     "warn": false
+    },
+    {
+     "t": "Material \u2192 galvanized (item): typed",
+     "warn": false
+    },
+    {
+     "t": "odd_key \u2192 2.5 (x): y",
+     "warn": false
+    },
+    {
+     "t": "end_b2 \u2192  (x): empty",
+     "warn": false
+    },
+    {
+     "t": "Reinforcing: G angle at 48",
+     "warn": false
+    },
+    {
+     "t": "Reinforcing: tie rod at 60",
+     "warn": false
+    }
+   ],
+   [
+    {
+     "t": "Spec: Spec A \u2014 the set up for 1\" wg",
+     "warn": false
+    },
+    {
+     "t": "Gauge \u2192 24 ga (spec): rect table, 30 over",
+     "warn": false
+    },
+    {
+     "t": "Seam \u2192 Lock (spec): the spec's seam",
+     "warn": false
+    },
+    {
+     "t": "Side A \u2192 Slip (spec): joint",
+     "warn": false
+    },
+    {
+     "t": "Side B \u2192 bare (fitting): no label",
+     "warn": false
+    },
+    {
+     "t": "Construction \u2192 the fitting\u2019s own default (fitting): no rule",
+     "warn": false
+    },
+    {
+     "t": "Material \u2192 galvanized (item): typed",
+     "warn": false
+    },
+    {
+     "t": "odd_key \u2192 2.5 (x): y",
+     "warn": false
+    },
+    {
+     "t": "end_b2 \u2192  (x): empty",
+     "warn": false
+    },
+    {
+     "t": "Reinforcing: G angle at 48",
+     "warn": false
+    },
+    {
+     "t": "Reinforcing: tie rod at 60",
+     "warn": false
+    }
+   ],
+   [
+    {
+     "t": "Auto: asking the engine\u2026",
+     "warn": false
+    }
+   ],
+   [
+    {
+     "t": "Auto: asking the engine\u2026",
+     "warn": false
+    }
+   ],
+   [
+    {
+     "t": "Auto could not be resolved: a joint too long for the coil",
+     "warn": true
+    }
+   ],
+   [
+    {
+     "t": "Auto: asking the engine\u2026",
+     "warn": false
+    }
+   ],
+   [],
+   [
+    {
+     "t": "Spec: Z \u2014 w",
+     "warn": false
+    }
+   ],
+   [
+    {
+     "t": "Spec: Spec A \u2014 the set up for 1\" wg",
+     "warn": false
+    },
+    {
+     "t": "Gauge \u2192 24 ga (spec): rect table, 30 over",
+     "warn": false
+    },
+    {
+     "t": "Seam \u2192 Lock (spec): the spec's seam",
+     "warn": false
+    },
+    {
+     "t": "Side A \u2192 Slip (spec): joint",
+     "warn": false
+    },
+    {
+     "t": "Side B \u2192 bare (fitting): no label",
+     "warn": false
+    },
+    {
+     "t": "Construction \u2192 the fitting\u2019s own default (fitting): no rule",
+     "warn": false
+    },
+    {
+     "t": "Material \u2192 galvanized (item): typed",
+     "warn": false
+    },
+    {
+     "t": "odd_key \u2192 2.5 (x): y",
+     "warn": false
+    },
+    {
+     "t": "end_b2 \u2192  (x): empty",
+     "warn": false
+    },
+    {
+     "t": "Reinforcing: G angle at 48",
+     "warn": false
+    },
+    {
+     "t": "Reinforcing: tie rod at 60",
+     "warn": false
+    }
+   ],
+   [
+    {
+     "t": "Auto could not be resolved: x",
+     "warn": true
+    }
+   ]
+  ]
+ }
+}

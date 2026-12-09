@@ -16,20 +16,36 @@ fn out_dir(tag: &str) -> PathBuf {
 }
 
 fn harness(tag: &str) -> Harness<'static, Page> {
-    let page = Page::new(PageSetup { standards: Standards::neutral(), out_root: out_dir(tag), templates: None });
-    let mut h = Harness::builder().with_size(egui::vec2(1500.0, 1000.0)).build_ui_state(|ui, p: &mut Page| p.ui(ui), page);
+    let page = Page::new(PageSetup {
+        standards: Standards::neutral(),
+        out_root: out_dir(tag),
+        templates: None,
+        jobs_dir: out_dir(&format!("{tag}-jobs")),
+    });
+    let mut h = Harness::builder()
+        .with_size(egui::vec2(1500.0, 1000.0))
+        .build_ui_state(|ui, p: &mut Page| p.ui(ui), page);
     h.run_steps(3);
     h
 }
 
 fn is_control(r: Role) -> bool {
-    !matches!(r, Role::Label | Role::GenericContainer | Role::Unknown | Role::Window)
+    !matches!(
+        r,
+        Role::Label | Role::GenericContainer | Role::Unknown | Role::Window
+    )
 }
 
 /// Clicks the control (not a text label) named `label`.
 fn click(h: &mut Harness<'static, Page>, label: &str) {
     let l = label.to_string();
-    h.query_all(By::new().predicate(move |n| is_control(n.role()) && n.label().as_deref() == Some(l.as_str()))).next().unwrap_or_else(|| panic!("no control {label}")).click();
+    h.query_all(
+        By::new()
+            .predicate(move |n| is_control(n.role()) && n.label().as_deref() == Some(l.as_str())),
+    )
+    .next()
+    .unwrap_or_else(|| panic!("no control {label}"))
+    .click();
     h.run_steps(3);
 }
 
@@ -39,18 +55,25 @@ fn shows(h: &Harness<'static, Page>, label: &str) -> bool {
 
 fn shows_containing(h: &Harness<'static, Page>, part: &str) -> bool {
     let p = part.to_string();
-    h.query_all(By::new().predicate(move |n| n.label().is_some_and(|l| l.contains(p.as_str())) || n.value().is_some_and(|v| v.contains(p.as_str())))).next().is_some()
+    h.query_all(By::new().predicate(move |n| {
+        n.label().is_some_and(|l| l.contains(p.as_str()))
+            || n.value().is_some_and(|v| v.contains(p.as_str()))
+    }))
+    .next()
+    .is_some()
 }
 
 /// Replaces the text of the field named `label`.
 fn set_text(h: &mut Harness<'static, Page>, label: &str, text: &str) {
     let l = label.to_string();
-    h.get_by(move |n| n.role() == Role::TextInput && n.label().as_deref() == Some(l.as_str())).focus();
+    h.get_by(move |n| n.role() == Role::TextInput && n.label().as_deref() == Some(l.as_str()))
+        .focus();
     h.run_steps(2);
     h.key_press_modifiers(Modifiers::COMMAND, Key::A);
     h.run_steps(1);
     let l = label.to_string();
-    h.get_by(move |n| n.role() == Role::TextInput && n.label().as_deref() == Some(l.as_str())).type_text(text);
+    h.get_by(move |n| n.role() == Role::TextInput && n.label().as_deref() == Some(l.as_str()))
+        .type_text(text);
     h.run_steps(3);
 }
 
@@ -58,10 +81,22 @@ fn set_text(h: &mut Harness<'static, Page>, label: &str, text: &str) {
 /// row share the name, as on the classic page) and picks `option`.
 fn pick(h: &mut Harness<'static, Page>, label: &str, option: &str) {
     let l = label.to_string();
-    h.query_all(By::new().predicate(move |n| n.role() == Role::ComboBox && n.label().as_deref() == Some(l.as_str()))).next().unwrap_or_else(|| panic!("no drop-down {label}")).click();
+    h.query_all(By::new().predicate(move |n| {
+        n.role() == Role::ComboBox && n.label().as_deref() == Some(l.as_str())
+    }))
+    .next()
+    .unwrap_or_else(|| panic!("no drop-down {label}"))
+    .click();
     h.run_steps(3);
     let o = option.to_string();
-    h.query_all(By::new().predicate(move |n| is_control(n.role()) && n.role() != Role::ComboBox && n.label().as_deref() == Some(o.as_str()))).last().unwrap_or_else(|| panic!("no option {option}")).click();
+    h.query_all(By::new().predicate(move |n| {
+        is_control(n.role())
+            && n.role() != Role::ComboBox
+            && n.label().as_deref() == Some(o.as_str())
+    }))
+    .last()
+    .unwrap_or_else(|| panic!("no option {option}"))
+    .click();
     h.run_steps(3);
 }
 
@@ -74,7 +109,11 @@ fn pick_tile(h: &mut Harness<'static, Page>, name: &str) {
 }
 
 fn sel_field(h: &Harness<'static, Page>, k: &str) -> String {
-    h.state().t.selected().map(|i| i.get(k).to_string()).unwrap_or_default()
+    h.state()
+        .t
+        .selected()
+        .map(|i| i.get(k).to_string())
+        .unwrap_or_default()
 }
 
 #[test]
@@ -82,7 +121,10 @@ fn the_header_names_the_job_counts_it_and_generates_it() {
     let mut h = harness("head");
     set_text(&mut h, "PROJ", "Made-up tower");
     set_text(&mut h, "JOB #", "7007");
-    assert_eq!((h.state().t.proj.as_str(), h.state().t.job_number.as_str()), ("Made-up tower", "7007"));
+    assert_eq!(
+        (h.state().t.proj.as_str(), h.state().t.job_number.as_str()),
+        ("Made-up tower", "7007")
+    );
     assert!(shows(&h, "1 ITEM"));
     let pieces = h.state().t.pieces.unwrap();
     assert!(shows(&h, &format!("{pieces} PIECES")));
@@ -99,11 +141,21 @@ fn the_header_names_the_job_counts_it_and_generates_it() {
 fn every_tab_opens_and_the_ones_not_built_say_so() {
     let mut h = harness("tabs");
     let nest = format!("NEST ({})", h.state().t.sheets.unwrap_or(0));
-    for (label, tab) in [(nest.as_str(), Tab::Nest), ("CUT PROGRAMS", Tab::Cut), ("ESTIMATE", Tab::Estimate), ("SHOP STANDARDS", Tab::Standards), ("JOB FILES", Tab::Files), ("TAKEOFF", Tab::Takeoff)] {
+    for (label, tab) in [
+        (nest.as_str(), Tab::Nest),
+        ("CUT PROGRAMS", Tab::Cut),
+        ("ESTIMATE", Tab::Estimate),
+        ("SHOP STANDARDS", Tab::Standards),
+        ("JOB FILES", Tab::Files),
+        ("TAKEOFF", Tab::Takeoff),
+    ] {
         click(&mut h, label);
         assert_eq!(h.state().tab, tab, "{label}");
-        if !matches!(tab, Tab::Takeoff | Tab::Files) {
-            assert!(shows_containing(&h, "not built in the Rust page yet"), "{label}");
+        if !matches!(tab, Tab::Takeoff | Tab::Files | Tab::Cut | Tab::Nest | Tab::Estimate | Tab::Standards) {
+            assert!(
+                shows_containing(&h, "not built in the Rust page yet"),
+                "{label}"
+            );
         }
     }
     click(&mut h, "JOB FILES");
@@ -118,9 +170,15 @@ fn a_job_number_that_is_no_folder_name_writes_nothing_and_says_why() {
     let mut h = harness("badjob");
     set_text(&mut h, "JOB #", "12/4");
     click(&mut h, "GENERATE JOB");
-    assert!(shows(&h, "NOTHING WAS WRITTEN \u{2014} job number must be alphanumeric"));
+    assert!(shows(
+        &h,
+        "NOTHING WAS WRITTEN \u{2014} job number must be alphanumeric"
+    ));
     click(&mut h, "RETRY");
-    assert!(shows(&h, "NOTHING WAS WRITTEN \u{2014} job number must be alphanumeric"));
+    assert!(shows(
+        &h,
+        "NOTHING WAS WRITTEN \u{2014} job number must be alphanumeric"
+    ));
     click(&mut h, "Dismiss");
     assert!(!shows_containing(&h, "NOTHING WAS WRITTEN"));
 }
@@ -133,11 +191,20 @@ fn add_picks_a_fitting_and_rows_copy_select_and_delete() {
     assert_eq!(h.state().t.sel.as_deref(), Some("A-02"));
     assert!(shows(&h, "Added A-02 \u{2014} choose its fitting"));
     set_text(&mut h, "Find a fitting in the picker", "round d");
-    assert!(!shows(&h, "Transition"), "the search leaves the other tiles out");
+    assert!(
+        !shows(&h, "Transition"),
+        "the search leaves the other tiles out"
+    );
     let n = h.query_all_by_label("Round duct").count();
     assert!(n >= 1);
     let l = "Round duct".to_string();
-    h.query_all(By::new().predicate(move |x| is_control(x.role()) && x.label().as_deref() == Some(l.as_str()))).last().unwrap().click();
+    h.query_all(
+        By::new()
+            .predicate(move |x| is_control(x.role()) && x.label().as_deref() == Some(l.as_str())),
+    )
+    .last()
+    .unwrap()
+    .click();
     h.run_steps(3);
     assert!(!shows(&h, "CHOOSE A FITTING"));
     assert_eq!(sel_field(&h, "fit"), "Round duct");
@@ -178,18 +245,30 @@ fn the_keys_copy_undo_walk_and_delete() {
     assert_eq!(h.state().t.sel.as_deref(), Some("A-01"));
     h.key_press(Key::Delete);
     h.run_steps(3);
-    assert_eq!(h.state().t.items.iter().map(|i| i.id.as_str()).collect::<Vec<_>>(), ["A-02"]);
+    assert_eq!(
+        h.state()
+            .t
+            .items
+            .iter()
+            .map(|i| i.id.as_str())
+            .collect::<Vec<_>>(),
+        ["A-02"]
+    );
     assert_eq!(h.state().t.sel.as_deref(), Some("A-02"));
 }
 
 #[test]
 fn enter_moves_to_the_next_field() {
     let mut h = harness("enter");
-    h.get_by(|n| n.role() == Role::TextInput && n.label().as_deref() == Some("Width")).focus();
+    h.get_by(|n| n.role() == Role::TextInput && n.label().as_deref() == Some("Width"))
+        .focus();
     h.run_steps(2);
     h.key_press(Key::Enter);
     h.run_steps(3);
-    assert!(h.get_by(|n| n.role() == Role::TextInput && n.label().as_deref() == Some("Depth")).is_focused());
+    assert!(
+        h.get_by(|n| n.role() == Role::TextInput && n.label().as_deref() == Some("Depth"))
+            .is_focused()
+    );
 }
 
 #[test]
@@ -217,10 +296,30 @@ fn every_property_field_sets_the_selected_item() {
         ("Gauge", "gauge", "22 ga", "22"),
         ("Material", "mat", "Stainless", "Stainless"),
         ("Side B conn.", "connOut", "TDC", "TDC"),
-        ("Drive on", "driveOn", "Width \u{2014} 24\" sides", "Width sides"),
-        ("Lock", "lock", "Button punch snaplock", "Button punch snaplock"),
-        ("Cut on", "cutOn", "Coil line (shear to length)", "coil_line"),
-        ("Construction", "construction", "One-piece wrap", "One-piece wrap"),
+        (
+            "Drive on",
+            "driveOn",
+            "Width \u{2014} 24\" sides",
+            "Width sides",
+        ),
+        (
+            "Lock",
+            "lock",
+            "Button punch snaplock",
+            "Button punch snaplock",
+        ),
+        (
+            "Cut on",
+            "cutOn",
+            "Coil line (shear to length)",
+            "coil_line",
+        ),
+        (
+            "Construction",
+            "construction",
+            "One-piece wrap",
+            "One-piece wrap",
+        ),
         ("Pressure class", "pressure", "4\" wg", "4\" wg"),
         ("Liner", "liner", "1\" Liner", "1\" Liner"),
     ] {
@@ -237,7 +336,14 @@ fn every_property_field_sets_the_selected_item() {
     click(&mut h, "not cut - on the bought-out list");
     assert_eq!(sel_field(&h, "buyout"), "1");
     let a = almostcam_page::item::api_item(h.state().t.selected().unwrap());
-    assert_eq!((a["width"].as_f64(), a["depth"].as_f64(), a["end_a_flange"].as_f64()), (Some(24.0), Some(14.5), Some(1.5)));
+    assert_eq!(
+        (
+            a["width"].as_f64(),
+            a["depth"].as_f64(),
+            a["end_a_flange"].as_f64()
+        ),
+        (Some(24.0), Some(14.5), Some(1.5))
+    );
     assert_eq!(a["buyout"], serde_json::json!(true));
 }
 
@@ -245,7 +351,14 @@ fn every_property_field_sets_the_selected_item() {
 fn presets_apply_and_save_under_a_name() {
     let mut h = harness("preset");
     pick(&mut h, "PRESET", "22ga TDC Pittsburgh");
-    assert_eq!((sel_field(&h, "gauge"), sel_field(&h, "connIn"), sel_field(&h, "pressure")), ("22".into(), "TDC".into(), "3\" wg".into()));
+    assert_eq!(
+        (
+            sel_field(&h, "gauge"),
+            sel_field(&h, "connIn"),
+            sel_field(&h, "pressure")
+        ),
+        ("22".into(), "TDC".into(), "3\" wg".into())
+    );
     click(&mut h, "SAVE AS\u{2026}");
     assert!(shows(&h, "SAVE THIS SPECIFICATION"));
     set_text(&mut h, "NAME", "Made-up spec");
@@ -262,7 +375,12 @@ fn a_transition_offers_its_wrap_and_lips() {
     let mut h = harness("trans");
     click(&mut h, "Transition");
     assert_eq!(sel_field(&h, "fit"), "Transition");
-    for (label, key, v) in [("Side B width", "w2", "10"), ("Side B depth", "d2", "8"), ("Offset X", "offx", "1"), ("Offset Y", "offy", "2")] {
+    for (label, key, v) in [
+        ("Side B width", "w2", "10"),
+        ("Side B depth", "d2", "8"),
+        ("Offset X", "offx", "1"),
+        ("Offset Y", "offy", "2"),
+    ] {
         set_text(&mut h, label, v);
         assert_eq!(sel_field(&h, key), v, "{label}");
     }
@@ -273,7 +391,10 @@ fn a_transition_offers_its_wrap_and_lips() {
     pick(&mut h, "Lip, end (dir)", "Down");
     let a = almostcam_page::item::api_item(h.state().t.selected().unwrap());
     assert_eq!(a["piece_construction"], serde_json::json!("wrap_breaks"));
-    assert_eq!(a["wrap_lip_lead"], serde_json::json!({"depth": 0.5, "direction": "down"}));
+    assert_eq!(
+        a["wrap_lip_lead"],
+        serde_json::json!({"depth": 0.5, "direction": "down"})
+    );
     assert!(shows_containing(&h, "Transition: wrap w/ breaks"));
 }
 
@@ -287,16 +408,30 @@ fn an_eccentric_square_to_round_places_its_round() {
     pick(&mut h, "Along depth", "Flat front");
     pick(&mut h, "Seam on", "Width sides");
     let it = h.state().t.selected().unwrap().clone();
-    assert_eq!((it.get("offx"), it.get("offy"), it.get("seamOn")), ("6", "-1", "width"));
-    assert!(shows_containing(&h, "First article: the standard construction splits the depth sides."));
-    assert!(shows_containing(&h, "Round centre works out 6\" along W / 1\" along D"));
+    assert_eq!(
+        (it.get("offx"), it.get("offy"), it.get("seamOn")),
+        ("6", "-1", "width")
+    );
+    assert!(shows_containing(
+        &h,
+        "First article: the standard construction splits the depth sides."
+    ));
+    assert!(shows_containing(
+        &h,
+        "Round centre works out 6\" along W / 1\" along D"
+    ));
 }
 
 #[test]
 fn every_fitting_field_of_the_round_tiles_is_typed() {
     let mut h = harness("round");
     pick_tile(&mut h, "Gored elbow 90\u{b0}");
-    for (label, key, v) in [("Duct dia", "dia", "14"), ("Sweep", "angle", "60"), ("Gores", "gores", "4"), ("Throat radius", "throat", "8")] {
+    for (label, key, v) in [
+        ("Duct dia", "dia", "14"),
+        ("Sweep", "angle", "60"),
+        ("Gores", "gores", "4"),
+        ("Throat radius", "throat", "8"),
+    ] {
         set_text(&mut h, label, v);
         assert_eq!(sel_field(&h, key), v, "{label}");
     }
@@ -310,11 +445,17 @@ fn every_fitting_field_of_the_round_tiles_is_typed() {
 fn the_quick_bar_sizes_copies_tags_and_adds_a_run() {
     let mut h = harness("rap");
     click(&mut h, "16\u{d7}10");
-    assert_eq!((sel_field(&h, "w"), sel_field(&h, "d")), ("16".into(), "10".into()));
+    assert_eq!(
+        (sel_field(&h, "w"), sel_field(&h, "d")),
+        ("16".into(), "10".into())
+    );
     set_text(&mut h, "Width to set", "30");
     set_text(&mut h, "Depth to set", "18");
     click(&mut h, "SET");
-    assert_eq!((sel_field(&h, "w"), sel_field(&h, "d")), ("30".into(), "18".into()));
+    assert_eq!(
+        (sel_field(&h, "w"), sel_field(&h, "d")),
+        ("30".into(), "18".into())
+    );
     click(&mut h, "SIZE");
     assert!(!h.state().t.carry_size);
     click(&mut h, "SPEC");
@@ -323,9 +464,22 @@ fn the_quick_bar_sizes_copies_tags_and_adds_a_run() {
     pick(&mut h, "System of A-01", "RA");
     set_text(&mut h, "Phase of A-01", "2");
     set_text(&mut h, "Tag of A-01", "AHU-1");
-    assert_eq!((sel_field(&h, "system"), sel_field(&h, "phase"), sel_field(&h, "tag")), ("RA".into(), "2".into(), "AHU-1".into()));
+    assert_eq!(
+        (
+            sel_field(&h, "system"),
+            sel_field(&h, "phase"),
+            sel_field(&h, "tag")
+        ),
+        ("RA".into(), "2".into(), "AHU-1".into())
+    );
     let l = "+ RUN\u{2026}".to_string();
-    h.query_all(By::new().predicate(move |n| is_control(n.role()) && n.label().as_deref() == Some(l.as_str()))).next().unwrap().click();
+    h.query_all(
+        By::new()
+            .predicate(move |n| is_control(n.role()) && n.label().as_deref() == Some(l.as_str())),
+    )
+    .next()
+    .unwrap()
+    .click();
     h.run_steps(3);
     assert!(shows(&h, "ADD A STRAIGHT RUN"));
     click(&mut h, "ADD RUN");
@@ -334,12 +488,21 @@ fn the_quick_bar_sizes_copies_tags_and_adds_a_run() {
     set_text(&mut h, "DEPTH (IN)", "12");
     set_text(&mut h, "TOTAL RUN (FT-IN, e.g. 32' 6)", "32' 6");
     set_text(&mut h, "JOINT LENGTH (IN)", "59");
-    assert!(shows_containing(&h, "6 \u{d7} 59 joints + 1 \u{d7} 36 odd piece"));
+    assert!(shows_containing(
+        &h,
+        "6 \u{d7} 59 joints + 1 \u{d7} 36 odd piece"
+    ));
     click(&mut h, "ADD RUN");
     assert!(!shows(&h, "ADD A STRAIGHT RUN"));
     assert_eq!(h.state().t.items.len(), 3);
     let l = "+ RUN\u{2026}".to_string();
-    h.query_all(By::new().predicate(move |n| is_control(n.role()) && n.label().as_deref() == Some(l.as_str()))).next().unwrap().click();
+    h.query_all(
+        By::new()
+            .predicate(move |n| is_control(n.role()) && n.label().as_deref() == Some(l.as_str())),
+    )
+    .next()
+    .unwrap()
+    .click();
     h.run_steps(3);
     click(&mut h, "CANCEL");
     assert!(!h.state().run.open);
@@ -350,7 +513,7 @@ fn a_refused_item_is_flagged_and_generate_asks_before_cutting_the_rest() {
     let mut h = harness("refused");
     click(&mut h, "+ ADD");
     click(&mut h, "Close window");
-    click(&mut h, "Radius elbow");
+    pick_tile(&mut h, "Radius elbow");
     set_text(&mut h, "Throat radius", "-3");
     let line = h.state().t.item_err("A-02").expect("refused").line();
     assert!(shows(&h, &format!("(!) {line}")));
@@ -389,12 +552,20 @@ fn the_full_picker_opens_from_the_library() {
     assert!(shows(&h, "CHOOSE A FITTING"));
     set_text(&mut h, "Find a fitting in the picker", "round end");
     let l = "Round end cap".to_string();
-    h.query_all(By::new().predicate(move |n| is_control(n.role()) && n.label().as_deref() == Some(l.as_str()))).last().unwrap().click();
+    h.query_all(
+        By::new()
+            .predicate(move |n| is_control(n.role()) && n.label().as_deref() == Some(l.as_str())),
+    )
+    .last()
+    .unwrap()
+    .click();
     h.run_steps(3);
     assert_eq!(sel_field(&h, "fit"), "Round end cap");
-    assert!(shows_containing(&h, "A-01 changed from Straight duct to Round end cap"));
+    assert!(shows_containing(
+        &h,
+        "A-01 changed from Straight duct to Round end cap"
+    ));
 }
-
 
 #[test]
 fn a_gap2_tile_takes_its_fields_its_choices_and_the_rows_they_gate() {
@@ -411,10 +582,362 @@ fn a_gap2_tile_takes_its_fields_its_choices_and_the_rows_they_gate() {
     assert_eq!(sel_field(&h, "g_construction"), "radius");
     set_text(&mut h, "Throat radius (radius)", "4");
     let fp = almostcam_page::item::api_item(h.state().t.selected().unwrap())["fit_params"].clone();
-    assert_eq!((fp["width_left"].as_f64(), fp["construction"].as_str(), fp["throat_radius"].as_f64()), (Some(9.0), Some("radius"), Some(4.0)));
+    assert_eq!(
+        (
+            fp["width_left"].as_f64(),
+            fp["construction"].as_str(),
+            fp["throat_radius"].as_f64()
+        ),
+        (Some(9.0), Some("radius"), Some(4.0))
+    );
     // a skip box's flanges are its connection: no connector rows
     pick_tile(&mut h, "Skip box");
     assert_eq!(sel_field(&h, "fit"), "Skip box");
     assert!(!shows(&h, "Side A conn."));
-    assert!(sel_field(&h, "g_width_left").is_empty(), "the Y branch's own field went with it");
+    assert!(
+        sel_field(&h, "g_width_left").is_empty(),
+        "the Y branch's own field went with it"
+    );
+}
+
+#[test]
+fn the_square_elbow_family_takes_its_arms_its_legs_and_its_turn() {
+    let mut h = harness("sqelbow");
+    pick_tile(&mut h, "Square throat elbow");
+    assert_eq!(sel_field(&h, "fit"), "Square throat elbow");
+    assert!(shows(&h, "2 CHEEKS \u{b7} HEEL WRAP \u{b7} SQUARE THROAT"));
+    assert!(shows(&h, "Heel radius") && shows(&h, "Arm A (face to face)"));
+    assert!(
+        !shows(&h, "Throat radius"),
+        "a square throat has no throat radius row"
+    );
+    set_text(&mut h, "Heel radius", "10");
+    set_text(&mut h, "Arm A (face to face)", "24");
+    let fp = almostcam_page::item::api_item(h.state().t.selected().unwrap())["fit_params"].clone();
+    assert_eq!(
+        (
+            fp["heel_radius"].as_f64(),
+            fp["throat_leg"].as_f64(),
+            fp["throat"].as_f64()
+        ),
+        (Some(10.0), Some(14.0), Some(0.0))
+    );
+    assert!(shows_containing(&h, "arms 24"), "the row's size words");
+    // the heel and throat elbow reads its own openings and legs, and its turn
+    pick_tile(&mut h, "Sq throat & heel elbow");
+    assert!(shows(&h, "W2 (opening B)") && shows(&h, "Throat leg A"));
+    set_text(&mut h, "Angle", "45");
+    let fp = almostcam_page::item::api_item(h.state().t.selected().unwrap())["fit_params"].clone();
+    assert_eq!(
+        (fp["angle_deg"].as_f64(), fp["throat_vertical"].as_f64()),
+        (Some(45.0), Some(6.0))
+    );
+    // a vaned elbow with its vane count cleared still posts the three its row shows
+    pick_tile(&mut h, "Hard 90\u{b0} vaned");
+    set_text(&mut h, "Vane count", "");
+    let fp = almostcam_page::item::api_item(h.state().t.selected().unwrap())["fit_params"].clone();
+    assert_eq!(fp["vane_count"].as_i64(), Some(3));
+}
+
+#[test]
+fn a_shoe_tap_has_its_style_row_and_an_est_tile_is_shown_but_never_cut() {
+    let mut h = harness("taps");
+    pick_tile(&mut h, "Shoe tap 45\u{b0}");
+    assert!(shows(&h, "Shoe style") && shows(&h, "Main dia (0 = flat wall)"));
+    assert!(shows_containing(&h, "\u{f8}8 shoe on \u{f8}14 main"));
+    pick(&mut h, "Shoe style", "Tilted branch");
+    assert_eq!(sel_field(&h, "shoeStyle"), "tilted");
+    let fp = almostcam_page::item::api_item(h.state().t.selected().unwrap())["fit_params"].clone();
+    assert_eq!(fp["style"].as_str(), Some("tilted"));
+    // a dovetail tap is an EST tile: its chip says so, and the job leaves it out
+    pick_tile(&mut h, "Dovetail tap");
+    assert!(shows(&h, "EST \u{2014} DISPLAY ONLY"));
+    assert!(shows_containing(&h, "EST pattern"));
+    assert_eq!(
+        h.state().t.job_payload()["items"].as_array().map(Vec::len),
+        Some(0)
+    );
+    // a rect tap collar is cut: its insertion depth is the length row
+    pick_tile(&mut h, "Rect tap collar");
+    set_text(&mut h, "Insertion depth", "3");
+    let fp = almostcam_page::item::api_item(h.state().t.selected().unwrap())["fit_params"].clone();
+    assert_eq!(fp["insertion_depth"].as_f64(), Some(3.0));
+    assert_eq!(
+        h.state().t.job_payload()["items"].as_array().map(Vec::len),
+        Some(1)
+    );
+}
+
+#[test]
+fn a_square_tee_reads_its_branch_off_the_depth_face() {
+    let mut h = harness("sqtee");
+    pick_tile(&mut h, "Square tee");
+    assert!(shows(&h, "Branch width") && shows(&h, "Branch height") && shows(&h, "Trunk length"));
+    // a full-height branch is a bullhead until its height says otherwise
+    assert!(shows_containing(&h, "bullhead"));
+    set_text(&mut h, "Branch height", "8");
+    assert!(!shows_containing(&h, "bullhead"));
+    let fp = almostcam_page::item::api_item(h.state().t.selected().unwrap())["fit_params"].clone();
+    assert_eq!(
+        (
+            fp["branch_width"].as_f64(),
+            fp["branch_depth"].as_f64(),
+            fp["branch_face"].as_str()
+        ),
+        (Some(8.0), Some(10.0), Some("depth1"))
+    );
+}
+
+#[test]
+fn a_boot_forces_its_own_sizes_and_follows_its_straight_collar() {
+    let mut h = harness("boot");
+    pick_tile(&mut h, "Boot / U-body");
+    assert!(shows(&h, "W1 (base wide)") && shows(&h, "STR (straight)"));
+    assert!(
+        !shows(&h, "Offset Y"),
+        "the engine's flat-back lock owns the offset"
+    );
+    assert_eq!(
+        (
+            sel_field(&h, "d").as_str(),
+            sel_field(&h, "w").as_str(),
+            sel_field(&h, "len").as_str()
+        ),
+        ("13", "6", "12"),
+        "the classic forces the boot's sizes on a pick"
+    );
+    assert!(shows_containing(&h, "STRIP (LEG|BACK|LEG) + PLATE"));
+    let a = almostcam_page::item::api_item(h.state().t.selected().unwrap());
+    assert_eq!(a["piece_construction"].as_str(), Some("two_piece_u_str"));
+    assert!(!a.contains_key("offset_y"));
+    set_text(&mut h, "STR (straight)", "0");
+    let a = almostcam_page::item::api_item(h.state().t.selected().unwrap());
+    assert_eq!(a["piece_construction"].as_str(), Some("two_piece_u_scoop"));
+    assert!(shows_containing(&h, "U + SCOOP (STR 0)"));
+    // the boot's sizes go back to a straight's own on the next pick
+    pick_tile(&mut h, "Offset \u{b7} pinwheel TDC");
+    assert!(sel_field(&h, "str").is_empty() && sel_field(&h, "offy") == "8");
+    let fp = almostcam_page::item::api_item(h.state().t.selected().unwrap())["fit_params"].clone();
+    assert_eq!(
+        (fp["offset"].as_f64(), fp["offset_axis"].as_str()),
+        (Some(8.0), Some("y"))
+    );
+}
+
+#[test]
+fn a_custom_part_loads_a_dxf_file_follows_its_units_and_has_no_connectors() {
+    let mut h = harness("dxf");
+    pick_tile(&mut h, "Custom part (DXF)");
+    // the pick opens LOAD DXF; the sample plate is what the item holds until a file is read
+    assert!(shows(&h, "LOAD DXF"));
+    assert!(shows_containing(&h, "Sample plate shown"));
+    let a = almostcam_page::item::api_item(h.state().t.selected().unwrap());
+    assert_eq!(a["part_name"].as_str(), Some("SAMPLE"));
+    assert_eq!(a["outline"].as_array().map(Vec::len), Some(4));
+    // a custom part is cut as drawn: no dimension, connector, drive or seam rows
+    for gone in ["Side A conn.", "Drive on", "Lock", "Construction", "Length"] {
+        assert!(!shows(&h, gone), "{gone}");
+    }
+    for here in ["Units", "Mirror", "Name"] {
+        assert!(shows(&h, here), "{here}");
+    }
+    // a 254 x 127 mm plate with a hole, its units said in the file
+    let dir = out_dir("dxf-file");
+    std::fs::create_dir_all(&dir).unwrap();
+    let file = dir.join("plate.dxf");
+    let mut t = String::from(
+        "0\nSECTION\n2\nHEADER\n9\n$INSUNITS\n70\n4\n0\nENDSEC\n0\nSECTION\n2\nENTITIES\n",
+    );
+    for (x1, y1, x2, y2) in [
+        (0, 0, 254, 0),
+        (254, 0, 254, 127),
+        (254, 127, 0, 127),
+        (0, 127, 0, 0),
+    ] {
+        t += &format!("0\nLINE\n8\n0\n10\n{x1}\n20\n{y1}\n11\n{x2}\n21\n{y2}\n");
+    }
+    t += "0\nCIRCLE\n8\n0\n10\n127\n20\n63\n40\n10\n0\nENDSEC\n0\nEOF\n";
+    std::fs::write(&file, t).unwrap();
+    set_text(&mut h, "FILE", &file.to_string_lossy());
+    click(&mut h, "LOAD");
+    assert!(shows_containing(&h, "Loaded 1 part from \"plate.dxf\""));
+    let fnum = |h: &Harness<'static, Page>, k: &str| sel_field(h, k).parse::<f64>().unwrap();
+    assert!((fnum(&h, "w") - 10.0).abs() < 1e-6 && (fnum(&h, "d") - 5.0).abs() < 1e-6);
+    // the sample's name gives way to the file's, and the sample mark is gone
+    assert_eq!(sel_field(&h, "partName"), "plate");
+    assert!(sel_field(&h, "dxfSample").is_empty());
+    let a = almostcam_page::item::api_item(h.state().t.selected().unwrap());
+    assert_eq!(a["holes"].as_array().map(Vec::len), Some(1));
+    assert!((a["width"].as_f64().unwrap() - 10.0).abs() < 1e-6);
+    assert_eq!(
+        h.state().t.job_payload()["items"].as_array().map(Vec::len),
+        Some(1)
+    );
+    // the Units row rescales the stored drawing: read as inches it is 25.4 times larger,
+    // and back on auto it is the file's own size again
+    pick(&mut h, "Units", "Inches");
+    assert!(fnum(&h, "w") > 100.0);
+    pick(&mut h, "Units", "Auto (from file)");
+    assert!((fnum(&h, "w") - 10.0).abs() < 1e-6);
+    // turned over is posted, and the size bar is off for a part cut as drawn
+    pick(&mut h, "Mirror", "Turned over");
+    let a = almostcam_page::item::api_item(h.state().t.selected().unwrap());
+    assert_eq!(a["mirror"].as_bool(), Some(true));
+    assert!(shows_containing(&h, "cut as drawn"));
+    let _ = std::fs::remove_dir_all(&dir);
+}
+
+#[test]
+fn a_four_panel_face_is_split_by_the_rows_the_classic_shows() {
+    let mut h = harness("fsplit");
+    // a plain straight duct has no split rows
+    assert!(!shows(&h, "W face seam"));
+    pick(&mut h, "Construction", "4 panels (tab + pocket)");
+    assert!(shows(&h, "W face seam") && shows(&h, "D face seam"));
+    assert!(!shows(&h, "Seam stands"), "no seam stands row before a face is split");
+    pick(&mut h, "W face seam", "Centered");
+    let f: serde_json::Value = serde_json::from_str(&sel_field(&h, "fsplit")).unwrap();
+    assert_eq!(f["width"]["mode"], "equal");
+    assert!(shows(&h, "Seam stands"));
+    // At... starts the seam at the middle of the face (the engine's centred seam), and the
+    // typed distances replace it
+    pick(&mut h, "D face seam", "At\u{2026}");
+    assert!(shows(&h, "Seam at"));
+    set_text(&mut h, "Seam at", "10, 20");
+    let f: serde_json::Value = serde_json::from_str(&sel_field(&h, "fsplit")).unwrap();
+    assert_eq!(f["depth"]["mode"], "at");
+    assert_eq!(f["depth"]["at"], serde_json::json!([10.0, 20.0]));
+    pick(&mut h, "Seam stands", "Inside the duct");
+    let f: serde_json::Value = serde_json::from_str(&sel_field(&h, "fsplit")).unwrap();
+    assert_eq!(f["stands"], "inside");
+    // clearing both faces clears the whole split and the stands row with it
+    pick(&mut h, "W face seam", "Not split");
+    pick(&mut h, "D face seam", "Not split");
+    assert!(sel_field(&h, "fsplit").is_empty());
+    assert!(!shows(&h, "Seam stands"));
+    // another construction hides the rows
+    pick(&mut h, "Construction", "Two L pieces");
+    assert!(!shows(&h, "W face seam"));
+}
+
+#[test]
+fn the_preview_offers_the_constructions_the_classic_offers() {
+    let mut h = harness("constr");
+    // a straight duct: four choices, the one in use pressed
+    for w in ["TWO L PIECES", "ONE-PIECE WRAP", "4 PANELS", "PINWHEEL"] {
+        assert!(shows(&h, w), "{w}");
+    }
+    click(&mut h, "ONE-PIECE WRAP");
+    assert_eq!(sel_field(&h, "construction"), "One-piece wrap");
+    // a plain transition: its own four, written to the wrap construction
+    pick_tile(&mut h, "Transition");
+    for w in ["WRAP W/ BREAKS", "PANELS + CHEEKS", "4 PANELS \u{b7} BOOK"] {
+        assert!(shows(&h, w), "{w}");
+    }
+    assert!(!shows(&h, "ONE-PIECE WRAP"));
+    click(&mut h, "WRAP W/ BREAKS");
+    assert_eq!(sel_field(&h, "transCon"), "Wrap w/ breaks");
+}
+
+#[test]
+fn a_click_anywhere_on_a_job_table_row_selects_its_item() {
+    let mut h = harness("rowclick");
+    click(&mut h, "10\u{d7}8");
+    click(&mut h, "+ ADD");
+    click(&mut h, "Close window");
+    click(&mut h, "16\u{d7}12");
+    assert_eq!(h.state().t.sel.as_deref(), Some("A-02"));
+    let first = h.state().t.items.iter().find(|i| i.id == "A-01").map(almostcam_page::item::dims_for).unwrap();
+    // the size words of A-01's row appear in the item list and in the table: each is tried,
+    // and the table's cell selects the item
+    let count = |h: &Harness<'static, Page>, first: &str| {
+        let f = first.to_string();
+        h.query_all(By::new().predicate(move |n| {
+            n.value().or_else(|| n.label()).is_some_and(|v| v == f.as_str()) && n.role() == Role::Label
+        }))
+        .count()
+    };
+    let n = count(&h, &first);
+    assert!(n >= 1);
+    for i in 0..n {
+        let f = first.clone();
+        h.query_all(By::new().predicate(move |nd| {
+            nd.value().or_else(|| nd.label()).is_some_and(|v| v == f.as_str()) && nd.role() == Role::Label
+        }))
+        .nth(i)
+        .unwrap()
+        .click();
+        h.run_steps(3);
+        if h.state().t.sel.as_deref() == Some("A-01") {
+            break;
+        }
+    }
+    assert_eq!(h.state().t.sel.as_deref(), Some("A-01"));
+}
+
+#[test]
+fn the_properties_count_the_fields_below_the_panes_edge() {
+    let mut h = Harness::builder()
+        .with_size(egui::vec2(1500.0, 420.0))
+        .build_ui_state(
+            |ui, p: &mut Page| p.ui(ui),
+            Page::new(PageSetup {
+                standards: Standards::neutral(),
+                out_root: out_dir("more"),
+                templates: None,
+                jobs_dir: out_dir("more-jobs"),
+            }),
+        );
+    h.run_steps(4);
+    assert!(h.state().fields_more > 0, "a short window hides property rows");
+    let short = h.state().fields_more;
+    let mut tall = harness("more-tall");
+    tall.run_steps(2);
+    assert!(tall.state().fields_more < short, "a tall window hides fewer");
+}
+
+#[test]
+fn a_fitting_with_one_construction_says_it_on_a_fixed_button() {
+    let mut h = harness("fixedcon");
+    pick_tile(&mut h, "Ogee offset");
+    assert!(shows(&h, "2 CHEEKS \u{b7} 2 WRAPPERS"));
+    assert!(!shows(&h, "TWO L PIECES"));
+    pick_tile(&mut h, "Curb");
+    assert!(shows(&h, "4 WALLS \u{b7} MITRED + WELDED"));
+    pick_tile(&mut h, "Curb \u{2014} end flange corner");
+    assert!(shows(&h, "4 WALLS \u{b7} END FLANGES LAP + WELDED"));
+    pick_tile(&mut h, "Boot / U-body");
+    assert!(shows_containing(&h, "STRIP + PLATE \u{b7} STR "));
+    set_text(&mut h, "STR (straight)", "0");
+    assert!(shows(&h, "U + SCOOP \u{b7} FLAT BACK"));
+    pick_tile(&mut h, "Offset \u{b7} pinwheel TDC");
+    assert!(shows(&h, "2 SKEW + 2 BEND PANELS \u{b7} NO CORNER SEAMS"));
+}
+
+#[test]
+fn picking_the_custom_part_turns_the_preview_flat() {
+    let mut h = harness("dxf-view");
+    assert_ne!((h.state().view.turn, h.state().view.tilt), (0.0, 90.0));
+    pick_tile(&mut h, "Custom part (DXF)");
+    // the classic turns 0 and tilts 90 (not the TOP button's pair), and a later pick of another
+    // fitting leaves the view where it is
+    assert_eq!((h.state().view.turn, h.state().view.tilt), (0.0, 90.0));
+    pick_tile(&mut h, "Straight duct");
+    assert_eq!((h.state().view.turn, h.state().view.tilt), (0.0, 90.0));
+}
+
+#[test]
+fn the_boxes_on_the_model_edit_the_item_as_the_grid_does() {
+    let mut h = harness("model-boxes");
+    pick_tile(&mut h, "Straight duct");
+    // a connector picker for each side, the seam picker and a size box on each size line
+    for chip in ["SIDE A", "SIDE B", "SEAM"] {
+        assert!(h.query_all(By::new().predicate(move |n| n.role() == Role::ComboBox && n.label().as_deref() == Some(chip))).next().is_some(), "{chip}");
+    }
+    let was = sel_field(&h, "w");
+    set_text(&mut h, "W", "31");
+    assert_ne!(sel_field(&h, "w"), was);
+    assert_eq!(sel_field(&h, "w"), "31");
+    pick(&mut h, "SIDE A", "Raw");
+    assert_eq!(sel_field(&h, "connIn"), "Raw");
 }

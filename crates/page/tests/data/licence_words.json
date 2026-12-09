@@ -1,0 +1,428 @@
+[
+ {
+  "license": null,
+  "classic": {
+   "badge": "",
+   "title": "",
+   "help": "A license is a signed license.json placed beside the app. Without one the takeoff, nest, estimate and label preview all work, but NO cut programs are written and the G-code text is withheld. To move a machine-locked seat, send the \"This PC\" code above to your vendor for a re-issue; a moved seat keeps running for 14 days meanwhile. Nothing here talks to the internet.",
+   "card": "LICENSE \u2014 SIGNED OFFLINE SEAT FILE",
+   "rows": [],
+   "canCut": true,
+   "genLabel": "GENERATE JOB",
+   "genTitle": "Write cut programs, DXF, labels and the job report",
+   "subscription_sentence": true
+  }
+ },
+ {
+  "license": {
+   "status": "unrestricted",
+   "enforced": false,
+   "licensee": "",
+   "tier": "",
+   "seats": 0,
+   "expires": "",
+   "days_left": null,
+   "machine_match": null,
+   "grace_days_left": null,
+   "reason": "licensing is off in this build - every feature and every cut program is available",
+   "path": "",
+   "machine": "",
+   "card_title": "LICENSE \u2014 OFF IN THIS BUILD",
+   "help": "Licensing is switched off in this build, so every feature and every cut program is available.",
+   "help_short": "licensing is off in this build",
+   "turn_on": "this build carries no license check - nothing is read and nothing is sent"
+  },
+  "classic": {
+   "badge": "",
+   "title": "licensing is off in this build - every feature and every cut program is available",
+   "help": "Nothing in this build is locked by a license, and nothing is sent anywhere to check one.",
+   "card": "LICENSE \u2014 OFF IN THIS BUILD",
+   "rows": [
+    {
+     "k": "Status",
+     "v": "UNRESTRICTED \u2014 licensing is off in this build"
+    },
+    {
+     "k": "Features",
+     "v": "every feature is available \u2014 nothing is locked by a license"
+    },
+    {
+     "k": "Cut programs",
+     "v": "written for every job \u2014 nothing is withheld"
+    },
+    {
+     "k": "License file",
+     "v": "not needed \u2014 none is read"
+    },
+    {
+     "k": "Turn it on",
+     "v": "this build carries no license check - nothing is read and nothing is sent"
+    }
+   ],
+   "canCut": true,
+   "genLabel": "GENERATE JOB",
+   "genTitle": "Write cut programs, DXF, labels and the job report",
+   "subscription_sentence": false
+  }
+ },
+ {
+  "license": {
+   "status": "licensed",
+   "enforced": true,
+   "licensee": "Test Shop",
+   "tier": "pro",
+   "seats": 2,
+   "expires": "2031-01-01",
+   "days_left": 400,
+   "machine_match": true,
+   "grace_days_left": null,
+   "reason": "",
+   "path": "C:/x/license.json",
+   "machine": "PC-TEST",
+   "help": "",
+   "help_short": "",
+   "card_title": "",
+   "turn_on": ""
+  },
+  "classic": {
+   "badge": "LICENSED \u00b7 PRO \u00b7 Test Shop",
+   "title": "",
+   "help": "A license is a signed license.json placed beside the app. Without one the takeoff, nest, estimate and label preview all work, but NO cut programs are written and the G-code text is withheld. To move a machine-locked seat, send the \"This PC\" code above to your vendor for a re-issue; a moved seat keeps running for 14 days meanwhile. Nothing here talks to the internet.",
+   "card": "LICENSE \u2014 SIGNED OFFLINE SEAT FILE",
+   "rows": [
+    {
+     "k": "Status",
+     "v": "LICENSED"
+    },
+    {
+     "k": "Licensee",
+     "v": "Test Shop"
+    },
+    {
+     "k": "Tier",
+     "v": "PRO"
+    },
+    {
+     "k": "Seats",
+     "v": "2"
+    },
+    {
+     "k": "Expires",
+     "v": "2031-01-01 (400 days)"
+    },
+    {
+     "k": "This PC",
+     "v": "PC-TEST"
+    },
+    {
+     "k": "License file",
+     "v": "C:/x/license.json"
+    }
+   ],
+   "canCut": true,
+   "genLabel": "GENERATE JOB",
+   "genTitle": "Write cut programs, DXF, labels and the job report",
+   "subscription_sentence": true
+  }
+ },
+ {
+  "license": {
+   "status": "licensed",
+   "enforced": true,
+   "licensee": "",
+   "tier": "basic",
+   "seats": 0,
+   "expires": "",
+   "days_left": null,
+   "machine_match": true,
+   "grace_days_left": null,
+   "reason": "",
+   "path": "",
+   "machine": "PC-TEST",
+   "help": "",
+   "help_short": "",
+   "card_title": "",
+   "turn_on": ""
+  },
+  "classic": {
+   "badge": "LICENSED \u00b7 BASIC",
+   "title": "",
+   "help": "A license is a signed license.json placed beside the app. Without one the takeoff, nest, estimate and label preview all work, but NO cut programs are written and the G-code text is withheld. To move a machine-locked seat, send the \"This PC\" code above to your vendor for a re-issue; a moved seat keeps running for 14 days meanwhile. Nothing here talks to the internet.",
+   "card": "LICENSE \u2014 SIGNED OFFLINE SEAT FILE",
+   "rows": [
+    {
+     "k": "Status",
+     "v": "LICENSED"
+    },
+    {
+     "k": "Licensee",
+     "v": "\u2014"
+    },
+    {
+     "k": "Tier",
+     "v": "BASIC"
+    },
+    {
+     "k": "Seats",
+     "v": "0"
+    },
+    {
+     "k": "Expires",
+     "v": "perpetual"
+    },
+    {
+     "k": "This PC",
+     "v": "PC-TEST"
+    },
+    {
+     "k": "License file",
+     "v": "license.json beside the app"
+    }
+   ],
+   "canCut": true,
+   "genLabel": "GENERATE JOB",
+   "genTitle": "Write cut programs, DXF, labels and the job report",
+   "subscription_sentence": true
+  }
+ },
+ {
+  "license": {
+   "status": "grace",
+   "enforced": true,
+   "licensee": "Test Shop",
+   "tier": "pro",
+   "seats": 1,
+   "expires": "",
+   "days_left": null,
+   "machine_match": false,
+   "grace_days_left": 9,
+   "reason": "the seat moved",
+   "path": "",
+   "machine": "PC-TEST",
+   "help": "",
+   "help_short": "re-issue it",
+   "card_title": "",
+   "turn_on": ""
+  },
+  "classic": {
+   "badge": "LICENSE GRACE \u00b7 9 DAYS",
+   "title": "the seat moved",
+   "help": "A license is a signed license.json placed beside the app. Without one the takeoff, nest, estimate and label preview all work, but NO cut programs are written and the G-code text is withheld. To move a machine-locked seat, send the \"This PC\" code above to your vendor for a re-issue; a moved seat keeps running for 14 days meanwhile. Nothing here talks to the internet.",
+   "card": "LICENSE \u2014 SIGNED OFFLINE SEAT FILE",
+   "rows": [
+    {
+     "k": "Status",
+     "v": "GRACE \u2014 the seat moved"
+    },
+    {
+     "k": "Licensee",
+     "v": "Test Shop"
+    },
+    {
+     "k": "Tier",
+     "v": "PRO"
+    },
+    {
+     "k": "Seats",
+     "v": "1"
+    },
+    {
+     "k": "Expires",
+     "v": "perpetual"
+    },
+    {
+     "k": "This PC",
+     "v": "PC-TEST  (license bound elsewhere)"
+    },
+    {
+     "k": "License file",
+     "v": "license.json beside the app"
+    }
+   ],
+   "canCut": true,
+   "genLabel": "GENERATE JOB",
+   "genTitle": "Write cut programs, DXF, labels and the job report",
+   "subscription_sentence": true
+  }
+ },
+ {
+  "license": {
+   "status": "expired",
+   "enforced": true,
+   "licensee": "Test Shop",
+   "tier": "pro",
+   "seats": 0,
+   "expires": "2020-02-02",
+   "days_left": -3000,
+   "machine_match": null,
+   "grace_days_left": null,
+   "reason": "ended long ago",
+   "path": "",
+   "machine": "PC-TEST",
+   "help": "",
+   "help_short": "",
+   "card_title": "",
+   "turn_on": ""
+  },
+  "classic": {
+   "badge": "LICENSE EXPIRED",
+   "title": "ended long ago",
+   "help": "A license is a signed license.json placed beside the app. Without one the takeoff, nest, estimate and label preview all work, but NO cut programs are written and the G-code text is withheld. To move a machine-locked seat, send the \"This PC\" code above to your vendor for a re-issue; a moved seat keeps running for 14 days meanwhile. Nothing here talks to the internet.",
+   "card": "LICENSE \u2014 SIGNED OFFLINE SEAT FILE",
+   "rows": [
+    {
+     "k": "Status",
+     "v": "EXPIRED \u2014 ended long ago"
+    },
+    {
+     "k": "Licensee",
+     "v": "Test Shop"
+    },
+    {
+     "k": "Tier",
+     "v": "PRO"
+    },
+    {
+     "k": "Seats",
+     "v": "0"
+    },
+    {
+     "k": "Expires",
+     "v": "2020-02-02 (-3000 days)"
+    },
+    {
+     "k": "This PC",
+     "v": "PC-TEST"
+    },
+    {
+     "k": "License file",
+     "v": "license.json beside the app"
+    }
+   ],
+   "canCut": false,
+   "genLabel": "LICENSE REQUIRED TO CUT",
+   "genTitle": "ended long ago - place a signed license.json beside the app (see Shop Standards)",
+   "subscription_sentence": true
+  }
+ },
+ {
+  "license": {
+   "status": "invalid",
+   "enforced": true,
+   "licensee": "",
+   "tier": "",
+   "seats": 0,
+   "expires": "",
+   "days_left": null,
+   "machine_match": null,
+   "grace_days_left": null,
+   "reason": "not signed by the vendor",
+   "path": "",
+   "machine": "PC-TEST",
+   "help": "Place a new file.",
+   "help_short": "",
+   "card_title": "LICENSE \u2014 TEST CARD",
+   "turn_on": ""
+  },
+  "classic": {
+   "badge": "LICENSE INVALID",
+   "title": "not signed by the vendor",
+   "help": "Place a new file.",
+   "card": "LICENSE \u2014 TEST CARD",
+   "rows": [
+    {
+     "k": "Status",
+     "v": "INVALID \u2014 not signed by the vendor"
+    },
+    {
+     "k": "Licensee",
+     "v": "\u2014"
+    },
+    {
+     "k": "Tier",
+     "v": "\u2014"
+    },
+    {
+     "k": "Seats",
+     "v": "0"
+    },
+    {
+     "k": "Expires",
+     "v": "perpetual"
+    },
+    {
+     "k": "This PC",
+     "v": "PC-TEST"
+    },
+    {
+     "k": "License file",
+     "v": "license.json beside the app"
+    }
+   ],
+   "canCut": false,
+   "genLabel": "LICENSE REQUIRED TO CUT",
+   "genTitle": "not signed by the vendor - place a signed license.json beside the app (see Shop Standards)",
+   "subscription_sentence": true
+  }
+ },
+ {
+  "license": {
+   "status": "unlicensed",
+   "enforced": true,
+   "licensee": "",
+   "tier": "",
+   "seats": 0,
+   "expires": "",
+   "days_left": null,
+   "machine_match": null,
+   "grace_days_left": null,
+   "reason": "",
+   "path": "",
+   "machine": "PC-TEST",
+   "help": "",
+   "help_short": "",
+   "card_title": "",
+   "turn_on": ""
+  },
+  "classic": {
+   "badge": "UNLICENSED",
+   "title": "",
+   "help": "A license is a signed license.json placed beside the app. Without one the takeoff, nest, estimate and label preview all work, but NO cut programs are written and the G-code text is withheld. To move a machine-locked seat, send the \"This PC\" code above to your vendor for a re-issue; a moved seat keeps running for 14 days meanwhile. Nothing here talks to the internet.",
+   "card": "LICENSE \u2014 SIGNED OFFLINE SEAT FILE",
+   "rows": [
+    {
+     "k": "Status",
+     "v": "UNLICENSED"
+    },
+    {
+     "k": "Licensee",
+     "v": "\u2014"
+    },
+    {
+     "k": "Tier",
+     "v": "\u2014"
+    },
+    {
+     "k": "Seats",
+     "v": "0"
+    },
+    {
+     "k": "Expires",
+     "v": "\u2014"
+    },
+    {
+     "k": "This PC",
+     "v": "PC-TEST"
+    },
+    {
+     "k": "License file",
+     "v": "license.json beside the app"
+    }
+   ],
+   "canCut": false,
+   "genLabel": "LICENSE REQUIRED TO CUT",
+   "genTitle": "no license - place a signed license.json beside the app (see Shop Standards)",
+   "subscription_sentence": true
+  }
+ }
+]

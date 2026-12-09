@@ -24,6 +24,8 @@ serde_json = { version = "1", features = ["preserve_order"] }
 regex = "1"
 miniz_oxide = "0.8"
 chrono = { version = "0.4", default-features = false, features = ["clock"] }
+# the system's file dialog (CHOOSE FILE...), shown by the desktop app only; the same craft-libs rev as the other Craft apps
+craft-dialogs = { git = "https://github.com/storytold/craft-libs", version = "0.1.0", rev = "0a6e42b80bfd586aee6ee1144aa98cf1ea37a844" }
 
 [workspace.lints.rust]
 unsafe_code = "forbid"

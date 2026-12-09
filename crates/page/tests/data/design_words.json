@@ -1,0 +1,1896 @@
+[
+ {
+  "case": {
+   "steps": [
+    {
+     "op": "preset",
+     "preset": "sheet5163"
+    },
+    {
+     "op": "preset",
+     "preset": "roll4x6"
+    }
+   ],
+   "tpl": null,
+   "tpls": {
+    "presets": {
+     "roll4x6": {
+      "columns": 1,
+      "height": 6.0,
+      "name": "Roll 4 x 6 (thermal)",
+      "roll": true,
+      "rows": 1,
+      "width": 4.0
+     },
+     "sheet5163": {
+      "col_gap": 0.1875,
+      "columns": 2,
+      "height": 2.0,
+      "left": 0.15625,
+      "name": "5163 sheet",
+      "row_gap": 0.0,
+      "rows": 5,
+      "top": 0.5,
+      "width": 4.0
+     }
+    },
+    "series_default": {
+     "band_height": 0.18,
+     "border": true,
+     "col_gap": 0.0,
+     "columns": 2,
+     "dpi": 203,
+     "height": 3.3333333333333335,
+     "job_color": "band",
+     "landscape": false,
+     "left": 0.25,
+     "page_height": 11.0,
+     "page_width": 8.5,
+     "roll": false,
+     "row_gap": 0.0,
+     "rows": 3,
+     "top": 0.5,
+     "width": 4.0
+    }
+   }
+  },
+  "classic": [
+   {
+    "dirty": true,
+    "sel": 0,
+    "tpl": {
+     "fields": [
+      {
+       "align": "l",
+       "bold": true,
+       "h": 0.45,
+       "key": "num",
+       "kind": "field",
+       "size": 26,
+       "w": 1,
+       "x": 0.12,
+       "y": 0.15
+      },
+      {
+       "align": "l",
+       "bold": true,
+       "h": 0.25,
+       "key": "fitting",
+       "kind": "field",
+       "size": 11,
+       "w": 2,
+       "x": 1.2,
+       "y": 0.2
+      },
+      {
+       "h": 0.55,
+       "kind": "code39",
+       "w": 3,
+       "x": 0.1,
+       "y": 1.25
+      }
+     ],
+     "name": "New label",
+     "series": {
+      "band_height": 0.18,
+      "border": true,
+      "col_gap": 0.1875,
+      "columns": 2,
+      "dpi": 203,
+      "height": 2,
+      "job_color": "band",
+      "landscape": false,
+      "left": 0.15625,
+      "page_height": 11,
+      "page_width": 8.5,
+      "roll": false,
+      "row_gap": 0,
+      "rows": 5,
+      "top": 0.5,
+      "width": 4
+     }
+    }
+   },
+   {
+    "dirty": true,
+    "sel": 0,
+    "tpl": {
+     "fields": [
+      {
+       "align": "l",
+       "bold": true,
+       "h": 0.45,
+       "key": "num",
+       "kind": "field",
+       "size": 26,
+       "w": 1,
+       "x": 0.12,
+       "y": 0.15
+      },
+      {
+       "align": "l",
+       "bold": true,
+       "h": 0.25,
+       "key": "fitting",
+       "kind": "field",
+       "size": 11,
+       "w": 2,
+       "x": 1.2,
+       "y": 0.2
+      },
+      {
+       "h": 0.55,
+       "kind": "code39",
+       "w": 3,
+       "x": 0.1,
+       "y": 5.25
+      }
+     ],
+     "name": "New label",
+     "series": {
+      "band_height": 0.18,
+      "border": true,
+      "col_gap": 0,
+      "columns": 1,
+      "dpi": 203,
+      "height": 6,
+      "job_color": "band",
+      "landscape": false,
+      "left": 0.25,
+      "page_height": 11,
+      "page_width": 8.5,
+      "roll": true,
+      "row_gap": 0,
+      "rows": 1,
+      "top": 0.5,
+      "width": 4
+     }
+    }
+   }
+  ]
+ },
+ {
+  "case": {
+   "sel": -1,
+   "steps": [
+    {
+     "key": "fitting",
+     "kind": "field",
+     "op": "add"
+    },
+    {
+     "kind": "text",
+     "op": "add"
+    },
+    {
+     "kind": "qr",
+     "op": "add"
+    },
+    {
+     "kind": "code39",
+     "op": "add"
+    },
+    {
+     "kind": "box",
+     "op": "add"
+    },
+    {
+     "kind": "field",
+     "op": "add"
+    },
+    {
+     "op": "del"
+    },
+    {
+     "op": "del"
+    }
+   ],
+   "tpl": {
+    "fields": [
+     {
+      "align": "l",
+      "h": 0.4,
+      "key": "num",
+      "kind": "field",
+      "size": 12,
+      "w": 1.0,
+      "x": 0.5,
+      "y": 0.5
+     },
+     {
+      "h": 0.0,
+      "kind": "line",
+      "w": 2.0,
+      "x": 0.1,
+      "y": 1.0
+     },
+     {
+      "h": 0.4,
+      "kind": "box",
+      "w": 0.9,
+      "x": 3.0,
+      "y": 1.5
+     }
+    ],
+    "id": "t1",
+    "name": "T",
+    "series": {
+     "height": 2.0,
+     "width": 4.0
+    }
+   },
+   "tpls": {
+    "presets": {
+     "roll4x6": {
+      "columns": 1,
+      "height": 6.0,
+      "name": "Roll 4 x 6 (thermal)",
+      "roll": true,
+      "rows": 1,
+      "width": 4.0
+     },
+     "sheet5163": {
+      "col_gap": 0.1875,
+      "columns": 2,
+      "height": 2.0,
+      "left": 0.15625,
+      "name": "5163 sheet",
+      "row_gap": 0.0,
+      "rows": 5,
+      "top": 0.5,
+      "width": 4.0
+     }
+    },
+    "series_default": {
+     "band_height": 0.18,
+     "border": true,
+     "col_gap": 0.0,
+     "columns": 2,
+     "dpi": 203,
+     "height": 3.3333333333333335,
+     "job_color": "band",
+     "landscape": false,
+     "left": 0.25,
+     "page_height": 11.0,
+     "page_width": 8.5,
+     "roll": false,
+     "row_gap": 0.0,
+     "rows": 3,
+     "top": 0.5,
+     "width": 4.0
+    }
+   }
+  },
+  "classic": [
+   {
+    "dirty": true,
+    "sel": 3,
+    "tpl": {
+     "fields": [
+      {
+       "align": "l",
+       "h": 0.4,
+       "key": "num",
+       "kind": "field",
+       "size": 12,
+       "w": 1,
+       "x": 0.5,
+       "y": 0.5
+      },
+      {
+       "h": 0,
+       "kind": "line",
+       "w": 2,
+       "x": 0.1,
+       "y": 1
+      },
+      {
+       "h": 0.4,
+       "kind": "box",
+       "w": 0.9,
+       "x": 3,
+       "y": 1.5
+      },
+      {
+       "align": "l",
+       "h": 0.22,
+       "key": "fitting",
+       "kind": "field",
+       "size": 10,
+       "w": 1.6,
+       "x": 0.2,
+       "y": 0.2
+      }
+     ],
+     "id": "t1",
+     "name": "T",
+     "series": {
+      "height": 2,
+      "width": 4
+     }
+    }
+   },
+   {
+    "dirty": true,
+    "sel": 4,
+    "tpl": {
+     "fields": [
+      {
+       "align": "l",
+       "h": 0.4,
+       "key": "num",
+       "kind": "field",
+       "size": 12,
+       "w": 1,
+       "x": 0.5,
+       "y": 0.5
+      },
+      {
+       "h": 0,
+       "kind": "line",
+       "w": 2,
+       "x": 0.1,
+       "y": 1
+      },
+      {
+       "h": 0.4,
+       "kind": "box",
+       "w": 0.9,
+       "x": 3,
+       "y": 1.5
+      },
+      {
+       "align": "l",
+       "h": 0.22,
+       "key": "fitting",
+       "kind": "field",
+       "size": 10,
+       "w": 1.6,
+       "x": 0.2,
+       "y": 0.2
+      },
+      {
+       "align": "l",
+       "h": 0.22,
+       "kind": "text",
+       "size": 10,
+       "text": "TEXT",
+       "w": 1.6,
+       "x": 0.2,
+       "y": 0.2
+      }
+     ],
+     "id": "t1",
+     "name": "T",
+     "series": {
+      "height": 2,
+      "width": 4
+     }
+    }
+   },
+   {
+    "dirty": true,
+    "sel": 5,
+    "tpl": {
+     "fields": [
+      {
+       "align": "l",
+       "h": 0.4,
+       "key": "num",
+       "kind": "field",
+       "size": 12,
+       "w": 1,
+       "x": 0.5,
+       "y": 0.5
+      },
+      {
+       "h": 0,
+       "kind": "line",
+       "w": 2,
+       "x": 0.1,
+       "y": 1
+      },
+      {
+       "h": 0.4,
+       "kind": "box",
+       "w": 0.9,
+       "x": 3,
+       "y": 1.5
+      },
+      {
+       "align": "l",
+       "h": 0.22,
+       "key": "fitting",
+       "kind": "field",
+       "size": 10,
+       "w": 1.6,
+       "x": 0.2,
+       "y": 0.2
+      },
+      {
+       "align": "l",
+       "h": 0.22,
+       "kind": "text",
+       "size": 10,
+       "text": "TEXT",
+       "w": 1.6,
+       "x": 0.2,
+       "y": 0.2
+      },
+      {
+       "h": 0.7,
+       "kind": "qr",
+       "w": 0.7,
+       "x": 0.2,
+       "y": 0.2
+      }
+     ],
+     "id": "t1",
+     "name": "T",
+     "series": {
+      "height": 2,
+      "width": 4
+     }
+    }
+   },
+   {
+    "dirty": true,
+    "sel": 6,
+    "tpl": {
+     "fields": [
+      {
+       "align": "l",
+       "h": 0.4,
+       "key": "num",
+       "kind": "field",
+       "size": 12,
+       "w": 1,
+       "x": 0.5,
+       "y": 0.5
+      },
+      {
+       "h": 0,
+       "kind": "line",
+       "w": 2,
+       "x": 0.1,
+       "y": 1
+      },
+      {
+       "h": 0.4,
+       "kind": "box",
+       "w": 0.9,
+       "x": 3,
+       "y": 1.5
+      },
+      {
+       "align": "l",
+       "h": 0.22,
+       "key": "fitting",
+       "kind": "field",
+       "size": 10,
+       "w": 1.6,
+       "x": 0.2,
+       "y": 0.2
+      },
+      {
+       "align": "l",
+       "h": 0.22,
+       "kind": "text",
+       "size": 10,
+       "text": "TEXT",
+       "w": 1.6,
+       "x": 0.2,
+       "y": 0.2
+      },
+      {
+       "h": 0.7,
+       "kind": "qr",
+       "w": 0.7,
+       "x": 0.2,
+       "y": 0.2
+      },
+      {
+       "h": 0.5,
+       "kind": "code39",
+       "w": 1.6,
+       "x": 0.2,
+       "y": 0.2
+      }
+     ],
+     "id": "t1",
+     "name": "T",
+     "series": {
+      "height": 2,
+      "width": 4
+     }
+    }
+   },
+   {
+    "dirty": true,
+    "sel": 7,
+    "tpl": {
+     "fields": [
+      {
+       "align": "l",
+       "h": 0.4,
+       "key": "num",
+       "kind": "field",
+       "size": 12,
+       "w": 1,
+       "x": 0.5,
+       "y": 0.5
+      },
+      {
+       "h": 0,
+       "kind": "line",
+       "w": 2,
+       "x": 0.1,
+       "y": 1
+      },
+      {
+       "h": 0.4,
+       "kind": "box",
+       "w": 0.9,
+       "x": 3,
+       "y": 1.5
+      },
+      {
+       "align": "l",
+       "h": 0.22,
+       "key": "fitting",
+       "kind": "field",
+       "size": 10,
+       "w": 1.6,
+       "x": 0.2,
+       "y": 0.2
+      },
+      {
+       "align": "l",
+       "h": 0.22,
+       "kind": "text",
+       "size": 10,
+       "text": "TEXT",
+       "w": 1.6,
+       "x": 0.2,
+       "y": 0.2
+      },
+      {
+       "h": 0.7,
+       "kind": "qr",
+       "w": 0.7,
+       "x": 0.2,
+       "y": 0.2
+      },
+      {
+       "h": 0.5,
+       "kind": "code39",
+       "w": 1.6,
+       "x": 0.2,
+       "y": 0.2
+      },
+      {
+       "h": 0.22,
+       "kind": "box",
+       "w": 1.6,
+       "x": 0.2,
+       "y": 0.2
+      }
+     ],
+     "id": "t1",
+     "name": "T",
+     "series": {
+      "height": 2,
+      "width": 4
+     }
+    }
+   },
+   {
+    "dirty": true,
+    "sel": 8,
+    "tpl": {
+     "fields": [
+      {
+       "align": "l",
+       "h": 0.4,
+       "key": "num",
+       "kind": "field",
+       "size": 12,
+       "w": 1,
+       "x": 0.5,
+       "y": 0.5
+      },
+      {
+       "h": 0,
+       "kind": "line",
+       "w": 2,
+       "x": 0.1,
+       "y": 1
+      },
+      {
+       "h": 0.4,
+       "kind": "box",
+       "w": 0.9,
+       "x": 3,
+       "y": 1.5
+      },
+      {
+       "align": "l",
+       "h": 0.22,
+       "key": "fitting",
+       "kind": "field",
+       "size": 10,
+       "w": 1.6,
+       "x": 0.2,
+       "y": 0.2
+      },
+      {
+       "align": "l",
+       "h": 0.22,
+       "kind": "text",
+       "size": 10,
+       "text": "TEXT",
+       "w": 1.6,
+       "x": 0.2,
+       "y": 0.2
+      },
+      {
+       "h": 0.7,
+       "kind": "qr",
+       "w": 0.7,
+       "x": 0.2,
+       "y": 0.2
+      },
+      {
+       "h": 0.5,
+       "kind": "code39",
+       "w": 1.6,
+       "x": 0.2,
+       "y": 0.2
+      },
+      {
+       "h": 0.22,
+       "kind": "box",
+       "w": 1.6,
+       "x": 0.2,
+       "y": 0.2
+      },
+      {
+       "align": "l",
+       "h": 0.22,
+       "key": "piece",
+       "kind": "field",
+       "size": 10,
+       "w": 1.6,
+       "x": 0.2,
+       "y": 0.2
+      }
+     ],
+     "id": "t1",
+     "name": "T",
+     "series": {
+      "height": 2,
+      "width": 4
+     }
+    }
+   },
+   {
+    "dirty": true,
+    "sel": -1,
+    "tpl": {
+     "fields": [
+      {
+       "align": "l",
+       "h": 0.4,
+       "key": "num",
+       "kind": "field",
+       "size": 12,
+       "w": 1,
+       "x": 0.5,
+       "y": 0.5
+      },
+      {
+       "h": 0,
+       "kind": "line",
+       "w": 2,
+       "x": 0.1,
+       "y": 1
+      },
+      {
+       "h": 0.4,
+       "kind": "box",
+       "w": 0.9,
+       "x": 3,
+       "y": 1.5
+      },
+      {
+       "align": "l",
+       "h": 0.22,
+       "key": "fitting",
+       "kind": "field",
+       "size": 10,
+       "w": 1.6,
+       "x": 0.2,
+       "y": 0.2
+      },
+      {
+       "align": "l",
+       "h": 0.22,
+       "kind": "text",
+       "size": 10,
+       "text": "TEXT",
+       "w": 1.6,
+       "x": 0.2,
+       "y": 0.2
+      },
+      {
+       "h": 0.7,
+       "kind": "qr",
+       "w": 0.7,
+       "x": 0.2,
+       "y": 0.2
+      },
+      {
+       "h": 0.5,
+       "kind": "code39",
+       "w": 1.6,
+       "x": 0.2,
+       "y": 0.2
+      },
+      {
+       "h": 0.22,
+       "kind": "box",
+       "w": 1.6,
+       "x": 0.2,
+       "y": 0.2
+      }
+     ],
+     "id": "t1",
+     "name": "T",
+     "series": {
+      "height": 2,
+      "width": 4
+     }
+    }
+   },
+   {
+    "dirty": true,
+    "sel": -1,
+    "tpl": {
+     "fields": [
+      {
+       "align": "l",
+       "h": 0.4,
+       "key": "num",
+       "kind": "field",
+       "size": 12,
+       "w": 1,
+       "x": 0.5,
+       "y": 0.5
+      },
+      {
+       "h": 0,
+       "kind": "line",
+       "w": 2,
+       "x": 0.1,
+       "y": 1
+      },
+      {
+       "h": 0.4,
+       "kind": "box",
+       "w": 0.9,
+       "x": 3,
+       "y": 1.5
+      },
+      {
+       "align": "l",
+       "h": 0.22,
+       "key": "fitting",
+       "kind": "field",
+       "size": 10,
+       "w": 1.6,
+       "x": 0.2,
+       "y": 0.2
+      },
+      {
+       "align": "l",
+       "h": 0.22,
+       "kind": "text",
+       "size": 10,
+       "text": "TEXT",
+       "w": 1.6,
+       "x": 0.2,
+       "y": 0.2
+      },
+      {
+       "h": 0.7,
+       "kind": "qr",
+       "w": 0.7,
+       "x": 0.2,
+       "y": 0.2
+      },
+      {
+       "h": 0.5,
+       "kind": "code39",
+       "w": 1.6,
+       "x": 0.2,
+       "y": 0.2
+      },
+      {
+       "h": 0.22,
+       "kind": "box",
+       "w": 1.6,
+       "x": 0.2,
+       "y": 0.2
+      }
+     ],
+     "id": "t1",
+     "name": "T",
+     "series": {
+      "height": 2,
+      "width": 4
+     }
+    }
+   }
+  ]
+ },
+ {
+  "case": {
+   "sel": 0,
+   "steps": [
+    {
+     "i": 0,
+     "key": "ArrowRight",
+     "op": "key"
+    },
+    {
+     "i": 0,
+     "key": "ArrowDown",
+     "op": "key",
+     "shift": true
+    },
+    {
+     "alt": true,
+     "i": 0,
+     "key": "ArrowLeft",
+     "op": "key"
+    },
+    {
+     "i": 0,
+     "key": "ArrowUp",
+     "op": "key"
+    },
+    {
+     "i": 0,
+     "key": "ArrowLeft",
+     "op": "key",
+     "shift": true
+    },
+    {
+     "i": 0,
+     "key": "ArrowLeft",
+     "op": "key",
+     "shift": true
+    },
+    {
+     "i": 0,
+     "key": "ArrowUp",
+     "op": "key",
+     "shift": true
+    },
+    {
+     "i": 0,
+     "key": "Delete",
+     "op": "key"
+    }
+   ],
+   "tpl": {
+    "fields": [
+     {
+      "align": "l",
+      "h": 0.4,
+      "key": "num",
+      "kind": "field",
+      "size": 12,
+      "w": 1.0,
+      "x": 0.5,
+      "y": 0.5
+     },
+     {
+      "h": 0.0,
+      "kind": "line",
+      "w": 2.0,
+      "x": 0.1,
+      "y": 1.0
+     },
+     {
+      "h": 0.4,
+      "kind": "box",
+      "w": 0.9,
+      "x": 3.0,
+      "y": 1.5
+     }
+    ],
+    "id": "t1",
+    "name": "T",
+    "series": {
+     "height": 2.0,
+     "width": 4.0
+    }
+   },
+   "tpls": {
+    "presets": {
+     "roll4x6": {
+      "columns": 1,
+      "height": 6.0,
+      "name": "Roll 4 x 6 (thermal)",
+      "roll": true,
+      "rows": 1,
+      "width": 4.0
+     },
+     "sheet5163": {
+      "col_gap": 0.1875,
+      "columns": 2,
+      "height": 2.0,
+      "left": 0.15625,
+      "name": "5163 sheet",
+      "row_gap": 0.0,
+      "rows": 5,
+      "top": 0.5,
+      "width": 4.0
+     }
+    },
+    "series_default": {
+     "band_height": 0.18,
+     "border": true,
+     "col_gap": 0.0,
+     "columns": 2,
+     "dpi": 203,
+     "height": 3.3333333333333335,
+     "job_color": "band",
+     "landscape": false,
+     "left": 0.25,
+     "page_height": 11.0,
+     "page_width": 8.5,
+     "roll": false,
+     "row_gap": 0.0,
+     "rows": 3,
+     "top": 0.5,
+     "width": 4.0
+    }
+   }
+  },
+  "classic": [
+   {
+    "dirty": true,
+    "sel": 0,
+    "tpl": {
+     "fields": [
+      {
+       "align": "l",
+       "h": 0.4,
+       "key": "num",
+       "kind": "field",
+       "size": 12,
+       "w": 1,
+       "x": 0.5625,
+       "y": 0.5
+      },
+      {
+       "h": 0,
+       "kind": "line",
+       "w": 2,
+       "x": 0.1,
+       "y": 1
+      },
+      {
+       "h": 0.4,
+       "kind": "box",
+       "w": 0.9,
+       "x": 3,
+       "y": 1.5
+      }
+     ],
+     "id": "t1",
+     "name": "T",
+     "series": {
+      "height": 2,
+      "width": 4
+     }
+    }
+   },
+   {
+    "dirty": true,
+    "sel": 0,
+    "tpl": {
+     "fields": [
+      {
+       "align": "l",
+       "h": 0.4,
+       "key": "num",
+       "kind": "field",
+       "size": 12,
+       "w": 1,
+       "x": 0.5625,
+       "y": 0.75
+      },
+      {
+       "h": 0,
+       "kind": "line",
+       "w": 2,
+       "x": 0.1,
+       "y": 1
+      },
+      {
+       "h": 0.4,
+       "kind": "box",
+       "w": 0.9,
+       "x": 3,
+       "y": 1.5
+      }
+     ],
+     "id": "t1",
+     "name": "T",
+     "series": {
+      "height": 2,
+      "width": 4
+     }
+    }
+   },
+   {
+    "dirty": true,
+    "sel": 0,
+    "tpl": {
+     "fields": [
+      {
+       "align": "l",
+       "h": 0.4,
+       "key": "num",
+       "kind": "field",
+       "size": 12,
+       "w": 0.9375,
+       "x": 0.5625,
+       "y": 0.75
+      },
+      {
+       "h": 0,
+       "kind": "line",
+       "w": 2,
+       "x": 0.1,
+       "y": 1
+      },
+      {
+       "h": 0.4,
+       "kind": "box",
+       "w": 0.9,
+       "x": 3,
+       "y": 1.5
+      }
+     ],
+     "id": "t1",
+     "name": "T",
+     "series": {
+      "height": 2,
+      "width": 4
+     }
+    }
+   },
+   {
+    "dirty": true,
+    "sel": 0,
+    "tpl": {
+     "fields": [
+      {
+       "align": "l",
+       "h": 0.4,
+       "key": "num",
+       "kind": "field",
+       "size": 12,
+       "w": 0.9375,
+       "x": 0.5625,
+       "y": 0.6875
+      },
+      {
+       "h": 0,
+       "kind": "line",
+       "w": 2,
+       "x": 0.1,
+       "y": 1
+      },
+      {
+       "h": 0.4,
+       "kind": "box",
+       "w": 0.9,
+       "x": 3,
+       "y": 1.5
+      }
+     ],
+     "id": "t1",
+     "name": "T",
+     "series": {
+      "height": 2,
+      "width": 4
+     }
+    }
+   },
+   {
+    "dirty": true,
+    "sel": 0,
+    "tpl": {
+     "fields": [
+      {
+       "align": "l",
+       "h": 0.4,
+       "key": "num",
+       "kind": "field",
+       "size": 12,
+       "w": 0.9375,
+       "x": 0.3125,
+       "y": 0.6875
+      },
+      {
+       "h": 0,
+       "kind": "line",
+       "w": 2,
+       "x": 0.1,
+       "y": 1
+      },
+      {
+       "h": 0.4,
+       "kind": "box",
+       "w": 0.9,
+       "x": 3,
+       "y": 1.5
+      }
+     ],
+     "id": "t1",
+     "name": "T",
+     "series": {
+      "height": 2,
+      "width": 4
+     }
+    }
+   },
+   {
+    "dirty": true,
+    "sel": 0,
+    "tpl": {
+     "fields": [
+      {
+       "align": "l",
+       "h": 0.4,
+       "key": "num",
+       "kind": "field",
+       "size": 12,
+       "w": 0.9375,
+       "x": 0.0625,
+       "y": 0.6875
+      },
+      {
+       "h": 0,
+       "kind": "line",
+       "w": 2,
+       "x": 0.1,
+       "y": 1
+      },
+      {
+       "h": 0.4,
+       "kind": "box",
+       "w": 0.9,
+       "x": 3,
+       "y": 1.5
+      }
+     ],
+     "id": "t1",
+     "name": "T",
+     "series": {
+      "height": 2,
+      "width": 4
+     }
+    }
+   },
+   {
+    "dirty": true,
+    "sel": 0,
+    "tpl": {
+     "fields": [
+      {
+       "align": "l",
+       "h": 0.4,
+       "key": "num",
+       "kind": "field",
+       "size": 12,
+       "w": 0.9375,
+       "x": 0.0625,
+       "y": 0.4375
+      },
+      {
+       "h": 0,
+       "kind": "line",
+       "w": 2,
+       "x": 0.1,
+       "y": 1
+      },
+      {
+       "h": 0.4,
+       "kind": "box",
+       "w": 0.9,
+       "x": 3,
+       "y": 1.5
+      }
+     ],
+     "id": "t1",
+     "name": "T",
+     "series": {
+      "height": 2,
+      "width": 4
+     }
+    }
+   },
+   {
+    "dirty": true,
+    "sel": -1,
+    "tpl": {
+     "fields": [
+      {
+       "h": 0,
+       "kind": "line",
+       "w": 2,
+       "x": 0.1,
+       "y": 1
+      },
+      {
+       "h": 0.4,
+       "kind": "box",
+       "w": 0.9,
+       "x": 3,
+       "y": 1.5
+      }
+     ],
+     "id": "t1",
+     "name": "T",
+     "series": {
+      "height": 2,
+      "width": 4
+     }
+    }
+   }
+  ]
+ },
+ {
+  "case": {
+   "sel": 0,
+   "steps": [
+    {
+     "dx": 1.03,
+     "dy": 0.51,
+     "i": 0,
+     "mode": "move",
+     "op": "drag"
+    },
+    {
+     "dx": 9.0,
+     "dy": 9.0,
+     "i": 0,
+     "mode": "move",
+     "op": "drag"
+    },
+    {
+     "dx": 0.3,
+     "dy": 0.2,
+     "i": 0,
+     "mode": "size",
+     "op": "drag"
+    },
+    {
+     "dx": -9.0,
+     "dy": -9.0,
+     "i": 0,
+     "mode": "size",
+     "op": "drag"
+    },
+    {
+     "dx": 0.0,
+     "dy": -0.51,
+     "i": 1,
+     "mode": "size",
+     "op": "drag"
+    },
+    {
+     "dx": -9.0,
+     "dy": -9.0,
+     "i": 0,
+     "mode": "move",
+     "op": "drag"
+    }
+   ],
+   "tpl": {
+    "fields": [
+     {
+      "align": "l",
+      "h": 0.4,
+      "key": "num",
+      "kind": "field",
+      "size": 12,
+      "w": 1.0,
+      "x": 0.5,
+      "y": 0.5
+     },
+     {
+      "h": 0.0,
+      "kind": "line",
+      "w": 2.0,
+      "x": 0.1,
+      "y": 1.0
+     },
+     {
+      "h": 0.4,
+      "kind": "box",
+      "w": 0.9,
+      "x": 3.0,
+      "y": 1.5
+     }
+    ],
+    "id": "t1",
+    "name": "T",
+    "series": {
+     "height": 2.0,
+     "width": 4.0
+    }
+   },
+   "tpls": {
+    "presets": {
+     "roll4x6": {
+      "columns": 1,
+      "height": 6.0,
+      "name": "Roll 4 x 6 (thermal)",
+      "roll": true,
+      "rows": 1,
+      "width": 4.0
+     },
+     "sheet5163": {
+      "col_gap": 0.1875,
+      "columns": 2,
+      "height": 2.0,
+      "left": 0.15625,
+      "name": "5163 sheet",
+      "row_gap": 0.0,
+      "rows": 5,
+      "top": 0.5,
+      "width": 4.0
+     }
+    },
+    "series_default": {
+     "band_height": 0.18,
+     "border": true,
+     "col_gap": 0.0,
+     "columns": 2,
+     "dpi": 203,
+     "height": 3.3333333333333335,
+     "job_color": "band",
+     "landscape": false,
+     "left": 0.25,
+     "page_height": 11.0,
+     "page_width": 8.5,
+     "roll": false,
+     "row_gap": 0.0,
+     "rows": 3,
+     "top": 0.5,
+     "width": 4.0
+    }
+   }
+  },
+  "classic": [
+   {
+    "dirty": true,
+    "sel": 0,
+    "tpl": {
+     "fields": [
+      {
+       "align": "l",
+       "h": 0.4,
+       "key": "num",
+       "kind": "field",
+       "size": 12,
+       "w": 1,
+       "x": 1.5,
+       "y": 1
+      },
+      {
+       "h": 0,
+       "kind": "line",
+       "w": 2,
+       "x": 0.1,
+       "y": 1
+      },
+      {
+       "h": 0.4,
+       "kind": "box",
+       "w": 0.9,
+       "x": 3,
+       "y": 1.5
+      }
+     ],
+     "id": "t1",
+     "name": "T",
+     "series": {
+      "height": 2,
+      "width": 4
+     }
+    }
+   },
+   {
+    "dirty": true,
+    "sel": 0,
+    "tpl": {
+     "fields": [
+      {
+       "align": "l",
+       "h": 0.4,
+       "key": "num",
+       "kind": "field",
+       "size": 12,
+       "w": 1,
+       "x": 3.9375,
+       "y": 1.9375
+      },
+      {
+       "h": 0,
+       "kind": "line",
+       "w": 2,
+       "x": 0.1,
+       "y": 1
+      },
+      {
+       "h": 0.4,
+       "kind": "box",
+       "w": 0.9,
+       "x": 3,
+       "y": 1.5
+      }
+     ],
+     "id": "t1",
+     "name": "T",
+     "series": {
+      "height": 2,
+      "width": 4
+     }
+    }
+   },
+   {
+    "dirty": true,
+    "sel": 0,
+    "tpl": {
+     "fields": [
+      {
+       "align": "l",
+       "h": 0.0625,
+       "key": "num",
+       "kind": "field",
+       "size": 12,
+       "w": 0.0625,
+       "x": 3.9375,
+       "y": 1.9375
+      },
+      {
+       "h": 0,
+       "kind": "line",
+       "w": 2,
+       "x": 0.1,
+       "y": 1
+      },
+      {
+       "h": 0.4,
+       "kind": "box",
+       "w": 0.9,
+       "x": 3,
+       "y": 1.5
+      }
+     ],
+     "id": "t1",
+     "name": "T",
+     "series": {
+      "height": 2,
+      "width": 4
+     }
+    }
+   },
+   {
+    "dirty": true,
+    "sel": 0,
+    "tpl": {
+     "fields": [
+      {
+       "align": "l",
+       "h": 0.0625,
+       "key": "num",
+       "kind": "field",
+       "size": 12,
+       "w": 0.0625,
+       "x": 3.9375,
+       "y": 1.9375
+      },
+      {
+       "h": 0,
+       "kind": "line",
+       "w": 2,
+       "x": 0.1,
+       "y": 1
+      },
+      {
+       "h": 0.4,
+       "kind": "box",
+       "w": 0.9,
+       "x": 3,
+       "y": 1.5
+      }
+     ],
+     "id": "t1",
+     "name": "T",
+     "series": {
+      "height": 2,
+      "width": 4
+     }
+    }
+   },
+   {
+    "dirty": true,
+    "sel": 1,
+    "tpl": {
+     "fields": [
+      {
+       "align": "l",
+       "h": 0.0625,
+       "key": "num",
+       "kind": "field",
+       "size": 12,
+       "w": 0.0625,
+       "x": 3.9375,
+       "y": 1.9375
+      },
+      {
+       "h": -0.5,
+       "kind": "line",
+       "w": 2,
+       "x": 0.1,
+       "y": 1
+      },
+      {
+       "h": 0.4,
+       "kind": "box",
+       "w": 0.9,
+       "x": 3,
+       "y": 1.5
+      }
+     ],
+     "id": "t1",
+     "name": "T",
+     "series": {
+      "height": 2,
+      "width": 4
+     }
+    }
+   },
+   {
+    "dirty": true,
+    "sel": 0,
+    "tpl": {
+     "fields": [
+      {
+       "align": "l",
+       "h": 0.0625,
+       "key": "num",
+       "kind": "field",
+       "size": 12,
+       "w": 0.0625,
+       "x": 0,
+       "y": 0
+      },
+      {
+       "h": -0.5,
+       "kind": "line",
+       "w": 2,
+       "x": 0.1,
+       "y": 1
+      },
+      {
+       "h": 0.4,
+       "kind": "box",
+       "w": 0.9,
+       "x": 3,
+       "y": 1.5
+      }
+     ],
+     "id": "t1",
+     "name": "T",
+     "series": {
+      "height": 2,
+      "width": 4
+     }
+    }
+   }
+  ]
+ },
+ {
+  "case": {
+   "sel": 0,
+   "steps": [
+    {
+     "k": "width",
+     "op": "series",
+     "v": 3.5
+    },
+    {
+     "k": "roll",
+     "op": "series",
+     "v": true
+    },
+    {
+     "i": 0,
+     "k": "bold",
+     "op": "field",
+     "v": true
+    },
+    {
+     "i": 9,
+     "k": "bold",
+     "op": "field",
+     "v": true
+    }
+   ],
+   "tpl": {
+    "fields": [
+     {
+      "align": "l",
+      "h": 0.4,
+      "key": "num",
+      "kind": "field",
+      "size": 12,
+      "w": 1.0,
+      "x": 0.5,
+      "y": 0.5
+     },
+     {
+      "h": 0.0,
+      "kind": "line",
+      "w": 2.0,
+      "x": 0.1,
+      "y": 1.0
+     },
+     {
+      "h": 0.4,
+      "kind": "box",
+      "w": 0.9,
+      "x": 3.0,
+      "y": 1.5
+     }
+    ],
+    "id": "t1",
+    "name": "T",
+    "series": {
+     "height": 2.0,
+     "width": 4.0
+    }
+   },
+   "tpls": {
+    "presets": {
+     "roll4x6": {
+      "columns": 1,
+      "height": 6.0,
+      "name": "Roll 4 x 6 (thermal)",
+      "roll": true,
+      "rows": 1,
+      "width": 4.0
+     },
+     "sheet5163": {
+      "col_gap": 0.1875,
+      "columns": 2,
+      "height": 2.0,
+      "left": 0.15625,
+      "name": "5163 sheet",
+      "row_gap": 0.0,
+      "rows": 5,
+      "top": 0.5,
+      "width": 4.0
+     }
+    },
+    "series_default": {
+     "band_height": 0.18,
+     "border": true,
+     "col_gap": 0.0,
+     "columns": 2,
+     "dpi": 203,
+     "height": 3.3333333333333335,
+     "job_color": "band",
+     "landscape": false,
+     "left": 0.25,
+     "page_height": 11.0,
+     "page_width": 8.5,
+     "roll": false,
+     "row_gap": 0.0,
+     "rows": 3,
+     "top": 0.5,
+     "width": 4.0
+    }
+   }
+  },
+  "classic": [
+   {
+    "dirty": true,
+    "sel": 0,
+    "tpl": {
+     "fields": [
+      {
+       "align": "l",
+       "h": 0.4,
+       "key": "num",
+       "kind": "field",
+       "size": 12,
+       "w": 1,
+       "x": 0.5,
+       "y": 0.5
+      },
+      {
+       "h": 0,
+       "kind": "line",
+       "w": 2,
+       "x": 0.1,
+       "y": 1
+      },
+      {
+       "h": 0.4,
+       "kind": "box",
+       "w": 0.9,
+       "x": 3,
+       "y": 1.5
+      }
+     ],
+     "id": "t1",
+     "name": "T",
+     "series": {
+      "height": 2,
+      "width": 3.5
+     }
+    }
+   },
+   {
+    "dirty": true,
+    "sel": 0,
+    "tpl": {
+     "fields": [
+      {
+       "align": "l",
+       "h": 0.4,
+       "key": "num",
+       "kind": "field",
+       "size": 12,
+       "w": 1,
+       "x": 0.5,
+       "y": 0.5
+      },
+      {
+       "h": 0,
+       "kind": "line",
+       "w": 2,
+       "x": 0.1,
+       "y": 1
+      },
+      {
+       "h": 0.4,
+       "kind": "box",
+       "w": 0.9,
+       "x": 3,
+       "y": 1.5
+      }
+     ],
+     "id": "t1",
+     "name": "T",
+     "series": {
+      "height": 2,
+      "roll": true,
+      "width": 3.5
+     }
+    }
+   },
+   {
+    "dirty": true,
+    "sel": 0,
+    "tpl": {
+     "fields": [
+      {
+       "align": "l",
+       "bold": true,
+       "h": 0.4,
+       "key": "num",
+       "kind": "field",
+       "size": 12,
+       "w": 1,
+       "x": 0.5,
+       "y": 0.5
+      },
+      {
+       "h": 0,
+       "kind": "line",
+       "w": 2,
+       "x": 0.1,
+       "y": 1
+      },
+      {
+       "h": 0.4,
+       "kind": "box",
+       "w": 0.9,
+       "x": 3,
+       "y": 1.5
+      }
+     ],
+     "id": "t1",
+     "name": "T",
+     "series": {
+      "height": 2,
+      "roll": true,
+      "width": 3.5
+     }
+    }
+   },
+   {
+    "dirty": true,
+    "sel": 0,
+    "tpl": {
+     "fields": [
+      {
+       "align": "l",
+       "bold": true,
+       "h": 0.4,
+       "key": "num",
+       "kind": "field",
+       "size": 12,
+       "w": 1,
+       "x": 0.5,
+       "y": 0.5
+      },
+      {
+       "h": 0,
+       "kind": "line",
+       "w": 2,
+       "x": 0.1,
+       "y": 1
+      },
+      {
+       "h": 0.4,
+       "kind": "box",
+       "w": 0.9,
+       "x": 3,
+       "y": 1.5
+      }
+     ],
+     "id": "t1",
+     "name": "T",
+     "series": {
+      "height": 2,
+      "roll": true,
+      "width": 3.5
+     }
+    }
+   }
+  ]
+ }
+]

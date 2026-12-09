@@ -1,0 +1,97 @@
+[
+ {
+  "text": "# A first-cut checklist\n\nSome words with **bold** and `code` in them.\n\n## SEAMS\n\n- [ ] **Pitt** (`seams.pitt`): `allow_a` = 0.875, `allow_b` = 0.3125\n- [x] **Done one** (`ends.x`): (no numeric value - confirm the construction)\n- [X] **Big X** (`ends.y`): `allow` = 2\n\nWhen every box is ticked.\n",
+  "classic": [
+   {
+    "k": "h1",
+    "t": "A first-cut checklist"
+   },
+   {
+    "k": "p",
+    "t": "Some words with bold and code in them."
+   },
+   {
+    "k": "h2",
+    "t": "SEAMS"
+   },
+   {
+    "k": "li",
+    "t": "Pitt (seams.pitt): allow_a = 0.875, allow_b = 0.3125"
+   },
+   {
+    "k": "li",
+    "t": "Done one (ends.x): (no numeric value - confirm the construction)"
+   },
+   {
+    "k": "li",
+    "t": "Big X (ends.y): allow = 2"
+   },
+   {
+    "k": "p",
+    "t": "When every box is ticked."
+   }
+  ]
+ },
+ {
+  "text": "plain line\r\n\r\n   - an indented dash\r\n* a star\r\n### Third level\r\n#NoSpace\r\n## \r\n- [] not a box\r\n- [ ]no space\r\n",
+  "classic": [
+   {
+    "k": "p",
+    "t": "plain line"
+   },
+   {
+    "k": "li",
+    "t": "an indented dash"
+   },
+   {
+    "k": "li",
+    "t": "a star"
+   },
+   {
+    "k": "h2",
+    "t": "Third level"
+   },
+   {
+    "k": "p",
+    "t": "#NoSpace"
+   },
+   {
+    "k": "h2",
+    "t": ""
+   },
+   {
+    "k": "li",
+    "t": "[] not a box"
+   },
+   {
+    "k": "li",
+    "t": "[ ]no space"
+   }
+  ]
+ },
+ {
+  "text": "",
+  "classic": []
+ },
+ {
+  "text": "**unclosed bold and `unclosed code\n**** `` \n# \n#  Spaced heading  \n",
+  "classic": [
+   {
+    "k": "p",
+    "t": "**unclosed bold and `unclosed code"
+   },
+   {
+    "k": "p",
+    "t": "**** "
+   },
+   {
+    "k": "h1",
+    "t": ""
+   },
+   {
+    "k": "h1",
+    "t": "Spaced heading"
+   }
+  ]
+ }
+]

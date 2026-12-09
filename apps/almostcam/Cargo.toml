@@ -15,4 +15,5 @@ almostcam-page = { workspace = true }
 almostcam-engine = { workspace = true }
 almostcam-server = { path = "../../crates/server" }
 egui = { workspace = true }
+craft-dialogs = { workspace = true }
 eframe = { workspace = true, features = ["default_fonts", "wgpu", "accesskit", "wayland", "x11"] }

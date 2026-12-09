@@ -1,0 +1,4336 @@
+{
+ "tiles": [
+  {
+   "name": "Straight duct",
+   "cat": "STRAIGHT & STOCK",
+   "tip": "Straight rectangular duct \u2014 wrap, two-L, 4 panels or pinwheel",
+   "aka": [
+    "Straight",
+    "Straight (Coil)",
+    "Straight (Cut)",
+    "Straight Type 2",
+    "straight run",
+    "pinwheel straight",
+    "duct straight"
+   ],
+   "est": false,
+   "icon": "straight"
+  },
+  {
+   "name": "Sleeve / joint",
+   "cat": "STRAIGHT & STOCK",
+   "tip": "Short slip sleeve \u2014 raw both ends",
+   "aka": [
+    "Rectangular Wall Sleeve",
+    "Spigot",
+    "sleeve",
+    "coupling sleeve",
+    "slip sleeve",
+    "joint sleeve"
+   ],
+   "est": false,
+   "icon": "sleeve"
+  },
+  {
+   "name": "Blank",
+   "cat": "STRAIGHT & STOCK",
+   "tip": "Flat blank sheet \u2014 filler or shop stock",
+   "aka": [
+    "blank sheet",
+    "flat blank",
+    "filler sheet",
+    "stock sheet"
+   ],
+   "est": false,
+   "icon": "blank"
+  },
+  {
+   "name": "Plenum section",
+   "cat": "STRAIGHT & STOCK",
+   "tip": "Large plenum body \u2014 two-L construction",
+   "aka": [
+    "plenum",
+    "plenum box"
+   ],
+   "est": false,
+   "icon": "plenum"
+  },
+  {
+   "name": "Transition",
+   "cat": "TRANSITIONS & OFFSETS",
+   "tip": "Concentric rect-to-rect transition \u2014 4 panels (tab pair + pocket pair) or wrap w/ breaks",
+   "aka": [
+    "Transition",
+    "taper",
+    "transition piece",
+    "size change"
+   ],
+   "est": false,
+   "icon": "trans"
+  },
+  {
+   "name": "Ecc transition \u2014 flat back",
+   "cat": "TRANSITIONS & OFFSETS",
+   "tip": "Eccentric transition, back panel stays flat",
+   "aka": [
+    "eccentric transition flat back",
+    "offset reducer flat back",
+    "flat-back taper"
+   ],
+   "est": false,
+   "icon": "transFB"
+  },
+  {
+   "name": "Ecc transition \u2014 flat side",
+   "cat": "TRANSITIONS & OFFSETS",
+   "tip": "Eccentric transition, one side stays flat",
+   "aka": [
+    "eccentric transition flat side",
+    "offset reducer flat side",
+    "flat-side taper"
+   ],
+   "est": false,
+   "icon": "transFS"
+  },
+  {
+   "name": "Transition + offset",
+   "cat": "TRANSITIONS & OFFSETS",
+   "tip": "Size change and offset in one fitting",
+   "aka": [
+    "offset transition",
+    "offset reducer with size change"
+   ],
+   "est": false,
+   "icon": "transOff"
+  },
+  {
+   "name": "Offset",
+   "cat": "TRANSITIONS & OFFSETS",
+   "tip": "Same-size offset run \u2014 panels + cheeks, wrap w/ breaks, or 4 panels",
+   "aka": [
+    "Double Offset",
+    "Mitred Offset",
+    "jog",
+    "kick",
+    "swing offset",
+    "duct offset"
+   ],
+   "est": false,
+   "icon": "offset"
+  },
+  {
+   "name": "Boot / U-body",
+   "cat": "TRANSITIONS & OFFSETS",
+   "tip": "Boot \u2014 W1\u00d7D1 base tapering to a W2\u00d7D2 collar over L, with STR\" of straight (parallel) collar",
+   "aka": [
+    "boot",
+    "duct boot",
+    "collar boot",
+    "U-boot"
+   ],
+   "est": false,
+   "icon": "boot"
+  },
+  {
+   "name": "Offset \u00b7 pinwheel TDC",
+   "cat": "TRANSITIONS & OFFSETS",
+   "tip": "Single-axis offset cut pinwheel-style \u2014 2 skew panels + 2 bend panels (face + 2\u00d7bend allowance); TDC/TDF ends only",
+   "aka": [
+    "pinwheel offset",
+    "TDC offset"
+   ],
+   "est": false,
+   "icon": "offset"
+  },
+  {
+   "name": "Ogee offset",
+   "cat": "TRANSITIONS & OFFSETS",
+   "tip": "S-curve offset \u2014 2 cheeks + top/bottom wrappers, cuts real G-code",
+   "aka": [
+    "Double Radius Offset with Variable Center",
+    "Double S Bend",
+    "Radius Offset",
+    "ogee",
+    "S offset",
+    "S-bend offset",
+    "swan neck"
+   ],
+   "est": false,
+   "icon": "ogee"
+  },
+  {
+   "name": "Radius elbow",
+   "cat": "RECT ELBOWS",
+   "tip": "90\u00b0 radius elbow \u2014 2 cheeks + throat & heel wrappers",
+   "aka": [
+    "Radius Bend",
+    "Radius Bend Adj Back Radius",
+    "Radius Throat Bend",
+    "ell",
+    "radius ell",
+    "round-throat elbow",
+    "smooth elbow",
+    "90 elbow"
+   ],
+   "est": false,
+   "icon": "elbow90"
+  },
+  {
+   "name": "Radius elbow 45\u00b0",
+   "cat": "RECT ELBOWS",
+   "tip": "45\u00b0 radius elbow",
+   "aka": [
+    "45 ell",
+    "45 elbow",
+    "45 degree ell"
+   ],
+   "est": false,
+   "icon": "elbow45"
+  },
+  {
+   "name": "Radius elbow 60\u00b0",
+   "cat": "RECT ELBOWS",
+   "tip": "60\u00b0 radius elbow",
+   "aka": [
+    "60 ell",
+    "60 elbow"
+   ],
+   "est": false,
+   "icon": "elbow60"
+  },
+  {
+   "name": "Square throat elbow",
+   "cat": "RECT ELBOWS",
+   "tip": "Square throat / radius heel \u2014 90\u00b0, dimensioned off the print (arms + heel radius)",
+   "aka": [
+    "square throat",
+    "hard throat elbow",
+    "square throat ell"
+   ],
+   "est": false,
+   "icon": "sqelbow"
+  },
+  {
+   "name": "Sq throat & heel elbow",
+   "cat": "RECT ELBOWS",
+   "tip": "Square throat AND heel (Fig 36) \u2014 90\u00b0 by default (15\u201390\u00b0 turn), hard corners both sides. W1 x D in, W2 x D out; throat legs default 6\u2033",
+   "aka": [
+    "Reducing Square Bend",
+    "Square Bend",
+    "Square Bend Type 2",
+    "hard 90",
+    "square elbow",
+    "sq throat and heel",
+    "hard corner elbow",
+    "mitered elbow"
+   ],
+   "est": false,
+   "icon": "sqheel"
+  },
+  {
+   "name": "Hard 90\u00b0 vaned",
+   "cat": "RECT ELBOWS",
+   "tip": "Square-throat hard 90\u00b0 with turning vanes",
+   "aka": [
+    "vaned elbow",
+    "turning vane elbow",
+    "vaned 90"
+   ],
+   "est": false,
+   "icon": "vaned"
+  },
+  {
+   "name": "Drop cheek elbow",
+   "cat": "RECT ELBOWS",
+   "tip": "Drop cheek (transitional) radius elbow \u2014 mirrored cheeks",
+   "aka": [
+    "Drop Cheek Bend",
+    "Drop Cheek Bend with Radius Throat",
+    "Radius Bend with Drop Cheek",
+    "Reducing Bend",
+    "drop cheek",
+    "transitional elbow",
+    "reducing elbow"
+   ],
+   "est": false,
+   "icon": "dropcheek"
+  },
+  {
+   "name": "Sq-to-round",
+   "cat": "SQ-TO-ROUND",
+   "tip": "Concentric square-to-round \u2014 triangulated, 2 identical half-panels + collar",
+   "aka": [
+    "Length Break (Square to Round Equal)",
+    "square to round",
+    "sq2r",
+    "square-round transition"
+   ],
+   "est": false,
+   "icon": "s2r"
+  },
+  {
+   "name": "Ecc sq-to-round",
+   "cat": "SQ-TO-ROUND",
+   "tip": "Eccentric square-to-round \u2014 say where the round sits: central, flat to a side, or past a side by so much",
+   "aka": [
+    "Length Break (Square to Round Angled)",
+    "eccentric square to round",
+    "offset sq2r"
+   ],
+   "est": false,
+   "icon": "s2rEcc"
+  },
+  {
+   "name": "Flat-back sq-to-round",
+   "cat": "SQ-TO-ROUND",
+   "tip": "Square-to-round with the round flush to the back \u2014 the eccentric fan with ROUND POSITION preset to Flat back",
+   "aka": [
+    "flat back square to round",
+    "flat side square to round"
+   ],
+   "est": false,
+   "icon": "s2rFB"
+  },
+  {
+   "name": "Tap",
+   "cat": "TAPS & COLLARS",
+   "tip": "Straight rect tap \u2014 wrap with 1\u2033 base tabs",
+   "aka": [
+    "Tap",
+    "rectangular takeoff",
+    "branch tap",
+    "spin-in tap"
+   ],
+   "est": false,
+   "icon": "tap"
+  },
+  {
+   "name": "Rect tap collar",
+   "cat": "TAPS & COLLARS",
+   "tip": "Rectangular branch tap collar, castellated tabs",
+   "aka": [
+    "tap collar",
+    "branch collar"
+   ],
+   "est": false,
+   "icon": "tapCollar"
+  },
+  {
+   "name": "Box on round",
+   "cat": "TAPS & COLLARS",
+   "tip": "Trunk wall panel with a round tap hole + inferred collar",
+   "aka": [
+    "wall tap plate",
+    "branch plate hole"
+   ],
+   "est": false,
+   "icon": "boxround"
+  },
+  {
+   "name": "Shoe tap 45\u00b0",
+   "cat": "TAPS & COLLARS",
+   "tip": "Shoe tap on a round main (boot: SMC 90\u00b0 shoe tap) or a flat wall",
+   "aka": [
+    "45 shoe",
+    "shoe takeoff",
+    "angled shoe tap"
+   ],
+   "est": false,
+   "icon": "shoe"
+  },
+  {
+   "name": "Dovetail tap",
+   "cat": "TAPS & COLLARS",
+   "tip": "Dovetail tap (EST)",
+   "aka": [
+    "dovetail collar",
+    "dovetail branch"
+   ],
+   "est": true,
+   "icon": "dove"
+  },
+  {
+   "name": "Round tap collar",
+   "cat": "TAPS & COLLARS",
+   "tip": "Round collar wrap + base tabs",
+   "aka": [
+    "collar",
+    "spin-in collar",
+    "round collar",
+    "takeoff collar"
+   ],
+   "est": false,
+   "icon": "collarRound"
+  },
+  {
+   "name": "Saddle tap",
+   "cat": "TAPS & COLLARS",
+   "tip": "Round saddle on round main \u2014 fishmouth cut",
+   "aka": [
+    "saddle",
+    "saddle takeoff"
+   ],
+   "est": false,
+   "icon": "saddle"
+  },
+  {
+   "name": "Bellmouth",
+   "cat": "TAPS & COLLARS",
+   "tip": "Bellmouth entry (EST \u2014 shown as cone)",
+   "aka": [
+    "bell mouth",
+    "flared entry"
+   ],
+   "est": true,
+   "icon": "bell"
+  },
+  {
+   "name": "Pants / breeches",
+   "cat": "BRANCHES",
+   "tip": "Two-leg breeches (EST)",
+   "aka": [
+    "Breeches Piece",
+    "Breeches Two Way",
+    "Trouser Piece",
+    "Trouser Piece with Radii",
+    "breeches",
+    "trousers",
+    "wye split",
+    "double branch"
+   ],
+   "est": true,
+   "icon": "pants"
+  },
+  {
+   "name": "Square tee",
+   "cat": "BRANCHES",
+   "tip": "Square tee \u2014 trunk run + one branch off the side",
+   "aka": [
+    "Straight with Rectangular Branch",
+    "Tee",
+    "Tee Reducing",
+    "branch tee",
+    "90 tee",
+    "bullhead tee",
+    "full height tee"
+   ],
+   "est": false,
+   "icon": "tee"
+  },
+  {
+   "name": "Y-branch 45\u00b0",
+   "cat": "BRANCHES",
+   "tip": "45\u00b0 wye (EST)",
+   "aka": [
+    "wye",
+    "45 branch",
+    "lateral wye"
+   ],
+   "est": true,
+   "icon": "ybranch"
+  },
+  {
+   "name": "Side takeoff",
+   "cat": "BRANCHES",
+   "tip": "Side takeoff (EST)",
+   "aka": [
+    "Side Branch",
+    "takeoff",
+    "side branch (US)",
+    "side tap"
+   ],
+   "est": true,
+   "icon": "sidetak"
+  },
+  {
+   "name": "Round duct",
+   "cat": "ROUND",
+   "tip": "Straight round duct \u2014 rolled + seamed",
+   "aka": [
+    "round pipe",
+    "spiral duct",
+    "round straight"
+   ],
+   "est": false,
+   "icon": "roundduct"
+  },
+  {
+   "name": "Gored elbow 90\u00b0",
+   "cat": "ROUND",
+   "tip": "5-gore 90\u00b0 round elbow \u2014 sine-wave wraps",
+   "aka": [
+    "gore elbow",
+    "segmented elbow",
+    "mitered round elbow"
+   ],
+   "est": false,
+   "icon": "gore90"
+  },
+  {
+   "name": "Gored elbow 45\u00b0",
+   "cat": "ROUND",
+   "tip": "3-gore 45\u00b0 round elbow",
+   "aka": [
+    "45 gore elbow"
+   ],
+   "est": false,
+   "icon": "gore45"
+  },
+  {
+   "name": "Round reducer",
+   "cat": "ROUND",
+   "tip": "Concentric round reducer \u2014 radial-line development",
+   "aka": [
+    "reducer",
+    "concentric reducer",
+    "cone reducer"
+   ],
+   "est": false,
+   "icon": "cone"
+  },
+  {
+   "name": "Round coupling",
+   "cat": "ROUND",
+   "tip": "Straight round sleeve",
+   "aka": [
+    "coupling",
+    "sleeve coupling",
+    "lap coupling"
+   ],
+   "est": false,
+   "icon": "coupling"
+  },
+  {
+   "name": "Round end cap",
+   "cat": "ROUND",
+   "tip": "Flat disc cap",
+   "aka": [
+    "round cap",
+    "disc cap"
+   ],
+   "est": false,
+   "icon": "cap"
+  },
+  {
+   "name": "Round damper",
+   "cat": "ROUND",
+   "tip": "Round volume damper blade",
+   "aka": [
+    "damper",
+    "volume damper blade"
+   ],
+   "est": false,
+   "icon": "damper"
+  },
+  {
+   "name": "Flex connector",
+   "cat": "STRAIGHT & STOCK",
+   "tip": "Flex duct metal collar/band",
+   "aka": [
+    "flex collar",
+    "flex connector band"
+   ],
+   "est": false,
+   "icon": "flex"
+  },
+  {
+   "name": "Round offset",
+   "cat": "ROUND",
+   "tip": "S-offset from gores (EST)",
+   "aka": [
+    "round jog",
+    "round kick",
+    "round S offset"
+   ],
+   "est": true,
+   "icon": "roundoffset"
+  },
+  {
+   "name": "Rain cap",
+   "cat": "ROUND",
+   "tip": "Conical rain cap (EST \u2014 standoffs by hand)",
+   "aka": [
+    "weather cap",
+    "stack cap"
+   ],
+   "est": true,
+   "icon": "raincap"
+  },
+  {
+   "name": "End cap",
+   "cat": "CAPS & PANELS",
+   "tip": "Rect end cap \u2014 1\u2033 flanges, notched corners",
+   "aka": [
+    "Cap",
+    "Cap End Type 1",
+    "Cap End Type 2",
+    "rect cap",
+    "duct cap"
+   ],
+   "est": false,
+   "icon": "endcap"
+  },
+  {
+   "name": "Flat panel",
+   "cat": "CAPS & PANELS",
+   "tip": "Unbent flat panel \u2014 connectors on the two ends, optional break marks",
+   "aka": [
+    "panel",
+    "wrapper panel",
+    "flat sheet panel"
+   ],
+   "est": false,
+   "icon": "panel"
+  },
+  {
+   "name": "Blank-off plate",
+   "cat": "CAPS & PANELS",
+   "tip": "Flat closure plate \u2014 no bends",
+   "aka": [
+    "blank off",
+    "closure plate",
+    "dead plate"
+   ],
+   "est": false,
+   "icon": "blankoff"
+  },
+  {
+   "name": "Screen frame",
+   "cat": "CAPS & PANELS",
+   "tip": "Wire-mesh screen frame \u2014 band hems back on itself, mesh clamped in the fold",
+   "aka": [
+    "mesh frame",
+    "bird screen frame"
+   ],
+   "est": false,
+   "icon": "frame"
+  },
+  {
+   "name": "Curb",
+   "cat": "CURBS & ADAPTERS",
+   "tip": "Roof curb \u2014 4 mitred welded walls: base flange out, wall up, top flange in, return up",
+   "aka": [
+    "roof curb",
+    "equipment curb",
+    "curb box",
+    "welded curb"
+   ],
+   "est": false,
+   "icon": "curb"
+  },
+  {
+   "name": "Curb \u2014 no return",
+   "cat": "CURBS & ADAPTERS",
+   "tip": "Roof curb without the return \u2014 base flange out, wall up, top flange in (two bends)",
+   "aka": [
+    "curb no return",
+    "plain curb",
+    "curb without return",
+    "three-bend curb"
+   ],
+   "est": false,
+   "icon": "curbnr"
+  },
+  {
+   "name": "Curb \u2014 end flange corner",
+   "cat": "CURBS & ADAPTERS",
+   "tip": "Roof curb, hem bottom \u2014 the depth walls\u2019 end flanges fold out and lap the outside of the width walls, welded",
+   "aka": [
+    "curb hem",
+    "end flange curb",
+    "lapped corner curb",
+    "hemmed curb"
+   ],
+   "est": false,
+   "icon": "curbef"
+  },
+  {
+   "name": "Curb adapter",
+   "cat": "CURBS & ADAPTERS",
+   "tip": "Curb adapter \u2014 Z section: outer leg down over the curb (skirt), shelf steps in, inner leg up (collar the duct drops onto)",
+   "aka": [
+    "curb cap",
+    "transition curb",
+    "curb reducer",
+    "Z adapter",
+    "adapter ring"
+   ],
+   "est": false,
+   "icon": "curbadp"
+  },
+  {
+   "name": "Access panel",
+   "cat": "CAPS & PANELS",
+   "tip": "Access panel (EST \u2014 frame hardware by hand)",
+   "aka": [
+    "access hatch"
+   ],
+   "est": true,
+   "icon": "accessP"
+  },
+  {
+   "name": "Access door",
+   "cat": "CAPS & PANELS",
+   "tip": "Hinged access door skin (EST)",
+   "aka": [
+    "hinged door",
+    "access hatch door"
+   ],
+   "est": true,
+   "icon": "accessD"
+  },
+  {
+   "name": "Round tee",
+   "cat": "ROUND",
+   "tip": "Round tee \u2014 main with the branch hole + saddle-cut branch",
+   "aka": [
+    "round branch tee"
+   ],
+   "est": false,
+   "icon": "roundtee"
+  },
+  {
+   "name": "Round cross",
+   "cat": "ROUND",
+   "tip": "Round cross \u2014 two opposed branches",
+   "aka": [
+    "round cross (4-way)",
+    "4-way round branch"
+   ],
+   "est": false,
+   "icon": "roundcross"
+  },
+  {
+   "name": "Round lateral 45\u00b0",
+   "cat": "ROUND",
+   "tip": "45\u00b0 lateral \u2014 any branch angle",
+   "aka": [
+    "lateral",
+    "45 wye round"
+   ],
+   "est": false,
+   "icon": "lateral"
+  },
+  {
+   "name": "Ecc round reducer",
+   "cat": "ROUND",
+   "tip": "Eccentric reducer \u2014 flat on one side",
+   "aka": [
+    "eccentric reducer",
+    "flat-side round reducer"
+   ],
+   "est": false,
+   "icon": "coneEcc"
+  },
+  {
+   "name": "Flat oval duct",
+   "cat": "FLAT OVAL",
+   "tip": "Flat oval straight \u2014 rolled ends, flat sides",
+   "aka": [
+    "flat oval straight",
+    "oval duct",
+    "oval pipe"
+   ],
+   "est": false,
+   "icon": "roundduct"
+  },
+  {
+   "name": "Flat oval elbow",
+   "cat": "FLAT OVAL",
+   "tip": "Flat oval gored elbow \u2014 hard way when Width > Depth",
+   "aka": [
+    "oval elbow",
+    "flat oval gored elbow",
+    "hard way oval elbow",
+    "easy way oval elbow"
+   ],
+   "est": false,
+   "icon": "gore90"
+  },
+  {
+   "name": "Flat oval cap",
+   "cat": "FLAT OVAL",
+   "tip": "Flat oval end cap \u2014 plate + collar band",
+   "aka": [
+    "oval end cap",
+    "flat oval end cap"
+   ],
+   "est": false,
+   "icon": "cap"
+  },
+  {
+   "name": "Flat oval tee",
+   "cat": "FLAT OVAL",
+   "tip": "Round branch off the flat of an oval main",
+   "aka": [
+    "oval tee",
+    "round on oval tee"
+   ],
+   "est": false,
+   "icon": "roundtee"
+  },
+  {
+   "name": "Tap on flat oval",
+   "cat": "FLAT OVAL",
+   "tip": "Round collar tapped into an oval main",
+   "aka": [
+    "oval tap",
+    "round tap on oval",
+    "flat oval saddle tap"
+   ],
+   "est": false,
+   "icon": "saddle"
+  },
+  {
+   "name": "Oval to round",
+   "cat": "FLAT OVAL",
+   "tip": "Flat oval to round transition",
+   "aka": [
+    "flat oval to round",
+    "oval round transition"
+   ],
+   "est": false,
+   "icon": "s2r"
+  },
+  {
+   "name": "Oval reducer",
+   "cat": "FLAT OVAL",
+   "tip": "Flat oval to a smaller flat oval",
+   "aka": [
+    "flat oval reducer",
+    "oval to oval transition"
+   ],
+   "est": false,
+   "icon": "cone"
+  },
+  {
+   "name": "Rect to oval",
+   "cat": "FLAT OVAL",
+   "tip": "Rectangle to flat oval transition",
+   "aka": [
+    "rectangle to flat oval",
+    "square to oval"
+   ],
+   "est": false,
+   "icon": "s2rFB"
+  },
+  {
+   "name": "Branch plate tap",
+   "cat": "TAPS & COLLARS",
+   "tip": "Plate with round collar \u2014 CAMduct CID 70 style",
+   "aka": [
+    "plate tap",
+    "CID 70"
+   ],
+   "est": true,
+   "icon": "plateTap"
+  },
+  {
+   "name": "Shoe saddle",
+   "cat": "TAPS & COLLARS",
+   "tip": "Rect shoe on round main (EST)",
+   "aka": [
+    "shoe saddle",
+    "CID 58"
+   ],
+   "est": true,
+   "icon": "shoeSaddle"
+  },
+  {
+   "name": "Rect cross",
+   "cat": "BRANCHES",
+   "tip": "Rect cross \u2014 trunk run + two opposed branches",
+   "aka": [
+    "Cross with Closed End",
+    "Straight with Rectangular Branches",
+    "cross",
+    "4-way branch",
+    "rectangular cross (branch)",
+    "bullhead cross"
+   ],
+   "est": false,
+   "icon": "cross"
+  },
+  {
+   "name": "Exhaust hood",
+   "cat": "CAPS & PANELS",
+   "tip": "Canopy hood body (EST \u2014 4 tapered panels)",
+   "aka": [
+    "hood"
+   ],
+   "est": true,
+   "icon": "hood"
+  },
+  {
+   "name": "Y branch",
+   "cat": "BRANCHES",
+   "tip": "Rectangular Y \u2014 trunk splits into two legs, mitred or radiused",
+   "aka": [
+    "rect wye",
+    "rectangular wye",
+    "rect breeches",
+    "two-way branch"
+   ],
+   "est": false,
+   "icon": "ybranch"
+  },
+  {
+   "name": "Three-way branch",
+   "cat": "BRANCHES",
+   "tip": "Rectangular three-way \u2014 trunk splits into left, centre and right legs",
+   "aka": [
+    "three way",
+    "triple branch",
+    "rect trouser three way"
+   ],
+   "est": false,
+   "icon": "pants"
+  },
+  {
+   "name": "Junction twin bend",
+   "cat": "BRANCHES",
+   "tip": "Trunk splits into two legs that bend away on concentric radii",
+   "aka": [
+    "twin bend",
+    "trouser with bends"
+   ],
+   "est": false,
+   "icon": "pants"
+  },
+  {
+   "name": "Reducing elbow",
+   "cat": "RECT ELBOWS",
+   "tip": "Elbow whose width changes through the turn \u2014 radius or square throat",
+   "aka": [
+    "reducing bend",
+    "reducing ell",
+    "tapered elbow"
+   ],
+   "est": false,
+   "icon": "dropcheek"
+  },
+  {
+   "name": "Radius throat tee",
+   "cat": "BRANCHES",
+   "tip": "Bullhead tee with radiused throats at the branch",
+   "aka": [
+    "radius tee",
+    "tee with radius throats"
+   ],
+   "est": false,
+   "icon": "tee"
+  },
+  {
+   "name": "Square elbow, angled back",
+   "cat": "RECT ELBOWS",
+   "tip": "Square-throat elbow with the heel corner chamfered",
+   "aka": [
+    "chamfered square elbow",
+    "mitred heel elbow"
+   ],
+   "est": false,
+   "icon": "sqelbow"
+  },
+  {
+   "name": "Radius elbow, angled front",
+   "cat": "RECT ELBOWS",
+   "tip": "Radius elbow with one end face cut off square",
+   "aka": [
+    "reducing bend with angled end",
+    "radius bend angled end"
+   ],
+   "est": false,
+   "icon": "elbow90"
+  },
+  {
+   "name": "Radius elbow, adjustable back",
+   "cat": "RECT ELBOWS",
+   "tip": "Radius elbow with the heel radius set on its own",
+   "aka": [
+    "adjustable back radius elbow",
+    "adj back radius bend"
+   ],
+   "est": false,
+   "icon": "elbow90"
+  },
+  {
+   "name": "Octagonal elbow",
+   "cat": "RECT ELBOWS",
+   "tip": "Elbow whose heel is a run of flat facets",
+   "aka": [
+    "octagonal bend",
+    "faceted elbow"
+   ],
+   "est": false,
+   "icon": "elbow45"
+  },
+  {
+   "name": "Offset-branch tee",
+   "cat": "BRANCHES",
+   "tip": "Bullhead tee whose branch jogs sideways before it leaves",
+   "aka": [
+    "offsetting tee",
+    "jogged tee"
+   ],
+   "est": false,
+   "icon": "tee"
+  },
+  {
+   "name": "Radius transition",
+   "cat": "TRANSITIONS & OFFSETS",
+   "tip": "Rect transition whose side walls are curved, not straight",
+   "aka": [
+    "radius taper",
+    "curved taper"
+   ],
+   "est": false,
+   "icon": "trans"
+  },
+  {
+   "name": "Angled transition",
+   "cat": "TRANSITIONS & OFFSETS",
+   "tip": "Transition whose far end is tilted off square",
+   "aka": [
+    "angled taper",
+    "tilted transition"
+   ],
+   "est": false,
+   "icon": "trans"
+  },
+  {
+   "name": "Twisted transition",
+   "cat": "TRANSITIONS & OFFSETS",
+   "tip": "Transition whose far end is rotated about the duct axis",
+   "aka": [
+    "twisted taper",
+    "rotated transition"
+   ],
+   "est": false,
+   "icon": "transOff"
+  },
+  {
+   "name": "Taper, unequal straights",
+   "cat": "TRANSITIONS & OFFSETS",
+   "tip": "Transition with a straight run of different length at each end",
+   "aka": [
+    "taper with extensions",
+    "reducer with straights"
+   ],
+   "est": false,
+   "icon": "trans"
+  },
+  {
+   "name": "Two-way offset",
+   "cat": "TRANSITIONS & OFFSETS",
+   "tip": "Offset that moves across the width and the depth together",
+   "aka": [
+    "two way offset",
+    "compound offset"
+   ],
+   "est": false,
+   "icon": "offset"
+  },
+  {
+   "name": "Double offset",
+   "cat": "TRANSITIONS & OFFSETS",
+   "tip": "Two offsets one after the other with a straight between",
+   "aka": [
+    "z offset",
+    "jog and return"
+   ],
+   "est": false,
+   "icon": "offset"
+  },
+  {
+   "name": "Plenum box",
+   "cat": "BOXES & PLENUMS",
+   "tip": "Rectangular plenum box \u2014 closed or open on one face, with a round collar",
+   "aka": [
+    "plenum",
+    "distribution box",
+    "air box"
+   ],
+   "est": false,
+   "icon": "plenum"
+  },
+  {
+   "name": "Grille box",
+   "cat": "BOXES & PLENUMS",
+   "tip": "Box with a flanged open face for a grille or diffuser",
+   "aka": [
+    "diffuser box",
+    "grille plenum"
+   ],
+   "est": false,
+   "icon": "plenum"
+  },
+  {
+   "name": "Filter box",
+   "cat": "BOXES & PLENUMS",
+   "tip": "Box with a slide-in filter slot, rails and two collars",
+   "aka": [
+    "filter plenum",
+    "filter housing"
+   ],
+   "est": false,
+   "icon": "plenum"
+  },
+  {
+   "name": "Slotted plenum",
+   "cat": "BOXES & PLENUMS",
+   "tip": "Plenum with a long slot in one face (linear diffuser)",
+   "aka": [
+    "linear diffuser plenum",
+    "slot diffuser box"
+   ],
+   "est": false,
+   "icon": "plenum"
+  },
+  {
+   "name": "Skip box",
+   "cat": "BOXES & PLENUMS",
+   "tip": "Open-top five-sided tray with a hem on the top edge",
+   "aka": [
+    "tray",
+    "drip tray",
+    "open top box"
+   ],
+   "est": false,
+   "icon": "plenum"
+  },
+  {
+   "name": "Pyramid hood",
+   "cat": "HOODS & COWLS",
+   "tip": "Pyramid hood \u2014 four sloped faces from a large base to a small neck",
+   "aka": [
+    "pyramid",
+    "exhaust pyramid hood",
+    "kitchen hood"
+   ],
+   "est": false,
+   "icon": "hood"
+  },
+  {
+   "name": "Canopy hood",
+   "cat": "HOODS & COWLS",
+   "tip": "Canopy hood \u2014 sloped faces over a straight skirt",
+   "aka": [
+    "canopy",
+    "exhaust canopy"
+   ],
+   "est": false,
+   "icon": "hood"
+  },
+  {
+   "name": "Weather skirt",
+   "cat": "HOODS & COWLS",
+   "tip": "Weather skirt \u2014 a sloped apron round a duct where it leaves the roof",
+   "aka": [
+    "storm collar",
+    "weather collar",
+    "roof skirt"
+   ],
+   "est": false,
+   "icon": "hood"
+  },
+  {
+   "name": "Rectangular cowl",
+   "cat": "HOODS & COWLS",
+   "tip": "Rectangular cowl \u2014 type 1, or type 2 with a throat and a straight",
+   "aka": [
+    "cowl",
+    "rect cowl"
+   ],
+   "est": false,
+   "icon": "hood"
+  },
+  {
+   "name": "Twin roof hood",
+   "cat": "HOODS & COWLS",
+   "tip": "Twin-pitch roof hood over an opening",
+   "aka": [
+    "gable hood",
+    "twin pitch hood"
+   ],
+   "est": false,
+   "icon": "hood"
+  },
+  {
+   "name": "Straight, access door",
+   "cat": "DAMPERS & SPECIALS",
+   "tip": "Straight duct with an access door cut into one face",
+   "aka": [
+    "access door duct",
+    "duct with access door"
+   ],
+   "est": false,
+   "icon": "straight"
+  },
+  {
+   "name": "Rect cap with hole",
+   "cat": "CAPS & PANELS",
+   "tip": "Rectangular end cap with a hole and an optional collar",
+   "aka": [
+    "cap with collar",
+    "end cap with hole"
+   ],
+   "est": false,
+   "icon": "endcap"
+  },
+  {
+   "name": "Tap plate",
+   "cat": "CAPS & PANELS",
+   "tip": "Flat plate with a hole for a tap",
+   "aka": [
+    "tapping plate",
+    "hole plate"
+   ],
+   "est": false,
+   "icon": "plateTap"
+  },
+  {
+   "name": "Rect damper sleeve",
+   "cat": "DAMPERS & SPECIALS",
+   "tip": "Damper sleeve with shaft holes and the blades to go in it",
+   "aka": [
+    "volume damper sleeve",
+    "damper casing"
+   ],
+   "est": false,
+   "icon": "sleeve"
+  },
+  {
+   "name": "Rect damper box",
+   "cat": "DAMPERS & SPECIALS",
+   "tip": "Damper box \u2014 a casing with TDC flanges, blades and shaft holes",
+   "aka": [
+    "volume damper box",
+    "damper housing"
+   ],
+   "est": false,
+   "icon": "damper"
+  },
+  {
+   "name": "Straight with splitter",
+   "cat": "DAMPERS & SPECIALS",
+   "tip": "Straight duct with a splitter vane down the middle",
+   "aka": [
+    "splitter duct",
+    "duct with splitter"
+   ],
+   "est": false,
+   "icon": "straight"
+  },
+  {
+   "name": "Rising branch straight",
+   "cat": "BRANCHES",
+   "tip": "Trunking with a branch that rises off the top",
+   "aka": [
+    "trunking with branch",
+    "rising tee"
+   ],
+   "est": false,
+   "icon": "tee"
+  },
+  {
+   "name": "Perforated tray",
+   "cat": "CAPS & PANELS",
+   "tip": "Shallow tray with a grid of holes",
+   "aka": [
+    "perforated pan",
+    "drain tray"
+   ],
+   "est": false,
+   "icon": "panel"
+  },
+  {
+   "name": "Multi tap",
+   "cat": "ROUND",
+   "tip": "Round main with several equal round taps in a row",
+   "aka": [
+    "multiple taps",
+    "tap row"
+   ],
+   "est": false,
+   "icon": "roundtee"
+  },
+  {
+   "name": "Rect multi tap",
+   "cat": "BRANCHES",
+   "tip": "Rectangular main with several equal taps in a row",
+   "aka": [
+    "multiple rect taps"
+   ],
+   "est": false,
+   "icon": "tee"
+  },
+  {
+   "name": "Tangential saddle",
+   "cat": "ROUND",
+   "tip": "Branch that leaves the main tangent to its side",
+   "aka": [
+    "tangent saddle",
+    "tangent takeoff"
+   ],
+   "est": false,
+   "icon": "saddle"
+  },
+  {
+   "name": "Helix outlet",
+   "cat": "ROUND",
+   "tip": "Branch that leaves the main along a helix",
+   "aka": [
+    "spiral outlet",
+    "helical takeoff"
+   ],
+   "est": false,
+   "icon": "saddle"
+  },
+  {
+   "name": "Oval cross",
+   "cat": "FLAT OVAL",
+   "tip": "Cross on a flat oval main",
+   "aka": [
+    "flat oval 4-way"
+   ],
+   "est": false,
+   "icon": "roundcross"
+  },
+  {
+   "name": "Oval shoe tap",
+   "cat": "FLAT OVAL",
+   "tip": "Shoe tap on a flat oval main",
+   "aka": [
+    "flat oval shoe"
+   ],
+   "est": false,
+   "icon": "shoe"
+  },
+  {
+   "name": "Oval branch on round",
+   "cat": "FLAT OVAL",
+   "tip": "Flat oval branch leaving a round main",
+   "aka": [
+    "oval takeoff on round"
+   ],
+   "est": false,
+   "icon": "saddle"
+  },
+  {
+   "name": "Branch on rect duct",
+   "cat": "BRANCHES",
+   "tip": "Flat oval or round branch on a rectangular main",
+   "aka": [
+    "oval tap on rect"
+   ],
+   "est": false,
+   "icon": "tapCollar"
+  },
+  {
+   "name": "Round cap with hole",
+   "cat": "CAPS & PANELS",
+   "tip": "Round end cap with a hole and an optional collar",
+   "aka": [
+    "disc cap with hole"
+   ],
+   "est": false,
+   "icon": "cap"
+  },
+  {
+   "name": "Saddle access panel",
+   "cat": "ROUND",
+   "tip": "Access panel that sits saddled on a round main",
+   "aka": [
+    "round duct access panel"
+   ],
+   "est": false,
+   "icon": "accessP"
+  },
+  {
+   "name": "Branch plate",
+   "cat": "CAPS & PANELS",
+   "tip": "Plate with a hole and a collar for a branch",
+   "aka": [
+    "plate with collar"
+   ],
+   "est": false,
+   "icon": "plateTap"
+  },
+  {
+   "name": "Round Y branch",
+   "cat": "ROUND",
+   "tip": "Round breeches \u2014 trunk splits into two round legs",
+   "aka": [
+    "round breeches",
+    "round wye"
+   ],
+   "est": false,
+   "icon": "ybranch"
+  },
+  {
+   "name": "Round three-way",
+   "cat": "ROUND",
+   "tip": "Round three-way \u2014 trunk splits into three round legs",
+   "aka": [
+    "round triple branch"
+   ],
+   "est": false,
+   "icon": "pants"
+  },
+  {
+   "name": "Oval Y branch",
+   "cat": "FLAT OVAL",
+   "tip": "Flat oval breeches \u2014 trunk splits into two legs",
+   "aka": [
+    "oval breeches",
+    "flat oval wye"
+   ],
+   "est": false,
+   "icon": "ybranch"
+  },
+  {
+   "name": "Oval to round breeches",
+   "cat": "FLAT OVAL",
+   "tip": "Flat oval trunk splitting into two round legs",
+   "aka": [
+    "oval round breeches"
+   ],
+   "est": false,
+   "icon": "pants"
+  },
+  {
+   "name": "Reducer + tap",
+   "cat": "ROUND",
+   "tip": "Round reducer with a tap cut into the cone",
+   "aka": [
+    "reducer with tap",
+    "tapped reducer"
+   ],
+   "est": false,
+   "icon": "cone"
+  },
+  {
+   "name": "Conical tee",
+   "cat": "ROUND",
+   "tip": "Tee, cross or saddle plate built from cones",
+   "aka": [
+    "cone tee",
+    "conical cross"
+   ],
+   "est": false,
+   "icon": "roundtee"
+  },
+  {
+   "name": "Reducing gored elbow",
+   "cat": "ROUND",
+   "tip": "Gored elbow whose diameter changes through the turn",
+   "aka": [
+    "reducing gore elbow",
+    "tapered gored elbow"
+   ],
+   "est": false,
+   "icon": "gore90"
+  },
+  {
+   "name": "Gored offset",
+   "cat": "ROUND",
+   "tip": "Round offset cut as gores",
+   "aka": [
+    "gore offset",
+    "segmented offset"
+   ],
+   "est": false,
+   "icon": "roundoffset"
+  },
+  {
+   "name": "Offset reducing bend",
+   "cat": "ROUND",
+   "tip": "Reducing gored bend with one side kept flush",
+   "aka": [
+    "flush reducing bend",
+    "offset reducer bend"
+   ],
+   "est": false,
+   "icon": "gore90"
+  },
+  {
+   "name": "Oval offset",
+   "cat": "FLAT OVAL",
+   "tip": "Flat oval offset cut as gores",
+   "aka": [
+    "flat oval offset"
+   ],
+   "est": false,
+   "icon": "roundoffset"
+  },
+  {
+   "name": "Reducing oval elbow",
+   "cat": "FLAT OVAL",
+   "tip": "Flat oval gored elbow whose size changes through the turn",
+   "aka": [
+    "reducing flat oval elbow"
+   ],
+   "est": false,
+   "icon": "gore90"
+  },
+  {
+   "name": "Round to oval offset",
+   "cat": "FLAT OVAL",
+   "tip": "Round to flat oval transition with the oval offset",
+   "aka": [
+    "round oval offset transition"
+   ],
+   "est": false,
+   "icon": "s2rEcc"
+  },
+  {
+   "name": "Oval reducer offset",
+   "cat": "FLAT OVAL",
+   "tip": "Flat oval reducer with the small end offset",
+   "aka": [
+    "oval eccentric reducer"
+   ],
+   "est": false,
+   "icon": "coneEcc"
+  },
+  {
+   "name": "Angled square to round",
+   "cat": "SQ-TO-ROUND",
+   "tip": "Square to round whose round end is tilted",
+   "aka": [
+    "tilted square to round"
+   ],
+   "est": false,
+   "icon": "s2rEcc"
+  },
+  {
+   "name": "Right angled square to round",
+   "cat": "SQ-TO-ROUND",
+   "tip": "Square to round whose round leaves a side face",
+   "aka": [
+    "side outlet square to round"
+   ],
+   "est": false,
+   "icon": "s2rFB"
+  },
+  {
+   "name": "Shoed square to round",
+   "cat": "SQ-TO-ROUND",
+   "tip": "Square to round with a shoe at the round end",
+   "aka": [
+    "shoe square to round"
+   ],
+   "est": false,
+   "icon": "s2r"
+  },
+  {
+   "name": "Twisted offset square to round",
+   "cat": "SQ-TO-ROUND",
+   "tip": "Square to round with the round twisted and offset",
+   "aka": [
+    "twist and offset square to round"
+   ],
+   "est": false,
+   "icon": "s2rEcc"
+  },
+  {
+   "name": "Elliptical reducer",
+   "cat": "ROUND",
+   "tip": "Reducer from an ellipse to a round",
+   "aka": [
+    "ellipse to round"
+   ],
+   "est": false,
+   "icon": "cone"
+  },
+  {
+   "name": "Split cone with holes",
+   "cat": "ROUND",
+   "tip": "Cone split down its length with rows of holes",
+   "aka": [
+    "perforated cone",
+    "diffuser cone"
+   ],
+   "est": false,
+   "icon": "cone"
+  },
+  {
+   "name": "Oval damper",
+   "cat": "FLAT OVAL",
+   "tip": "Flat oval damper \u2014 a sleeve and the blade",
+   "aka": [
+    "flat oval volume damper"
+   ],
+   "est": false,
+   "icon": "damper"
+  },
+  {
+   "name": "Custom part (DXF)",
+   "cat": "CUSTOM",
+   "tip": "Any flat part drawn in a DXF file \u2014 plate, bracket, flange, door frame. Cut exactly as drawn",
+   "aka": [
+    "dxf part",
+    "custom plate",
+    "custom part",
+    "laser part",
+    "drawn part",
+    "bracket",
+    "flange plate"
+   ],
+   "est": false,
+   "icon": "dxfpart"
+  }
+ ],
+ "favs": [
+  "Straight duct",
+  "Blank",
+  "Offset",
+  "Radius elbow",
+  "Round tee"
+ ],
+ "cases": [
+  {
+   "q": "",
+   "fam": "ALL",
+   "filter": "ALL",
+   "cats": [
+    [
+     "FAVORITES",
+     [
+      "Straight duct",
+      "Blank",
+      "Offset",
+      "Radius elbow",
+      "Round tee"
+     ]
+    ],
+    [
+     "STRAIGHT & STOCK",
+     [
+      "Straight duct",
+      "Sleeve / joint",
+      "Blank",
+      "Plenum section",
+      "Flex connector"
+     ]
+    ],
+    [
+     "TRANSITIONS & OFFSETS",
+     [
+      "Transition",
+      "Ecc transition \u2014 flat back",
+      "Ecc transition \u2014 flat side",
+      "Transition + offset",
+      "Offset",
+      "Boot / U-body",
+      "Offset \u00b7 pinwheel TDC",
+      "Ogee offset",
+      "Radius transition",
+      "Angled transition",
+      "Twisted transition",
+      "Taper, unequal straights",
+      "Two-way offset",
+      "Double offset"
+     ]
+    ],
+    [
+     "RECT ELBOWS",
+     [
+      "Radius elbow",
+      "Radius elbow 45\u00b0",
+      "Radius elbow 60\u00b0",
+      "Square throat elbow",
+      "Sq throat & heel elbow",
+      "Hard 90\u00b0 vaned",
+      "Drop cheek elbow",
+      "Reducing elbow",
+      "Square elbow, angled back",
+      "Radius elbow, angled front",
+      "Radius elbow, adjustable back",
+      "Octagonal elbow"
+     ]
+    ],
+    [
+     "SQ-TO-ROUND",
+     [
+      "Sq-to-round",
+      "Ecc sq-to-round",
+      "Flat-back sq-to-round",
+      "Angled square to round",
+      "Right angled square to round",
+      "Shoed square to round",
+      "Twisted offset square to round"
+     ]
+    ],
+    [
+     "TAPS & COLLARS",
+     [
+      "Tap",
+      "Rect tap collar",
+      "Box on round",
+      "Shoe tap 45\u00b0",
+      "Dovetail tap",
+      "Round tap collar",
+      "Saddle tap",
+      "Bellmouth",
+      "Branch plate tap",
+      "Shoe saddle"
+     ]
+    ],
+    [
+     "BRANCHES",
+     [
+      "Pants / breeches",
+      "Square tee",
+      "Y-branch 45\u00b0",
+      "Side takeoff",
+      "Rect cross",
+      "Y branch",
+      "Three-way branch",
+      "Junction twin bend",
+      "Radius throat tee",
+      "Offset-branch tee",
+      "Rising branch straight",
+      "Rect multi tap",
+      "Branch on rect duct"
+     ]
+    ],
+    [
+     "ROUND",
+     [
+      "Round duct",
+      "Gored elbow 90\u00b0",
+      "Gored elbow 45\u00b0",
+      "Round reducer",
+      "Round coupling",
+      "Round end cap",
+      "Round damper",
+      "Round offset",
+      "Rain cap",
+      "Round tee",
+      "Round cross",
+      "Round lateral 45\u00b0",
+      "Ecc round reducer",
+      "Multi tap",
+      "Tangential saddle",
+      "Helix outlet",
+      "Saddle access panel",
+      "Round Y branch",
+      "Round three-way",
+      "Reducer + tap",
+      "Conical tee",
+      "Reducing gored elbow",
+      "Gored offset",
+      "Offset reducing bend",
+      "Elliptical reducer",
+      "Split cone with holes"
+     ]
+    ],
+    [
+     "CAPS & PANELS",
+     [
+      "End cap",
+      "Flat panel",
+      "Blank-off plate",
+      "Screen frame",
+      "Access panel",
+      "Access door",
+      "Exhaust hood",
+      "Rect cap with hole",
+      "Tap plate",
+      "Perforated tray",
+      "Round cap with hole",
+      "Branch plate"
+     ]
+    ],
+    [
+     "CURBS & ADAPTERS",
+     [
+      "Curb",
+      "Curb \u2014 no return",
+      "Curb \u2014 end flange corner",
+      "Curb adapter"
+     ]
+    ],
+    [
+     "FLAT OVAL",
+     [
+      "Flat oval duct",
+      "Flat oval elbow",
+      "Flat oval cap",
+      "Flat oval tee",
+      "Tap on flat oval",
+      "Oval to round",
+      "Oval reducer",
+      "Rect to oval",
+      "Oval cross",
+      "Oval shoe tap",
+      "Oval branch on round",
+      "Oval Y branch",
+      "Oval to round breeches",
+      "Oval offset",
+      "Reducing oval elbow",
+      "Round to oval offset",
+      "Oval reducer offset",
+      "Oval damper"
+     ]
+    ],
+    [
+     "BOXES & PLENUMS",
+     [
+      "Plenum box",
+      "Grille box",
+      "Filter box",
+      "Slotted plenum",
+      "Skip box"
+     ]
+    ],
+    [
+     "HOODS & COWLS",
+     [
+      "Pyramid hood",
+      "Canopy hood",
+      "Weather skirt",
+      "Rectangular cowl",
+      "Twin roof hood"
+     ]
+    ],
+    [
+     "DAMPERS & SPECIALS",
+     [
+      "Straight, access door",
+      "Rect damper sleeve",
+      "Rect damper box",
+      "Straight with splitter"
+     ]
+    ],
+    [
+     "CUSTOM",
+     [
+      "Custom part (DXF)"
+     ]
+    ]
+   ]
+  },
+  {
+   "q": "",
+   "fam": "ALL",
+   "filter": "CUT",
+   "cats": [
+    [
+     "STRAIGHT & STOCK",
+     [
+      "Straight duct",
+      "Sleeve / joint",
+      "Blank",
+      "Plenum section",
+      "Flex connector"
+     ]
+    ],
+    [
+     "TRANSITIONS & OFFSETS",
+     [
+      "Transition",
+      "Ecc transition \u2014 flat back",
+      "Ecc transition \u2014 flat side",
+      "Transition + offset",
+      "Offset",
+      "Boot / U-body",
+      "Offset \u00b7 pinwheel TDC",
+      "Ogee offset",
+      "Radius transition",
+      "Angled transition",
+      "Twisted transition",
+      "Taper, unequal straights",
+      "Two-way offset",
+      "Double offset"
+     ]
+    ],
+    [
+     "RECT ELBOWS",
+     [
+      "Radius elbow",
+      "Radius elbow 45\u00b0",
+      "Radius elbow 60\u00b0",
+      "Square throat elbow",
+      "Sq throat & heel elbow",
+      "Hard 90\u00b0 vaned",
+      "Drop cheek elbow",
+      "Reducing elbow",
+      "Square elbow, angled back",
+      "Radius elbow, angled front",
+      "Radius elbow, adjustable back",
+      "Octagonal elbow"
+     ]
+    ],
+    [
+     "SQ-TO-ROUND",
+     [
+      "Sq-to-round",
+      "Ecc sq-to-round",
+      "Flat-back sq-to-round",
+      "Angled square to round",
+      "Right angled square to round",
+      "Shoed square to round",
+      "Twisted offset square to round"
+     ]
+    ],
+    [
+     "TAPS & COLLARS",
+     [
+      "Tap",
+      "Rect tap collar",
+      "Box on round",
+      "Shoe tap 45\u00b0",
+      "Round tap collar",
+      "Saddle tap"
+     ]
+    ],
+    [
+     "BRANCHES",
+     [
+      "Square tee",
+      "Rect cross",
+      "Y branch",
+      "Three-way branch",
+      "Junction twin bend",
+      "Radius throat tee",
+      "Offset-branch tee",
+      "Rising branch straight",
+      "Rect multi tap",
+      "Branch on rect duct"
+     ]
+    ],
+    [
+     "ROUND",
+     [
+      "Round duct",
+      "Gored elbow 90\u00b0",
+      "Gored elbow 45\u00b0",
+      "Round reducer",
+      "Round coupling",
+      "Round end cap",
+      "Round damper",
+      "Round tee",
+      "Round cross",
+      "Round lateral 45\u00b0",
+      "Ecc round reducer",
+      "Multi tap",
+      "Tangential saddle",
+      "Helix outlet",
+      "Saddle access panel",
+      "Round Y branch",
+      "Round three-way",
+      "Reducer + tap",
+      "Conical tee",
+      "Reducing gored elbow",
+      "Gored offset",
+      "Offset reducing bend",
+      "Elliptical reducer",
+      "Split cone with holes"
+     ]
+    ],
+    [
+     "CAPS & PANELS",
+     [
+      "End cap",
+      "Flat panel",
+      "Blank-off plate",
+      "Screen frame",
+      "Rect cap with hole",
+      "Tap plate",
+      "Perforated tray",
+      "Round cap with hole",
+      "Branch plate"
+     ]
+    ],
+    [
+     "CURBS & ADAPTERS",
+     [
+      "Curb",
+      "Curb \u2014 no return",
+      "Curb \u2014 end flange corner",
+      "Curb adapter"
+     ]
+    ],
+    [
+     "FLAT OVAL",
+     [
+      "Flat oval duct",
+      "Flat oval elbow",
+      "Flat oval cap",
+      "Flat oval tee",
+      "Tap on flat oval",
+      "Oval to round",
+      "Oval reducer",
+      "Rect to oval",
+      "Oval cross",
+      "Oval shoe tap",
+      "Oval branch on round",
+      "Oval Y branch",
+      "Oval to round breeches",
+      "Oval offset",
+      "Reducing oval elbow",
+      "Round to oval offset",
+      "Oval reducer offset",
+      "Oval damper"
+     ]
+    ],
+    [
+     "BOXES & PLENUMS",
+     [
+      "Plenum box",
+      "Grille box",
+      "Filter box",
+      "Slotted plenum",
+      "Skip box"
+     ]
+    ],
+    [
+     "HOODS & COWLS",
+     [
+      "Pyramid hood",
+      "Canopy hood",
+      "Weather skirt",
+      "Rectangular cowl",
+      "Twin roof hood"
+     ]
+    ],
+    [
+     "DAMPERS & SPECIALS",
+     [
+      "Straight, access door",
+      "Rect damper sleeve",
+      "Rect damper box",
+      "Straight with splitter"
+     ]
+    ],
+    [
+     "CUSTOM",
+     [
+      "Custom part (DXF)"
+     ]
+    ]
+   ]
+  },
+  {
+   "q": "",
+   "fam": "ALL",
+   "filter": "EST",
+   "cats": [
+    [
+     "TAPS & COLLARS",
+     [
+      "Dovetail tap",
+      "Bellmouth",
+      "Branch plate tap",
+      "Shoe saddle"
+     ]
+    ],
+    [
+     "BRANCHES",
+     [
+      "Pants / breeches",
+      "Y-branch 45\u00b0",
+      "Side takeoff"
+     ]
+    ],
+    [
+     "ROUND",
+     [
+      "Round offset",
+      "Rain cap"
+     ]
+    ],
+    [
+     "CAPS & PANELS",
+     [
+      "Access panel",
+      "Access door",
+      "Exhaust hood"
+     ]
+    ]
+   ]
+  },
+  {
+   "q": "",
+   "fam": "ALL",
+   "filter": "FAV",
+   "cats": [
+    [
+     "STRAIGHT & STOCK",
+     [
+      "Straight duct",
+      "Blank"
+     ]
+    ],
+    [
+     "TRANSITIONS & OFFSETS",
+     [
+      "Offset"
+     ]
+    ],
+    [
+     "RECT ELBOWS",
+     [
+      "Radius elbow"
+     ]
+    ],
+    [
+     "ROUND",
+     [
+      "Round tee"
+     ]
+    ]
+   ]
+  },
+  {
+   "q": "",
+   "fam": "RECT ELBOWS",
+   "filter": "ALL",
+   "cats": [
+    [
+     "RECT ELBOWS",
+     [
+      "Radius elbow",
+      "Radius elbow 45\u00b0",
+      "Radius elbow 60\u00b0",
+      "Square throat elbow",
+      "Sq throat & heel elbow",
+      "Hard 90\u00b0 vaned",
+      "Drop cheek elbow",
+      "Reducing elbow",
+      "Square elbow, angled back",
+      "Radius elbow, angled front",
+      "Radius elbow, adjustable back",
+      "Octagonal elbow"
+     ]
+    ]
+   ]
+  },
+  {
+   "q": "",
+   "fam": "RECT ELBOWS",
+   "filter": "CUT",
+   "cats": [
+    [
+     "RECT ELBOWS",
+     [
+      "Radius elbow",
+      "Radius elbow 45\u00b0",
+      "Radius elbow 60\u00b0",
+      "Square throat elbow",
+      "Sq throat & heel elbow",
+      "Hard 90\u00b0 vaned",
+      "Drop cheek elbow",
+      "Reducing elbow",
+      "Square elbow, angled back",
+      "Radius elbow, angled front",
+      "Radius elbow, adjustable back",
+      "Octagonal elbow"
+     ]
+    ]
+   ]
+  },
+  {
+   "q": "",
+   "fam": "RECT ELBOWS",
+   "filter": "EST",
+   "cats": []
+  },
+  {
+   "q": "",
+   "fam": "RECT ELBOWS",
+   "filter": "FAV",
+   "cats": [
+    [
+     "RECT ELBOWS",
+     [
+      "Radius elbow"
+     ]
+    ]
+   ]
+  },
+  {
+   "q": "",
+   "fam": "TAPS & COLLARS",
+   "filter": "ALL",
+   "cats": [
+    [
+     "TAPS & COLLARS",
+     [
+      "Tap",
+      "Rect tap collar",
+      "Box on round",
+      "Shoe tap 45\u00b0",
+      "Dovetail tap",
+      "Round tap collar",
+      "Saddle tap",
+      "Bellmouth",
+      "Branch plate tap",
+      "Shoe saddle"
+     ]
+    ]
+   ]
+  },
+  {
+   "q": "",
+   "fam": "TAPS & COLLARS",
+   "filter": "CUT",
+   "cats": [
+    [
+     "TAPS & COLLARS",
+     [
+      "Tap",
+      "Rect tap collar",
+      "Box on round",
+      "Shoe tap 45\u00b0",
+      "Round tap collar",
+      "Saddle tap"
+     ]
+    ]
+   ]
+  },
+  {
+   "q": "",
+   "fam": "TAPS & COLLARS",
+   "filter": "EST",
+   "cats": [
+    [
+     "TAPS & COLLARS",
+     [
+      "Dovetail tap",
+      "Bellmouth",
+      "Branch plate tap",
+      "Shoe saddle"
+     ]
+    ]
+   ]
+  },
+  {
+   "q": "",
+   "fam": "TAPS & COLLARS",
+   "filter": "FAV",
+   "cats": []
+  },
+  {
+   "q": "",
+   "fam": "CUSTOM",
+   "filter": "ALL",
+   "cats": [
+    [
+     "CUSTOM",
+     [
+      "Custom part (DXF)"
+     ]
+    ]
+   ]
+  },
+  {
+   "q": "",
+   "fam": "CUSTOM",
+   "filter": "CUT",
+   "cats": [
+    [
+     "CUSTOM",
+     [
+      "Custom part (DXF)"
+     ]
+    ]
+   ]
+  },
+  {
+   "q": "",
+   "fam": "CUSTOM",
+   "filter": "EST",
+   "cats": []
+  },
+  {
+   "q": "",
+   "fam": "CUSTOM",
+   "filter": "FAV",
+   "cats": []
+  },
+  {
+   "q": "boot",
+   "fam": "ALL",
+   "filter": "ALL",
+   "cats": [
+    [
+     "TRANSITIONS & OFFSETS",
+     [
+      "Boot / U-body"
+     ]
+    ],
+    [
+     "TAPS & COLLARS",
+     [
+      "Shoe tap 45\u00b0"
+     ]
+    ]
+   ]
+  },
+  {
+   "q": "boot",
+   "fam": "ALL",
+   "filter": "CUT",
+   "cats": [
+    [
+     "TRANSITIONS & OFFSETS",
+     [
+      "Boot / U-body"
+     ]
+    ],
+    [
+     "TAPS & COLLARS",
+     [
+      "Shoe tap 45\u00b0"
+     ]
+    ]
+   ]
+  },
+  {
+   "q": "boot",
+   "fam": "ALL",
+   "filter": "EST",
+   "cats": []
+  },
+  {
+   "q": "boot",
+   "fam": "ALL",
+   "filter": "FAV",
+   "cats": []
+  },
+  {
+   "q": "boot",
+   "fam": "RECT ELBOWS",
+   "filter": "ALL",
+   "cats": []
+  },
+  {
+   "q": "boot",
+   "fam": "RECT ELBOWS",
+   "filter": "CUT",
+   "cats": []
+  },
+  {
+   "q": "boot",
+   "fam": "RECT ELBOWS",
+   "filter": "EST",
+   "cats": []
+  },
+  {
+   "q": "boot",
+   "fam": "RECT ELBOWS",
+   "filter": "FAV",
+   "cats": []
+  },
+  {
+   "q": "boot",
+   "fam": "TAPS & COLLARS",
+   "filter": "ALL",
+   "cats": [
+    [
+     "TAPS & COLLARS",
+     [
+      "Shoe tap 45\u00b0"
+     ]
+    ]
+   ]
+  },
+  {
+   "q": "boot",
+   "fam": "TAPS & COLLARS",
+   "filter": "CUT",
+   "cats": [
+    [
+     "TAPS & COLLARS",
+     [
+      "Shoe tap 45\u00b0"
+     ]
+    ]
+   ]
+  },
+  {
+   "q": "boot",
+   "fam": "TAPS & COLLARS",
+   "filter": "EST",
+   "cats": []
+  },
+  {
+   "q": "boot",
+   "fam": "TAPS & COLLARS",
+   "filter": "FAV",
+   "cats": []
+  },
+  {
+   "q": "boot",
+   "fam": "CUSTOM",
+   "filter": "ALL",
+   "cats": []
+  },
+  {
+   "q": "boot",
+   "fam": "CUSTOM",
+   "filter": "CUT",
+   "cats": []
+  },
+  {
+   "q": "boot",
+   "fam": "CUSTOM",
+   "filter": "EST",
+   "cats": []
+  },
+  {
+   "q": "boot",
+   "fam": "CUSTOM",
+   "filter": "FAV",
+   "cats": []
+  },
+  {
+   "q": "square bend",
+   "fam": "ALL",
+   "filter": "ALL",
+   "cats": [
+    [
+     "RECT ELBOWS",
+     [
+      "Sq throat & heel elbow"
+     ]
+    ]
+   ]
+  },
+  {
+   "q": "square bend",
+   "fam": "ALL",
+   "filter": "CUT",
+   "cats": [
+    [
+     "RECT ELBOWS",
+     [
+      "Sq throat & heel elbow"
+     ]
+    ]
+   ]
+  },
+  {
+   "q": "square bend",
+   "fam": "ALL",
+   "filter": "EST",
+   "cats": []
+  },
+  {
+   "q": "square bend",
+   "fam": "ALL",
+   "filter": "FAV",
+   "cats": []
+  },
+  {
+   "q": "square bend",
+   "fam": "RECT ELBOWS",
+   "filter": "ALL",
+   "cats": [
+    [
+     "RECT ELBOWS",
+     [
+      "Sq throat & heel elbow"
+     ]
+    ]
+   ]
+  },
+  {
+   "q": "square bend",
+   "fam": "RECT ELBOWS",
+   "filter": "CUT",
+   "cats": [
+    [
+     "RECT ELBOWS",
+     [
+      "Sq throat & heel elbow"
+     ]
+    ]
+   ]
+  },
+  {
+   "q": "square bend",
+   "fam": "RECT ELBOWS",
+   "filter": "EST",
+   "cats": []
+  },
+  {
+   "q": "square bend",
+   "fam": "RECT ELBOWS",
+   "filter": "FAV",
+   "cats": []
+  },
+  {
+   "q": "square bend",
+   "fam": "TAPS & COLLARS",
+   "filter": "ALL",
+   "cats": []
+  },
+  {
+   "q": "square bend",
+   "fam": "TAPS & COLLARS",
+   "filter": "CUT",
+   "cats": []
+  },
+  {
+   "q": "square bend",
+   "fam": "TAPS & COLLARS",
+   "filter": "EST",
+   "cats": []
+  },
+  {
+   "q": "square bend",
+   "fam": "TAPS & COLLARS",
+   "filter": "FAV",
+   "cats": []
+  },
+  {
+   "q": "square bend",
+   "fam": "CUSTOM",
+   "filter": "ALL",
+   "cats": []
+  },
+  {
+   "q": "square bend",
+   "fam": "CUSTOM",
+   "filter": "CUT",
+   "cats": []
+  },
+  {
+   "q": "square bend",
+   "fam": "CUSTOM",
+   "filter": "EST",
+   "cats": []
+  },
+  {
+   "q": "square bend",
+   "fam": "CUSTOM",
+   "filter": "FAV",
+   "cats": []
+  },
+  {
+   "q": "takeoff",
+   "fam": "ALL",
+   "filter": "ALL",
+   "cats": [
+    [
+     "TAPS & COLLARS",
+     [
+      "Tap",
+      "Shoe tap 45\u00b0",
+      "Round tap collar",
+      "Saddle tap"
+     ]
+    ],
+    [
+     "BRANCHES",
+     [
+      "Side takeoff"
+     ]
+    ],
+    [
+     "ROUND",
+     [
+      "Tangential saddle",
+      "Helix outlet"
+     ]
+    ],
+    [
+     "FLAT OVAL",
+     [
+      "Oval branch on round"
+     ]
+    ]
+   ]
+  },
+  {
+   "q": "takeoff",
+   "fam": "ALL",
+   "filter": "CUT",
+   "cats": [
+    [
+     "TAPS & COLLARS",
+     [
+      "Tap",
+      "Shoe tap 45\u00b0",
+      "Round tap collar",
+      "Saddle tap"
+     ]
+    ],
+    [
+     "ROUND",
+     [
+      "Tangential saddle",
+      "Helix outlet"
+     ]
+    ],
+    [
+     "FLAT OVAL",
+     [
+      "Oval branch on round"
+     ]
+    ]
+   ]
+  },
+  {
+   "q": "takeoff",
+   "fam": "ALL",
+   "filter": "EST",
+   "cats": [
+    [
+     "BRANCHES",
+     [
+      "Side takeoff"
+     ]
+    ]
+   ]
+  },
+  {
+   "q": "takeoff",
+   "fam": "ALL",
+   "filter": "FAV",
+   "cats": []
+  },
+  {
+   "q": "takeoff",
+   "fam": "RECT ELBOWS",
+   "filter": "ALL",
+   "cats": []
+  },
+  {
+   "q": "takeoff",
+   "fam": "RECT ELBOWS",
+   "filter": "CUT",
+   "cats": []
+  },
+  {
+   "q": "takeoff",
+   "fam": "RECT ELBOWS",
+   "filter": "EST",
+   "cats": []
+  },
+  {
+   "q": "takeoff",
+   "fam": "RECT ELBOWS",
+   "filter": "FAV",
+   "cats": []
+  },
+  {
+   "q": "takeoff",
+   "fam": "TAPS & COLLARS",
+   "filter": "ALL",
+   "cats": [
+    [
+     "TAPS & COLLARS",
+     [
+      "Tap",
+      "Shoe tap 45\u00b0",
+      "Round tap collar",
+      "Saddle tap"
+     ]
+    ]
+   ]
+  },
+  {
+   "q": "takeoff",
+   "fam": "TAPS & COLLARS",
+   "filter": "CUT",
+   "cats": [
+    [
+     "TAPS & COLLARS",
+     [
+      "Tap",
+      "Shoe tap 45\u00b0",
+      "Round tap collar",
+      "Saddle tap"
+     ]
+    ]
+   ]
+  },
+  {
+   "q": "takeoff",
+   "fam": "TAPS & COLLARS",
+   "filter": "EST",
+   "cats": []
+  },
+  {
+   "q": "takeoff",
+   "fam": "TAPS & COLLARS",
+   "filter": "FAV",
+   "cats": []
+  },
+  {
+   "q": "takeoff",
+   "fam": "CUSTOM",
+   "filter": "ALL",
+   "cats": []
+  },
+  {
+   "q": "takeoff",
+   "fam": "CUSTOM",
+   "filter": "CUT",
+   "cats": []
+  },
+  {
+   "q": "takeoff",
+   "fam": "CUSTOM",
+   "filter": "EST",
+   "cats": []
+  },
+  {
+   "q": "takeoff",
+   "fam": "CUSTOM",
+   "filter": "FAV",
+   "cats": []
+  },
+  {
+   "q": "elbow",
+   "fam": "ALL",
+   "filter": "ALL",
+   "cats": [
+    [
+     "RECT ELBOWS",
+     [
+      "Radius elbow",
+      "Radius elbow 45\u00b0",
+      "Radius elbow 60\u00b0",
+      "Square throat elbow",
+      "Sq throat & heel elbow",
+      "Hard 90\u00b0 vaned",
+      "Drop cheek elbow",
+      "Reducing elbow",
+      "Square elbow, angled back",
+      "Radius elbow, angled front",
+      "Radius elbow, adjustable back",
+      "Octagonal elbow"
+     ]
+    ],
+    [
+     "ROUND",
+     [
+      "Gored elbow 90\u00b0",
+      "Gored elbow 45\u00b0",
+      "Reducing gored elbow"
+     ]
+    ],
+    [
+     "FLAT OVAL",
+     [
+      "Flat oval elbow",
+      "Reducing oval elbow"
+     ]
+    ]
+   ]
+  },
+  {
+   "q": "elbow",
+   "fam": "ALL",
+   "filter": "CUT",
+   "cats": [
+    [
+     "RECT ELBOWS",
+     [
+      "Radius elbow",
+      "Radius elbow 45\u00b0",
+      "Radius elbow 60\u00b0",
+      "Square throat elbow",
+      "Sq throat & heel elbow",
+      "Hard 90\u00b0 vaned",
+      "Drop cheek elbow",
+      "Reducing elbow",
+      "Square elbow, angled back",
+      "Radius elbow, angled front",
+      "Radius elbow, adjustable back",
+      "Octagonal elbow"
+     ]
+    ],
+    [
+     "ROUND",
+     [
+      "Gored elbow 90\u00b0",
+      "Gored elbow 45\u00b0",
+      "Reducing gored elbow"
+     ]
+    ],
+    [
+     "FLAT OVAL",
+     [
+      "Flat oval elbow",
+      "Reducing oval elbow"
+     ]
+    ]
+   ]
+  },
+  {
+   "q": "elbow",
+   "fam": "ALL",
+   "filter": "EST",
+   "cats": []
+  },
+  {
+   "q": "elbow",
+   "fam": "ALL",
+   "filter": "FAV",
+   "cats": [
+    [
+     "RECT ELBOWS",
+     [
+      "Radius elbow"
+     ]
+    ]
+   ]
+  },
+  {
+   "q": "elbow",
+   "fam": "RECT ELBOWS",
+   "filter": "ALL",
+   "cats": [
+    [
+     "RECT ELBOWS",
+     [
+      "Radius elbow",
+      "Radius elbow 45\u00b0",
+      "Radius elbow 60\u00b0",
+      "Square throat elbow",
+      "Sq throat & heel elbow",
+      "Hard 90\u00b0 vaned",
+      "Drop cheek elbow",
+      "Reducing elbow",
+      "Square elbow, angled back",
+      "Radius elbow, angled front",
+      "Radius elbow, adjustable back",
+      "Octagonal elbow"
+     ]
+    ]
+   ]
+  },
+  {
+   "q": "elbow",
+   "fam": "RECT ELBOWS",
+   "filter": "CUT",
+   "cats": [
+    [
+     "RECT ELBOWS",
+     [
+      "Radius elbow",
+      "Radius elbow 45\u00b0",
+      "Radius elbow 60\u00b0",
+      "Square throat elbow",
+      "Sq throat & heel elbow",
+      "Hard 90\u00b0 vaned",
+      "Drop cheek elbow",
+      "Reducing elbow",
+      "Square elbow, angled back",
+      "Radius elbow, angled front",
+      "Radius elbow, adjustable back",
+      "Octagonal elbow"
+     ]
+    ]
+   ]
+  },
+  {
+   "q": "elbow",
+   "fam": "RECT ELBOWS",
+   "filter": "EST",
+   "cats": []
+  },
+  {
+   "q": "elbow",
+   "fam": "RECT ELBOWS",
+   "filter": "FAV",
+   "cats": [
+    [
+     "RECT ELBOWS",
+     [
+      "Radius elbow"
+     ]
+    ]
+   ]
+  },
+  {
+   "q": "elbow",
+   "fam": "TAPS & COLLARS",
+   "filter": "ALL",
+   "cats": []
+  },
+  {
+   "q": "elbow",
+   "fam": "TAPS & COLLARS",
+   "filter": "CUT",
+   "cats": []
+  },
+  {
+   "q": "elbow",
+   "fam": "TAPS & COLLARS",
+   "filter": "EST",
+   "cats": []
+  },
+  {
+   "q": "elbow",
+   "fam": "TAPS & COLLARS",
+   "filter": "FAV",
+   "cats": []
+  },
+  {
+   "q": "elbow",
+   "fam": "CUSTOM",
+   "filter": "ALL",
+   "cats": []
+  },
+  {
+   "q": "elbow",
+   "fam": "CUSTOM",
+   "filter": "CUT",
+   "cats": []
+  },
+  {
+   "q": "elbow",
+   "fam": "CUSTOM",
+   "filter": "EST",
+   "cats": []
+  },
+  {
+   "q": "elbow",
+   "fam": "CUSTOM",
+   "filter": "FAV",
+   "cats": []
+  },
+  {
+   "q": "taper",
+   "fam": "ALL",
+   "filter": "ALL",
+   "cats": [
+    [
+     "TRANSITIONS & OFFSETS",
+     [
+      "Transition",
+      "Ecc transition \u2014 flat back",
+      "Ecc transition \u2014 flat side",
+      "Boot / U-body",
+      "Radius transition",
+      "Angled transition",
+      "Twisted transition",
+      "Taper, unequal straights"
+     ]
+    ],
+    [
+     "CAPS & PANELS",
+     [
+      "Exhaust hood"
+     ]
+    ],
+    [
+     "RECT ELBOWS",
+     [
+      "Reducing elbow"
+     ]
+    ],
+    [
+     "ROUND",
+     [
+      "Reducing gored elbow"
+     ]
+    ]
+   ]
+  },
+  {
+   "q": "taper",
+   "fam": "ALL",
+   "filter": "CUT",
+   "cats": [
+    [
+     "TRANSITIONS & OFFSETS",
+     [
+      "Transition",
+      "Ecc transition \u2014 flat back",
+      "Ecc transition \u2014 flat side",
+      "Boot / U-body",
+      "Radius transition",
+      "Angled transition",
+      "Twisted transition",
+      "Taper, unequal straights"
+     ]
+    ],
+    [
+     "RECT ELBOWS",
+     [
+      "Reducing elbow"
+     ]
+    ],
+    [
+     "ROUND",
+     [
+      "Reducing gored elbow"
+     ]
+    ]
+   ]
+  },
+  {
+   "q": "taper",
+   "fam": "ALL",
+   "filter": "EST",
+   "cats": [
+    [
+     "CAPS & PANELS",
+     [
+      "Exhaust hood"
+     ]
+    ]
+   ]
+  },
+  {
+   "q": "taper",
+   "fam": "ALL",
+   "filter": "FAV",
+   "cats": []
+  },
+  {
+   "q": "taper",
+   "fam": "RECT ELBOWS",
+   "filter": "ALL",
+   "cats": [
+    [
+     "RECT ELBOWS",
+     [
+      "Reducing elbow"
+     ]
+    ]
+   ]
+  },
+  {
+   "q": "taper",
+   "fam": "RECT ELBOWS",
+   "filter": "CUT",
+   "cats": [
+    [
+     "RECT ELBOWS",
+     [
+      "Reducing elbow"
+     ]
+    ]
+   ]
+  },
+  {
+   "q": "taper",
+   "fam": "RECT ELBOWS",
+   "filter": "EST",
+   "cats": []
+  },
+  {
+   "q": "taper",
+   "fam": "RECT ELBOWS",
+   "filter": "FAV",
+   "cats": []
+  },
+  {
+   "q": "taper",
+   "fam": "TAPS & COLLARS",
+   "filter": "ALL",
+   "cats": []
+  },
+  {
+   "q": "taper",
+   "fam": "TAPS & COLLARS",
+   "filter": "CUT",
+   "cats": []
+  },
+  {
+   "q": "taper",
+   "fam": "TAPS & COLLARS",
+   "filter": "EST",
+   "cats": []
+  },
+  {
+   "q": "taper",
+   "fam": "TAPS & COLLARS",
+   "filter": "FAV",
+   "cats": []
+  },
+  {
+   "q": "taper",
+   "fam": "CUSTOM",
+   "filter": "ALL",
+   "cats": []
+  },
+  {
+   "q": "taper",
+   "fam": "CUSTOM",
+   "filter": "CUT",
+   "cats": []
+  },
+  {
+   "q": "taper",
+   "fam": "CUSTOM",
+   "filter": "EST",
+   "cats": []
+  },
+  {
+   "q": "taper",
+   "fam": "CUSTOM",
+   "filter": "FAV",
+   "cats": []
+  },
+  {
+   "q": "tdc",
+   "fam": "ALL",
+   "filter": "ALL",
+   "cats": [
+    [
+     "TRANSITIONS & OFFSETS",
+     [
+      "Offset \u00b7 pinwheel TDC"
+     ]
+    ],
+    [
+     "DAMPERS & SPECIALS",
+     [
+      "Rect damper box"
+     ]
+    ]
+   ]
+  },
+  {
+   "q": "tdc",
+   "fam": "ALL",
+   "filter": "CUT",
+   "cats": [
+    [
+     "TRANSITIONS & OFFSETS",
+     [
+      "Offset \u00b7 pinwheel TDC"
+     ]
+    ],
+    [
+     "DAMPERS & SPECIALS",
+     [
+      "Rect damper box"
+     ]
+    ]
+   ]
+  },
+  {
+   "q": "tdc",
+   "fam": "ALL",
+   "filter": "EST",
+   "cats": []
+  },
+  {
+   "q": "tdc",
+   "fam": "ALL",
+   "filter": "FAV",
+   "cats": []
+  },
+  {
+   "q": "tdc",
+   "fam": "RECT ELBOWS",
+   "filter": "ALL",
+   "cats": []
+  },
+  {
+   "q": "tdc",
+   "fam": "RECT ELBOWS",
+   "filter": "CUT",
+   "cats": []
+  },
+  {
+   "q": "tdc",
+   "fam": "RECT ELBOWS",
+   "filter": "EST",
+   "cats": []
+  },
+  {
+   "q": "tdc",
+   "fam": "RECT ELBOWS",
+   "filter": "FAV",
+   "cats": []
+  },
+  {
+   "q": "tdc",
+   "fam": "TAPS & COLLARS",
+   "filter": "ALL",
+   "cats": []
+  },
+  {
+   "q": "tdc",
+   "fam": "TAPS & COLLARS",
+   "filter": "CUT",
+   "cats": []
+  },
+  {
+   "q": "tdc",
+   "fam": "TAPS & COLLARS",
+   "filter": "EST",
+   "cats": []
+  },
+  {
+   "q": "tdc",
+   "fam": "TAPS & COLLARS",
+   "filter": "FAV",
+   "cats": []
+  },
+  {
+   "q": "tdc",
+   "fam": "CUSTOM",
+   "filter": "ALL",
+   "cats": []
+  },
+  {
+   "q": "tdc",
+   "fam": "CUSTOM",
+   "filter": "CUT",
+   "cats": []
+  },
+  {
+   "q": "tdc",
+   "fam": "CUSTOM",
+   "filter": "EST",
+   "cats": []
+  },
+  {
+   "q": "tdc",
+   "fam": "CUSTOM",
+   "filter": "FAV",
+   "cats": []
+  },
+  {
+   "q": "ELL",
+   "fam": "ALL",
+   "filter": "ALL",
+   "cats": [
+    [
+     "RECT ELBOWS",
+     [
+      "Radius elbow",
+      "Radius elbow 45\u00b0",
+      "Radius elbow 60\u00b0",
+      "Square throat elbow",
+      "Reducing elbow"
+     ]
+    ],
+    [
+     "TAPS & COLLARS",
+     [
+      "Rect tap collar",
+      "Bellmouth"
+     ]
+    ],
+    [
+     "ROUND",
+     [
+      "Elliptical reducer"
+     ]
+    ]
+   ]
+  },
+  {
+   "q": "ELL",
+   "fam": "ALL",
+   "filter": "CUT",
+   "cats": [
+    [
+     "RECT ELBOWS",
+     [
+      "Radius elbow",
+      "Radius elbow 45\u00b0",
+      "Radius elbow 60\u00b0",
+      "Square throat elbow",
+      "Reducing elbow"
+     ]
+    ],
+    [
+     "TAPS & COLLARS",
+     [
+      "Rect tap collar"
+     ]
+    ],
+    [
+     "ROUND",
+     [
+      "Elliptical reducer"
+     ]
+    ]
+   ]
+  },
+  {
+   "q": "ELL",
+   "fam": "ALL",
+   "filter": "EST",
+   "cats": [
+    [
+     "TAPS & COLLARS",
+     [
+      "Bellmouth"
+     ]
+    ]
+   ]
+  },
+  {
+   "q": "ELL",
+   "fam": "ALL",
+   "filter": "FAV",
+   "cats": [
+    [
+     "RECT ELBOWS",
+     [
+      "Radius elbow"
+     ]
+    ]
+   ]
+  },
+  {
+   "q": "ELL",
+   "fam": "RECT ELBOWS",
+   "filter": "ALL",
+   "cats": [
+    [
+     "RECT ELBOWS",
+     [
+      "Radius elbow",
+      "Radius elbow 45\u00b0",
+      "Radius elbow 60\u00b0",
+      "Square throat elbow",
+      "Reducing elbow"
+     ]
+    ]
+   ]
+  },
+  {
+   "q": "ELL",
+   "fam": "RECT ELBOWS",
+   "filter": "CUT",
+   "cats": [
+    [
+     "RECT ELBOWS",
+     [
+      "Radius elbow",
+      "Radius elbow 45\u00b0",
+      "Radius elbow 60\u00b0",
+      "Square throat elbow",
+      "Reducing elbow"
+     ]
+    ]
+   ]
+  },
+  {
+   "q": "ELL",
+   "fam": "RECT ELBOWS",
+   "filter": "EST",
+   "cats": []
+  },
+  {
+   "q": "ELL",
+   "fam": "RECT ELBOWS",
+   "filter": "FAV",
+   "cats": [
+    [
+     "RECT ELBOWS",
+     [
+      "Radius elbow"
+     ]
+    ]
+   ]
+  },
+  {
+   "q": "ELL",
+   "fam": "TAPS & COLLARS",
+   "filter": "ALL",
+   "cats": [
+    [
+     "TAPS & COLLARS",
+     [
+      "Rect tap collar",
+      "Bellmouth"
+     ]
+    ]
+   ]
+  },
+  {
+   "q": "ELL",
+   "fam": "TAPS & COLLARS",
+   "filter": "CUT",
+   "cats": [
+    [
+     "TAPS & COLLARS",
+     [
+      "Rect tap collar"
+     ]
+    ]
+   ]
+  },
+  {
+   "q": "ELL",
+   "fam": "TAPS & COLLARS",
+   "filter": "EST",
+   "cats": [
+    [
+     "TAPS & COLLARS",
+     [
+      "Bellmouth"
+     ]
+    ]
+   ]
+  },
+  {
+   "q": "ELL",
+   "fam": "TAPS & COLLARS",
+   "filter": "FAV",
+   "cats": []
+  },
+  {
+   "q": "ELL",
+   "fam": "CUSTOM",
+   "filter": "ALL",
+   "cats": []
+  },
+  {
+   "q": "ELL",
+   "fam": "CUSTOM",
+   "filter": "CUT",
+   "cats": []
+  },
+  {
+   "q": "ELL",
+   "fam": "CUSTOM",
+   "filter": "EST",
+   "cats": []
+  },
+  {
+   "q": "ELL",
+   "fam": "CUSTOM",
+   "filter": "FAV",
+   "cats": []
+  },
+  {
+   "q": "xyzzy",
+   "fam": "ALL",
+   "filter": "ALL",
+   "cats": []
+  },
+  {
+   "q": "xyzzy",
+   "fam": "ALL",
+   "filter": "CUT",
+   "cats": []
+  },
+  {
+   "q": "xyzzy",
+   "fam": "ALL",
+   "filter": "EST",
+   "cats": []
+  },
+  {
+   "q": "xyzzy",
+   "fam": "ALL",
+   "filter": "FAV",
+   "cats": []
+  },
+  {
+   "q": "xyzzy",
+   "fam": "RECT ELBOWS",
+   "filter": "ALL",
+   "cats": []
+  },
+  {
+   "q": "xyzzy",
+   "fam": "RECT ELBOWS",
+   "filter": "CUT",
+   "cats": []
+  },
+  {
+   "q": "xyzzy",
+   "fam": "RECT ELBOWS",
+   "filter": "EST",
+   "cats": []
+  },
+  {
+   "q": "xyzzy",
+   "fam": "RECT ELBOWS",
+   "filter": "FAV",
+   "cats": []
+  },
+  {
+   "q": "xyzzy",
+   "fam": "TAPS & COLLARS",
+   "filter": "ALL",
+   "cats": []
+  },
+  {
+   "q": "xyzzy",
+   "fam": "TAPS & COLLARS",
+   "filter": "CUT",
+   "cats": []
+  },
+  {
+   "q": "xyzzy",
+   "fam": "TAPS & COLLARS",
+   "filter": "EST",
+   "cats": []
+  },
+  {
+   "q": "xyzzy",
+   "fam": "TAPS & COLLARS",
+   "filter": "FAV",
+   "cats": []
+  },
+  {
+   "q": "xyzzy",
+   "fam": "CUSTOM",
+   "filter": "ALL",
+   "cats": []
+  },
+  {
+   "q": "xyzzy",
+   "fam": "CUSTOM",
+   "filter": "CUT",
+   "cats": []
+  },
+  {
+   "q": "xyzzy",
+   "fam": "CUSTOM",
+   "filter": "EST",
+   "cats": []
+  },
+  {
+   "q": "xyzzy",
+   "fam": "CUSTOM",
+   "filter": "FAV",
+   "cats": []
+  },
+  {
+   "q": " boot",
+   "fam": "ALL",
+   "filter": "ALL",
+   "cats": [
+    [
+     "TRANSITIONS & OFFSETS",
+     [
+      "Boot / U-body"
+     ]
+    ]
+   ]
+  },
+  {
+   "q": " boot",
+   "fam": "ALL",
+   "filter": "CUT",
+   "cats": [
+    [
+     "TRANSITIONS & OFFSETS",
+     [
+      "Boot / U-body"
+     ]
+    ]
+   ]
+  },
+  {
+   "q": " boot",
+   "fam": "ALL",
+   "filter": "EST",
+   "cats": []
+  },
+  {
+   "q": " boot",
+   "fam": "ALL",
+   "filter": "FAV",
+   "cats": []
+  },
+  {
+   "q": " boot",
+   "fam": "RECT ELBOWS",
+   "filter": "ALL",
+   "cats": []
+  },
+  {
+   "q": " boot",
+   "fam": "RECT ELBOWS",
+   "filter": "CUT",
+   "cats": []
+  },
+  {
+   "q": " boot",
+   "fam": "RECT ELBOWS",
+   "filter": "EST",
+   "cats": []
+  },
+  {
+   "q": " boot",
+   "fam": "RECT ELBOWS",
+   "filter": "FAV",
+   "cats": []
+  },
+  {
+   "q": " boot",
+   "fam": "TAPS & COLLARS",
+   "filter": "ALL",
+   "cats": []
+  },
+  {
+   "q": " boot",
+   "fam": "TAPS & COLLARS",
+   "filter": "CUT",
+   "cats": []
+  },
+  {
+   "q": " boot",
+   "fam": "TAPS & COLLARS",
+   "filter": "EST",
+   "cats": []
+  },
+  {
+   "q": " boot",
+   "fam": "TAPS & COLLARS",
+   "filter": "FAV",
+   "cats": []
+  },
+  {
+   "q": " boot",
+   "fam": "CUSTOM",
+   "filter": "ALL",
+   "cats": []
+  },
+  {
+   "q": " boot",
+   "fam": "CUSTOM",
+   "filter": "CUT",
+   "cats": []
+  },
+  {
+   "q": " boot",
+   "fam": "CUSTOM",
+   "filter": "EST",
+   "cats": []
+  },
+  {
+   "q": " boot",
+   "fam": "CUSTOM",
+   "filter": "FAV",
+   "cats": []
+  },
+  {
+   "q": "90",
+   "fam": "ALL",
+   "filter": "ALL",
+   "cats": [
+    [
+     "RECT ELBOWS",
+     [
+      "Radius elbow",
+      "Square throat elbow",
+      "Sq throat & heel elbow",
+      "Hard 90\u00b0 vaned"
+     ]
+    ],
+    [
+     "TAPS & COLLARS",
+     [
+      "Shoe tap 45\u00b0"
+     ]
+    ],
+    [
+     "BRANCHES",
+     [
+      "Square tee"
+     ]
+    ],
+    [
+     "ROUND",
+     [
+      "Gored elbow 90\u00b0"
+     ]
+    ]
+   ]
+  },
+  {
+   "q": "90",
+   "fam": "ALL",
+   "filter": "CUT",
+   "cats": [
+    [
+     "RECT ELBOWS",
+     [
+      "Radius elbow",
+      "Square throat elbow",
+      "Sq throat & heel elbow",
+      "Hard 90\u00b0 vaned"
+     ]
+    ],
+    [
+     "TAPS & COLLARS",
+     [
+      "Shoe tap 45\u00b0"
+     ]
+    ],
+    [
+     "BRANCHES",
+     [
+      "Square tee"
+     ]
+    ],
+    [
+     "ROUND",
+     [
+      "Gored elbow 90\u00b0"
+     ]
+    ]
+   ]
+  },
+  {
+   "q": "90",
+   "fam": "ALL",
+   "filter": "EST",
+   "cats": []
+  },
+  {
+   "q": "90",
+   "fam": "ALL",
+   "filter": "FAV",
+   "cats": [
+    [
+     "RECT ELBOWS",
+     [
+      "Radius elbow"
+     ]
+    ]
+   ]
+  },
+  {
+   "q": "90",
+   "fam": "RECT ELBOWS",
+   "filter": "ALL",
+   "cats": [
+    [
+     "RECT ELBOWS",
+     [
+      "Radius elbow",
+      "Square throat elbow",
+      "Sq throat & heel elbow",
+      "Hard 90\u00b0 vaned"
+     ]
+    ]
+   ]
+  },
+  {
+   "q": "90",
+   "fam": "RECT ELBOWS",
+   "filter": "CUT",
+   "cats": [
+    [
+     "RECT ELBOWS",
+     [
+      "Radius elbow",
+      "Square throat elbow",
+      "Sq throat & heel elbow",
+      "Hard 90\u00b0 vaned"
+     ]
+    ]
+   ]
+  },
+  {
+   "q": "90",
+   "fam": "RECT ELBOWS",
+   "filter": "EST",
+   "cats": []
+  },
+  {
+   "q": "90",
+   "fam": "RECT ELBOWS",
+   "filter": "FAV",
+   "cats": [
+    [
+     "RECT ELBOWS",
+     [
+      "Radius elbow"
+     ]
+    ]
+   ]
+  },
+  {
+   "q": "90",
+   "fam": "TAPS & COLLARS",
+   "filter": "ALL",
+   "cats": [
+    [
+     "TAPS & COLLARS",
+     [
+      "Shoe tap 45\u00b0"
+     ]
+    ]
+   ]
+  },
+  {
+   "q": "90",
+   "fam": "TAPS & COLLARS",
+   "filter": "CUT",
+   "cats": [
+    [
+     "TAPS & COLLARS",
+     [
+      "Shoe tap 45\u00b0"
+     ]
+    ]
+   ]
+  },
+  {
+   "q": "90",
+   "fam": "TAPS & COLLARS",
+   "filter": "EST",
+   "cats": []
+  },
+  {
+   "q": "90",
+   "fam": "TAPS & COLLARS",
+   "filter": "FAV",
+   "cats": []
+  },
+  {
+   "q": "90",
+   "fam": "CUSTOM",
+   "filter": "ALL",
+   "cats": []
+  },
+  {
+   "q": "90",
+   "fam": "CUSTOM",
+   "filter": "CUT",
+   "cats": []
+  },
+  {
+   "q": "90",
+   "fam": "CUSTOM",
+   "filter": "EST",
+   "cats": []
+  },
+  {
+   "q": "90",
+   "fam": "CUSTOM",
+   "filter": "FAV",
+   "cats": []
+  },
+  {
+   "q": "tap",
+   "fam": "ALL",
+   "filter": "ALL",
+   "cats": [
+    [
+     "TRANSITIONS & OFFSETS",
+     [
+      "Transition",
+      "Ecc transition \u2014 flat back",
+      "Ecc transition \u2014 flat side",
+      "Boot / U-body",
+      "Radius transition",
+      "Angled transition",
+      "Twisted transition",
+      "Taper, unequal straights"
+     ]
+    ],
+    [
+     "TAPS & COLLARS",
+     [
+      "Tap",
+      "Rect tap collar",
+      "Box on round",
+      "Shoe tap 45\u00b0",
+      "Dovetail tap",
+      "Round tap collar",
+      "Saddle tap",
+      "Bellmouth",
+      "Branch plate tap",
+      "Shoe saddle"
+     ]
+    ],
+    [
+     "BRANCHES",
+     [
+      "Side takeoff",
+      "Rect multi tap",
+      "Branch on rect duct"
+     ]
+    ],
+    [
+     "FLAT OVAL",
+     [
+      "Tap on flat oval",
+      "Oval shoe tap"
+     ]
+    ],
+    [
+     "CAPS & PANELS",
+     [
+      "Exhaust hood",
+      "Tap plate"
+     ]
+    ],
+    [
+     "RECT ELBOWS",
+     [
+      "Reducing elbow"
+     ]
+    ],
+    [
+     "ROUND",
+     [
+      "Multi tap",
+      "Reducer + tap",
+      "Reducing gored elbow"
+     ]
+    ]
+   ]
+  },
+  {
+   "q": "tap",
+   "fam": "ALL",
+   "filter": "CUT",
+   "cats": [
+    [
+     "TRANSITIONS & OFFSETS",
+     [
+      "Transition",
+      "Ecc transition \u2014 flat back",
+      "Ecc transition \u2014 flat side",
+      "Boot / U-body",
+      "Radius transition",
+      "Angled transition",
+      "Twisted transition",
+      "Taper, unequal straights"
+     ]
+    ],
+    [
+     "TAPS & COLLARS",
+     [
+      "Tap",
+      "Rect tap collar",
+      "Box on round",
+      "Shoe tap 45\u00b0",
+      "Round tap collar",
+      "Saddle tap"
+     ]
+    ],
+    [
+     "FLAT OVAL",
+     [
+      "Tap on flat oval",
+      "Oval shoe tap"
+     ]
+    ],
+    [
+     "RECT ELBOWS",
+     [
+      "Reducing elbow"
+     ]
+    ],
+    [
+     "CAPS & PANELS",
+     [
+      "Tap plate"
+     ]
+    ],
+    [
+     "ROUND",
+     [
+      "Multi tap",
+      "Reducer + tap",
+      "Reducing gored elbow"
+     ]
+    ],
+    [
+     "BRANCHES",
+     [
+      "Rect multi tap",
+      "Branch on rect duct"
+     ]
+    ]
+   ]
+  },
+  {
+   "q": "tap",
+   "fam": "ALL",
+   "filter": "EST",
+   "cats": [
+    [
+     "TAPS & COLLARS",
+     [
+      "Dovetail tap",
+      "Bellmouth",
+      "Branch plate tap",
+      "Shoe saddle"
+     ]
+    ],
+    [
+     "BRANCHES",
+     [
+      "Side takeoff"
+     ]
+    ],
+    [
+     "CAPS & PANELS",
+     [
+      "Exhaust hood"
+     ]
+    ]
+   ]
+  },
+  {
+   "q": "tap",
+   "fam": "ALL",
+   "filter": "FAV",
+   "cats": []
+  },
+  {
+   "q": "tap",
+   "fam": "RECT ELBOWS",
+   "filter": "ALL",
+   "cats": [
+    [
+     "RECT ELBOWS",
+     [
+      "Reducing elbow"
+     ]
+    ]
+   ]
+  },
+  {
+   "q": "tap",
+   "fam": "RECT ELBOWS",
+   "filter": "CUT",
+   "cats": [
+    [
+     "RECT ELBOWS",
+     [
+      "Reducing elbow"
+     ]
+    ]
+   ]
+  },
+  {
+   "q": "tap",
+   "fam": "RECT ELBOWS",
+   "filter": "EST",
+   "cats": []
+  },
+  {
+   "q": "tap",
+   "fam": "RECT ELBOWS",
+   "filter": "FAV",
+   "cats": []
+  },
+  {
+   "q": "tap",
+   "fam": "TAPS & COLLARS",
+   "filter": "ALL",
+   "cats": [
+    [
+     "TAPS & COLLARS",
+     [
+      "Tap",
+      "Rect tap collar",
+      "Box on round",
+      "Shoe tap 45\u00b0",
+      "Dovetail tap",
+      "Round tap collar",
+      "Saddle tap",
+      "Bellmouth",
+      "Branch plate tap",
+      "Shoe saddle"
+     ]
+    ]
+   ]
+  },
+  {
+   "q": "tap",
+   "fam": "TAPS & COLLARS",
+   "filter": "CUT",
+   "cats": [
+    [
+     "TAPS & COLLARS",
+     [
+      "Tap",
+      "Rect tap collar",
+      "Box on round",
+      "Shoe tap 45\u00b0",
+      "Round tap collar",
+      "Saddle tap"
+     ]
+    ]
+   ]
+  },
+  {
+   "q": "tap",
+   "fam": "TAPS & COLLARS",
+   "filter": "EST",
+   "cats": [
+    [
+     "TAPS & COLLARS",
+     [
+      "Dovetail tap",
+      "Bellmouth",
+      "Branch plate tap",
+      "Shoe saddle"
+     ]
+    ]
+   ]
+  },
+  {
+   "q": "tap",
+   "fam": "TAPS & COLLARS",
+   "filter": "FAV",
+   "cats": []
+  },
+  {
+   "q": "tap",
+   "fam": "CUSTOM",
+   "filter": "ALL",
+   "cats": []
+  },
+  {
+   "q": "tap",
+   "fam": "CUSTOM",
+   "filter": "CUT",
+   "cats": []
+  },
+  {
+   "q": "tap",
+   "fam": "CUSTOM",
+   "filter": "EST",
+   "cats": []
+  },
+  {
+   "q": "tap",
+   "fam": "CUSTOM",
+   "filter": "FAV",
+   "cats": []
+  },
+  {
+   "q": "double offset",
+   "fam": "ALL",
+   "filter": "ALL",
+   "cats": [
+    [
+     "TRANSITIONS & OFFSETS",
+     [
+      "Offset",
+      "Double offset"
+     ]
+    ]
+   ]
+  },
+  {
+   "q": "double offset",
+   "fam": "ALL",
+   "filter": "CUT",
+   "cats": [
+    [
+     "TRANSITIONS & OFFSETS",
+     [
+      "Offset",
+      "Double offset"
+     ]
+    ]
+   ]
+  },
+  {
+   "q": "double offset",
+   "fam": "ALL",
+   "filter": "EST",
+   "cats": []
+  },
+  {
+   "q": "double offset",
+   "fam": "ALL",
+   "filter": "FAV",
+   "cats": [
+    [
+     "TRANSITIONS & OFFSETS",
+     [
+      "Offset"
+     ]
+    ]
+   ]
+  },
+  {
+   "q": "double offset",
+   "fam": "RECT ELBOWS",
+   "filter": "ALL",
+   "cats": []
+  },
+  {
+   "q": "double offset",
+   "fam": "RECT ELBOWS",
+   "filter": "CUT",
+   "cats": []
+  },
+  {
+   "q": "double offset",
+   "fam": "RECT ELBOWS",
+   "filter": "EST",
+   "cats": []
+  },
+  {
+   "q": "double offset",
+   "fam": "RECT ELBOWS",
+   "filter": "FAV",
+   "cats": []
+  },
+  {
+   "q": "double offset",
+   "fam": "TAPS & COLLARS",
+   "filter": "ALL",
+   "cats": []
+  },
+  {
+   "q": "double offset",
+   "fam": "TAPS & COLLARS",
+   "filter": "CUT",
+   "cats": []
+  },
+  {
+   "q": "double offset",
+   "fam": "TAPS & COLLARS",
+   "filter": "EST",
+   "cats": []
+  },
+  {
+   "q": "double offset",
+   "fam": "TAPS & COLLARS",
+   "filter": "FAV",
+   "cats": []
+  },
+  {
+   "q": "double offset",
+   "fam": "CUSTOM",
+   "filter": "ALL",
+   "cats": []
+  },
+  {
+   "q": "double offset",
+   "fam": "CUSTOM",
+   "filter": "CUT",
+   "cats": []
+  },
+  {
+   "q": "double offset",
+   "fam": "CUSTOM",
+   "filter": "EST",
+   "cats": []
+  },
+  {
+   "q": "double offset",
+   "fam": "CUSTOM",
+   "filter": "FAV",
+   "cats": []
+  },
+  {
+   "q": "swan neck",
+   "fam": "ALL",
+   "filter": "ALL",
+   "cats": [
+    [
+     "TRANSITIONS & OFFSETS",
+     [
+      "Ogee offset"
+     ]
+    ]
+   ]
+  },
+  {
+   "q": "swan neck",
+   "fam": "ALL",
+   "filter": "CUT",
+   "cats": [
+    [
+     "TRANSITIONS & OFFSETS",
+     [
+      "Ogee offset"
+     ]
+    ]
+   ]
+  },
+  {
+   "q": "swan neck",
+   "fam": "ALL",
+   "filter": "EST",
+   "cats": []
+  },
+  {
+   "q": "swan neck",
+   "fam": "ALL",
+   "filter": "FAV",
+   "cats": []
+  },
+  {
+   "q": "swan neck",
+   "fam": "RECT ELBOWS",
+   "filter": "ALL",
+   "cats": []
+  },
+  {
+   "q": "swan neck",
+   "fam": "RECT ELBOWS",
+   "filter": "CUT",
+   "cats": []
+  },
+  {
+   "q": "swan neck",
+   "fam": "RECT ELBOWS",
+   "filter": "EST",
+   "cats": []
+  },
+  {
+   "q": "swan neck",
+   "fam": "RECT ELBOWS",
+   "filter": "FAV",
+   "cats": []
+  },
+  {
+   "q": "swan neck",
+   "fam": "TAPS & COLLARS",
+   "filter": "ALL",
+   "cats": []
+  },
+  {
+   "q": "swan neck",
+   "fam": "TAPS & COLLARS",
+   "filter": "CUT",
+   "cats": []
+  },
+  {
+   "q": "swan neck",
+   "fam": "TAPS & COLLARS",
+   "filter": "EST",
+   "cats": []
+  },
+  {
+   "q": "swan neck",
+   "fam": "TAPS & COLLARS",
+   "filter": "FAV",
+   "cats": []
+  },
+  {
+   "q": "swan neck",
+   "fam": "CUSTOM",
+   "filter": "ALL",
+   "cats": []
+  },
+  {
+   "q": "swan neck",
+   "fam": "CUSTOM",
+   "filter": "CUT",
+   "cats": []
+  },
+  {
+   "q": "swan neck",
+   "fam": "CUSTOM",
+   "filter": "EST",
+   "cats": []
+  },
+  {
+   "q": "swan neck",
+   "fam": "CUSTOM",
+   "filter": "FAV",
+   "cats": []
+  }
+ ]
+}
