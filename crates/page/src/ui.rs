@@ -19,6 +19,7 @@ mod estimatetab;
 mod filemenu;
 mod flatdraw;
 mod libtab;
+pub mod pickwin;
 mod pickui;
 pub mod recutui;
 mod meshdraw;
@@ -32,6 +33,7 @@ pub mod segwin;
 pub mod diagwin;
 pub mod designwin;
 pub mod nesttab;
+pub mod panes;
 pub mod winkeys;
 pub use filemenu::{Ask, AskWhat, ImportWin, Jf, JobRow, SaveWin, Then};
 
@@ -180,6 +182,8 @@ pub struct Page {
     pub live: crate::announce::Announcer,
     /// A skip link was taken: where the keyboard goes next.
     pub skip: Option<crate::skip::Skip>,
+    /// The side panes' widths and folds, and the windows asked for again.
+    pub lay: panes::Layout,
 }
 
 impl Page {
@@ -236,7 +240,10 @@ impl Page {
             license: almostcam_labels::page::unrestricted_license(),
             live: crate::announce::Announcer::default(),
             skip: None,
+            lay: panes::Layout::default(),
         };
+        let std_data = p.setup.standards.data.clone();
+        p.t.presets_from_standards(&std_data);
         p.refresh();
         p.mark_clean();
         p.load_list();
@@ -334,6 +341,8 @@ impl Page {
     pub fn ui(&mut self, ui: &mut Ui) {
         self.now = ui.input(|i| i.time);
         self.blanks.job_spec = self.t.job_spec();
+        self.blanks.machine = self.t.machine.clone();
+        self.blanks.stock = self.t.stock.clone();
         if let Some((_, until)) = &self.flash {
             if self.now >= *until {
                 self.flash = None;
@@ -414,11 +423,20 @@ impl Page {
     /// The start of the page's body: SKIP TO THE PAGE lands here, and the next Tab reaches the
     /// page's first control.
     fn page_anchor(&mut self, ui: &mut Ui) {
+        let id = egui::Id::unique("jd-page-anchor");
+        // the link landed on the anchor last frame: hand the keyboard on to the page's first control
+        // (this must come before the anchor registers, or the move has nothing after it to land on)
+        let go = egui::Id::unique("jd-page-anchor-go");
+        if ui.data(|d| d.get_temp::<bool>(go)).unwrap_or(false) && ui.memory(|m| m.has_focus(id)) {
+            ui.data_mut(|d| d.insert_temp(go, false));
+            ui.memory_mut(|m| m.move_focus(egui::FocusDirection::Next));
+        }
         let at = ui.available_rect_before_wrap().min;
-        let r = ui.interact(egui::Rect::from_min_size(at, egui::vec2(1.0, 1.0)), egui::Id::unique("jd-page-anchor"), egui::Sense::focusable_noninteractive());
+        let r = ui.interact(egui::Rect::from_min_size(at, egui::vec2(1.0, 1.0)), id, egui::Sense::focusable_noninteractive());
         r.widget_info(|| WidgetInfo::labeled(Role::GenericContainer, true, "Page"));
         if self.skip == Some(crate::skip::Skip::Page) {
             r.request_focus();
+            ui.data_mut(|d| d.insert_temp(go, true));
             self.skip = None;
         }
     }
@@ -718,6 +736,13 @@ impl Page {
         ctx.memory_mut(|m| m.reset_areas());
         ctx.data_mut(|d| d.remove_by_type::<egui::containers::panel::PanelState>());
         self.nest.view_reset();
+        self.lay.reset();
+        chrome::forget_all(ctx);
+    }
+
+    /// An opener asked for a window again: one that sits in the tray comes back out of it.
+    pub fn open_again(&mut self, title: &str) {
+        self.lay.again.push(title.to_string());
     }
 
     fn toast(&mut self, ui: &mut Ui) {
@@ -753,24 +778,21 @@ impl Page {
             .default_size(220.0)
             .min_size(190.0)
             .show(ui, |ui| self.job_table(ui));
-        egui::Panel::left("jd-left")
-            .default_size(300.0)
-            .show(ui, |ui| {
-                egui::ScrollArea::vertical()
-                    .id_salt("jd-left-scroll")
-                    .show(ui, |ui| {
-                        self.library(ui);
-                        ui.separator();
-                        self.items_list(ui);
-                    });
-            });
-        egui::Panel::right("jd-props")
-            .default_size(330.0)
-            .show(ui, |ui| {
-                egui::ScrollArea::vertical()
-                    .id_salt("jd-props-scroll")
-                    .show(ui, |ui| self.props(ui));
-            });
+        let cols = self.pane_cols(ui, &[panes::TO_LEFT, panes::TO_PROPS], 520.0);
+        self.pane(ui, &panes::TO_LEFT, &cols, 0, |p, ui| {
+            egui::ScrollArea::vertical()
+                .id_salt("jd-left-scroll")
+                .show(ui, |ui| {
+                    p.library(ui);
+                    ui.separator();
+                    p.items_list(ui);
+                });
+        });
+        self.pane(ui, &panes::TO_PROPS, &cols, 1, |p, ui| {
+            egui::ScrollArea::vertical()
+                .id_salt("jd-props-scroll")
+                .show(ui, |ui| p.props(ui));
+        });
         egui::CentralPanel::default().show(ui, |ui| self.preview(ui));
     }
 
@@ -889,6 +911,7 @@ impl Page {
                 .clicked()
             {
                 self.run.open = true;
+                self.open_again("ADD A STRAIGHT RUN");
             }
         });
     }
@@ -908,6 +931,7 @@ impl Page {
             self.view.turn = 0.0;
             self.view.tilt = 90.0;
             self.dxf_win = Some(DxfWin::default());
+            self.open_again("LOAD DXF");
         }
     }
 
@@ -1017,6 +1041,7 @@ impl Page {
                 self.t.add_item();
                 self.flash_sel();
                 self.picker = true;
+                self.open_again("CHOOSE A FITTING");
                 self.changed();
             }
             if ui
@@ -1025,6 +1050,7 @@ impl Page {
                 .clicked()
             {
                 self.run.open = true;
+                self.open_again("ADD A STRAIGHT RUN");
             }
             let dup = format!("DUPLICATE {}", self.t.sel.clone().unwrap_or_default());
             if ui
@@ -1417,6 +1443,7 @@ impl Page {
         }
         if g.load_dxf {
             self.dxf_win = Some(DxfWin::default());
+            self.open_again("LOAD DXF");
         }
         self.computed_card(ui, &sel);
     }
@@ -1866,9 +1893,8 @@ impl Page {
         let view = self.cut.view.clone().unwrap_or_default();
         let sel = self.prog_sel.min(view.programs.len().saturating_sub(1));
         let mut pick = None;
-        egui::Panel::left("jd-cut-list")
-            .default_size(300.0)
-            .show(ui, |ui| {
+        let cols = self.pane_cols(ui, &[panes::C_LIST], 300.0);
+        self.pane(ui, &panes::C_LIST, &cols, 0, |_, ui| {
                 egui::ScrollArea::vertical()
                     .id_salt("jd-cut-list-scroll")
                     .show(ui, |ui| {
@@ -1894,7 +1920,7 @@ impl Page {
                             }
                         }
                     });
-            });
+        });
         let mut act = None;
         egui::CentralPanel::default().show(ui, |ui| {
             let name = view.programs.get(sel).map_or("NO PROGRAM", |p| p.name.as_str());
@@ -2217,32 +2243,16 @@ impl Page {
 
     fn windows(&mut self, ui: &mut Ui) {
         let ctx = ui.ctx().clone();
+        for t in std::mem::take(&mut self.lay.again) {
+            chrome::show_again(&ctx, &t);
+        }
         self.seg_window(&ctx);
         self.diag_window(&ctx);
         self.designer_window(&ctx);
         if self.picker {
-            let mut open = true;
-            let mut picked = None;
-            chrome::Win::new("CHOOSE A FITTING")
-                .open(&mut open)
-                .default_width(520.0)
-                .show(&ctx, |ui| {
-                    if let Some(v) = text_aria(
-                        ui,
-                        "Find a fitting in the picker",
-                        &self.fit_search,
-                        "Find a fitting\u{2026} e.g. square bend, boot, takeoff",
-                        260.0,
-                    ) {
-                        self.fit_search = v;
-                    }
-                    picked = self.lib_body(ui, "picker", 420.0);
-                });
-            if let Some(name) = picked {
-                self.pick_fitting(&name);
-                open = false;
-            }
-            self.picker = open;
+            self.picker_window(&ctx);
+        } else {
+            ctx.data_mut(|d| d.remove::<bool>(egui::Id::unique("jd-picker-seen")));
         }
         if self.run.open {
             let mut close = false;
@@ -2300,7 +2310,7 @@ impl Page {
         if let Some(name) = self.save_preset.clone() {
             let mut answer = None;
             let mut cur = name;
-            chrome::Win::new("SAVE THIS SPECIFICATION").collapsible(false).show(&ctx, |ui| {
+            chrome::Win::new("SAVE THIS SPECIFICATION").modal(false).collapsible(false).show(&ctx, |ui| {
                 ui.label("Gauge, connectors, drive side, lock, construction and pressure class are kept under a name you can pick again.");
                 if let Some(v) = text(ui, "NAME", &cur, "", 180.0) {
                     cur = v;
@@ -2317,6 +2327,7 @@ impl Page {
             match answer {
                 Some(true) => {
                     self.t.save_preset(&cur);
+                    self.persist_presets();
                     self.save_preset = None;
                 }
                 Some(false) => self.save_preset = None,
@@ -2326,7 +2337,7 @@ impl Page {
         if let Some(mut w) = self.dxf_win.clone() {
             let (mut go, mut cancel, mut choose) = (false, false, false);
             let native = self.native_pick;
-            chrome::Win::new("LOAD DXF").collapsible(false).show(&ctx, |ui| {
+            chrome::Win::new("LOAD DXF").modal(false).collapsible(false).show(&ctx, |ui| {
                 ui.label("A .dxf file (ASCII DXF, R12 or R2000 and later). Choose it, or type where it is; its outline and holes are read and kept on this item.");
                 ui.horizontal(|ui| {
                     if let Some(v) = text(ui, "FILE", &w.path, "where the file is", 320.0) {

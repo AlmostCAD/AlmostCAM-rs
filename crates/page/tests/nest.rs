@@ -577,3 +577,20 @@ fn a_filler_plate_joins_the_list_and_can_be_made_the_shops_list() {
         .is_some();
     assert!(says, "the oversize line is shown");
 }
+
+/// SAVE AS SHOP LIST posts the job's filler parts to the engine's own shop-list rule: the list is
+/// what new jobs start from, the named part keeps its item and a MAX the engine cleaned.
+#[test]
+fn save_as_shop_list_makes_the_parts_the_standards_filler_list() {
+    let mut h = tools_harness("shoplist");
+    let std = h.state().setup.standards.clone();
+    h.state_mut().t.add_filler_plate(&std, "6 x 8").expect("a plate");
+    h.run_steps(3);
+    click(&mut h, "SAVE AS SHOP LIST");
+    let parts = h.state().setup.standards.data["fillers"]["parts"].as_array().cloned().unwrap_or_default();
+    assert_eq!(parts.len(), 1, "the list now holds the job's one part");
+    assert_eq!(parts[0]["item"]["type"], "blank");
+    assert_eq!(parts[0]["max"], 0, "0 = as many as fit");
+    assert!(parts[0]["name"].as_str().is_some_and(|n| n.starts_with("PLATE ")));
+    assert!(h.state().nest.announce.starts_with("Saved as the shop's filler list"), "{}", h.state().nest.announce);
+}

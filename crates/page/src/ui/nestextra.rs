@@ -1113,62 +1113,27 @@ impl Page {
     }
 
     fn write_filler_list(&mut self, parts: &[Value]) -> Result<(), String> {
-        let mut clean = Vec::new();
-        for (k, prt) in parts.iter().take(200).enumerate() {
-            let k = k + 1;
-            let item = prt
-                .get("item")
-                .and_then(Value::as_object)
-                .filter(|i| i.get("type").is_some_and(|t| t.as_str().is_some_and(|s| !s.is_empty())));
-            let Some(item) = item else {
-                return Err(format!(
-                    "filler part {k} names no item - add it from the takeoff or as a plate"
-                ));
-            };
-            let mx = match prt.get("max") {
-                None | Some(Value::Null) => 0.0,
-                Some(Value::Number(x)) => x.as_f64().unwrap_or(0.0),
-                Some(Value::String(t)) => t.trim().parse::<f64>().map_err(|_| {
-                    format!("filler part {k}: MAX must be a whole number, 0 for as many as fit")
-                })?,
-                Some(_) => {
-                    return Err(format!(
-                        "filler part {k}: MAX must be a whole number, 0 for as many as fit"
-                    ));
-                }
-            };
-            let name: String = prt
-                .get("name")
-                .and_then(Value::as_str)
-                .filter(|n| !n.is_empty())
-                .map(str::to_string)
-                .unwrap_or_else(|| item["type"].as_str().unwrap_or("").to_string())
-                .chars()
-                .take(80)
-                .collect();
-            clean.push(serde_json::json!({"name": name, "max": mx.trunc().max(0.0) as i64, "item": item}));
-        }
+        use almostcam_labels::page::{ShopListFail, filler_parts_clean, set_shop_fillers};
+        let words = |e: ShopListFail| match e {
+            ShopListFail::Job(m) | ShopListFail::Server(m) => m,
+        };
+        let mut body = Map::new();
+        body.insert("parts".into(), Value::Array(parts.to_vec()));
+        let clean = filler_parts_clean(&body).map_err(words)?;
         let path = self.shop.path.clone();
         let mut data: Value = match path.as_ref().and_then(|p| std::fs::read_to_string(p).ok()) {
             Some(t) => serde_json::from_str(t.trim_start_matches('\u{feff}'))
                 .map_err(|e| format!("the standards file cannot be read: {e}"))?,
             None => self.setup.standards.data.clone(),
         };
-        let mut blk = match data.get("fillers") {
-            Some(Value::Object(o)) => o.clone(),
-            _ => almostcam_engine::Standards::neutral().block("fillers").clone(),
-        };
-        blk.insert("parts".into(), Value::Array(clean));
-        let Some(o) = data.as_object_mut() else {
-            return Err("the standards file is not a set of values".into());
-        };
-        o.insert("fillers".into(), Value::Object(blk.clone()));
+        let neutral = almostcam_engine::Standards::neutral().block("fillers").clone();
+        let blk = set_shop_fillers(&mut data, clean, &body, &neutral).map_err(words)?;
         if let Some(p) = path {
             almostcam_labels::standards_save::write_standards(&data, &p).map_err(|e| e.to_string())?;
         }
         for d in [&mut self.setup.standards.data, &mut self.shop.data] {
             if let Some(o) = d.as_object_mut() {
-                o.insert("fillers".into(), Value::Object(blk.clone()));
+                o.insert("fillers".into(), blk.clone());
             }
         }
         Ok(())

@@ -56,7 +56,7 @@ On purpose, these differ from the classic:
 | AlmostCAM wordmark | header | the program's name | present |
 | Company line (shop name, machine) | header | Shop Standards company name and the machine (`company.machine`, else the label of the post the standards cut with, without its note) joined by a middle dot (`shell.rs`, held to the classic's `machineName` and `companyLine` words) | present |
 | Profile badge (NEUTRAL DEFAULTS / PROFILE: name) | header | which standards drive the numbers: the program sets `Page.profile` from the places' profile (the desktop app does); a page with none shows no badge, as the classic does before the engine answers | present |
-| Licence badge | header | the classic's `licBadge` states from the licence the page holds (`licence.rs`, held to the classic's own words on eight made-up licences, `tests/licence.rs`); with licensing off (this build's default) no badge shows, as the classic. The classic's subscription-account sentence and its python-file fallback are not carried | partly |
+| Licence badge | header | the classic's `licBadge` states from the licence the page holds (`licence.rs`, held to the classic's own words on eight made-up licences, `tests/licence.rs`); with licensing off (this build's default) no badge shows, as the classic. Differences, on purpose: the classic's subscription-account sentence names another company's product and its check, and its fallback text names the classic's own python file; this program has neither (no such check, no such file), so the card says the build carries no licence check | present |
 | PROJ field (placeholder 'project') | header | the project name; posted as `proj` | present |
 | JOB # field (default 1001) | header | the job number; the job's folder name (letters, digits, - and _) | present |
 | Job colour picker + clear | header | a colour picker with the classic's default shown while none is set, a clear button and a band along the foot of the header; kept in the job's `paper.color` and posted as `color` (`tests/shell.rs`) | present |
@@ -67,7 +67,7 @@ On purpose, these differ from the classic:
 | KPI: job weight | header | the run's metal weight in whole pounds, a dash while the engine has none or refused the job (`shell::weight_kpi`) | present |
 | GENERATE JOB button (title 'Write cut programs, DXF, labels and the job report') | header | writes the job's files (section 13) | present |
 | LICENSE REQUIRED TO CUT state | header | the button's label, title and colour from `licence::view`; GENERATE refuses with the classic's words and writes nothing (`tests/licence.rs`) | present |
-| Skip links (SKIP TO THE PROPERTIES / PREVIEW / JOB ITEMS / SHEET / CUT ORDER / PAGE) | top of page | the classic's link sets per tab (`skip.rs`); a link focuses the first field, the first view button, the sheet or the cut order row. SKIP TO THE PAGE lands on an anchor, so the next Tab reaches the first control (the classic focuses it) (`tests/keys.rs`) | partly |
+| Skip links (SKIP TO THE PROPERTIES / PREVIEW / JOB ITEMS / SHEET / CUT ORDER / PAGE) | top of page | the classic's link sets per tab (`skip.rs`); a link focuses the first field, the first view button, the sheet or the cut order row. SKIP TO THE PAGE lands on the page anchor and the next frame hands the keyboard on to the page's first control, as the classic focuses it (`tests/keys.rs`, `tests/shell6.rs`: skip_to_the_page_hands_the_keyboard_to_the_first_control) | present |
 | Restore bar (RESTORE / DISMISS) | under the tabs | the autosaved job offered back | present |
 | Live regions (announcements) | page | a polite status and an assertive alert node carry the toast words, with the classic's zero-width-mark flip so a repeat is read again (`announce.rs`, `tests/keys.rs`) | present |
 
@@ -82,13 +82,13 @@ On purpose, these differ from the classic:
 | FILE menu: SAVE (Ctrl+S) | tab bar | saves the job file (/api/jobs/save); the job file's name and the unsaved mark sit beside the menu, the autosave runs a second after a change | present |
 | FILE menu: SAVE AS... (Ctrl+Shift+S) | tab bar | the SAVE JOB window | present |
 | FILE menu: IMPORT JOB FILE... | tab bar | a job file or an engine job (/api/jobs/import): the engine job's items come back as takeoff items (`import.rs`: `from_api_item`, `map_engine_job`, `apply_mapped`, held to the classic's own `fromApiItem` / `mapEngineJob` on 248 items and 2 jobs, `tests/import.rs`); the report window ends it (section 14). A drawing-set reader's own job file is not tried | partly |
-| FILE menu: IMPORT TAKEOFF TABLE (CSV / EXCEL / PASTE)... | tab bar | the IMPORT A TAKEOFF TABLE window (section 14); the file is picked by typing its path (no native dialog) | partly |
+| FILE menu: IMPORT TAKEOFF TABLE (CSV / EXCEL / PASTE)... | tab bar | the IMPORT A TAKEOFF TABLE window (section 14), with CHOOSE FILE... (the system's file dialog, `pick.rs`) | present |
 | FILE menu: RECENT list / 'No saved jobs yet' | tab bar | the saved jobs, newest first | present |
 | Job file name + unsaved dot | tab bar | the open job file's name (or NOT SAVED YET) and the unsaved mark (`filemenu.rs`, `tests/files.rs`) | present |
-| ENGINE OFFLINE + RETRY | tab bar | the engine not answering: the engine runs in this process, so it cannot be offline and the banner has nothing to show | partly |
+| ENGINE OFFLINE + RETRY | tab bar | cannot happen here: the engine runs inside this program (no separate engine process, no connection to lose), so there is nothing to retry and no banner to show. Left partly on purpose | partly |
 | HELP menu: DIAGNOSTICS... | tab bar | the DIAGNOSTICS window: writes the zip (`labels::diagnostics::build`) and shows file, size and when with COPY PATH, OPEN FOLDER, CLOSE and DOWNLOAD (`diagwin.rs`, `tests/keys.rs`) | present |
-| RESET LAYOUT | tab bar | every window and pane back to its default place and size (egui's own areas and panel sizes) and the sheet view back to the whole sheet; the classic's per-pane minimise states are not built | partly |
-| Panes: resize splitters, minimise to strips, double-click to reset | every tab | egui panels resize by their edges; the strips, the double-click reset and the remembered layout are not built | partly |
+| RESET LAYOUT | tab bar | every window back to its default place and size and out of the tray, every pane back to its default width and unfolded (the kept layout file is removed), and the sheet view back to the whole sheet (`panes::Layout::reset`, `chrome::forget_all`, `tests/shell6.rs`: the_layout_is_remembered_and_reset_layout_forgets_it) | present |
+| Panes: resize splitters, minimise to strips, double-click to reset | every tab | the side panes (Takeoff: library and items, specification; Nest: tools, inspector; Cut Programs: program list) have the classic's widths and limits (`panes::cols`, held to the classic's `winCols` rules), a splitter on the inner edge that is a slider named `Resize <pane>` (drag; Left / Right 10 points, Shift 50, Home / End to the limits, Enter folds; a double click puts the width back), a HIDE button that folds the pane to a 28 point strip with a `Restore <title>` button, the keyboard following the fold and a reader told; widths and folds are kept in `_ui_layout.json` in the jobs folder in the classic's own shape (`Page::set_layout_file`), and the file's reader keeps only numbers and booleans (`tests/shell6.rs`, unit tests in `panes.rs`). Not built: the centre pane and the panes' inner sections (library, items, computed, job table) do not fold, and floating windows' places are not kept between runs | partly |
 
 ## 3. Takeoff: quick entry bar
 
@@ -318,11 +318,11 @@ machine name is the job's machine only (the classic falls back to the shop's COM
 | JOB FILES — <job number> | files | the job's folder | present |
 | OPEN FOLDER, REFRESH | files | show / re-read the folder; OPEN FOLDER shows only where the PC can (`files::can_open_folder`), as the classic's `canOpen` | present |
 | NOTHING WAS WRITTEN — <why> + RETRY + dismiss | files | a refused GENERATE | present |
-| ENGINE OFFLINE banner | files | the engine runs in this process, so it cannot be offline | partly |
+| ENGINE OFFLINE banner | files | cannot happen here: the engine runs in this process, so it cannot be offline. Left partly on purpose | partly |
 | FILES NOT LISTED + TRY AGAIN | files | a folder that cannot be read (`ui.rs` `files`) | present |
 | NO FILES FOR THIS JOB YET + GENERATE JOB | files | an ungenerated job | present |
 | FILES (n) table: FILE, TYPE, SIZE, WRITTEN | files | the folder's files, newest first then by name (read directly, not /api/job_files); the type words are the classic's `fileType`, held to its own answers on 33 names (`tests/reports.rs`) | present |
-| FILES table: DOWNLOAD, OPEN FOLDER, COPY PATH | files | per-file actions; DOWNLOAD saves a copy in the Downloads folder (a name already there is never replaced) because this window has no browser to download to | partly |
+| FILES table: DOWNLOAD, OPEN FOLDER, COPY PATH | files | per-file actions; OPEN FOLDER and COPY PATH as the classic. DOWNLOAD saves a copy in the Downloads folder (a name already there is never replaced) because this window has no browser to download to; a native save dialog is not used. Left partly on purpose | partly |
 | 'Written to <folder>' | files | where the files are | present |
 | REPORTS: DXF LAYERS line | files | the layer set the programs' DXFs are written with (`files::dxf_layer_text`); the set's name is in the shop's words, not the classic's | present |
 | REPORTS: SHOP TICKET PDF / CSV + last written | files | `engine::report` (the labels crate's `report_pack::report`, the server's own call), written beside the programs; the toast and the "Last written" line are the classic's; `tests/reports.rs` writes each and reads it back | present |
@@ -335,26 +335,26 @@ machine name is the job's machine only (the classic falls back to the shop's COM
 
 | Classic element | Where | What it does | Rust |
 |---|---|---|---|
-| CHOOSE A FITTING (search, filters, families, tiles with descriptions, stars, close) | window | the full picker; search and tiles built | partly |
+| CHOOSE A FITTING (search, filters, families, tiles with descriptions, stars, close) | window | `ui/pickwin.rs`: the classic's full picker: it opens as large as the frame with the search holding the keyboard, SHOW (ALL / CUT-READY / EST / FAVS) beside it, the families down the left by their full names (ALL FAMILIES first), wide tiles in cards of 168 points or more by group (78 point icon, name, the tile's own description, EST tag, star), arrows / Home / End / F as on the docked library, close by the X or Esc, and a tile picked closes it (`tests/shell6.rs`: the_picker_is_the_wide_one..., `tests/page.rs`: the picker picks) | present |
 | ADD A STRAIGHT RUN (WIDTH, DEPTH, TOTAL RUN (FT-IN), JOINT LENGTH default 59, summary, CANCEL, ADD RUN) | window | full joints + the odd piece | present |
 | GENERATE THE REST? (the lines, 'The rest of the job is cut as it stands.', CANCEL, GENERATE THE REST) | window | items that will not be cut | present |
 | SAVE THIS SPECIFICATION (NAME, CANCEL, SAVE) | window | a named preset | present |
 | LABEL DESIGNER | window | `ui/designwin.rs`, model in `labeldesign.rs` (the classic's `openDesigner`, `pick`, `newFromPreset`, `setSeries`, `setField`, `addField`, `delField`, `save`, `remove`, `preview`, `dragStart`), held to the classic by `tests/design.rs` (words from `tools/golden/classic_design_harness.js`): templates, stock presets, fields, logo, SAVE, SAVE AS NEW, PREVIEW (a PDF), USE FOR THIS JOB, CLOSE. A pointer test drags a field and its corner on the label and holds the result to the classic's rules (sixteenth steps, inside the label, never below a sixteenth) | present |
 | CUT <piece> BY HAND | window | the cut-line window (`segcut.rs`, `ui/segwin.rs`): reads the pieces the table cannot place, + VERTICAL CUT / + HORIZONTAL CUT, drag a line, type inches, remove, the words under each piece, CLEAR CUTS, CANCEL, SAVE CUTS. Held to the classic's members by `tests/segcut.rs`. One difference: the piece is drawn as an outline, not a filled shape | present |
-| FACE LARGER THAN STOCK (KEEP AS IS, AT..., FULL SHEET + FILLER, yes) | window | the question window: JOIN <id> WITH A STANDING SEAM? (the drawing of each choice, KEEP AS IS, AT..., FULL SHEET + FILLER, CENTERED), CUT <id> AS 4 PANELS? and TOO BIG FOR THE COIL; it opens by itself once per size and construction when the engine asks and no field has the keyboard. The classic's `/api/split` proposal (`applyStockSplit`) has no caller in the classic page either; `labels::page::split` answers it for the server and automation | partly |
+| FACE LARGER THAN STOCK (KEEP AS IS, AT..., FULL SHEET + FILLER, yes) | window | the question window: JOIN <id> WITH A STANDING SEAM? (the drawing of each choice, KEEP AS IS, AT..., FULL SHEET + FILLER, CENTERED), CUT <id> AS 4 PANELS? and TOO BIG FOR THE COIL; it opens by itself once per size and construction when the engine asks and no field has the keyboard, and each answer is the classic's `chooseSplit` held to it (`tests/stock.rs`). The classic's `/api/split` proposal (`applyStockSplit`) has no caller in the classic page either, so there is nothing more to carry; Esc closes it like the classic's close | present |
 | UNLOCK SHOP STANDARDS? (CANCEL, UNLOCK EDITING) | window | UNLOCK SHOP STANDARDS? with CANCEL and UNLOCK EDITING (`ui/stdtab.rs`, `tests/standards.rs`) | present |
 | Leave with unsaved standards (STAY HERE, DISCARD CHANGES, SAVE & LOCK) | window | the question on leaving with typed numbers: STAY HERE, DISCARD CHANGES, SAVE & LOCK (`ui/stdtab.rs`, `tests/standards.rs`) | present |
 | FIRST-CUT CHECKLIST (COPY, PRINT, close) | window | the window with COPY and PRINT; PRINT makes `first_cut_checklist.pdf` in the output folder and opens it in the system's PDF viewer; the window's own tests (`tests/firstrun.rs`) read the PDF | present |
 | PIECE LABEL card | window | the Nest tab's LABEL tool: a click on a part opens the card beside it (piece, item, blank, place, gauge, connectors, seam, piece number, location) and picks the part (`nest::label_card`, `tests/shell.rs`) | present |
-| Ask window (title, lines, input, buttons) | window | the Ask window has its title, lines, an input line and buttons (`filemenu::Ask`); the input is used by ADD PLATE..., the filler blank question, NOTE and ETCH on the Nest tab | partly |
+| Ask window (title, lines, input, buttons) | window | the Ask window has its title, lines, an input line and buttons (`filemenu::Ask`); the keyboard starts in the line and Enter in it is the primary button, as the classic's `onAskKey`; Esc is the cancel (`tests/shell6.rs`: ask_has_the_keyboard_in_its_line...); the input is used by ADD PLATE..., the filler blank question, NOTE and ETCH on the Nest tab | present |
 | SAVE JOB (JOB NAME, error, ask, where, CANCEL, SAVE) | window | /api/jobs/save | present |
 | OPEN A JOB (rows: DELETE, OPEN; OPEN FOLDER, CLOSE) | window | /api/jobs, /api/jobs/open, /api/jobs/delete | present |
-| Import report (counts, sections, bulk yes / no, notes, COPY REPORT, CLOSE) | window | `ui/importwin.rs`: the engine's report, each question's bulk YES / NO, and the compare step (the engine's `compare_cut` run a few pairs a frame, so the window stays open); tests cover the engine-job round trip, an unmapped item listed, nothing mappable, the bulk answers; the window's layout is egui's own | partly |
+| Import report (counts, sections, bulk yes / no, notes, COPY REPORT, CLOSE) | window | `ui/importwin.rs`: the engine's report, each question's bulk YES / NO, the notes, COPY REPORT, CLOSE and the compare step (the engine's `compare_cut` run a few pairs a frame, so the window stays open); it opens at the classic's width (720) and Esc closes it; tests cover the engine-job round trip, an unmapped item listed, nothing mappable, the bulk answers | present |
 | IMPORT A TAKEOFF TABLE (CHOOSE FILE..., UNITS, HEADER ROW, SHEET, paste, COLUMNS, OK / ASK / ERROR, SHOW, COPY ERRORS, CANCEL, import) | window | CSV, pasted text and Excel (`labels::table_import`, `xlsx`); a pasted table and an empty one are tested; CHOOSE FILE... asks the app for the system's file dialog (`pick.rs`, `ui/pickui.rs`; the desktop app shows it with `craft-dialogs`) and reads the file chosen at once; a page with no dialog (tests, automation) keeps the typed FILE line and READ FILE. `tests/pick.rs` holds the ask and the answer; the dialog itself is the system's | present |
 | DIAGNOSTICS (file, size, when, folder, COPY PATH, OPEN FOLDER, CLOSE, DOWNLOAD) | window | the page is given the logs folder and the standards file's path (`set_diag_paths`); the window lists the package's file, size, time and folder, with COPY PATH, OPEN FOLDER, CLOSE and DOWNLOAD (a copy in Downloads); built from `labels::diagnostics` (`ui/diagwin.rs`, `tests/diagnostics.rs`) | present |
-| Window chrome: drag, double-click maximise, minimise to tray, resize handles, tray chips | windows | `ui/chrome.rs`: every floating window has MINIMIZE to the tray (chips at the bottom left, "Restore <title>"; a window that closes leaves the tray), MAXIMIZE / RESTORE (the button or a double click on the title bar; it fills the frame and goes back where it was), a drag on the title bar to move it and egui's edges and corners to size it; all driven by the pointer in `tests/chrome.rs`. Differences, on purpose: the two buttons are in the first row of the window, not in the title bar (egui's title bar has no room for them); a window opened again while it sits in the tray stays there until its chip is used | partly: the window height follows its content, so only the width resizes; the two buttons sit in the first content row; a window opened again while in the tray stays there |
+| Window chrome: drag, double-click maximise, minimise to tray, resize handles, tray chips | windows | `ui/chrome.rs`: every floating window has MINIMIZE to the tray (chips at the bottom left, "Restore <title>"; a window that closes leaves the tray), MAXIMIZE / RESTORE (the button or a double click on the title bar; it fills the frame and goes back where it was), a drag on the title bar to move it and egui's edges and corners to size it; all driven by the pointer in `tests/chrome.rs`. Differences, on purpose: the two buttons are in the first row of the window, not in the title bar (egui's title bar has no room for them); a window an opener asks for again while it sits in the tray comes back out of it (`chrome::show_again`, `tests/shell6.rs`); a modal window keeps Tab to itself | partly: the window's height follows its content (an edge changes the width; egui sizes a window to what it shows); the two buttons sit in the first content row, not in the title bar (egui's title bar holds only its own close button; the classic's bar holds all three) |
 
-Differences, on purpose (windows and measuring): the marks Δ ∠ ∥ ⊥ are the classic's characters in the measure text and are drawn as shapes on the sheet (`marked_text` in `ui/nestextra.rs`), because the program's UI font does not carry them; PDFs made here (PRINT MAP, G-code PRINT, the checklist) use the PDF base font, which prints any other mark as ?. The window chrome of the classic (minimise tray, double-click maximise, resize handles) is not built, and CHOOSE A FITTING's stars, filters and families belong to section 4 (the other worktree).
+Differences, on purpose (windows and measuring): the marks Δ ∠ ∥ ⊥ are the classic's characters in the measure text and are drawn as shapes on the sheet (`marked_text` in `ui/nestextra.rs`), because the program's UI font does not carry them; PDFs made here (PRINT MAP, G-code PRINT, the checklist) use the PDF base font, which prints any other mark as ?. The window chrome of the classic (minimise tray, double-click maximise, resize handles) is built (see the Window chrome row).
 
 ## 15. Keyboard
 
@@ -364,7 +364,7 @@ Differences, on purpose (windows and measuring): the marks Δ ∠ ∥ ⊥ are th
 | Ctrl+Z (Takeoff, toast with UNDO, not typing) | page | undoes the last change | present |
 | Enter in the property grid | right pane | next field | present |
 | Up / Down / Delete on an item row | left pane | walk / remove | present |
-| Esc closes the top window; Tab trapped in a modal | windows | Esc closes the top window, else retires the toast (`winkeys.rs`, `tests/keys.rs`); the label designer is on that list; the stock, spec-ask, import-report, import-table, cut-by-hand and piece-label windows are not; egui has no focus trap, so Tab is not held in a modal | partly |
+| Esc closes the top window; Tab trapped in a modal | windows | Esc closes the top window for every window (the stock, spec-ask, import-report, import-table, cut-by-hand and piece-label windows now too: `winkeys.rs`), else retires the toast; every modal window (all but the first-cut checklist and the piece label card, as the classic's `modal` flags) keeps Tab inside it, via egui's modal layer (the pointer gate of that layer is not asserted: the tab bar still took a click in a test, so the backdrop of the classic is not carried) set in `chrome::Win` (`tests/shell6.rs`: tab_stays_inside_a_modal_window_and_comes_round) | partly: a click behind a modal window still reaches the tab bar (the classic blocks it with a backdrop) |
 | Ctrl+S / Ctrl+Shift+S | page | save / save as | present |
 | Tab bar Left / Right / Home / End | tab bar | tab keys | present |
 | Nest keys (section 9) | nest | Page Up / Page Down change the sheet, Esc clears the parts picked (and gives the keyboard back to the cut order row), Ctrl+Z / Ctrl+Y / Ctrl+Shift+Z undo and redo, the arrows nudge a part picked (Shift an inch) and R turns it | present |
@@ -391,29 +391,35 @@ Differences, on purpose (windows and measuring): the marks Δ ∠ ∥ ⊥ are th
 
 ## 17. API calls (the classic page's server calls and what the Rust page does instead)
 
+Tests for this section: `crates/page/tests/apicalls.rs` (the one-item calls on the job's machine and
+stock, the saved specifications, the choices and remnant files, the job run against the preview's
+answer, the job files list), `crates/labels/tests/stores.rs` (the remnant, choices and job files held
+call for call to the classic's own, `golden/stores`), `crates/labels/tests/page.rs` and
+`crates/server/tests/server.rs` (each call's answer held to the classic's, made-up requests).
+
 | Classic element | Where | What it does | Rust |
 |---|---|---|---|
-| POST /api/preview | page | the job run: item errors, pieces, sheets -> `engine::refresh` (`run_job_with_errors`); the sheets and placements are read by the Nest tab (the job's hand layout, cut order, machine and stock go with the job as the classic posts them); notes and accessories not shown yet | partly |
+| POST /api/preview | page | the job run: item errors, pieces, sheets -> `engine::refresh` (`run_job_with_errors`, the accessories roll-up and the metal weight); the sheets and placements are read by the Nest tab, the programs and coil line by Cut Programs (the job's hand layout, cut order, machine and stock go with the job as the classic posts them); a refused hand move is undone with the classic's words. `tests/apicalls.rs` holds the counts, the flagged items and the accessories to what `job_geometry` (the server's `/api/preview`) answers. The classic page reads no `notes` from it | present |
 | POST /api/generate | page | -> `engine::generate` (`job_files_of_run`, files into `<out>/<job>/`); a recut posts `only` (`engine::recut`, RECUT on the Job Files tab), and refuses a job whose items fail as the server does | present |
-| GET /api/job_files | page | -> the job folder read directly (names, sizes) | partly |
-| GET /api/options | page | connectors, seams, machines, specs, layers ... -> the page's own lists (catalog.rs); the machines are read for the Nest tab's MACHINE select; specs and the shop's own ends are not read | partly |
-| POST /api/blank | page | one item's pieces, seam edges, report | missing |
-| POST /api/mesh | page | 3D meshes | missing |
-| POST /api/split | page | `labels::page::split` answers it (server, automation); the page asks on the engine's own face-split question instead of calling it (section 14) | partly |
-| POST /api/spec_resolve | page | Auto fields | missing |
-| GET /api/standards, POST /api/standards | page | standards read (the desktop reads the standards file in use directly) / SAVE & LOCK | partly |
+| GET /api/job_files | page | -> the job folder read directly (`files::list`: newest first, then by name, no folders, no dot files; a job number that is no folder name says why: FILES NOT LISTED); held by `tests/apicalls.rs` | present |
+| GET /api/options | page | the lists it carries are read where the classic reads them: the machines for the Nest tab (`nest::machines_of`), the DXF layer set, the posts, the company line and profile badge (`shell.rs`), the weights and estimating rates from the standards (`jobtable.rs`), the specs (`speclib::spec_pick`, held to the classic's own) and the library editor's fields (`labels::page::END_FIELDS`); the connector and seam lists are the classic page's own fixed lists (`catalog.rs`) | present |
+| POST /api/blank | page | one item's pieces, seam edges, report -> `labels::page::blank` through the page's blank cache, with the job's spec, machine and stock riding on the item as the classic's `engItem` posts them (`jobtable::eng_item`); the cut-line window cuts on them too (`segcut::seg_fetch_on`); new standards empty the cache | present |
+| POST /api/mesh | page | 3D meshes -> `labels::page::mesh` (`meshdraw.rs`, asked once per item); where the engine has no model the preview draws the sized box | present |
+| POST /api/split | page | `labels::page::split` answers it (server, automation); the page asks on the engine's own face-split question (the blank's `ask`, section 14) instead of calling it. The classic page asks it only for a Two-L straight and reads it into `twoLFaceOver`, which no word on its page reads once the blank has answered (a straight's question and its Coil fit row come from the blank's `ask` and `fits`), and `applyStockSplit` has no caller | present |
+| POST /api/spec_resolve | page | the classic page never calls it (an API client does); the Auto fields it shows come from the blank's `auto` report. `labels::page::spec_resolve` answers it for the server and automation | present |
+| GET /api/standards, POST /api/standards | page | standards read (the desktop reads the standards file in use directly) / SAVE & LOCK and its UNDO (`labels::standards_save::save_answer`); the saved specifications are kept in the file's `ui.presets` and come back at the next start (`Takeoff::presets_from_standards`, `Page::persist_presets`); a save empties the answers kept on the old numbers | present |
 | POST /api/notch_preview | page | -> `notch_designer::preview` in-process | present |
 | GET /api/first_cut_checklist, POST /api/first_run | page | -> the first-run window and the engine's marker (`firstrun.rs`) | present |
-| GET /api/jobs, /api/jobs/open, POST /api/jobs/save, /api/jobs/delete, /api/jobs/autosave (GET/POST) | page | job files and autosave | partly |
+| GET /api/jobs, /api/jobs/open, POST /api/jobs/save, /api/jobs/delete, /api/jobs/autosave (GET/POST) | page | job files and autosave -> `labels::stores` in-process (`ui/filemenu.rs`: SAVE and SAVE AS with the name-exists question, OPEN with the damaged-file backup question, DELETE to `_deleted`, the recent five, the restore bar, the autosave and the Recovered job); `tests/files.rs`. The browser's own copy the classic falls back to has no counterpart | present |
 | POST /api/jobs/import, /api/jobs/compare, /api/jobs/import_table | page | -> `labels::job_import::{import_doc, compare_cut}` and `table_import`, in-process | present |
-| POST /api/dxf/parse | page | custom part | missing |
+| POST /api/dxf/parse | page | custom part -> `labels::page::dxf_parse` from LOAD DXF (the file read, a binary DXF or a DWG sent as bytes, the units, every further shape onto a new item, the classic's words); `tests/page.rs` | present |
 | POST /api/report, /api/labels | page | -> `engine::report` (reports); /api/labels is REPRINT LABEL (`engine::recut` with labels only), and /api/label_preview is PREVIEW (`labeldesign::preview_template`) | present |
-| GET /api/remnants, POST /api/remnants/save, /delete, /import | page | remnants | missing |
-| GET /api/ui_prefs, POST /api/ui_prefs/set, /import | page | page choices (favourites, tile size, first-run ticks, columns) | missing |
+| GET /api/remnants, POST /api/remnants/save, /delete, /import | page | remnants -> `labels::stores` in the classic's own `_remnants.json` (`ui/nestextra.rs`: the list, SAVE, use for the next nest, remove; GENERATE marks the used one). The import moves the old browser list over once; this window has no browser list, so nothing calls it (the engine function is held to the classic's own) | present |
+| GET /api/ui_prefs, POST /api/ui_prefs/set, /import | page | page choices (favourites, tile size, first-run ticks, import columns) -> `labels::stores` in the classic's own `_ui_prefs.json` (`library.rs`, `firstrun.rs`, `ui/importwin.rs`). The import moves the old browser choices over once; this window has none, so nothing calls it | present |
 | GET /api/label_templates, /get, POST /save, /delete, /api/label_preview | page | in process: the template list and PREVIEW (`labeldesign::preview_template`), and the label designer's save and delete (`labeldesign.rs`, `ui/designwin.rs`) | present |
-| POST /api/fillers/shop_list | page | filler shop list | missing |
+| POST /api/fillers/shop_list | page | SAVE AS SHOP LIST on the Nest tab -> `labels::page::{filler_parts_clean, set_shop_fillers}`, the one rule the server also uses (MAX a whole number, a name 80 characters, 200 parts, a part names its item); `tests/nest.rs` | present |
 | GET /api/diagnostics, POST /api/open_folder | page | -> `files::open_folder` (the desktop's file manager); the DIAGNOSTICS window makes the package in process (`labels::diagnostics`) | present |
-| GET /api/download | page | -> a copy in the Downloads folder (`files::download`) | partly |
+| GET /api/download | page | -> a copy in the Downloads folder (`files::download`, a name already there is never replaced); this window has no browser to download to and no Save As dialog | partly |
 
 ## 18. Fitting tiles (the classic library, in its order)
 
@@ -560,8 +566,8 @@ Differences, on purpose (windows and measuring): the marks Δ ∠ ∥ ⊥ are th
 
 | Section | Present | Partly | Missing |
 |---|---|---|---|
-| Header and shell | 15 | 2 | 0 |
-| Tab bar and menus | 9 | 5 | 0 |
+| Header and shell | 17 | 0 | 0 |
+| Tab bar and menus | 11 | 3 | 0 |
 | Takeoff: quick entry bar | 8 | 0 | 0 |
 | Takeoff: fitting library | 8 | 1 | 0 |
 | Takeoff: job items | 13 | 0 | 0 |
@@ -573,9 +579,9 @@ Differences, on purpose (windows and measuring): the marks Δ ∠ ∥ ⊥ are th
 | Estimate | 4 | 0 | 0 |
 | Shop standards | 7 | 1 | 0 |
 | Job files | 13 | 2 | 0 |
-| Windows | 13 | 5 | 0 |
+| Windows | 17 | 1 | 0 |
 | Keyboard | 7 | 1 | 0 |
 | Messages | 13 | 2 | 0 |
-| API calls | 7 | 7 | 7 |
+| API calls | 20 | 1 | 0 |
 | Fitting tiles | 135 | 1 | 0 |
-| **All rows** | **330** | **32** | **8** |
+| **All rows** | **351** | **18** | **1** |

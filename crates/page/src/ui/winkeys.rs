@@ -1,7 +1,6 @@
 //! Esc closes the top open window (its cancel, no or close), as the classic page's key
 //! handler does; with no window open, Esc retires the change toast (its UNDO stays on Ctrl+Z
-//! until then). The classic keeps Tab inside the top modal window; this page does not (egui
-//! has no focus trap), so Tab can leave a window: said in docs/page-parity.md.
+//! until then). Tab stays inside the top modal window (`chrome::Win`: egui's modal layer).
 
 use super::Page;
 use egui::{Key, Modifiers};
@@ -23,12 +22,18 @@ pub enum Win {
     Checklist,
     Diagnostics,
     Designer,
+    Stock,
+    SpecAsk,
+    Report,
+    Table,
+    SegCut,
+    PieceLabel,
 }
 
 impl Page {
     /// The windows that are open, with the title each is made with (the window chrome makes a
     /// window's layer from its title: `chrome::layer_of`).
-    fn open_windows(&self) -> Vec<(Win, String)> {
+    fn open_windows(&mut self) -> Vec<(Win, String)> {
         let mut v = Vec::new();
         if self.picker {
             v.push((Win::Picker, "CHOOSE A FITTING".to_string()));
@@ -72,12 +77,32 @@ impl Page {
         if self.designer.open {
             v.push((Win::Designer, "LABEL DESIGNER".into()));
         }
+        if self.stock.open
+            && let Some(q) = self.stock_question()
+        {
+            v.push((Win::Stock, q.title));
+        }
+        if let Some(a) = &self.shop.lib.ask {
+            v.push((Win::SpecAsk, a.title.clone()));
+        }
+        if self.jf.report.is_some() {
+            v.push((Win::Report, "IMPORT REPORT".into()));
+        }
+        if self.jf.table.is_some() {
+            v.push((Win::Table, "IMPORT A TAKEOFF TABLE".into()));
+        }
+        if let Some(sc) = &self.nest.x.seg {
+            v.push((Win::SegCut, self.seg_title(sc)));
+        }
+        if self.nest.label_card.is_some() {
+            v.push((Win::PieceLabel, "PIECE LABEL".into()));
+        }
         v
     }
 
     /// The window Esc would close: the top one (the last the person used), else the last
     /// of those open.
-    pub fn top_window(&self, ctx: &egui::Context) -> Option<Win> {
+    pub fn top_window(&mut self, ctx: &egui::Context) -> Option<Win> {
         let open = self.open_windows();
         let top = ctx.top_layer_id();
         top.and_then(|t| open.iter().find(|(_, title)| super::chrome::layer_of(title, t.id)).map(|(w, _)| *w))
@@ -104,6 +129,12 @@ impl Page {
             Win::Checklist => self.first.check = None,
             Win::Diagnostics => self.diag.open = false,
             Win::Designer => self.designer.open = false,
+            Win::Stock => self.stock.open = false,
+            Win::SpecAsk => self.shop.lib.dismiss_ask(),
+            Win::Report => self.jf.report = None,
+            Win::Table => self.jf.table = None,
+            Win::SegCut => self.nest.x.seg = None,
+            Win::PieceLabel => self.nest.label_card = None,
         }
     }
 

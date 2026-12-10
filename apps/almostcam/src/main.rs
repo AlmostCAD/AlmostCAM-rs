@@ -105,6 +105,8 @@ fn main() -> eframe::Result {
     page.set_diag_paths(Some(places.logs_dir()), Some(places.standards_path()));
     // SAVE & LOCK on the Shop Standards tab writes the file the server would write
     page.set_standards_path(places.standards_path());
+    // the panes keep their widths and folds between runs
+    page.set_layout_file(places.jobs_dir().join("_ui_layout.json"));
     page.profile = Some(almostcam_page::shell::Profile {
         name: info["name"].as_str().unwrap_or("").to_string(),
         neutral: info["neutral"].as_bool().unwrap_or(true),

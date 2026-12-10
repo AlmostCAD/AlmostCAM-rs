@@ -578,6 +578,7 @@ impl Page {
             }
         }
         self.jf.report = Some(rep);
+        self.open_again("IMPORT REPORT");
     }
 
     /// The takeoff replaced by an import: the job is no file yet, nothing is cut.
@@ -1039,7 +1040,7 @@ impl Page {
         let mut answer: Option<(Vec<String>, bool)> = None;
         super::chrome::Win::new("IMPORT REPORT")
             .collapsible(false)
-            .default_width(560.0)
+            .default_width(720.0)
             .show(ctx, |ui| {
                 ui.label(
                     RichText::new(format!("{} \u{b7} {}", rep.fname, rep.source_words())).strong(),
@@ -1337,6 +1338,7 @@ impl Page {
     pub fn table_open(&mut self) {
         let (units, _) = self.remembered_columns();
         self.jf.table = Some(TableWin::new(&units));
+        self.open_again("IMPORT A TAKEOFF TABLE");
     }
 
     /// The table read by the engine and shown (the classic `tableAnalyze`).
@@ -1605,6 +1607,7 @@ impl Page {
         let bad = errs.len();
         self.jf.table = None;
         self.jf.report = Some(rep);
+        self.open_again("IMPORT REPORT");
         self.jf.check = Some(Check::new(&map));
         self.said(
             &format!(

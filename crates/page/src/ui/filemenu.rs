@@ -446,6 +446,7 @@ impl Page {
 
     pub fn open_window(&mut self) {
         self.jf.open = true;
+        self.open_again("OPEN A JOB");
         self.jf.list_err.clear();
         self.load_list();
     }
@@ -660,6 +661,7 @@ impl Page {
             }
             if ui.button("IMPORT JOB FILE\u{2026}").clicked() {
                 self.jf.imp = Some(ImportWin::default());
+                self.open_again("IMPORT JOB FILE");
                 ui.close();
             }
             if ui
@@ -866,6 +868,9 @@ impl Page {
     /// The windows of the job files: the question, SAVE JOB, OPEN A JOB, IMPORT JOB FILE and
     /// its report.
     pub(super) fn file_windows(&mut self, ctx: &egui::Context) {
+        if self.jf.ask.is_none() {
+            ctx.data_mut(|d| d.remove::<bool>(egui::Id::unique("jd-ask-first")));
+        }
         if let Some(a) = self.jf.ask.clone() {
             let mut answered = None;
             super::chrome::Win::new(a.title.clone())
@@ -874,11 +879,27 @@ impl Page {
                     for l in &a.body {
                         ui.label(l);
                     }
-                    if let Some((label, val)) = &a.input
-                        && let Some(v) = super::text(ui, label, val, "", 280.0)
-                        && let Some(live) = self.jf.ask.as_mut()
-                    {
-                        live.input = Some((label.clone(), v));
+                    if let Some((label, val)) = &a.input {
+                        let l = ui.label(label);
+                        let mut t = val.clone();
+                        let r = ui.add(egui::TextEdit::singleline(&mut t).desired_width(280.0)).labelled_by(l.id);
+                        // the keyboard starts in the line (the classic's first field), and Enter in it is the primary button
+                        let seen = egui::Id::unique("jd-ask-first");
+                        if !ui.data(|d| d.get_temp::<bool>(seen)).unwrap_or(false) {
+                            ui.data_mut(|d| d.insert_temp(seen, true));
+                            r.request_focus();
+                        }
+                        if r.changed()
+                            && let Some(live) = self.jf.ask.as_mut()
+                        {
+                            live.input = Some((label.clone(), t));
+                        }
+                        if r.lost_focus()
+                            && ui.input(|i| i.key_pressed(egui::Key::Enter))
+                            && let Some(b) = a.buttons.iter().find(|b| b.2)
+                        {
+                            answered = Some(b.0);
+                        }
                     }
                     ui.horizontal(|ui| {
                         for (id, words, primary) in &a.buttons {

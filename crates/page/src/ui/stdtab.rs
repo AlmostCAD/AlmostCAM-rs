@@ -94,10 +94,35 @@ impl Page {
         }
     }
 
-    /// The standards the file now holds are the ones the page cuts with.
-    fn apply_standards(&mut self, d: Value) {
+    /// The standards the file now holds are the ones the page cuts with: every answer the
+    /// engine gave on the old ones (the blanks, the meshes, the cut programs, the nest) is
+    /// asked again, as the classic empties its blank caches and posts the job again after a save.
+    pub(super) fn apply_standards(&mut self, d: Value) {
         self.setup.standards = Standards { data: d };
+        self.blanks = super::BlankCache::default();
+        self.meshes.clear();
+        self.cut.key.clear();
+        self.nest.key.clear();
         self.changed();
+    }
+
+    /// The saved specifications go into the standards file (`ui.presets`), as the classic's
+    /// `persistPresets` posts the standards it holds with them. A window with no standards file
+    /// keeps them for this session only; a file the engine refuses is left as it was.
+    pub fn persist_presets(&mut self) {
+        let mut d = self.shop.data.clone();
+        let Some(o) = d.as_object_mut() else { return };
+        let ui = o.entry("ui").or_insert_with(|| serde_json::json!({}));
+        if !ui.is_object() {
+            *ui = serde_json::json!({});
+        }
+        ui["presets"] = self.t.presets_value();
+        let Some(path) = self.shop.path.clone() else { return };
+        let (status, body) = almostcam_labels::standards_save::save_answer(&d, &path);
+        if status == 200 && body.get("error").is_none() {
+            self.shop.data = d.clone();
+            self.setup.standards = Standards { data: d };
+        }
     }
 
     pub(super) fn std_save(&mut self) -> bool {
@@ -367,5 +392,29 @@ impl Page {
                 }
             }
         }
+    }
+}
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+    use crate::{PageSetup, Takeoff};
+
+    /// A new standards file does not leave the old answers on the screen: the same item is cut
+    /// again on a narrower coil and the engine now says it does not fit.
+    #[test]
+    fn new_standards_ask_the_engine_again() {
+        let std = Standards::neutral();
+        let mut p = Page::new(PageSetup { standards: std.clone(), out_root: std::env::temp_dir(), templates: None, jobs_dir: std::env::temp_dir() });
+        let mut t = Takeoff::new();
+        t.set_fit("Blank");
+        t.set_field("w", "50");
+        t.set_field("len", "70");
+        let it = t.selected().cloned().expect("a blank");
+        assert!(p.blanks.of(&it, &p.setup.standards.clone()).no_fit.is_empty(), "the 60 inch coil takes it");
+        let mut d = std.data;
+        d["cam"]["coil_width"] = serde_json::json!(40.0);
+        p.apply_standards(d);
+        assert!(!p.blanks.of(&it, &p.setup.standards.clone()).no_fit.is_empty(), "a 40 inch coil does not");
     }
 }

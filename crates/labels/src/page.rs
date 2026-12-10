@@ -308,6 +308,93 @@ pub fn blank(item: &almostcam_engine::job::Item, std: &Standards) -> Result<Valu
     Ok(Value::Object(o))
 }
 
+/// Why a filler shop list was refused: the page's own refusal words (the 400 answer), or
+/// the server's own failure (a 500).
+#[derive(Debug, Clone, PartialEq)]
+pub enum ShopListFail {
+    Job(String),
+    Server(String),
+}
+
+enum MaxErr {
+    Bad,
+    Infinite,
+}
+
+/// A filler part's MAX: `max(0, int(float(v or 0)))`.
+fn whole_max(v: Option<&Value>) -> Result<i64, MaxErr> {
+    let f = match v.filter(|v| truthy(Some(v))) {
+        None => 0.0,
+        Some(Value::Bool(b)) => f64::from(u8::from(*b)),
+        Some(Value::Number(n)) => n.as_f64().unwrap_or(0.0),
+        Some(Value::String(s)) => py_float(s).ok_or(MaxErr::Bad)?,
+        Some(_) => return Err(MaxErr::Bad),
+    };
+    if f.is_nan() {
+        return Err(MaxErr::Bad);
+    }
+    if f.is_infinite() {
+        return Err(MaxErr::Infinite);
+    }
+    Ok((f.trunc() as i64).max(0))
+}
+
+/// Text read as Python's `float()` reads it (spaces around, inf / nan words).
+fn py_float(s: &str) -> Option<f64> {
+    let t = s.trim().replace('_', "");
+    match t.to_ascii_lowercase().trim_start_matches(['+', '-']) {
+        "inf" | "infinity" => return Some(if t.starts_with('-') { f64::NEG_INFINITY } else { f64::INFINITY }),
+        "nan" => return Some(f64::NAN),
+        _ => {}
+    }
+    t.parse().ok()
+}
+
+/// `POST /api/fillers/shop_list` {parts}: the job's filler parts cleaned for the shop's list.
+/// Each part names an item, MAX is a whole number (0 for as many as fit), a name is 80
+/// characters at most, and 200 parts at most are kept.
+pub fn filler_parts_clean(body: &Map<String, Value>) -> Result<Vec<Value>, ShopListFail> {
+    use almostcam_engine::pipeline::py_str;
+    let job = |m: String| ShopListFail::Job(m);
+    let Some(parts) = body.get("parts").and_then(Value::as_array) else {
+        return Err(job("the filler list must be a list of parts".into()));
+    };
+    let mut clean = Vec::new();
+    for (k, prt) in parts.iter().take(200).enumerate() {
+        let k = k + 1;
+        let item = prt.get("item").and_then(Value::as_object).filter(|i| truthy(i.get("type")));
+        let Some(item) = item.filter(|_| prt.is_object()) else {
+            return Err(job(format!("filler part {k} names no item - add it from the takeoff or as a plate")));
+        };
+        let mx = whole_max(prt.get("max")).map_err(|e| match e {
+            MaxErr::Bad => job(format!("filler part {k}: MAX must be a whole number, 0 for as many as fit")),
+            MaxErr::Infinite => ShopListFail::Server("OverflowError: cannot convert float infinity to integer".into()),
+        })?;
+        let name: String = prt.get("name").filter(|v| truthy(Some(v))).map(py_str).unwrap_or_else(|| py_str(&item["type"])).chars().take(80).collect();
+        clean.push(json!({"name": name, "max": mx, "item": item}));
+    }
+    Ok(clean)
+}
+
+/// The cleaned parts become the shop's list in the standards `data` read from the file in use
+/// (`fillers.parts`, and `fillers.on` when the request names it). `neutral_fillers` is the
+/// neutral standards' own `fillers` block, the one a file without its own starts from. Returns
+/// the `fillers` block now in `data`; the caller writes the file.
+pub fn set_shop_fillers(data: &mut Value, clean: Vec<Value>, body: &Map<String, Value>, neutral_fillers: &Map<String, Value>) -> Result<Value, ShopListFail> {
+    let mut blk = match data.get("fillers") {
+        Some(Value::Object(o)) => o.clone(),
+        _ => neutral_fillers.clone(),
+    };
+    blk.insert("parts".into(), Value::Array(clean));
+    if body.contains_key("on") {
+        blk.insert("on".into(), json!(truthy(body.get("on"))));
+    }
+    data.as_object_mut()
+        .ok_or_else(|| ShopListFail::Server("AttributeError: the standards file is not a set of values".into()))?
+        .insert("fillers".into(), Value::Object(blk.clone()));
+    Ok(Value::Object(blk))
+}
+
 /// What a request body is, in the page's words ("a list", "text" ...).
 pub fn json_kind(v: &Value) -> &'static str {
     match v {
@@ -516,5 +603,18 @@ pub fn mesh(payload: &Value, std: &Standards) -> (u16, Value) {
     match almostcam_engine::mesh3d::mesh_answer(&checked, std) {
         Ok(v) => (200, v),
         Err(e) => (500, json!({"error": e})),
+    }
+}
+
+#[cfg(test)]
+mod shop_list_tests {
+    use super::*;
+
+    #[test]
+    fn max_is_read_as_the_classic_reads_it() {
+        assert!(matches!(whole_max(Some(&json!("3.7"))), Ok(3)));
+        assert!(matches!(whole_max(Some(&json!(-2))), Ok(0)));
+        assert!(matches!(whole_max(Some(&json!("x"))), Err(MaxErr::Bad)));
+        assert!(matches!(whole_max(Some(&json!("inf"))), Err(MaxErr::Infinite)));
     }
 }

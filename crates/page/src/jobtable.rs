@@ -273,16 +273,36 @@ pub fn blank_key(a: &Map<String, Value>) -> String {
     serde_json::to_string(&Value::Object(a)).unwrap_or_default()
 }
 
+/// One item as the classic page posts it to a one-item engine call (`engItem`, `/api/blank` and
+/// `/api/split`): the item, the job's spec riding on it (`job_defaults`), and the job's machine
+/// and, with a machine, its stock, so every fit and piece count reads the stock the job is cut
+/// from (a table's sheet), never the coil by default.
+pub fn eng_item(it: &Item, job_spec: &str, machine: &str, stock: &str) -> Map<String, Value> {
+    let mut a = api_item(it);
+    if !job_spec.is_empty() {
+        a.insert("job_defaults".into(), json!({"spec": job_spec}));
+    }
+    if !machine.is_empty() {
+        a.insert("machine".into(), json!(machine));
+        if !stock.is_empty() {
+            a.insert("stock".into(), json!(stock));
+        }
+    }
+    a
+}
+
 /// The item cut once by the engine: the engine's whole blank answer (`/api/blank`) with the job's
 /// spec riding on the item as the classic posts it, or why there is none (the engine's refusal; empty
 /// for an item the engine does not cut).
 pub fn blank_run(it: &Item, std: &Standards, job_spec: &str) -> Result<Value, String> {
-    let mut a = api_item(it);
+    blank_run_on(it, std, job_spec, "", "")
+}
+
+/// [`blank_run`] on the job's machine and stock (what the classic's `fetchBlank` posts).
+pub fn blank_run_on(it: &Item, std: &Standards, job_spec: &str, machine: &str, stock: &str) -> Result<Value, String> {
+    let a = eng_item(it, job_spec, machine, stock);
     if !cuttable(it, &a) {
         return Err(String::new());
-    }
-    if !job_spec.is_empty() {
-        a.insert("job_defaults".into(), json!({"spec": job_spec}));
     }
     almostcam_labels::page::blank(&a, std).map_err(|e| e["error"].as_str().unwrap_or("").to_string())
 }
@@ -564,17 +584,17 @@ pub struct BlankCache {
     map: HashMap<String, (BlankInfo, Option<Value>, String)>,
     /// The job's spec (what an Auto field falls back to), posted with each item.
     pub job_spec: String,
+    /// The machine the job is cut on and its stock, posted with each item (`engItem`).
+    pub machine: String,
+    pub stock: String,
 }
 
 impl BlankCache {
     fn entry(&mut self, it: &Item, std: &Standards) -> &(BlankInfo, Option<Value>, String) {
-        let mut a = api_item(it);
-        if !self.job_spec.is_empty() {
-            a.insert("job_defaults".into(), json!({"spec": self.job_spec}));
-        }
+        let a = eng_item(it, &self.job_spec, &self.machine, &self.stock);
         let key = blank_key(&a);
-        let job_spec = self.job_spec.clone();
-        self.map.entry(key).or_insert_with(|| match blank_run(it, std, &job_spec) {
+        let (job_spec, machine, stock) = (self.job_spec.clone(), self.machine.clone(), self.stock.clone());
+        self.map.entry(key).or_insert_with(|| match blank_run_on(it, std, &job_spec, &machine, &stock) {
             Ok(doc) => (info_of(Some(&doc)), Some(doc), String::new()),
             Err(e) => (BlankInfo::default(), None, e),
         })

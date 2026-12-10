@@ -2,7 +2,7 @@
 //! classic `openSegCut`, `previewSegCut`, `addSegCut`, `moveSegCut`, `startSegDrag` and
 //! `saveSegCut`). The rules live here, free of egui, so a test holds them to the classic's.
 
-use crate::item::{Item, api_item};
+use crate::item::Item;
 use crate::takeoff::Takeoff;
 use crate::units::parse_in;
 use almostcam_engine::Standards;
@@ -61,7 +61,13 @@ pub fn snap16(v: f64) -> f64 {
 
 /// The engine's blank of the item with the cut lines given (`segFetch`): the page's `/api/blank`.
 pub fn seg_fetch(it: &Item, cuts: &Map<String, Value>, std: &Standards) -> Result<Value, String> {
-    let mut a = api_item(it);
+    seg_fetch_on(it, cuts, std, "", "", "")
+}
+
+/// [`seg_fetch`] on the job's machine and stock and with its spec, as the classic's `segFetch`
+/// posts the item (`engItem`): the piece is cut against the stock the job is cut from.
+pub fn seg_fetch_on(it: &Item, cuts: &Map<String, Value>, std: &Standards, job_spec: &str, machine: &str, stock: &str) -> Result<Value, String> {
+    let mut a = crate::jobtable::eng_item(it, job_spec, machine, stock);
     a.insert("qty".into(), json!(1));
     a.insert("segmenting".into(), json!("manual"));
     a.insert("segment_cuts".into(), Value::Object(cuts.clone()));
@@ -197,7 +203,7 @@ impl SegCut {
     /// Read the pieces (`openSegCut`) and then what the cut lines make.
     pub fn read(&mut self, t: &Takeoff, std: &Standards) {
         let Some(it) = t.items.iter().find(|i| i.id == self.id) else { return };
-        match seg_fetch(it, &Map::new(), std) {
+        match seg_fetch_on(it, &Map::new(), std, &t.job_spec(), &t.machine, &t.stock) {
             Err(e) => {
                 self.err = e;
                 self.base = Some(Vec::new());
@@ -213,7 +219,7 @@ impl SegCut {
     pub fn preview(&mut self, t: &Takeoff, std: &Standards) {
         self.stale = false;
         let Some(it) = t.items.iter().find(|i| i.id == self.id) else { return };
-        match seg_fetch(it, &self.cuts, std) {
+        match seg_fetch_on(it, &self.cuts, std, &t.job_spec(), &t.machine, &t.stock) {
             Err(e) => {
                 self.err = e;
                 self.res.clear();

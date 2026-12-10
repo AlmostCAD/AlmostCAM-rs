@@ -28,6 +28,7 @@ impl Page {
     /// HELP > DIAGNOSTICS...: make the package and open the window.
     pub fn open_diagnostics(&mut self) {
         self.diag.open = true;
+        self.open_again("DIAGNOSTICS");
         self.diag.err.clear();
         self.diag.made = None;
         let secs = std::time::SystemTime::now().duration_since(std::time::UNIX_EPOCH).map(|d| d.as_secs() as i64).unwrap_or(0);

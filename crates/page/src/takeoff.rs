@@ -648,6 +648,36 @@ impl Takeoff {
         }
     }
 
+    /// The saved specifications the standards file holds (`ui.presets`, `[{name, v}]`), as the
+    /// classic's `loadStandards` reads them: they replace the page's own two when there are any,
+    /// and the first one is the PRESET row's pick.
+    pub fn presets_from_standards(&mut self, data: &Value) {
+        let word = |v: &Value| match v {
+            Value::String(s) => s.clone(),
+            Value::Null => String::new(),
+            o => o.to_string(),
+        };
+        let list: Vec<Preset> = data["ui"]["presets"]
+            .as_array()
+            .into_iter()
+            .flatten()
+            .filter_map(|p| {
+                let name = p.get("name").filter(|n| !n.is_null()).map(word)?;
+                let v = p.get("v").and_then(Value::as_object).map(|o| o.iter().map(|(k, x)| (k.clone(), word(x))).collect()).unwrap_or_default();
+                Some(Preset { name, v })
+            })
+            .collect();
+        if let Some(first) = list.first() {
+            self.preset_name = first.name.clone();
+            self.presets = list;
+        }
+    }
+
+    /// The saved specifications as the standards file keeps them (`ui.presets`).
+    pub fn presets_value(&self) -> Value {
+        Value::Array(self.presets.iter().map(|p| json!({"name": p.name, "v": p.v})).collect())
+    }
+
     /// SAVE AS...: the selected item's spec fields kept under a name.
     pub fn save_preset(&mut self, name: &str) {
         let name = name.trim();

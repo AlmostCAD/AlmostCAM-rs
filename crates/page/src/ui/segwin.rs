@@ -15,11 +15,16 @@ impl Page {
         self.nest.x.seg = Some(sc);
     }
 
+    /// The window's title (it is what the window chrome knows the window by).
+    pub(super) fn seg_title(&self, sc: &segcut::SegCut) -> String {
+        let fit = self.t.items.iter().find(|i| i.id == sc.id).map(|i| i.fit().to_uppercase()).unwrap_or_default();
+        format!("CUT {} {} BY HAND", sc.id, fit)
+    }
+
     pub(super) fn seg_window(&mut self, ctx: &egui::Context) {
         let Some(mut sc) = self.nest.x.seg.take() else { return };
         let std = self.setup.standards.clone();
-        let fit = self.t.items.iter().find(|i| i.id == sc.id).map(|i| i.fit().to_uppercase()).unwrap_or_default();
-        let title = format!("CUT {} {} BY HAND", sc.id, fit);
+        let title = self.seg_title(&sc);
         let mut done: Option<Option<bool>> = None; // Some(Some(clear)) saves; Some(None) cancels
         let mut dragging = false;
         super::chrome::Win::new(title).collapsible(false).default_width(760.0).show(ctx, |ui| {

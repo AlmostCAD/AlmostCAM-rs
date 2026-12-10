@@ -477,35 +477,16 @@ impl Server {
     // -----------------------------------------------------------------------------------
 
     fn filler_shop_list(&self, body: &Map<String, Value>) -> R {
-        let Some(parts) = body.get("parts").and_then(Value::as_array) else {
-            return Err(job_err("the filler list must be a list of parts"));
+        use almostcam_labels::page::{ShopListFail, filler_parts_clean, set_shop_fillers};
+        let fail = |e: ShopListFail| match e {
+            ShopListFail::Job(m) => job_err(m),
+            ShopListFail::Server(m) => Fail::Server(m),
         };
-        let mut clean = Vec::new();
-        for (k, prt) in parts.iter().take(200).enumerate() {
-            let k = k + 1;
-            let item = prt.get("item").and_then(Value::as_object).filter(|i| truthy(i.get("type")));
-            let Some(item) = item.filter(|_| prt.is_object()) else {
-                return Err(job_err(format!("filler part {k} names no item - add it from the takeoff or as a plate")));
-            };
-            let mx = whole_max(prt.get("max")).map_err(|e| match e {
-                MaxErr::Bad => job_err(format!("filler part {k}: MAX must be a whole number, 0 for as many as fit")),
-                MaxErr::Infinite => Fail::Server("OverflowError: cannot convert float infinity to integer".into()),
-            })?;
-            let name: String = prt.get("name").filter(|v| truthy(Some(v))).map(py_str).unwrap_or_else(|| py_str(&item["type"])).chars().take(80).collect();
-            clean.push(json!({"name": name, "max": mx, "item": item}));
-        }
+        let clean = filler_parts_clean(body).map_err(fail)?;
         let path = self.places.standards_path();
         let text = std::fs::read_to_string(&path).map_err(io500)?;
         let mut data: Value = serde_json::from_str(text.trim_start_matches('\u{feff}')).map_err(|e| Fail::Server(format!("JSONDecodeError: {e}")))?;
-        let mut blk = match data.get("fillers") {
-            Some(Value::Object(o)) => o.clone(),
-            _ => self.neutral_block("fillers"),
-        };
-        blk.insert("parts".into(), Value::Array(clean));
-        if body.contains_key("on") {
-            blk.insert("on".into(), json!(truthy(body.get("on"))));
-        }
-        data.as_object_mut().ok_or_else(|| Fail::Server("AttributeError: the standards file is not a set of values".into()))?.insert("fillers".into(), Value::Object(blk.clone()));
+        let blk = set_shop_fillers(&mut data, clean, body, &self.neutral_block("fillers")).map_err(fail)?;
         almostcam_labels::standards_save::write_standards(&data, &path).map_err(io500)?;
         Ok(ApiResult::json(json!({"ok": true, "fillers": blk})))
     }
@@ -745,40 +726,6 @@ fn items_failed(msg: &str, errs: &[ItemError], kind: Option<&str>, extra: Map<St
     ApiResult::error(msg, 400, Some(kind.unwrap_or(&first)), x)
 }
 
-enum MaxErr {
-    Bad,
-    Infinite,
-}
-
-/// A filler part's MAX: `max(0, int(float(v or 0)))`.
-fn whole_max(v: Option<&Value>) -> Result<i64, MaxErr> {
-    let f = match v.filter(|v| truthy(Some(v))) {
-        None => 0.0,
-        Some(Value::Bool(b)) => f64::from(u8::from(*b)),
-        Some(Value::Number(n)) => n.as_f64().unwrap_or(0.0),
-        Some(Value::String(s)) => py_float(s).ok_or(MaxErr::Bad)?,
-        Some(_) => return Err(MaxErr::Bad),
-    };
-    if f.is_nan() {
-        return Err(MaxErr::Bad);
-    }
-    if f.is_infinite() {
-        return Err(MaxErr::Infinite);
-    }
-    Ok((f.trunc() as i64).max(0))
-}
-
-/// Text read as Python's `float()` reads it (spaces around, inf / nan words).
-fn py_float(s: &str) -> Option<f64> {
-    let t = s.trim().replace('_', "");
-    match t.to_ascii_lowercase().trim_start_matches(['+', '-']) {
-        "inf" | "infinity" => return Some(if t.starts_with('-') { f64::NEG_INFINITY } else { f64::INFINITY }),
-        "nan" => return Some(f64::NAN),
-        _ => {}
-    }
-    t.parse().ok()
-}
-
 /// `int(v)`: a whole number, a float cut down, or text of a whole number.
 fn py_int(v: &Value) -> Option<i64> {
     match v {
@@ -941,10 +888,6 @@ mod tests {
     fn yes_words_and_numbers_read_as_python_reads_them() {
         assert!(yes_word(Some(&json!(true))) && yes_word(Some(&json!(1))) && yes_word(Some(&json!(1.0))) && yes_word(Some(&json!("yes"))));
         assert!(!yes_word(Some(&json!("True"))) && !yes_word(Some(&json!(2))) && !yes_word(None));
-        assert!(matches!(whole_max(Some(&json!("3.7"))), Ok(3)));
-        assert!(matches!(whole_max(Some(&json!(-2))), Ok(0)));
-        assert!(matches!(whole_max(Some(&json!("x"))), Err(MaxErr::Bad)));
-        assert!(matches!(whole_max(Some(&json!("inf"))), Err(MaxErr::Infinite)));
         assert_eq!(py_int(&json!("5")), Some(5));
         assert_eq!(py_int(&json!(5.9)), Some(5));
     }

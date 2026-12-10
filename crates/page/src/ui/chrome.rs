@@ -1,14 +1,13 @@
 //! The classic's window chrome (its `WIN.DLG` mechanism) for the floating windows: a window
 //! moves by its title bar, is sized by any edge or corner (egui's own handles), is maximised
 //! and restored by a double click on the title bar or the maximise button, and is minimised to
-//! the tray (bottom left) where a chip restores it. A window that closes leaves the tray.
+//! the tray (bottom left) where a chip restores it. A window that closes leaves the tray; one an
+//! opener asks for again comes out of it (`show_again`). A modal window (all but the first-cut
+//! checklist and the piece label card) keeps Tab to itself.
 //!
-//! Differences, on purpose: an edge or corner changes a window's width, and its height follows what
-//! it shows (an egui window is never taller than its content; the classic's also grows taller than
-//! its content); the two buttons sit in the first row of the window's content (egui's
+//! Differences, on purpose: the two buttons sit in the first row of the window's content (egui's
 //! title bar has no room for more than its own close button), at its left because a right-aligned
-//! row would make a window that sizes itself as wide as the screen; and a window that is opened
-//! again while it sits in the tray stays there until its chip is used.
+//! row would make a window that sizes itself as wide as the screen.
 
 use egui::{Align2, Context, Id, InnerResponse, Pos2, Rect, Response, Sense, Shape, Stroke, Ui, Vec2, WidgetInfo, Window, Role};
 
@@ -16,6 +15,9 @@ use egui::{Align2, Context, Id, InnerResponse, Pos2, Rect, Response, Sense, Shap
 pub struct Win<'a> {
     title: String,
     inner: Window<'a>,
+    /// A modal window holds the keyboard and the pointer: Tab stays inside the top one (the classic's `modal` windows; the checklist and the piece label
+    /// card are not).
+    modal: bool,
 }
 
 #[derive(Clone, Default)]
@@ -57,7 +59,18 @@ impl<'a> Win<'a> {
     pub fn new(title: impl Into<String>) -> Self {
         let title = title.into();
         let inner = Window::new(title.clone()).id(state_id(&title)).collapsible(false);
-        Self { title, inner }
+        Self { title, inner, modal: true }
+    }
+
+    /// Whether the window is modal (it is, unless said otherwise).
+    pub fn modal(mut self, on: bool) -> Self {
+        self.modal = on;
+        self
+    }
+
+    pub fn default_size(mut self, size: Vec2) -> Self {
+        self.inner = self.inner.default_size(size);
+        self
     }
 
     pub fn collapsible(mut self, on: bool) -> Self {
@@ -81,7 +94,7 @@ impl<'a> Win<'a> {
     }
 
     pub fn show<R>(self, ctx: &Context, add: impl FnOnce(&mut Ui) -> R) -> Option<InnerResponse<Option<R>>> {
-        let Win { title, inner } = self;
+        let Win { title, inner, modal } = self;
         let id = state_id(&title);
         let mut st: St = ctx.data(|d| d.get_temp(id)).unwrap_or_default();
         ctx.data_mut(|d| {
@@ -139,8 +152,26 @@ impl<'a> Win<'a> {
             }
         }
         ctx.data_mut(|d| d.insert_temp(id, st));
+        // a modal window is where Tab stays (egui limits the focus and the pointer to the top modal
+        // layer and what is above it)
+        if modal && let Some(ir) = &r {
+            let layer = ir.response.layer_id;
+            ctx.memory_mut(|m| m.set_modal_layer(layer));
+        }
         r
     }
+}
+
+/// A window an opener asks for again while it sits in the tray comes back out of it (the classic's
+/// `dlgShow`).
+pub fn show_again(ctx: &Context, title: &str) {
+    ctx.data_mut(|d| {
+        if let Some(s) = d.get_temp::<St>(state_id(title))
+            && s.min
+        {
+            d.insert_temp(state_id(title), St { min: false, ..s });
+        }
+    });
 }
 
 #[derive(Clone, Copy)]
@@ -215,4 +246,13 @@ pub fn tray(ctx: &Context) {
             });
         });
     });
+}
+
+/// RESET LAYOUT: every window out of the tray and back to its normal size (`Page::reset_layout`
+/// puts their places back).
+pub fn forget_all(ctx: &Context) {
+    let known: Vec<String> = ctx.data(|d| d.get_temp::<Seen>(seen_id())).map(|s| s.known).unwrap_or_default();
+    for t in known {
+        ctx.data_mut(|d| d.remove::<St>(state_id(&t)));
+    }
 }

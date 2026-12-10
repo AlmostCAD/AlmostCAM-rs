@@ -239,19 +239,17 @@ impl Page {
             &crate::nestdraw::cad_of(&self.t.kept_ui),
         );
         egui::Panel::top("jd-nest-bar").show(ui, |ui| self.nest_bar(ui, &view));
-        if !view.empty_job && !view.all_line && !view.sheets.is_empty() {
-            egui::Panel::left("jd-nest-nav")
-                .exact_size(104.0)
-                .resizable(false)
-                .show(ui, |ui| self.nest_nav(ui, &view));
+        let nav = !view.empty_job && !view.all_line && !view.sheets.is_empty();
+        let defs: Vec<super::panes::PaneDef> = if nav { vec![super::panes::N_TOOLS, super::panes::N_INSP] } else { vec![super::panes::N_INSP] };
+        let cols = self.pane_cols(ui, &defs, 360.0);
+        if nav {
+            self.pane(ui, &super::panes::N_TOOLS, &cols, 0, |p, ui| p.nest_nav(ui, &view));
         }
-        egui::Panel::right("jd-nest-insp")
-            .default_size(320.0)
-            .show(ui, |ui| {
-                egui::ScrollArea::vertical()
-                    .id_salt("jd-nest-insp-scroll")
-                    .show(ui, |ui| self.nest_inspector(ui, &view));
-            });
+        self.pane(ui, &super::panes::N_INSP, &cols, defs.len() - 1, |p, ui| {
+            egui::ScrollArea::vertical()
+                .id_salt("jd-nest-insp-scroll")
+                .show(ui, |ui| p.nest_inspector(ui, &view));
+        });
         egui::CentralPanel::default().show(ui, |ui| self.nest_sheets(ui, &view));
         self.label_card_window(ui.ctx());
     }

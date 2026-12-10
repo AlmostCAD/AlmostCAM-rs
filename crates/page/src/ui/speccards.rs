@@ -486,7 +486,7 @@ impl Page {
         let mut text = a.input.as_ref().map(|i| i.1.clone());
         let mut pressed: Option<&'static str> = None;
         let mut open = true;
-        super::chrome::Win::new(&a.title).collapsible(false).open(&mut open).show(ctx, |ui| {
+        super::chrome::Win::new(&a.title).modal(false).collapsible(false).open(&mut open).show(ctx, |ui| {
             for l in &a.body {
                 ui.label(l);
             }

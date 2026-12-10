@@ -79,7 +79,7 @@ pub(crate) fn tile_step(rects: &[Rect], i: usize, key: Key) -> Option<usize> {
     }
 }
 
-fn star_points(c: egui::Pos2, r: f32) -> Vec<egui::Pos2> {
+pub(crate) fn star_points(c: egui::Pos2, r: f32) -> Vec<egui::Pos2> {
     (0..10)
         .map(|k| {
             let a = -std::f32::consts::FRAC_PI_2 + k as f32 * std::f32::consts::PI / 5.0;
@@ -91,7 +91,7 @@ fn star_points(c: egui::Pos2, r: f32) -> Vec<egui::Pos2> {
 
 /// A tile's icon, drawn into `rect` (the classic's 72 by 72 box): each baked path filled the
 /// even-odd way (a ring inside a ring is a hole the parts beneath show through) and outlined.
-fn draw_icon(p: &egui::Painter, name: &str, rect: Rect) {
+pub(crate) fn draw_icon(p: &egui::Painter, name: &str, rect: Rect) {
     let Some(parts) = library::icon_of(name) else { return };
     let k = rect.width() / 72.0;
     let stroke = egui::Stroke::new(0.55 * k.max(0.5), Color32::from_rgb(0x4a, 0x5a, 0x6c));
@@ -136,6 +136,7 @@ impl Page {
                 .clicked()
             {
                 self.picker = true;
+                self.open_again("CHOOSE A FITTING");
             }
             return;
         }
@@ -144,6 +145,7 @@ impl Page {
             ui.with_layout(egui::Layout::right_to_left(egui::Align::Center), |ui| {
                 if labelled_button(ui, "ALL", "Open the full fitting picker").clicked() {
                     self.picker = true;
+                    self.open_again("CHOOSE A FITTING");
                 }
                 let mut ids = Vec::new();
                 for d in Density::EACH.into_iter().rev() {
