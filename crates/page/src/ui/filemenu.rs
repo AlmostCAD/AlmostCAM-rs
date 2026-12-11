@@ -958,7 +958,7 @@ impl Page {
         if self.jf.open {
             let mut open = true;
             let (mut del, mut opn) = (None, None);
-            super::chrome::Win::new("OPEN A JOB").collapsible(false).open(&mut open).default_width(480.0).show(ctx, |ui| {
+            super::chrome::Win::new("OPEN A JOB").collapsible(false).open(&mut open).light_dismiss().default_width(480.0).show(ctx, |ui| {
                 if !self.jf.list_err.is_empty() {
                     ui.label(RichText::new(&self.jf.list_err).color(ui.visuals().error_fg_color));
                 }

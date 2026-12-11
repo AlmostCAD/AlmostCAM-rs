@@ -1214,7 +1214,7 @@ impl Page {
                 g.combo(ui, "rym", "Along depth", &rym, catalog::ALONG_DEPTH);
                 g.text_enabled(ui, "rye", "Along depth - inches past the side", &or(&sel, "rye", "0"), "in", rym.starts_with("past_"));
                 ui.label("");
-                ui.label(format!("Round centre works out {} along W / {} along D off the square centre", frac(parse_in(&or(&sel, "offx", "0")).abs()), frac(parse_in(&or(&sel, "offy", "0")).abs())));
+                ui.add(egui::Label::new(format!("Round centre works out {} along W / {} along D off the square centre", frac(parse_in(&or(&sel, "offx", "0")).abs()), frac(parse_in(&or(&sel, "offy", "0")).abs()))).wrap());
                 ui.end_row();
             }
             if tile.is_some_and(|t| t.seam_on) {
@@ -1222,7 +1222,7 @@ impl Page {
                 g.combo(ui, "seamOn", "Seam on", &v, catalog::SEAM_ON);
                 if v != "depth" {
                     ui.label("");
-                    ui.label(RichText::new("First article: the standard construction splits the depth sides.").small());
+                    ui.add(egui::Label::new(RichText::new("First article: the standard construction splits the depth sides.").small()).wrap());
                     ui.end_row();
                 }
             }
@@ -1340,7 +1340,7 @@ impl Page {
                     if let Some(r) = doc.as_ref().and_then(|d| d["face_split"].get(fk)).filter(|r| r.is_object()) {
                         let at: Vec<String> = r["at"].as_array().map(|a| a.iter().filter_map(serde_json::Value::as_f64).map(frac).collect()).unwrap_or_default();
                         ui.label("");
-                        ui.label(RichText::new(format!("{} sheets \u{b7} seam at {} from the left corner", r["pieces"].as_u64().unwrap_or(0), at.join(", "))).small());
+                        ui.add(egui::Label::new(RichText::new(format!("{} sheets \u{b7} seam at {} from the left corner", r["pieces"].as_u64().unwrap_or(0), at.join(", "))).small()).wrap());
                         ui.end_row();
                     }
                 }
@@ -1371,7 +1371,8 @@ impl Page {
                 if *warn {
                     t = t.color(ui.visuals().error_fg_color);
                 }
-                ui.label(t);
+                // wrapped to the column: a long line must not widen the pane (and move the model) a frame later
+                ui.add(egui::Label::new(t).wrap());
                 ui.end_row();
             }
             head(ui, "JOB METADATA");
@@ -1505,7 +1506,8 @@ impl Page {
                             crate::computed::Tone::Warn => t = t.color(ui.visuals().warn_fg_color),
                             crate::computed::Tone::Plain => {}
                         }
-                        ui.label(t);
+                        // the value wraps to the pane: a long piece list must not widen it
+                        ui.add(egui::Label::new(t).wrap());
                         ui.end_row();
                     }
                 });

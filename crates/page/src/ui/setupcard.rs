@@ -81,7 +81,7 @@ impl Page {
         let Some(chk) = self.first.check.clone() else { return };
         let (mut close, mut copy, mut print) = (false, false, false);
         let lines = self.first.lines();
-        super::chrome::Win::new("FIRST-CUT CHECKLIST").collapsible(false).default_width(680.0).show(ctx, |ui| {
+        super::chrome::Win::new("FIRST-CUT CHECKLIST").modal(false).collapsible(false).default_width(680.0).show(ctx, |ui| {
             ui.horizontal(|ui| {
                 ui.add_space(ui.available_width() - 28.0);
                 if labelled_button(ui, "\u{d7}", "Close the first-cut checklist").clicked() {

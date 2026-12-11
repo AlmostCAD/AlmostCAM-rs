@@ -42,6 +42,7 @@ impl Page {
         let mut picked = None;
         super::chrome::Win::new("CHOOSE A FITTING")
             .open(&mut open)
+            .light_dismiss()
             .default_pos(screen.min + vec2(24.0, 24.0))
             .default_size(vec2((screen.width() - 48.0).max(480.0), (screen.height() - 48.0).max(320.0)))
             .show(ctx, |ui| {

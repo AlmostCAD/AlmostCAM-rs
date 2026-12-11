@@ -181,8 +181,12 @@ impl Page {
         use crate::model3d::overlay::{Ctl, DimRow, OvIn, layout, short_label};
         // the model box is sized to the room the pane has (the classic's 680 by 500 box at its width),
         // so the field boxes have the room the classic gives them
+        // and to the height left above the job table, so no box lands under it
         let w = ui.available_width().max(200.0);
-        let (rect, _) = ui.allocate_exact_size(vec2(w, (w * 500.0 / 680.0).clamp(300.0, 560.0)), Sense::hover());
+        let h = (w * 500.0 / 680.0).clamp(300.0, 560.0).min((ui.available_height() - 8.0).max(200.0));
+        let (rect, _) = ui.allocate_exact_size(vec2(w, h), Sense::hover());
+        // the part of the pane a person can reach: a box is kept inside it
+        let reach = ui.clip_rect();
         // the model box: scaled to fit and never smaller than the classic's floor
         let k = f64::from((rect.width() / 680.0).min(rect.height() / 500.0)).max(0.35);
         let origin = Rect::from_center_size(rect.center(), vec2((680.0 * k) as f32, (500.0 * k) as f32)).min;
@@ -225,6 +229,11 @@ impl Page {
         let shown: &[crate::model3d::overlay::Ov] = if laid.placer.forced > 0 { &[] } else { &laid.ovs };
         for ov in shown {
             let r = Rect::from_center_size(origin + vec2(ov.x as f32, ov.y as f32), vec2(ov.w as f32, ov.h as f32)).intersect(rect.expand(40.0));
+            // moved (not squeezed) back inside the pane: one hanging past its edge sat under the job table
+            let r = r.translate(vec2(
+                (reach.left() - r.left()).max(0.0) + (reach.right() - r.right()).min(0.0),
+                (reach.top() - r.top()).max(0.0) + (reach.bottom() - r.bottom()).min(0.0),
+            ));
             let chip = match (&ov.ctl, ov.field.as_str()) {
                 (Ctl::Conn('A'), _) => "#d9822b",
                 (Ctl::Conn(_), _) => "#3c6fb0",

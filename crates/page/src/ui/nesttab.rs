@@ -261,6 +261,7 @@ impl Page {
         };
         let mut open = true;
         super::chrome::Win::new("PIECE LABEL")
+            .modal(false)
             .open(&mut open)
             .collapsible(false)
             .default_pos(at)

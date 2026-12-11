@@ -138,3 +138,88 @@ fn a_drag_on_the_title_bar_moves_the_window() {
     assert!(after.min.x > before.min.x + 50.0 && after.min.y > before.min.y + 30.0, "{after:?} against {before:?}");
     assert!((after.width() - before.width()).abs() < 2.0, "moving does not size it");
 }
+
+fn click_pointer(h: &mut Harness<'static, Page>, at: Pos2) {
+    h.event(Event::PointerMoved(at));
+    h.run_steps(2);
+    press(h, at, true);
+    h.step();
+    press(h, at, false);
+    h.run_steps(3);
+}
+
+fn node_rect(h: &Harness<'static, Page>, label: &str) -> egui::Rect {
+    let l = label.to_string();
+    h.query_all(By::new().predicate(move |n| n.role() != egui::accesskit::Role::Label && n.label().as_deref() == Some(l.as_str())))
+        .next()
+        .unwrap_or_else(|| panic!("no control {label}"))
+        .rect()
+}
+
+#[test]
+fn the_buttons_sit_in_the_title_bar_and_answer_the_pointer_there() {
+    let mut h = harness();
+    let win = rect_of(&h.ctx, TITLE).unwrap();
+    let (min, max) = (node_rect(&h, "Minimize load dxf to the tray"), node_rect(&h, "Maximize load dxf"));
+    let first_row = node_rect(&h, "CANCEL");
+    // in the bar: at the window's top, above the first row of what the window holds, and at its right
+    for (name, r) in [("minimise", min), ("maximise", max)] {
+        assert!(r.min.y - win.min.y < 32.0, "{name} at {r:?} is not in the title bar of {win:?}");
+        assert!(r.center().y < first_row.center().y, "{name} is not above the window's own rows");
+        assert!(r.center().x > win.center().x, "{name} is not at the bar's right");
+    }
+    assert!(min.max.x <= max.min.x, "minimise is left of maximise, as the classic's bar has them");
+    // a pointer press and release where the maximise button sits maximises
+    click_pointer(&mut h, max.center());
+    let big = rect_of(&h.ctx, TITLE).unwrap();
+    assert!(big.width() > win.width() * 2.0, "{big:?} against {win:?}");
+    // and the restore button, which sits in the same place of the bar, brings it back
+    let back = node_rect(&h, "Restore the size of load dxf");
+    click_pointer(&mut h, back.center());
+    assert!(rect_of(&h.ctx, TITLE).unwrap().width() < big.width() / 2.0);
+    // a pointer click on the minimise button sends it to the tray
+    let min = node_rect(&h, "Minimize load dxf to the tray");
+    click_pointer(&mut h, min.center());
+    assert!(is_minimised(&h.ctx, TITLE));
+}
+
+mod height {
+    use almostcam_page::ui::chrome::{Win, rect_of};
+    use egui_kittest::Harness;
+
+    const SCREEN_H: f32 = 500.0;
+
+    fn rows(n: usize) -> Harness<'static, usize> {
+        let mut h = Harness::builder().with_size(egui::vec2(800.0, SCREEN_H)).build_ui_state(
+            |ui, n: &mut usize| {
+                Win::new("ROWS").collapsible(false).show(ui.ctx(), |ui| {
+                    for i in 0..*n {
+                        ui.label(format!("row number {i}"));
+                    }
+                });
+            },
+            n,
+        );
+        h.run_steps(8);
+        h
+    }
+
+    #[test]
+    fn a_window_is_as_tall_as_its_rows_and_never_runs_past_the_screen() {
+        let mut h = rows(3);
+        let few = rect_of(&h.ctx, "ROWS").unwrap();
+        *h.state_mut() = 12;
+        h.run_steps(8);
+        let more = rect_of(&h.ctx, "ROWS").unwrap();
+        assert!(more.height() > few.height() + 100.0, "{more:?} against {few:?}");
+        *h.state_mut() = 400;
+        h.run_steps(8);
+        let many = rect_of(&h.ctx, "ROWS").unwrap();
+        assert!(many.min.y >= -0.5 && many.max.y <= SCREEN_H + 0.5, "the window {many:?} runs past a screen {SCREEN_H} high");
+        assert!(many.height() > more.height() && many.height() > SCREEN_H * 0.8, "it takes the screen it can: {many:?}");
+        *h.state_mut() = 3;
+        h.run_steps(8);
+        let again = rect_of(&h.ctx, "ROWS").unwrap();
+        assert!(again.height() < more.height(), "it follows its content down too: {again:?} against {more:?}");
+    }
+}

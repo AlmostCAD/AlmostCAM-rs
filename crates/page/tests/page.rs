@@ -942,6 +942,123 @@ fn the_boxes_on_the_model_edit_the_item_as_the_grid_does() {
     assert_eq!(sel_field(&h, "connIn"), "Raw");
 }
 
+/// The nodes of the fields drawn on the model: a control named `label` that sits in the middle
+/// pane, below the preview's title (the quick bar and the properties grid have fields of the same
+/// names; the model's boxes are the ones between the library and the properties).
+fn model_box<'a>(h: &'a Harness<'static, Page>, label: &str, role: Role) -> Option<egui_kittest::Node<'a>> {
+    let title = h.query_all(By::new().predicate(|n| n.label().or_else(|| n.value()).is_some_and(|l| l.starts_with("PREVIEW \u{2014} ITEM")))).next()?.rect();
+    // the model's boxes start at the preview's left edge and lie below its title
+    let (left, top) = (title.min.x - 1.0, title.max.y);
+    let l = label.to_string();
+    // the properties grid has fields of the same names, to the right of the model
+    h.query_all(By::new().predicate(move |n| n.role() == role && n.label().as_deref() == Some(l.as_str())))
+        .filter(|n| n.rect().min.x >= left && n.rect().min.y >= top)
+        .min_by(|a, b| a.rect().min.x.total_cmp(&b.rect().min.x))
+}
+
+#[test]
+fn the_boxes_on_the_model_edit_the_item_on_every_tile_that_has_them() {
+    use almostcam_page::model3d::overlay::short_label;
+    // a missing glyph names its place: the stack is printed with the panic
+    std::panic::set_hook(Box::new(|i| eprintln!("{i}\n{}", std::backtrace::Backtrace::force_capture())));
+    let mut h = harness("model-boxes-all");
+    {
+        // the model's box for a key is not the grid's field for it
+        h.state_mut().t.set_fit("Straight duct");
+        h.state_mut().refresh();
+        h.run_steps(3);
+        let seen: Vec<String> = h.query_all(By::new().predicate(|n| matches!(n.role(), Role::TextInput | Role::ComboBox) || n.value().is_some_and(|v| v.starts_with("PREVIEW")))).map(|n| format!("{n:?} {:?}", n.rect())).collect();
+        let model = model_box(&h, "W", Role::TextInput).unwrap_or_else(|| panic!("a W box on the model; on screen: {seen:?}")).rect();
+        // the box is on the model (the middle pane), left of the properties pane, whose own field for the
+        // same key (named by the catalog's word) is right of it: an edit to the grid cannot satisfy this lookup
+        let props = h.query_all(By::new().predicate(|n| n.role() == Role::ComboBox && n.label().as_deref() == Some("PRESET"))).next().expect("the properties pane").rect();
+        assert!(model.max.x <= props.min.x, "the W box is on the model, left of the properties pane: {model:?} vs {props:?}; on screen: {seen:?}");
+        let grid_label = almostcam_page::catalog::field_def("w").0;
+        let grid = h.query_all(By::new().predicate(move |n| n.role() == Role::TextInput && n.label().as_deref() == Some(grid_label))).next().unwrap_or_else(|| panic!("the grid's own field {grid_label}; on screen: {seen:?}")).rect();
+        assert!(grid.min.x >= props.min.x - 1.0 && grid.min.x > model.max.x, "the grid's {grid_label} field is in the properties pane: {grid:?}");
+    }
+    let (mut with, mut without) = (Vec::new(), Vec::new());
+    for tile in almostcam_page::catalog::all_tiles() {
+        if tile.dxf {
+            continue;
+        }
+        // the selected item takes the tile (the library's own click is held in tests/library.rs)
+        println!("tile {}", tile.name);
+        h.state_mut().t.set_fit(tile.name);
+        h.state_mut().refresh();
+        h.run_steps(3);
+        let mut found = 0;
+        // each size row's box types into the item's own key
+        for (key, own) in tile.fields {
+            let label = own.unwrap_or(almostcam_page::catalog::field_def(key).0);
+            let chip = short_label(key, label);
+            if model_box(&h, &chip, Role::TextInput).is_none() {
+                continue;
+            }
+            found += 1;
+            let was = sel_field(&h, key);
+            let want = if was == "7" { "8" } else { "7" };
+            let l = chip.clone();
+            let node = model_box(&h, &l, Role::TextInput).unwrap();
+            node.focus();
+            h.run_steps(2);
+            h.key_press_modifiers(Modifiers::COMMAND, Key::A);
+            h.run_steps(1);
+            model_box(&h, &l, Role::TextInput).unwrap().type_text(want);
+            h.run_steps(3);
+            assert_eq!(sel_field(&h, key).trim_end_matches(".0"), want, "{}: the box {chip} writes {key}", tile.name);
+        }
+        // the connector pickers write the item's own ends
+        for (chip, key) in [("SIDE A", "connIn"), ("SIDE B", "connOut"), ("SEAM", "lock")] {
+            if model_box(&h, chip, Role::ComboBox).is_none() {
+                continue;
+            }
+            found += 1;
+            let opts = if key == "lock" { almostcam_page::catalog::lock_options(Some(tile)) } else { almostcam_page::catalog::conn_options(Some(tile)) };
+            let was = sel_field(&h, key);
+            let Some(next) = opts.iter().find(|o| **o != was) else { continue };
+            model_box(&h, chip, Role::ComboBox).unwrap().click();
+            h.run_steps(3);
+            // the option is read as the window shows it (its double prime is a plain quote)
+            let o = next.replace('\u{2033}', "\"");
+            h.query_all(By::new().predicate(move |n| is_control(n.role()) && n.role() != Role::ComboBox && n.label().as_deref() == Some(o.as_str())))
+                .last()
+                .unwrap_or_else(|| {
+                    // the click may have landed on a neighbouring box: name every box that overlaps the picker
+                    let me = model_box(&h, chip, Role::ComboBox).map(|n| n.rect());
+                    let near: Vec<String> = h
+                        .query_all(By::new().predicate(|n| matches!(n.role(), Role::TextInput | Role::ComboBox)))
+                        .filter(|n| me.is_some_and(|m| n.rect().intersects(m) && n.rect() != m))
+                        .map(|n| format!("{:?} {n:?}", n.rect()).chars().take(200).collect::<String>())
+                        .collect();
+                    let autos: Vec<String> = h.query_all(By::new().predicate(|n| n.label().is_some_and(|l| l.contains("Slip") || l.contains("Raw") || l == chip))).map(|n| format!("{n:?} {:?}", n.rect())).collect();
+                    panic!("{}: {chip} {me:?} (was {was:?}): no option {next}; boxes over it: {near:?}; nodes named Auto: {autos:?}", tile.name)
+                })
+                .click();
+            h.run_steps(3);
+            assert_eq!(sel_field(&h, key), *next, "{}: {chip} writes {key}", tile.name);
+        }
+        if found > 0 { with.push(tile.name) } else { without.push(tile.name) }
+    }
+    // a tile with no box is one the engine draws (its mesh answers later) or a plain list
+    assert!(with.len() > 40, "boxes on {} tiles; none on {without:?}", with.len());
+    // engine-drawn = the preview shows the engine's own mesh, as the page decides it once the engine
+    // has answered: the engine-mesh tiles, and the round tiles whose mesh the engine answers as true
+    let mut engine_drawn: Vec<&str> = Vec::new();
+    for name in &without {
+        let p = h.state_mut();
+        p.t.set_fit(name);
+        p.refresh();
+        let Some(sel) = p.t.selected().cloned() else { continue };
+        let kind = p.mesh_of(&sel).map(|m| m.kind);
+        if almostcam_page::model3d::pick(&sel, kind.as_deref()) == almostcam_page::model3d::Pick::EngineMesh {
+            engine_drawn.push(name);
+        }
+    }
+    let stray: Vec<&&str> = without.iter().filter(|n| !engine_drawn.contains(*n)).collect();
+    assert!(stray.is_empty(), "tiles with no box on the model: {stray:?}");
+}
+
 #[test]
 fn the_verify_flash_says_its_words_and_is_dismissed() {
     use almostcam_page::ui::verify_words;

@@ -84,6 +84,48 @@ fn tab_stays_inside_a_modal_window_and_comes_round() {
     assert!(seen >= 20, "the keyboard stayed on the window's own controls ({seen} of 25)");
 }
 
+fn tab_of(h: &Harness<'static, Page>) -> Tab {
+    h.state().tab
+}
+
+#[test]
+fn a_click_behind_a_modal_window_does_not_reach_the_tab_bar() {
+    let mut p = page("backdrop");
+    p.run.open = true;
+    let mut h = harness(p);
+    assert_eq!(tab_of(&h), Tab::Takeoff);
+    // a pointer click on a tab of the bar behind the modal window is taken by its backdrop
+    let nest = format!("NEST ({})", h.state().t.sheets.unwrap_or(0));
+    click(&mut h, &nest);
+    assert_eq!(tab_of(&h), Tab::Takeoff, "the tab bar answered a click behind a modal window");
+    assert!(h.state().run.open, "the window is still there");
+    // the same click goes through when the window is gone
+    h.state_mut().run.open = false;
+    h.run_steps(4);
+    let nest = format!("NEST ({})", h.state().t.sheets.unwrap_or(0));
+    click(&mut h, &nest);
+    assert_eq!(tab_of(&h), Tab::Nest);
+}
+
+#[test]
+fn a_window_in_the_tray_does_not_block_what_is_behind_it_and_a_non_modal_one_never_does() {
+    let mut p = page("backdrop2");
+    p.run.open = true;
+    let mut h = harness(p);
+    click(&mut h, "Minimize add a straight run to the tray");
+    let nest = format!("NEST ({})", h.state().t.sheets.unwrap_or(0));
+    click(&mut h, &nest);
+    assert_eq!(tab_of(&h), Tab::Nest, "a window in the tray is not modal");
+    // the piece label card is not modal in the classic
+    h.state_mut().run.open = false;
+    h.state_mut().tab = Tab::Nest;
+    h.state_mut().nest.label_card = Some((vec![("Piece".into(), "A-01".into())], Pos2::new(300.0, 300.0)));
+    h.run_steps(4);
+    assert!(has(&h, "PIECE LABEL"), "the card is drawn");
+    click(&mut h, "TAKEOFF");
+    assert_eq!(tab_of(&h), Tab::Takeoff, "the piece label card is not modal");
+}
+
 #[test]
 fn an_opener_used_again_brings_a_window_back_from_the_tray() {
     let mut p = page("tray");
