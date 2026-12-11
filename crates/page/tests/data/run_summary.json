@@ -1,0 +1,83 @@
+{
+ "cases": [
+  {
+   "w": "20",
+   "d": "12",
+   "total": "32' 6",
+   "joint": "59"
+  },
+  {
+   "w": "20",
+   "d": "12",
+   "total": "118",
+   "joint": "59"
+  },
+  {
+   "w": "20",
+   "d": "12",
+   "total": "119",
+   "joint": "59"
+  },
+  {
+   "w": "20",
+   "d": "12",
+   "total": "118 1/2",
+   "joint": "59"
+  },
+  {
+   "w": "14 1/2",
+   "d": "9",
+   "total": "5'",
+   "joint": "48"
+  },
+  {
+   "w": "20",
+   "d": "12",
+   "total": "40",
+   "joint": "59"
+  },
+  {
+   "w": "20",
+   "d": "12",
+   "total": "0' 5",
+   "joint": "59"
+  },
+  {
+   "w": "",
+   "d": "12",
+   "total": "32' 6",
+   "joint": "59"
+  },
+  {
+   "w": "20",
+   "d": "12",
+   "total": "32' 6",
+   "joint": ""
+  },
+  {
+   "w": "20",
+   "d": "12",
+   "total": "",
+   "joint": "59"
+  },
+  {
+   "w": "20",
+   "d": "12",
+   "total": "32 ft 6 1/2",
+   "joint": "60"
+  }
+ ],
+ "classic": [
+  "\u2192 6 joints @ 59\"  +  1 odd piece @ 36\"   =   32' 6\" of 20\u00d712",
+  "\u2192 2 joints @ 59\"   =   9' 10\" of 20\u00d712",
+  "\u2192 2 joints @ 59\"  +  1 odd piece @ 1\"   =   9' 11\" of 20\u00d712",
+  "\u2192 2 joints @ 59\"  (sub-1\" stub dropped)   =   9' 10-1/2\" of 20\u00d712",
+  "\u2192 1 joint @ 48\"  +  1 odd piece @ 12\"   =   5' of 14 1/2\u00d79",
+  "\u2192 0 joints @ 59\"  +  1 odd piece @ 40\"   =   3' 4\" of 20\u00d712",
+  "\u2192 0 joints @ 59\"  +  1 odd piece @ 5\"   =   0' 5\" of 20\u00d712",
+  "Enter width and depth.",
+  "Enter a joint length.",
+  "Enter the total run \u2014 e.g. 32' 6",
+  "\u2192 6 joints @ 60\"  +  1 odd piece @ 30-1/2\"   =   32' 6-1/2\" of 20\u00d712"
+ ]
+}

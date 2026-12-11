@@ -67,6 +67,16 @@
     "part_gap": 0.25,
     "separation_gap": 0.5
    },
+   "seams": {
+    "pittsburgh": {
+     "allow_a": 1.25,
+     "allow_b": 0.5
+    },
+    "grooved": {
+     "allow_a": 0.75,
+     "allow_b": 0.75
+    }
+   },
    "supported": [
     "straight_rect",
     "transition_rect",
@@ -220,6 +230,16 @@
     "coil_edge_margin": 0.75,
     "part_gap": 0.25,
     "separation_gap": 0.5
+   },
+   "seams": {
+    "pittsburgh": {
+     "allow_a": 1.25,
+     "allow_b": 0.5
+    },
+    "grooved": {
+     "allow_a": 0.75,
+     "allow_b": 0.75
+    }
    },
    "supported": [
     "straight_rect",
@@ -400,6 +420,16 @@
     "part_gap": 0.25,
     "separation_gap": 0.5
    },
+   "seams": {
+    "pittsburgh": {
+     "allow_a": 1.25,
+     "allow_b": 0.5
+    },
+    "grooved": {
+     "allow_a": 0.75,
+     "allow_b": 0.75
+    }
+   },
    "supported": [
     "straight_rect",
     "transition_rect",
@@ -556,6 +586,16 @@
     "coil_edge_margin": 0.75,
     "part_gap": 0.25,
     "separation_gap": 0.5
+   },
+   "seams": {
+    "pittsburgh": {
+     "allow_a": 1.25,
+     "allow_b": 0.5
+    },
+    "grooved": {
+     "allow_a": 0.75,
+     "allow_b": 0.75
+    }
    },
    "supported": [
     "straight_rect",
@@ -786,6 +826,16 @@
     "coil_edge_margin": 0.75,
     "part_gap": 0.25,
     "separation_gap": 0.5
+   },
+   "seams": {
+    "pittsburgh": {
+     "allow_a": 1.25,
+     "allow_b": 0.5
+    },
+    "grooved": {
+     "allow_a": 0.75,
+     "allow_b": 0.75
+    }
    },
    "supported": [
     "straight_rect",
@@ -975,6 +1025,16 @@
     "part_gap": 0.25,
     "separation_gap": 0.5
    },
+   "seams": {
+    "pittsburgh": {
+     "allow_a": 1.25,
+     "allow_b": 0.5
+    },
+    "grooved": {
+     "allow_a": 0.75,
+     "allow_b": 0.75
+    }
+   },
    "supported": [
     "straight_rect",
     "transition_rect",
@@ -1099,6 +1159,711 @@
     "coil_edge_margin": 0.75,
     "part_gap": 0.25,
     "separation_gap": 0.5
+   },
+   "seams": {
+    "pittsburgh": {
+     "allow_a": 1.25,
+     "allow_b": 0.5
+    },
+    "grooved": {
+     "allow_a": 0.75,
+     "allow_b": 0.75
+    }
+   },
+   "supported": [
+    "straight_rect",
+    "transition_rect",
+    "radius_elbow",
+    "square_to_round",
+    "elbow_sq_throat_heel",
+    "blank",
+    "panel",
+    "screen_frame",
+    "ogee_offset",
+    "straight_round",
+    "round_collar",
+    "round_coupling",
+    "round_cap",
+    "gore_elbow",
+    "box_on_round",
+    "rect_tap",
+    "shoe_tap",
+    "tee_rect",
+    "cross_rect",
+    "end_cap",
+    "round_damper",
+    "flex_section",
+    "drop_cheek_elbow",
+    "boot_rect",
+    "offset_pinwheel",
+    "curb_adapter",
+    "curb",
+    "ecc_square_to_round",
+    "round_tee",
+    "round_lateral",
+    "round_cross",
+    "cone_reducer",
+    "ecc_cone_reducer",
+    "oval_straight",
+    "oval_elbow",
+    "oval_cap",
+    "oval_tee",
+    "oval_tap",
+    "oval_to_round",
+    "oval_reducer",
+    "rect_to_oval",
+    "dxf_part",
+    "branch_plate",
+    "canopy_hood",
+    "cap_with_hole",
+    "conical_tee",
+    "cowl_rect",
+    "damper_box_rect",
+    "damper_sleeve_rect",
+    "double_offset",
+    "elliptical_reducer",
+    "filter_box",
+    "gored_offset",
+    "grille_box",
+    "helix_outlet",
+    "octagonal_elbow",
+    "offset_reducing_bend",
+    "offset_tee_rect",
+    "offset_two_way",
+    "oval_branch_on_round",
+    "oval_cross",
+    "oval_damper",
+    "oval_offset",
+    "oval_reducer_offset",
+    "oval_shoe",
+    "oval_tap_rect",
+    "oval_to_round_breeches",
+    "oval_y_branch",
+    "plenum_box",
+    "pyramid_hood",
+    "radius_elbow_adj_back",
+    "radius_elbow_angled_front",
+    "radius_tee",
+    "radius_transition",
+    "rect_multi_tap",
+    "rect_pants",
+    "rect_three_way",
+    "rect_y_branch",
+    "reducer_tap",
+    "reducing_elbow",
+    "reducing_gore_elbow",
+    "reducing_oval_elbow",
+    "round_cap_hole",
+    "round_multi_tap",
+    "round_three_way",
+    "round_to_oval_offset",
+    "round_y_branch",
+    "s2r_angled",
+    "s2r_shoed",
+    "s2r_side_outlet",
+    "s2r_twisted_offset",
+    "saddle_access_panel",
+    "skip_box",
+    "slotted_plenum",
+    "split_cone_holes",
+    "sq_elbow_angled_back",
+    "straight_access_door",
+    "straight_splitter",
+    "tangential_saddle",
+    "tap_plate",
+    "taper_unequal_ext",
+    "transition_angled",
+    "transition_twisted",
+    "tray_holes",
+    "trunking_rising_branch",
+    "twin_roof_hood",
+    "weather_skirt"
+   ]
+  },
+  {
+   "fit": "Straight duct",
+   "set": {
+    "connIn": "Slip & Drive",
+    "connOut": "Slip & Drive"
+   },
+   "eng": {
+    "blanks": null,
+    "faceSplit": null,
+    "refused": ""
+   },
+   "cam": {
+    "coil_width": 60,
+    "sheet_margin": 0.5,
+    "coil_edge_margin": 0.75,
+    "part_gap": 0.25,
+    "separation_gap": 0.5
+   },
+   "seams": {
+    "pittsburgh": {
+     "allow_a": 1.25,
+     "allow_b": 0.5
+    },
+    "grooved": {
+     "allow_a": 0.75,
+     "allow_b": 0.75
+    }
+   },
+   "supported": [
+    "straight_rect",
+    "transition_rect",
+    "radius_elbow",
+    "square_to_round",
+    "elbow_sq_throat_heel",
+    "blank",
+    "panel",
+    "screen_frame",
+    "ogee_offset",
+    "straight_round",
+    "round_collar",
+    "round_coupling",
+    "round_cap",
+    "gore_elbow",
+    "box_on_round",
+    "rect_tap",
+    "shoe_tap",
+    "tee_rect",
+    "cross_rect",
+    "end_cap",
+    "round_damper",
+    "flex_section",
+    "drop_cheek_elbow",
+    "boot_rect",
+    "offset_pinwheel",
+    "curb_adapter",
+    "curb",
+    "ecc_square_to_round",
+    "round_tee",
+    "round_lateral",
+    "round_cross",
+    "cone_reducer",
+    "ecc_cone_reducer",
+    "oval_straight",
+    "oval_elbow",
+    "oval_cap",
+    "oval_tee",
+    "oval_tap",
+    "oval_to_round",
+    "oval_reducer",
+    "rect_to_oval",
+    "dxf_part",
+    "branch_plate",
+    "canopy_hood",
+    "cap_with_hole",
+    "conical_tee",
+    "cowl_rect",
+    "damper_box_rect",
+    "damper_sleeve_rect",
+    "double_offset",
+    "elliptical_reducer",
+    "filter_box",
+    "gored_offset",
+    "grille_box",
+    "helix_outlet",
+    "octagonal_elbow",
+    "offset_reducing_bend",
+    "offset_tee_rect",
+    "offset_two_way",
+    "oval_branch_on_round",
+    "oval_cross",
+    "oval_damper",
+    "oval_offset",
+    "oval_reducer_offset",
+    "oval_shoe",
+    "oval_tap_rect",
+    "oval_to_round_breeches",
+    "oval_y_branch",
+    "plenum_box",
+    "pyramid_hood",
+    "radius_elbow_adj_back",
+    "radius_elbow_angled_front",
+    "radius_tee",
+    "radius_transition",
+    "rect_multi_tap",
+    "rect_pants",
+    "rect_three_way",
+    "rect_y_branch",
+    "reducer_tap",
+    "reducing_elbow",
+    "reducing_gore_elbow",
+    "reducing_oval_elbow",
+    "round_cap_hole",
+    "round_multi_tap",
+    "round_three_way",
+    "round_to_oval_offset",
+    "round_y_branch",
+    "s2r_angled",
+    "s2r_shoed",
+    "s2r_side_outlet",
+    "s2r_twisted_offset",
+    "saddle_access_panel",
+    "skip_box",
+    "slotted_plenum",
+    "split_cone_holes",
+    "sq_elbow_angled_back",
+    "straight_access_door",
+    "straight_splitter",
+    "tangential_saddle",
+    "tap_plate",
+    "taper_unequal_ext",
+    "transition_angled",
+    "transition_twisted",
+    "tray_holes",
+    "trunking_rising_branch",
+    "twin_roof_hood",
+    "weather_skirt"
+   ]
+  },
+  {
+   "fit": "Straight duct",
+   "set": {
+    "construction": "One-piece wrap",
+    "connIn": "TDC",
+    "connOut": "TDC",
+    "len": "48"
+   },
+   "eng": {
+    "blanks": null,
+    "faceSplit": null,
+    "refused": ""
+   },
+   "cam": {
+    "coil_width": 60,
+    "sheet_margin": 0.5,
+    "coil_edge_margin": 0.75,
+    "part_gap": 0.25,
+    "separation_gap": 0.5
+   },
+   "seams": {
+    "pittsburgh": {
+     "allow_a": 1.25,
+     "allow_b": 0.5
+    },
+    "grooved": {
+     "allow_a": 0.75,
+     "allow_b": 0.75
+    }
+   },
+   "supported": [
+    "straight_rect",
+    "transition_rect",
+    "radius_elbow",
+    "square_to_round",
+    "elbow_sq_throat_heel",
+    "blank",
+    "panel",
+    "screen_frame",
+    "ogee_offset",
+    "straight_round",
+    "round_collar",
+    "round_coupling",
+    "round_cap",
+    "gore_elbow",
+    "box_on_round",
+    "rect_tap",
+    "shoe_tap",
+    "tee_rect",
+    "cross_rect",
+    "end_cap",
+    "round_damper",
+    "flex_section",
+    "drop_cheek_elbow",
+    "boot_rect",
+    "offset_pinwheel",
+    "curb_adapter",
+    "curb",
+    "ecc_square_to_round",
+    "round_tee",
+    "round_lateral",
+    "round_cross",
+    "cone_reducer",
+    "ecc_cone_reducer",
+    "oval_straight",
+    "oval_elbow",
+    "oval_cap",
+    "oval_tee",
+    "oval_tap",
+    "oval_to_round",
+    "oval_reducer",
+    "rect_to_oval",
+    "dxf_part",
+    "branch_plate",
+    "canopy_hood",
+    "cap_with_hole",
+    "conical_tee",
+    "cowl_rect",
+    "damper_box_rect",
+    "damper_sleeve_rect",
+    "double_offset",
+    "elliptical_reducer",
+    "filter_box",
+    "gored_offset",
+    "grille_box",
+    "helix_outlet",
+    "octagonal_elbow",
+    "offset_reducing_bend",
+    "offset_tee_rect",
+    "offset_two_way",
+    "oval_branch_on_round",
+    "oval_cross",
+    "oval_damper",
+    "oval_offset",
+    "oval_reducer_offset",
+    "oval_shoe",
+    "oval_tap_rect",
+    "oval_to_round_breeches",
+    "oval_y_branch",
+    "plenum_box",
+    "pyramid_hood",
+    "radius_elbow_adj_back",
+    "radius_elbow_angled_front",
+    "radius_tee",
+    "radius_transition",
+    "rect_multi_tap",
+    "rect_pants",
+    "rect_three_way",
+    "rect_y_branch",
+    "reducer_tap",
+    "reducing_elbow",
+    "reducing_gore_elbow",
+    "reducing_oval_elbow",
+    "round_cap_hole",
+    "round_multi_tap",
+    "round_three_way",
+    "round_to_oval_offset",
+    "round_y_branch",
+    "s2r_angled",
+    "s2r_shoed",
+    "s2r_side_outlet",
+    "s2r_twisted_offset",
+    "saddle_access_panel",
+    "skip_box",
+    "slotted_plenum",
+    "split_cone_holes",
+    "sq_elbow_angled_back",
+    "straight_access_door",
+    "straight_splitter",
+    "tangential_saddle",
+    "tap_plate",
+    "taper_unequal_ext",
+    "transition_angled",
+    "transition_twisted",
+    "tray_holes",
+    "trunking_rising_branch",
+    "twin_roof_hood",
+    "weather_skirt"
+   ]
+  },
+  {
+   "fit": "Straight duct",
+   "set": {
+    "construction": "Two L pieces",
+    "w": "70",
+    "d": "40",
+    "qty": "3"
+   },
+   "eng": {
+    "blanks": null,
+    "faceSplit": null,
+    "refused": ""
+   },
+   "cam": {
+    "coil_width": 60,
+    "sheet_margin": 0.5,
+    "coil_edge_margin": 0.75,
+    "part_gap": 0.25,
+    "separation_gap": 0.5
+   },
+   "seams": {
+    "pittsburgh": {
+     "allow_a": 1.25,
+     "allow_b": 0.5
+    },
+    "grooved": {
+     "allow_a": 0.75,
+     "allow_b": 0.75
+    }
+   },
+   "supported": [
+    "straight_rect",
+    "transition_rect",
+    "radius_elbow",
+    "square_to_round",
+    "elbow_sq_throat_heel",
+    "blank",
+    "panel",
+    "screen_frame",
+    "ogee_offset",
+    "straight_round",
+    "round_collar",
+    "round_coupling",
+    "round_cap",
+    "gore_elbow",
+    "box_on_round",
+    "rect_tap",
+    "shoe_tap",
+    "tee_rect",
+    "cross_rect",
+    "end_cap",
+    "round_damper",
+    "flex_section",
+    "drop_cheek_elbow",
+    "boot_rect",
+    "offset_pinwheel",
+    "curb_adapter",
+    "curb",
+    "ecc_square_to_round",
+    "round_tee",
+    "round_lateral",
+    "round_cross",
+    "cone_reducer",
+    "ecc_cone_reducer",
+    "oval_straight",
+    "oval_elbow",
+    "oval_cap",
+    "oval_tee",
+    "oval_tap",
+    "oval_to_round",
+    "oval_reducer",
+    "rect_to_oval",
+    "dxf_part",
+    "branch_plate",
+    "canopy_hood",
+    "cap_with_hole",
+    "conical_tee",
+    "cowl_rect",
+    "damper_box_rect",
+    "damper_sleeve_rect",
+    "double_offset",
+    "elliptical_reducer",
+    "filter_box",
+    "gored_offset",
+    "grille_box",
+    "helix_outlet",
+    "octagonal_elbow",
+    "offset_reducing_bend",
+    "offset_tee_rect",
+    "offset_two_way",
+    "oval_branch_on_round",
+    "oval_cross",
+    "oval_damper",
+    "oval_offset",
+    "oval_reducer_offset",
+    "oval_shoe",
+    "oval_tap_rect",
+    "oval_to_round_breeches",
+    "oval_y_branch",
+    "plenum_box",
+    "pyramid_hood",
+    "radius_elbow_adj_back",
+    "radius_elbow_angled_front",
+    "radius_tee",
+    "radius_transition",
+    "rect_multi_tap",
+    "rect_pants",
+    "rect_three_way",
+    "rect_y_branch",
+    "reducer_tap",
+    "reducing_elbow",
+    "reducing_gore_elbow",
+    "reducing_oval_elbow",
+    "round_cap_hole",
+    "round_multi_tap",
+    "round_three_way",
+    "round_to_oval_offset",
+    "round_y_branch",
+    "s2r_angled",
+    "s2r_shoed",
+    "s2r_side_outlet",
+    "s2r_twisted_offset",
+    "saddle_access_panel",
+    "skip_box",
+    "slotted_plenum",
+    "split_cone_holes",
+    "sq_elbow_angled_back",
+    "straight_access_door",
+    "straight_splitter",
+    "tangential_saddle",
+    "tap_plate",
+    "taper_unequal_ext",
+    "transition_angled",
+    "transition_twisted",
+    "tray_holes",
+    "trunking_rising_branch",
+    "twin_roof_hood",
+    "weather_skirt"
+   ]
+  },
+  {
+   "fit": "Straight duct",
+   "set": {
+    "construction": "4 panels (tab + pocket)",
+    "connIn": "Slip & Drive",
+    "connOut": "Slip & Drive"
+   },
+   "eng": {
+    "blanks": null,
+    "faceSplit": null,
+    "refused": ""
+   },
+   "cam": {
+    "coil_width": 60,
+    "sheet_margin": 0.5,
+    "coil_edge_margin": 0.75,
+    "part_gap": 0.25,
+    "separation_gap": 0.5
+   },
+   "seams": {
+    "pittsburgh": {
+     "allow_a": 1.25,
+     "allow_b": 0.5
+    },
+    "grooved": {
+     "allow_a": 0.75,
+     "allow_b": 0.75
+    }
+   },
+   "supported": [
+    "straight_rect",
+    "transition_rect",
+    "radius_elbow",
+    "square_to_round",
+    "elbow_sq_throat_heel",
+    "blank",
+    "panel",
+    "screen_frame",
+    "ogee_offset",
+    "straight_round",
+    "round_collar",
+    "round_coupling",
+    "round_cap",
+    "gore_elbow",
+    "box_on_round",
+    "rect_tap",
+    "shoe_tap",
+    "tee_rect",
+    "cross_rect",
+    "end_cap",
+    "round_damper",
+    "flex_section",
+    "drop_cheek_elbow",
+    "boot_rect",
+    "offset_pinwheel",
+    "curb_adapter",
+    "curb",
+    "ecc_square_to_round",
+    "round_tee",
+    "round_lateral",
+    "round_cross",
+    "cone_reducer",
+    "ecc_cone_reducer",
+    "oval_straight",
+    "oval_elbow",
+    "oval_cap",
+    "oval_tee",
+    "oval_tap",
+    "oval_to_round",
+    "oval_reducer",
+    "rect_to_oval",
+    "dxf_part",
+    "branch_plate",
+    "canopy_hood",
+    "cap_with_hole",
+    "conical_tee",
+    "cowl_rect",
+    "damper_box_rect",
+    "damper_sleeve_rect",
+    "double_offset",
+    "elliptical_reducer",
+    "filter_box",
+    "gored_offset",
+    "grille_box",
+    "helix_outlet",
+    "octagonal_elbow",
+    "offset_reducing_bend",
+    "offset_tee_rect",
+    "offset_two_way",
+    "oval_branch_on_round",
+    "oval_cross",
+    "oval_damper",
+    "oval_offset",
+    "oval_reducer_offset",
+    "oval_shoe",
+    "oval_tap_rect",
+    "oval_to_round_breeches",
+    "oval_y_branch",
+    "plenum_box",
+    "pyramid_hood",
+    "radius_elbow_adj_back",
+    "radius_elbow_angled_front",
+    "radius_tee",
+    "radius_transition",
+    "rect_multi_tap",
+    "rect_pants",
+    "rect_three_way",
+    "rect_y_branch",
+    "reducer_tap",
+    "reducing_elbow",
+    "reducing_gore_elbow",
+    "reducing_oval_elbow",
+    "round_cap_hole",
+    "round_multi_tap",
+    "round_three_way",
+    "round_to_oval_offset",
+    "round_y_branch",
+    "s2r_angled",
+    "s2r_shoed",
+    "s2r_side_outlet",
+    "s2r_twisted_offset",
+    "saddle_access_panel",
+    "skip_box",
+    "slotted_plenum",
+    "split_cone_holes",
+    "sq_elbow_angled_back",
+    "straight_access_door",
+    "straight_splitter",
+    "tangential_saddle",
+    "tap_plate",
+    "taper_unequal_ext",
+    "transition_angled",
+    "transition_twisted",
+    "tray_holes",
+    "trunking_rising_branch",
+    "twin_roof_hood",
+    "weather_skirt"
+   ]
+  },
+  {
+   "fit": "Sleeve / joint",
+   "set": {
+    "w": "14",
+    "d": "10"
+   },
+   "eng": {
+    "blanks": null,
+    "faceSplit": null,
+    "refused": ""
+   },
+   "cam": {
+    "coil_width": 60,
+    "sheet_margin": 0.5,
+    "coil_edge_margin": 0.75,
+    "part_gap": 0.25,
+    "separation_gap": 0.5
+   },
+   "seams": {
+    "pittsburgh": {
+     "allow_a": 1.25,
+     "allow_b": 0.5
+    },
+    "grooved": {
+     "allow_a": 0.75,
+     "allow_b": 0.75
+    }
    },
    "supported": [
     "straight_rect",
@@ -1272,6 +2037,16 @@
    },
    "cam": {
     "sheet_margin": 0.5
+   },
+   "seams": {
+    "pittsburgh": {
+     "allow_a": 1.25,
+     "allow_b": 0.5
+    },
+    "grooved": {
+     "allow_a": 0.75,
+     "allow_b": 0.75
+    }
    },
    "supported": [
     "straight_rect",
@@ -1453,6 +2228,16 @@
     "separation_gap": 0.5
    },
    "folded": true,
+   "seams": {
+    "pittsburgh": {
+     "allow_a": 1.25,
+     "allow_b": 0.5
+    },
+    "grooved": {
+     "allow_a": 0.75,
+     "allow_b": 0.75
+    }
+   },
    "supported": [
     "straight_rect",
     "transition_rect",
@@ -1610,6 +2395,16 @@
     "part_gap": 0.25,
     "separation_gap": 0.5
    },
+   "seams": {
+    "pittsburgh": {
+     "allow_a": 1.25,
+     "allow_b": 0.5
+    },
+    "grooved": {
+     "allow_a": 0.75,
+     "allow_b": 0.75
+    }
+   },
    "supported": [
     "straight_rect",
     "transition_rect",
@@ -1754,6 +2549,16 @@
     "part_gap": 0.25,
     "separation_gap": 0.5
    },
+   "seams": {
+    "pittsburgh": {
+     "allow_a": 1.25,
+     "allow_b": 0.5
+    },
+    "grooved": {
+     "allow_a": 0.75,
+     "allow_b": 0.75
+    }
+   },
    "supported": [
     "straight_rect",
     "transition_rect",
@@ -1890,6 +2695,16 @@
     "coil_edge_margin": 0.75,
     "part_gap": 0.25,
     "separation_gap": 0.5
+   },
+   "seams": {
+    "pittsburgh": {
+     "allow_a": 1.25,
+     "allow_b": 0.5
+    },
+    "grooved": {
+     "allow_a": 0.75,
+     "allow_b": 0.75
+    }
    },
    "supported": [
     "straight_rect",
@@ -2048,6 +2863,16 @@
     "part_gap": 0.25,
     "separation_gap": 0.5
    },
+   "seams": {
+    "pittsburgh": {
+     "allow_a": 1.25,
+     "allow_b": 0.5
+    },
+    "grooved": {
+     "allow_a": 0.75,
+     "allow_b": 0.75
+    }
+   },
    "supported": [
     "straight_rect",
     "transition_rect",
@@ -2183,6 +3008,16 @@
     "coil_edge_margin": 0.75,
     "part_gap": 0.25,
     "separation_gap": 0.5
+   },
+   "seams": {
+    "pittsburgh": {
+     "allow_a": 1.25,
+     "allow_b": 0.5
+    },
+    "grooved": {
+     "allow_a": 0.75,
+     "allow_b": 0.75
+    }
    },
    "supported": [
     "straight_rect",
@@ -2340,6 +3175,16 @@
     "part_gap": 0.25,
     "separation_gap": 0.5
    },
+   "seams": {
+    "pittsburgh": {
+     "allow_a": 1.25,
+     "allow_b": 0.5
+    },
+    "grooved": {
+     "allow_a": 0.75,
+     "allow_b": 0.75
+    }
+   },
    "supported": [
     "straight_rect",
     "transition_rect",
@@ -2467,6 +3312,16 @@
     "coil_edge_margin": 0.75,
     "part_gap": 0.25,
     "separation_gap": 0.5
+   },
+   "seams": {
+    "pittsburgh": {
+     "allow_a": 1.25,
+     "allow_b": 0.5
+    },
+    "grooved": {
+     "allow_a": 0.75,
+     "allow_b": 0.75
+    }
    },
    "supported": [
     "straight_rect",
@@ -2622,6 +3477,16 @@
     "part_gap": 0.25,
     "separation_gap": 0.5
    },
+   "seams": {
+    "pittsburgh": {
+     "allow_a": 1.25,
+     "allow_b": 0.5
+    },
+    "grooved": {
+     "allow_a": 0.75,
+     "allow_b": 0.75
+    }
+   },
    "supported": [
     "straight_rect",
     "transition_rect",
@@ -2762,6 +3627,16 @@
     "part_gap": 0.25,
     "separation_gap": 0.5
    },
+   "seams": {
+    "pittsburgh": {
+     "allow_a": 1.25,
+     "allow_b": 0.5
+    },
+    "grooved": {
+     "allow_a": 0.75,
+     "allow_b": 0.75
+    }
+   },
    "supported": [
     "straight_rect",
     "transition_rect",
@@ -2886,6 +3761,16 @@
     "coil_edge_margin": 0.75,
     "part_gap": 0.25,
     "separation_gap": 0.5
+   },
+   "seams": {
+    "pittsburgh": {
+     "allow_a": 1.25,
+     "allow_b": 0.5
+    },
+    "grooved": {
+     "allow_a": 0.75,
+     "allow_b": 0.75
+    }
    },
    "supported": [
     "straight_rect",
@@ -3026,6 +3911,16 @@
     "coil_edge_margin": 0.75,
     "part_gap": 0.25,
     "separation_gap": 0.5
+   },
+   "seams": {
+    "pittsburgh": {
+     "allow_a": 1.25,
+     "allow_b": 0.5
+    },
+    "grooved": {
+     "allow_a": 0.75,
+     "allow_b": 0.75
+    }
    },
    "supported": [
     "straight_rect",
@@ -3169,6 +4064,16 @@
     "part_gap": 0.25,
     "separation_gap": 0.5
    },
+   "seams": {
+    "pittsburgh": {
+     "allow_a": 1.25,
+     "allow_b": 0.5
+    },
+    "grooved": {
+     "allow_a": 0.75,
+     "allow_b": 0.75
+    }
+   },
    "supported": [
     "straight_rect",
     "transition_rect",
@@ -3293,6 +4198,16 @@
     "coil_edge_margin": 0.75,
     "part_gap": 0.25,
     "separation_gap": 0.5
+   },
+   "seams": {
+    "pittsburgh": {
+     "allow_a": 1.25,
+     "allow_b": 0.5
+    },
+    "grooved": {
+     "allow_a": 0.75,
+     "allow_b": 0.75
+    }
    },
    "supported": [
     "straight_rect",
@@ -3434,6 +4349,16 @@
     "part_gap": 0.25,
     "separation_gap": 0.5
    },
+   "seams": {
+    "pittsburgh": {
+     "allow_a": 1.25,
+     "allow_b": 0.5
+    },
+    "grooved": {
+     "allow_a": 0.75,
+     "allow_b": 0.75
+    }
+   },
    "supported": [
     "straight_rect",
     "transition_rect",
@@ -3573,6 +4498,16 @@
     "coil_edge_margin": 0.75,
     "part_gap": 0.25,
     "separation_gap": 0.5
+   },
+   "seams": {
+    "pittsburgh": {
+     "allow_a": 1.25,
+     "allow_b": 0.5
+    },
+    "grooved": {
+     "allow_a": 0.75,
+     "allow_b": 0.75
+    }
    },
    "supported": [
     "straight_rect",
@@ -3728,6 +4663,16 @@
     "part_gap": 0.25,
     "separation_gap": 0.5
    },
+   "seams": {
+    "pittsburgh": {
+     "allow_a": 1.25,
+     "allow_b": 0.5
+    },
+    "grooved": {
+     "allow_a": 0.75,
+     "allow_b": 0.75
+    }
+   },
    "supported": [
     "straight_rect",
     "transition_rect",
@@ -3875,6 +4820,16 @@
     "part_gap": 0.25,
     "separation_gap": 0.5
    },
+   "seams": {
+    "pittsburgh": {
+     "allow_a": 1.25,
+     "allow_b": 0.5
+    },
+    "grooved": {
+     "allow_a": 0.75,
+     "allow_b": 0.75
+    }
+   },
    "supported": [
     "straight_rect",
     "transition_rect",
@@ -4000,6 +4955,16 @@
     "part_gap": 0.25,
     "separation_gap": 0.5
    },
+   "seams": {
+    "pittsburgh": {
+     "allow_a": 1.25,
+     "allow_b": 0.5
+    },
+    "grooved": {
+     "allow_a": 0.75,
+     "allow_b": 0.75
+    }
+   },
    "supported": [
     "straight_rect",
     "transition_rect",
@@ -4124,6 +5089,16 @@
     "coil_edge_margin": 0.75,
     "part_gap": 0.25,
     "separation_gap": 0.5
+   },
+   "seams": {
+    "pittsburgh": {
+     "allow_a": 1.25,
+     "allow_b": 0.5
+    },
+    "grooved": {
+     "allow_a": 0.75,
+     "allow_b": 0.75
+    }
    },
    "supported": [
     "straight_rect",
@@ -4279,6 +5254,16 @@
     "part_gap": 0.25,
     "separation_gap": 0.5
    },
+   "seams": {
+    "pittsburgh": {
+     "allow_a": 1.25,
+     "allow_b": 0.5
+    },
+    "grooved": {
+     "allow_a": 0.75,
+     "allow_b": 0.75
+    }
+   },
    "supported": [
     "straight_rect",
     "transition_rect",
@@ -4432,6 +5417,16 @@
     "coil_edge_margin": 0.75,
     "part_gap": 0.25,
     "separation_gap": 0.5
+   },
+   "seams": {
+    "pittsburgh": {
+     "allow_a": 1.25,
+     "allow_b": 0.5
+    },
+    "grooved": {
+     "allow_a": 0.75,
+     "allow_b": 0.75
+    }
    },
    "supported": [
     "straight_rect",
@@ -4590,6 +5585,16 @@
     "part_gap": 0.25,
     "separation_gap": 0.5
    },
+   "seams": {
+    "pittsburgh": {
+     "allow_a": 1.25,
+     "allow_b": 0.5
+    },
+    "grooved": {
+     "allow_a": 0.75,
+     "allow_b": 0.75
+    }
+   },
    "supported": [
     "straight_rect",
     "transition_rect",
@@ -4740,6 +5745,16 @@
     "part_gap": 0.25,
     "separation_gap": 0.5
    },
+   "seams": {
+    "pittsburgh": {
+     "allow_a": 1.25,
+     "allow_b": 0.5
+    },
+    "grooved": {
+     "allow_a": 0.75,
+     "allow_b": 0.75
+    }
+   },
    "supported": [
     "straight_rect",
     "transition_rect",
@@ -4867,6 +5882,16 @@
     "coil_edge_margin": 0.75,
     "part_gap": 0.25,
     "separation_gap": 0.5
+   },
+   "seams": {
+    "pittsburgh": {
+     "allow_a": 1.25,
+     "allow_b": 0.5
+    },
+    "grooved": {
+     "allow_a": 0.75,
+     "allow_b": 0.75
+    }
    },
    "supported": [
     "straight_rect",
@@ -4996,6 +6021,16 @@
     "separation_gap": 0.5
    },
    "postable": false,
+   "seams": {
+    "pittsburgh": {
+     "allow_a": 1.25,
+     "allow_b": 0.5
+    },
+    "grooved": {
+     "allow_a": 0.75,
+     "allow_b": 0.75
+    }
+   },
    "supported": [
     "straight_rect",
     "transition_rect",
@@ -5149,6 +6184,16 @@
     "coil_edge_margin": 0.75,
     "part_gap": 0.25,
     "separation_gap": 0.5
+   },
+   "seams": {
+    "pittsburgh": {
+     "allow_a": 1.25,
+     "allow_b": 0.5
+    },
+    "grooved": {
+     "allow_a": 0.75,
+     "allow_b": 0.75
+    }
    },
    "supported": [
     "straight_rect",
@@ -5301,6 +6346,16 @@
     "part_gap": 0.25,
     "separation_gap": 0.5
    },
+   "seams": {
+    "pittsburgh": {
+     "allow_a": 1.25,
+     "allow_b": 0.5
+    },
+    "grooved": {
+     "allow_a": 0.75,
+     "allow_b": 0.75
+    }
+   },
    "supported": [
     "straight_rect",
     "transition_rect",
@@ -5448,6 +6503,16 @@
     "part_gap": 0.25,
     "separation_gap": 0.5
    },
+   "seams": {
+    "pittsburgh": {
+     "allow_a": 1.25,
+     "allow_b": 0.5
+    },
+    "grooved": {
+     "allow_a": 0.75,
+     "allow_b": 0.75
+    }
+   },
    "supported": [
     "straight_rect",
     "transition_rect",
@@ -5580,6 +6645,16 @@
     "coil_edge_margin": 0.75,
     "part_gap": 0.25,
     "separation_gap": 0.5
+   },
+   "seams": {
+    "pittsburgh": {
+     "allow_a": 1.25,
+     "allow_b": 0.5
+    },
+    "grooved": {
+     "allow_a": 0.75,
+     "allow_b": 0.75
+    }
    },
    "supported": [
     "straight_rect",
@@ -5787,6 +6862,16 @@
      }
     }
    },
+   "seams": {
+    "pittsburgh": {
+     "allow_a": 1.25,
+     "allow_b": 0.5
+    },
+    "grooved": {
+     "allow_a": 0.75,
+     "allow_b": 0.75
+    }
+   },
    "supported": [
     "straight_rect",
     "transition_rect",
@@ -5990,6 +7075,16 @@
      }
     }
    },
+   "seams": {
+    "pittsburgh": {
+     "allow_a": 1.25,
+     "allow_b": 0.5
+    },
+    "grooved": {
+     "allow_a": 0.75,
+     "allow_b": 0.75
+    }
+   },
    "supported": [
     "straight_rect",
     "transition_rect",
@@ -6190,6 +7285,16 @@
       "width": 52,
       "margin": 0.5
      }
+    }
+   },
+   "seams": {
+    "pittsburgh": {
+     "allow_a": 1.25,
+     "allow_b": 0.5
+    },
+    "grooved": {
+     "allow_a": 0.75,
+     "allow_b": 0.75
     }
    },
    "supported": [
@@ -6571,6 +7676,196 @@
    ],
    "summary": "",
    "sumCol": "var(--jd-danger)",
+   "coil": {
+    "w": 60,
+    "side": 0.5,
+    "lo": 0.75,
+    "hi": 59.25,
+    "gap": 0.25,
+    "sep": 0.5,
+    "cap": null,
+    "kerf": 0
+   },
+   "word": "COIL"
+  },
+  {
+   "rows": [
+    {
+     "k": "Girth per piece",
+     "v": "\u2014",
+     "col": "inherit"
+    },
+    {
+     "k": "Blank (each)",
+     "v": "33-3/4\" \u00d7 60-1/4\"",
+     "col": "inherit"
+    },
+    {
+     "k": "Blanks this item",
+     "v": "2",
+     "col": "inherit"
+    },
+    {
+     "k": "Coil fit (60\")",
+     "v": "OK \u00b7 40\" spare",
+     "col": "var(--color-accent-700)"
+    }
+   ],
+   "summary": "",
+   "sumCol": "var(--color-text)",
+   "coil": {
+    "w": 60,
+    "side": 0.5,
+    "lo": 0.75,
+    "hi": 59.25,
+    "gap": 0.25,
+    "sep": 0.5,
+    "cap": null,
+    "kerf": 0
+   },
+   "word": "COIL"
+  },
+  {
+   "rows": [
+    {
+     "k": "Girth per piece",
+     "v": "\u2014",
+     "col": "inherit"
+    },
+    {
+     "k": "Blank (each)",
+     "v": "65-3/4\" \u00d7 51-3/4\"",
+     "col": "var(--jd-danger)"
+    },
+    {
+     "k": "Blanks this item",
+     "v": "1",
+     "col": "inherit"
+    },
+    {
+     "k": "Coil fit (60\")",
+     "v": "OVER COIL \u2014 SPLIT",
+     "col": "var(--jd-danger)"
+    }
+   ],
+   "summary": "",
+   "sumCol": "var(--jd-danger)",
+   "coil": {
+    "w": 60,
+    "side": 0.5,
+    "lo": 0.75,
+    "hi": 59.25,
+    "gap": 0.25,
+    "sep": 0.5,
+    "cap": null,
+    "kerf": 0
+   },
+   "word": "COIL"
+  },
+  {
+   "rows": [
+    {
+     "k": "Girth per piece",
+     "v": "\u2014",
+     "col": "inherit"
+    },
+    {
+     "k": "Blank (each)",
+     "v": "111-3/4\" \u00d7 60-1/4\"",
+     "col": "var(--jd-danger)"
+    },
+    {
+     "k": "Blanks this item",
+     "v": "6",
+     "col": "inherit"
+    },
+    {
+     "k": "Coil fit (60\")",
+     "v": "OVER COIL \u2014 SPLIT",
+     "col": "var(--jd-danger)"
+    }
+   ],
+   "summary": "",
+   "sumCol": "var(--jd-danger)",
+   "coil": {
+    "w": 60,
+    "side": 0.5,
+    "lo": 0.75,
+    "hi": 59.25,
+    "gap": 0.25,
+    "sep": 0.5,
+    "cap": null,
+    "kerf": 0
+   },
+   "word": "COIL"
+  },
+  {
+   "rows": [
+    {
+     "k": "Construction",
+     "v": "4 flat panels",
+     "col": "inherit"
+    },
+    {
+     "k": "Width-face blank (\u00d72)",
+     "v": "computing\u2026",
+     "col": "inherit"
+    },
+    {
+     "k": "Depth-face blank (\u00d72)",
+     "v": "computing\u2026",
+     "col": "inherit"
+    },
+    {
+     "k": "Blanks this item",
+     "v": "4",
+     "col": "inherit"
+    },
+    {
+     "k": "Coil fit (60\")",
+     "v": "computing\u2026",
+     "col": "var(--color-accent-700)"
+    }
+   ],
+   "summary": "",
+   "sumCol": "var(--color-text)",
+   "coil": {
+    "w": 60,
+    "side": 0.5,
+    "lo": 0.75,
+    "hi": 59.25,
+    "gap": 0.25,
+    "sep": 0.5,
+    "cap": null,
+    "kerf": 0
+   },
+   "word": "COIL"
+  },
+  {
+   "rows": [
+    {
+     "k": "Girth per piece",
+     "v": "\u2014",
+     "col": "inherit"
+    },
+    {
+     "k": "Blank (each)",
+     "v": "25-3/4\" \u00d7 4\"",
+     "col": "inherit"
+    },
+    {
+     "k": "Blanks this item",
+     "v": "2",
+     "col": "inherit"
+    },
+    {
+     "k": "Coil fit (60\")",
+     "v": "OK \u00b7 46\" spare",
+     "col": "var(--color-accent-700)"
+    }
+   ],
+   "summary": "",
+   "sumCol": "var(--color-text)",
    "coil": {
     "w": 60,
     "side": 0.5,

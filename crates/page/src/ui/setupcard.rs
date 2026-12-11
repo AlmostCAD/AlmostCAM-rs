@@ -49,7 +49,7 @@ impl Page {
                 for it in self.first.items() {
                     ui.horizontal(|ui| {
                         let mut on = it.on;
-                        let r = ui.add(egui::Checkbox::without_text(&mut on));
+                        let r = ui.add(egui::Checkbox::without_text(&mut on)).on_hover_text("tick when the first article of this family measured right");
                         let a = format!("First article measured: {}", it.label);
                         r.widget_info(|| WidgetInfo::selected(Role::CheckBox, true, on, a.clone()));
                         if r.changed() {

@@ -33,10 +33,12 @@ def e(edge, allow, kind="", text="", face="", piece=""):
 def case(fit, set_=None, blanks=None, **kw):
     c = {"fit": fit, "set": set_ or {}, "eng": {"blanks": blanks, "faceSplit": kw.pop("split", None), "refused": kw.pop("refused", "")}, "cam": kw.pop("cam", CAM)}
     c.update(kw)
+    c["seams"] = SEAMS
     c["supported"] = SUPPORTED
     return c
 
 
+SEAMS = {"pittsburgh": {"allow_a": 1.25, "allow_b": 0.5}, "grooved": {"allow_a": 0.75, "allow_b": 0.75}}
 SRC = open(os.path.join(HERE, "..", "..", "crates", "engine", "src", "pipeline.rs"), encoding="utf-8").read()
 SUPPORTED = re.findall(r'"([a-z0-9_]+)"', re.search(r"SUPPORTED_TYPES: &\[&str\] = &\[(.*?)\];", SRC, re.S).group(1))
 STR = [e("left", 1.25, "pocket", "PITTS F"), e("right", 0.75, "tab", "PITTS M")]
@@ -56,6 +58,12 @@ CASES = [
          [blk("W-PANEL 1", 46, 59, face="width", fpc=1), blk("W-PANEL 1 B", 46, 59, face="width", fpc=2), blk("W-PANEL 2", 46, 59, face="width"), blk("D-PANEL 1", 22, 59, face="depth"), blk("D-PANEL 2", 22, 59, face="depth")],
          split={"width": {"pieces": 2, "at": [45.0], "stands": "outside", "height": 1.5}}),
     case("Straight duct", {}, None, refused="a joint is too long for the coil"),
+    # no engine answer yet: the classic's own estimate of the straight (its blank, its blanks, the faces against the coil)
+    case("Straight duct", {"connIn": "Slip & Drive", "connOut": "Slip & Drive"}, None),
+    case("Straight duct", {"construction": "One-piece wrap", "connIn": "TDC", "connOut": "TDC", "len": "48"}, None),
+    case("Straight duct", {"construction": "Two L pieces", "w": "70", "d": "40", "qty": "3"}, None),
+    case("Straight duct", {"construction": "4 panels (tab + pocket)", "connIn": "Slip & Drive", "connOut": "Slip & Drive"}, None),
+    case("Sleeve / joint", {"w": "14", "d": "10"}, None),
     case("Straight duct", {"connIn": "Slip & Drive", "connOut": "Slip & Drive"}, [blk("L1", 32, 59, seams=STR), blk("L2", 32, 59, seams=STR)], cam={"sheet_margin": 0.5}),
     case("Straight duct", {"connIn": "Slip & Drive", "connOut": "Slip & Drive", "w": "26", "d": "26"}, [blk("L1", 59.5, 59, seams=STR), blk("L2", 59.5, 59, seams=STR)], folded=True),
     # transitions: four panels, wrap with breaks, panels and cheeks, the offset pinwheel

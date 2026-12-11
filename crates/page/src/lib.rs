@@ -41,6 +41,7 @@ pub mod stockask;
 pub mod takeoff;
 pub mod thumbs;
 pub mod ui;
+pub mod tips;
 pub mod units;
 
 pub use takeoff::Takeoff;

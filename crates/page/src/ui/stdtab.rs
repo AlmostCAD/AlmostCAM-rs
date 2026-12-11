@@ -283,7 +283,16 @@ impl Page {
         let locked = self.shop.locked;
         let mut s = r.val.clone();
         let thumb = crate::thumbs::std_thumb(&r.label, &self.shop.groups[gi].title);
-        ui.vertical(|ui| {
+        // a row that differs from the file reads on an accent ground with an accent bar at its
+        // left (the classic's `data-changed`)
+        let changed = !was.is_empty();
+        // (the frame is always there, so a row keeps its widget ids while it is typed into)
+        let frame = egui::Frame::new()
+            .fill(if changed { ui.visuals().selection.bg_fill.gamma_multiply(0.35) } else { egui::Color32::TRANSPARENT })
+            .inner_margin(egui::Margin { left: if changed { 8 } else { 0 }, right: 0, top: 0, bottom: 0 });
+        let top = ui.cursor().top();
+        let shown = frame.show(ui, |ui| {
+          ui.vertical(|ui| {
             ui.horizontal(|ui| {
                 if thumb.has {
                     draw_thumb(ui, &thumb);
@@ -297,7 +306,19 @@ impl Page {
                 if !err.is_empty() {
                     te = te.text_color(ui.visuals().error_fg_color);
                 }
-                let resp = ui.add_enabled(!locked, te);
+                // a refused value: a red border and a red tint (the classic's `showErr` field)
+                let resp = ui
+                    .scope(|ui| {
+                        if !err.is_empty() {
+                            let bad = ui.visuals().error_fg_color;
+                            let v = ui.visuals_mut();
+                            v.widgets.inactive.bg_stroke = egui::Stroke::new(1.0, bad);
+                            v.widgets.hovered.bg_stroke = egui::Stroke::new(1.0, bad);
+                            v.extreme_bg_color = bad.gamma_multiply(0.12);
+                        }
+                        ui.add_enabled(!locked, te)
+                    })
+                    .inner;
                 let a = r.label.clone();
                 resp.widget_info(|| WidgetInfo::labeled(Role::TextInput, !locked, a.clone()));
                 if self.shop.focus.as_deref() == Some(id.as_str()) {
@@ -327,7 +348,12 @@ impl Page {
             if !err.is_empty() {
                 ui.label(RichText::new(err).small().color(ui.visuals().error_fg_color));
             }
+          });
         });
+        if changed {
+            let bar = egui::Rect::from_min_max(egui::pos2(shown.response.rect.left(), top), egui::pos2(shown.response.rect.left() + 3.4, shown.response.rect.bottom()));
+            ui.painter().rect_filled(bar, 0.0, ui.visuals().selection.stroke.color);
+        }
         if s != r.val {
             self.shop.groups[gi].rows[ri].val = s;
         }

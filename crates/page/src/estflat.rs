@@ -233,6 +233,71 @@ pub fn estimate(it: &Item, seam: &dyn Fn(&str) -> (f64, f64)) -> Option<Vec<Flat
             let h = w.max(skew + w2) - ymin;
             vec![piece("", x, h, pts, Vec::new())]
         }
+        // a straight duct the engine has not answered: the classic's own blank, the pocket seam on
+        // the top edge, a tab on the bottom, notched ends where a connector folds
+        "straight" => {
+            let (w, d, l) = (parse_in(it.get("w")), parse_in(it.get("d")), parse_in(it.get("len")));
+            let (p, t) = seam(map_lock(it.get("lock")));
+            let two_l = it.get("construction") != "One-piece wrap";
+            let segs: Vec<f64> = if two_l { vec![d, w] } else { vec![w, d, w, d] };
+            let g: f64 = segs.iter().sum();
+            let h = p + g + t;
+            let (e_in, e_out) = (end_allow(it.get("connIn"), it.get("flangeA")), end_allow(it.get("connOut"), it.get("flangeB")));
+            let x = e_in + l + e_out;
+            let y3 = p + g;
+            let mut ybs = Vec::new();
+            let mut acc = p;
+            for s in segs.iter().take(segs.len() - 1) {
+                acc += s;
+                ybs.push(acc);
+            }
+            let (nw, ch) = (0.25, p.min(1.25));
+            let ct = (if t == 0.0 { 0.2 } else { t }).min(0.5);
+            // seam strips start 2" from the blank edge on a flange end
+            let sb_in = if crate::catalog::is_flange(it.get("connIn")) { e_in.max(2.0) } else { e_in };
+            let sb_out = if crate::catalog::is_flange(it.get("connOut")) { e_out.max(2.0) } else { e_out };
+            let (p_s, p_l) = (sb_in, x - sb_out);
+            let mut pts = vec![[p_s + ch, 0.0], [p_l - ch, 0.0], [p_l, p]];
+            if e_out > 0.0 {
+                pts.push([x, p]);
+                for yb in &ybs {
+                    pts.extend([[x, yb - nw], [e_in + l, *yb], [x, yb + nw]]);
+                }
+                pts.push([x, y3]);
+                pts.push([e_in + l, y3]);
+            } else {
+                pts.push([e_in + l, y3]);
+            }
+            if t > 0.0 {
+                pts.extend([[p_l, y3], [p_l - ct, h], [p_s + ct, h], [p_s, y3]]);
+            }
+            pts.push([e_in, y3]);
+            if e_in > 0.0 {
+                pts.push([0.0, y3]);
+                for yb in ybs.iter().rev() {
+                    pts.extend([[0.0, yb + nw], [e_in, *yb], [0.0, yb - nw]]);
+                }
+                pts.push([0.0, p]);
+            }
+            pts.extend([[e_in, p], [p_s, p]]);
+            let mut bends = Vec::new();
+            if e_in > 0.0 {
+                bends.push([e_in, p, e_in, y3]);
+            }
+            if e_out > 0.0 {
+                bends.push([e_in + l, p, e_in + l, y3]);
+            }
+            if p > 0.0 {
+                bends.push([p_s, p, p_l, p]);
+            }
+            for yb in &ybs {
+                bends.push([0.0, *yb, x, *yb]);
+            }
+            if t > 0.0 {
+                bends.push([p_s, y3, p_l, y3]);
+            }
+            vec![piece("", x, h, pts, bends)]
+        }
         _ => return None,
     })
 }

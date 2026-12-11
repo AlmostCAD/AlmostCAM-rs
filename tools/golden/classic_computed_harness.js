@@ -33,6 +33,13 @@ starts.forEach(([n, i], k) => {
   if (!members[n]) members[n] = src.slice(i, end).join('\n');
 });
 members.bkey = '  bkey(it) { return "k"; }';
+// the straight duct's own estimate `flat` draws before the engine answers: the block after the transition's
+{
+  const f0 = src.findIndex(l => /^  flat\(it\) \{/.test(l));
+  const a = src.findIndex((l, n) => n > f0 && /^    const sa = this\.seamAllow\(it\.lock\), p = sa\.p, t = sa\.t;/.test(l));
+  const b = src.findIndex((l, n) => n > a && /^    return \{ X, H, pts, bends, twoL \};/.test(l));
+  members.flatStraight = '  flatStraight(it) {\n    const w = this.parseIn(it.w), d = this.parseIn(it.d), L = this.parseIn(it.len);\n' + src.slice(a, b + 1).join('\n') + '\n  }';
+}
 
 // the render function's own text: the definitions the rows read, then the rows themselves
 const find = (re, from = 0) => { const i = src.findIndex((l, n) => n >= from && re.test(l)); if (i < 0) throw new Error('not found: ' + re); return i; };
@@ -41,7 +48,7 @@ const defs = src.slice(defsFrom, defsTo + 1).filter(l => /^    (const|\/\/)/.tes
 const rowsFrom = find(/^    const CU = this\.nestCoil\(\);/), rowsTo = find(/^    const compSumCol = /, rowsFrom);
 const body = src.slice(rowsFrom, rowsTo + 1).join('\n');
 
-const seen = new Set(), queue = ['ENGINE_FLAT_GENS', 'normFit', 'nestCoil', 'stockWord', 'frac', 'parseIn', 'engineGirth', 'sqElbowProfile', 'transConDefault', 'effStrCon', 'dispStrCon', 'bootStr', 'fitMeta', 'engineFaceSplit', 'engineBlank', 'cuttable', 'postable'];
+const seen = new Set(), queue = ['flatStraight', 'ENGINE_FLAT_GENS', 'normFit', 'nestCoil', 'stockWord', 'frac', 'parseIn', 'engineGirth', 'sqElbowProfile', 'transConDefault', 'effStrCon', 'dispStrCon', 'bootStr', 'fitMeta', 'engineFaceSplit', 'engineBlank', 'cuttable', 'postable'];
 for (const m of (body + defs).matchAll(/this\.([A-Za-z_$][\w$]*)/g)) queue.push(m[1]);
 while (queue.length) {
   const n = queue.pop();
@@ -81,7 +88,7 @@ for (const k of JSON.parse(fs.readFileSync(casesPath, 'utf8'))) {
   c._fmap = reg;
   c.fitlib = () => {};
   if (k.supported) c._supported = k.supported;
-  c._stdData = { cam: k.cam || {} };
+  c._stdData = { cam: k.cam || {}, seams: k.seams || {} };
   c._bk = {}; c._bkErr = {}; c._bkAsk = {}; c._sk = {};
   const blanks = eng.blanks && eng.blanks.length ? eng.blanks.map(T) : null;
   if (blanks) c._bk.k = { ...blanks[0], all: blanks, faceSplit: eng.faceSplit || null, auto: null, warnings: [], notes: [], joints: [], construction: '' };
@@ -93,9 +100,11 @@ for (const k of JSON.parse(fs.readFileSync(casesPath, 'utf8'))) {
   c.DLG = { stock: {} };
   c.itemErrFor = () => null;
   const flat = (sel) => {
-    if (!blanks) return { X: 8, H: 8, pts: [], bends: [], twoL: false, count: 1 };
     const FM = c.fitMeta(sel.fit);
     const FG = FM ? FM.gen : 'straight';
+    // no engine answer: a straight duct's own estimate, any other tile a stand-in
+    if (!blanks && FG === 'straight' && !['Transition', 'Offset'].includes(c.normFit(sel))) return c.flatStraight(sel);
+    if (!blanks) return { X: 8, H: 8, pts: [], bends: [], twoL: false, count: 1 };
     if ((FM && FM.tmesh) || (FM && c.ENGINE_FLAT_GENS.includes(FG)))
       return { ...blanks[0], pieces: blanks, all: blanks, count: blanks.length, twoL: false };
     const fit = c.normFit(sel);

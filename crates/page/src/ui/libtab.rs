@@ -306,11 +306,17 @@ impl Page {
                         let tx = pos2(rect.center().x - g.size().x / 2.0, irect.max.y + 2.0);
                         p.galley(tx, g, v.text_color());
                         if t.est {
-                            let tag = p.layout_no_wrap("EST".into(), egui::FontId::proportional(8.0), v.weak_text_color());
-                            p.galley(pos2(rect.min.x + 3.0, rect.min.y + 2.0), tag, v.weak_text_color());
+                            // top right, in the warm word colour, with the classic's tip
+                            let mut fmt = egui::TextFormat::simple(egui::FontId::proportional(8.0), v.warn_fg_color);
+                            fmt.extra_letter_spacing = 0.08 * 8.0;
+                            let tag = p.layout_job(egui::text::LayoutJob::single_section("EST".into(), fmt));
+                            let at = pos2(rect.max.x - 3.4 - tag.size().x, rect.min.y + 3.4);
+                            let trect = Rect::from_min_size(at, tag.size());
+                            p.galley(at, tag, v.warn_fg_color);
+                            ui.interact(trect, id.with("est"), Sense::hover()).on_hover_text("Display only - not cut yet");
                         }
                         // the star: a favourite is filled; it is not a tab stop (F on the tile does it)
-                        let srect = Rect::from_center_size(pos2(rect.max.x - 9.0, rect.min.y + 9.0), vec2(16.0, 16.0));
+                        let srect = Rect::from_center_size(pos2(rect.min.x + 9.0, rect.min.y + 9.0), vec2(16.0, 16.0));
                         let sr = ui.interact(
                             srect,
                             id.with("star"),

@@ -1,7 +1,8 @@
 //! The COMPUTED card's rows from the engine's own pieces, and the card on the page.
 
 use almostcam_engine::Standards;
-use almostcam_page::computed::{Stock, Tone, rows, summary};
+use almostcam_page::computed::{Stock, Tone, rows, rows_est, summary};
+use almostcam_page::estflat::estimate;
 use almostcam_page::flat::Flat;
 use almostcam_page::item::Item;
 use almostcam_page::jobtable::BlankCache;
@@ -116,8 +117,12 @@ fn the_card_says_what_the_classic_says_for_every_construction() {
             Some(k) => Stock { sheet: want["word"] == "SHEET", width: k["w"].as_f64(), usable: Some(k["hi"].as_f64().unwrap() - k["lo"].as_f64().unwrap()) },
             None => Stock { sheet: false, width: None, usable: None },
         };
+        // a straight duct the engine has not answered shows the classic's own estimate of it
+        let seams = c["seams"].clone();
+        let seam = move |key: &str| (seams[key]["allow_a"].as_f64().unwrap_or(0.0), seams[key]["allow_b"].as_f64().unwrap_or(0.0));
+        let est = if doc.is_none() && refusal.is_empty() && it.tile().is_some_and(|t| t.family == "straight") { estimate(&it, &seam).unwrap_or_default() } else { Vec::new() };
         let got: Vec<(String, String, Tone)> =
-            rows(&it, doc.as_ref(), refusal, stock, None).into_iter().filter(|r| r.k != "Engine").map(|r| (r.k, r.v, r.tone)).collect();
+            rows_est(&it, doc.as_ref(), refusal, stock, None, &est).into_iter().filter(|r| r.k != "Engine").map(|r| (r.k, r.v, r.tone)).collect();
         let exp: Vec<(String, String, Tone)> = want["rows"]
             .as_array()
             .unwrap()
@@ -181,4 +186,18 @@ fn the_blank_tile_is_its_own_estimate() {
     let get = |k: &str| r.iter().find(|x| x.k.starts_with(k)).map(|x| x.v.clone());
     assert_eq!(get("Blank (each)").unwrap(), "10\" \u{d7} 20\"");
     assert_eq!(get("Blanks this item").unwrap(), "1");
+}
+
+#[test]
+fn the_engine_row_says_a_question_from_a_refusal() {
+    use almostcam_page::computed::engine_row;
+    let split = engine_row(Some(Some("face_split")));
+    let two_l = engine_row(Some(Some("construction")));
+    let refused = engine_row(None);
+    assert_eq!((split.tone, refused.tone), (Tone::Warn, Tone::Danger));
+    assert_eq!(two_l.tone, Tone::Warn);
+    // the classic's words for each
+    assert_eq!(split.v, "NOT CUT \u{2014} PICK WHERE THE STANDING SEAM GOES");
+    assert_eq!(two_l.v, "NOT CUT \u{2014} PICK 4 PANELS OR A SHORTER JOINT");
+    assert_eq!(refused.v, "REFUSED \u{2014} NOT CUT");
 }

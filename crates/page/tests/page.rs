@@ -490,7 +490,7 @@ fn the_quick_bar_sizes_copies_tags_and_adds_a_run() {
     set_text(&mut h, "JOINT LENGTH (IN)", "59");
     assert!(shows_containing(
         &h,
-        "6 \u{d7} 59 joints + 1 \u{d7} 36 odd piece"
+        "-> 6 joints @ 59\"  +  1 odd piece @ 36\"   =   32' 6\" of 20\u{d7}12"
     ));
     click(&mut h, "ADD RUN");
     assert!(!shows(&h, "ADD A STRAIGHT RUN"));
@@ -940,4 +940,22 @@ fn the_boxes_on_the_model_edit_the_item_as_the_grid_does() {
     assert_eq!(sel_field(&h, "w"), "31");
     pick(&mut h, "SIDE A", "Raw");
     assert_eq!(sel_field(&h, "connIn"), "Raw");
+}
+
+#[test]
+fn the_verify_flash_says_its_words_and_is_dismissed() {
+    use almostcam_page::ui::verify_words;
+    // the classic's words: the engine's first warning, else its own, then the piece count
+    assert_eq!(verify_words("", 3), "mid-face split: VERIFY first article  \u{b7}  3 pieces");
+    assert_eq!(verify_words("the seam is not on a rib", 0), "the seam is not on a rib");
+    let mut h = harness("verify-flash");
+    h.state_mut().raise_verify_flash("", 2);
+    h.run_steps(3);
+    assert!(shows_containing(&h, "mid-face split: VERIFY first article  \u{b7}  2 pieces"));
+    click(&mut h, "Dismiss this message");
+    assert!(!shows_containing(&h, "mid-face split: VERIFY first article"));
+    // and it goes out by itself when its time is up
+    h.state_mut().verify_flash = Some(("a split to check".into(), 0.0));
+    h.run_steps(3);
+    assert!(!shows_containing(&h, "a split to check"));
 }

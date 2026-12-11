@@ -392,7 +392,7 @@ impl Page {
             self.nest_machine_row(ui);
             ui.add_enabled_ui(!empty, |ui| {
                 ui.horizontal(|ui| {
-                    if labelled_button(ui, "-", "Zoom out").clicked() {
+                    if labelled_button(ui, "-", "Zoom out").on_hover_text("Zoom out (Ctrl + mouse wheel)").clicked() {
                         self.nest.zoom_by(false);
                     }
                     let pct = format!("{}%", (self.nest.zoom * 100.0).round() as i64);
@@ -406,7 +406,7 @@ impl Page {
                     if r.clicked() {
                         self.nest.zoom = 1.0;
                     }
-                    if labelled_button(ui, "+", "Zoom in").clicked() {
+                    if labelled_button(ui, "+", "Zoom in").on_hover_text("Zoom in (Ctrl + mouse wheel)").clicked() {
                         self.nest.zoom_by(true);
                     }
                     if ui
@@ -490,14 +490,14 @@ impl Page {
                 }
                 if ui
                     .selectable_label(self.nest.grid, "GRID")
-                    .on_hover_text("1 inch grid, heavy line every 6 inches")
+                    .on_hover_text("1\" grid, heavy line every 6\"")
                     .clicked()
                 {
                     self.nest.grid = !self.nest.grid;
                 }
                 if ui
                     .selectable_label(self.nest.snap, "SNAP")
-                    .on_hover_text("Snap drag to the grid instead of 1/16 inch")
+                    .on_hover_text("Snap drag/draw to the grid instead of 1/16\"")
                     .clicked()
                 {
                     // SNAP on shows the grid it snaps to

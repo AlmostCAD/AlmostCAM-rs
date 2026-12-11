@@ -79,7 +79,7 @@ impl Page {
             if named(ui, "\u{2212}", "Zoom out") {
                 self.view.zoom_out();
             }
-            if ui.selectable_label(self.dims_on, "DIMS").on_hover_text("Show or hide the size words").clicked() {
+            if ui.selectable_label(self.dims_on, "DIMS").on_hover_text("Show / hide the dimensions on the 3D preview").clicked() {
                 self.dims_on = !self.dims_on;
             }
         });
@@ -179,7 +179,10 @@ impl Page {
     /// SEAM, a size box on each dimension line, flange and lip boxes. What a box edited comes back.
     fn scene_with_boxes(&mut self, ui: &mut Ui, sel: &Item, sc: &crate::model3d::Scene) -> Vec<(String, String)> {
         use crate::model3d::overlay::{Ctl, DimRow, OvIn, layout, short_label};
-        let (rect, _) = ui.allocate_exact_size(vec2(ui.available_width().max(200.0), 300.0), Sense::hover());
+        // the model box is sized to the room the pane has (the classic's 680 by 500 box at its width),
+        // so the field boxes have the room the classic gives them
+        let w = ui.available_width().max(200.0);
+        let (rect, _) = ui.allocate_exact_size(vec2(w, (w * 500.0 / 680.0).clamp(300.0, 560.0)), Sense::hover());
         // the model box: scaled to fit and never smaller than the classic's floor
         let k = f64::from((rect.width() / 680.0).min(rect.height() / 500.0)).max(0.35);
         let origin = Rect::from_center_size(rect.center(), vec2((680.0 * k) as f32, (500.0 * k) as f32)).min;
@@ -218,13 +221,15 @@ impl Page {
         let conns: Vec<(String, String)> = crate::catalog::conn_options(tile).iter().map(|c| (c.to_string(), c.to_string())).collect();
         let locks: Vec<(String, String)> = crate::catalog::lock_options(tile).iter().map(|c| (c.to_string(), c.to_string())).collect();
         let mut changes = Vec::new();
-        for ov in &laid.ovs {
+        // a box with no clear spot leaves them all off the model (the classic's RS-01): the fields are in the list
+        let shown: &[crate::model3d::overlay::Ov] = if laid.placer.forced > 0 { &[] } else { &laid.ovs };
+        for ov in shown {
             let r = Rect::from_center_size(origin + vec2(ov.x as f32, ov.y as f32), vec2(ov.w as f32, ov.h as f32)).intersect(rect.expand(40.0));
             let chip = match (&ov.ctl, ov.field.as_str()) {
                 (Ctl::Conn('A'), _) => "#d9822b",
                 (Ctl::Conn(_), _) => "#3c6fb0",
                 (Ctl::Seam, _) => crate::scenedraw::SEAM,
-                _ => "#1f3347",
+                _ => crate::scenedraw::DIM_CHIP,
             };
             let value = match ov.field.as_str() {
                 "connIn" | "connOut" | "lock" | "lipLeadDir" | "lipTrailDir" => sel.get(&ov.field).to_string(),
@@ -263,6 +268,7 @@ impl Page {
                             let mut buf = value.clone();
                             let resp = ui.add_sized(vec2(w, ov.h as f32), egui::TextEdit::singleline(&mut buf).id_salt(&salt).align(egui::Align2::CENTER_CENTER));
                             resp.widget_info(|| WidgetInfo::labeled(Role::TextInput, true, ov.chip.clone()));
+                            let resp = resp.on_hover_text("Inches \u{2014} fractions OK");
                             if resp.changed() {
                                 changes.push((ov.field.clone(), buf));
                             }
@@ -371,9 +377,6 @@ impl Page {
                 egui::FontId::proportional(13.0),
                 ui.visuals().text_color(),
             );
-        }
-        if mesh.kind == "proxy" {
-            ui.label(RichText::new("SHAPE NOT DRAWN YET \u{2014} A SIZED BOX STANDS IN").small().strong());
         }
     }
 }

@@ -300,13 +300,16 @@ fn the_model_is_painted_as_the_classic_paints_it() {
                             assert!(dash.is_none(), "case {n}: a wire mesh is solid");
                         }
                     }
-                    Prim::Text { size, col, bold, .. } => {
+                    Prim::Text { size, col, bold, spacing, .. } => {
                         if *bold {
                             tags += 1;
                             assert_eq!(*col, paper, "case {n}: a badge's letter is paper");
                         } else {
                             assert!(*size >= 11.0 && *size <= 12.0, "case {n}: the words read 11 to 12 px on any screen");
                             assert!(*col == hex(INK) || *col == hex(EDGE_WORD), "case {n}: word colour");
+                            // the classic's `letter-spacing`: an edge word's is wider than a size word's
+                            let want = if *col == hex(EDGE_WORD) { 0.09 } else { 0.04 };
+                            assert!((*spacing - want).abs() < 1e-6, "case {n}: letter spacing {spacing}");
                         }
                     }
                     Prim::Disc { .. } => {}

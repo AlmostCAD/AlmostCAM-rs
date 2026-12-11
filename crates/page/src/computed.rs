@@ -14,6 +14,8 @@ pub enum Tone {
     Plain,
     Danger,
     Accent,
+    /// The amber of a question the engine is asking (the classic's `--jd-warn-text`).
+    Warn,
 }
 
 #[derive(Debug, Clone, PartialEq)]
@@ -179,6 +181,16 @@ fn sq_rows(it: &Item, tile: &crate::catalog::Tile) -> Vec<Row> {
         ]
     } else {
         vec![row("Heel piece AF + FE", frac(p.heel_len), Tone::Plain), row("Throat piece BC + CD", frac(p.thrt_len), Tone::Plain)]
+    }
+}
+
+/// The card's first row when the engine has refused the selected item or is asking about it (the
+/// classic's `selErr` row): a question about a face or a Two-L is amber and says what to pick.
+pub fn engine_row(ask_field: Option<Option<&str>>) -> Row {
+    match ask_field {
+        Some(Some("face_split")) => row("Engine", "NOT CUT \u{2014} PICK WHERE THE STANDING SEAM GOES", Tone::Warn),
+        Some(_) => row("Engine", "NOT CUT \u{2014} PICK 4 PANELS OR A SHORTER JOINT", Tone::Warn),
+        None => row("Engine", "REFUSED \u{2014} NOT CUT", Tone::Danger),
     }
 }
 
@@ -483,7 +495,8 @@ fn body(it: &Item, tile: &crate::catalog::Tile, doc: Option<&Value>, refusal: &s
     } else if GIRTH_APIS.contains(&api) {
         v.push(row("Girth per piece", if eng_refused || eng_idle { DASH } else { WAIT }, Tone::Plain));
     }
-    // a straight duct with no answer yet has no estimate here: it waits like the engine tiles
+    // a straight duct with no answer yet shows the classic's own estimate (`estflat`), as the
+    // classic's `flat` draws it; a tile with neither waits like the engine tiles
     let pending = fl.is_none() && !row_refused && !eng_idle;
     let str_no_fit = str_sel && pieces.iter().any(|b| !b.fits);
     let over_coil = fl.is_some_and(|f| f.h > coil_use);
@@ -506,7 +519,14 @@ fn body(it: &Item, tile: &crate::catalog::Tile, doc: Option<&Value>, refusal: &s
         } else if wait {
             WAIT.to_string()
         } else {
-            n(if have { pieces.len() } else { est.len().max(1) })
+            // the estimate of a straight is one blank per piece of its construction (two L pieces: 2)
+            n(if have {
+                pieces.len()
+            } else if str_sel {
+                if it.get("construction") == "One-piece wrap" { 1 } else { 2 }
+            } else {
+                est.len().max(1)
+            })
         },
         Tone::Plain,
     ));
@@ -531,7 +551,15 @@ fn body(it: &Item, tile: &crate::catalog::Tile, doc: Option<&Value>, refusal: &s
         )
     } else {
         let h = fl.map_or(0.0, |f| f.h);
-        row(&fit_k, if over_coil { over_word } else { format!("OK \u{b7} {} spare", frac(coil_use - h)) }, if over_coil { Tone::Danger } else { Tone::Accent })
+        // two L pieces: each face runs across the coil on its own, so the faces are what is held
+        // to it (the classic's `twoLFaceOver`, with no split answer yet)
+        let (over, left) = if str_sel && eff_str == "Two L pieces" {
+            let (fw, fd) = (parse_in(it.get("w")), parse_in(it.get("d")));
+            (fw > coil_w || fd > coil_w, coil_w - fw.max(fd))
+        } else {
+            (over_coil, coil_use - h)
+        };
+        row(&fit_k, if over { over_word } else { format!("OK \u{b7} {} spare", frac(left)) }, if over { Tone::Danger } else { Tone::Accent })
     });
     v.extend(sq());
     v

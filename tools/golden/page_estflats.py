@@ -32,9 +32,14 @@ CASES = [
     {"gen": "hood", "it": {"fit": "Exhaust hood", "w": "24", "d": "24", "len": "12", "w2": "", "d2": "", "offx": "3", "offy": "-2", "connIn": "TDC", "connOut": "Flange out", "flangeB": "1 1/2"}},
     {"gen": "hood", "it": {"fit": "Exhaust hood", "w": "", "d": "", "len": "", "w2": "", "d2": ""}},
     {"gen": "rtee", "it": {"fit": "Round cross", "dia": "6", "dia2": "12", "len": "10"}},
+    {"gen": "straight", "it": {"fit": "Straight duct", "w": "20", "d": "12", "len": "59", "lock": "Pittsburgh", "connIn": "Slip & Drive", "connOut": "Slip & Drive", "construction": "Two L pieces"}},
+    {"gen": "straight", "it": {"fit": "Straight duct", "w": "20", "d": "12", "len": "48", "lock": "Pittsburgh", "connIn": "TDC", "connOut": "TDF", "construction": "One-piece wrap"}},
+    {"gen": "straight", "it": {"fit": "Straight duct", "w": "30", "d": "18", "len": "24", "lock": "Grooved", "connIn": "Flange out", "connOut": "Raw", "flangeA": "1 1/2", "construction": "Two L pieces"}},
+    {"gen": "straight", "it": {"fit": "Sleeve / joint", "w": "12", "d": "8", "len": "4", "lock": "Pittsburgh", "connIn": "Raw", "connOut": "Raw", "construction": "One-piece wrap"}},
+    {"gen": "straight", "it": {"fit": "Straight duct", "w": "", "d": "", "len": "", "lock": "Pittsburgh", "connIn": "TDC", "connOut": "TDC"}},
 ]
 NAMES = ["parseIn", "numOr", "isRawFlange", "endAllow", "seamAllow", "mapLock", "flatTap", "flatEndCap", "flatPanel",
-         "flatRoundWrap", "flatCone", "flatGore", "flatFish", "flatPants", "flatRTee", "flatPlateTap"]
+         "flatRoundWrap", "flatCone", "flatGore", "flatFish", "flatPants", "flatRTee", "flatPlateTap", "isFlange"]
 
 
 def main():
@@ -56,11 +61,14 @@ def main():
     a = next(k for k, l in enumerate(lines) if l.startswith("    const w = this.parseIn(it.w), d = this.parseIn(it.d), L = this.parseIn(it.len);") and k > 6000)
     b = next(k for k in range(a, a + 40) if lines[k].startswith("    const sa = this.seamAllow(it.lock)"))
     methods += "\n  flatHood(it) {\n    const fit = 'Transition', isT = true, transWrapBreaks = false;\n" + "\n".join(lines[a:b]) + "\n  }"
+    # the straight duct's estimate `flat` draws before the engine answers: the block after the transition
+    c1 = next(k for k in range(b, b + 60) if lines[k].startswith("    return { X, H, pts, bends, twoL };"))
+    methods += "\n  flatStraight(it) {\n    const w = this.parseIn(it.w), d = this.parseIn(it.d), L = this.parseIn(it.len);\n" + "\n".join(lines[b : c1 + 1]) + "\n  }"
     # the page's own lock table, not the spec library
     lock_keys = next(l for l in lines if l.startswith("  LOCK_KEYS = "))
     js = (
         "const SPEC_AUTO='Auto (spec)';\nclass C {\n%s\n%s\n_stdData=%s;\n}\nconst c=new C();\nc.mapLock=function(v){if(v===SPEC_AUTO)return 'auto';return this.LOCK_KEYS[v]||'pittsburgh';};\n"
-        "const cases=%s;\nconst fn={tap:'flatTap',endcap:'flatEndCap',panel:'flatPanel',cone:'flatCone',gore:'flatGore',fish:'flatFish',pants:'flatPants',rtee:'flatRTee',hood:'flatHood',plate:'flatPlateTap'};\n"
+        "const cases=%s;\nconst fn={tap:'flatTap',endcap:'flatEndCap',panel:'flatPanel',cone:'flatCone',gore:'flatGore',fish:'flatFish',pants:'flatPants',rtee:'flatRTee',hood:'flatHood',straight:'flatStraight',plate:'flatPlateTap'};\n"
         "console.log(JSON.stringify(cases.map(k=>{const r=c[fn[k.gen]](k.it);const ps=r.pieces||[r];"
         "return ps.map(p=>({name:p.name||'',X:p.X,H:p.H,pts:p.pts,bends:p.bends||[]}));})));"
     ) % (lock_keys, methods, json.dumps({"seams": SEAMS}), json.dumps(CASES))

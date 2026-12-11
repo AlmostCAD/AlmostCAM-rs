@@ -21,6 +21,7 @@ mod flatdraw;
 mod libtab;
 pub mod pickwin;
 mod pickui;
+mod verify;
 pub mod recutui;
 mod meshdraw;
 mod setupcard;
@@ -35,6 +36,7 @@ pub mod designwin;
 pub mod nesttab;
 pub mod panes;
 pub mod winkeys;
+pub use verify::verify_words;
 pub use filemenu::{Ask, AskWhat, ImportWin, Jf, JobRow, SaveWin, Then};
 
 /// Where the page reads its standards and writes its jobs.
@@ -132,6 +134,8 @@ pub struct Page {
     /// button: the item it was for, whether it was refused, and what it said.
     pub dxf_win: Option<DxfWin>,
     pub dxf_msg: Option<(String, bool, String)>,
+    /// The verify flash over the preview: its words and when it goes out.
+    pub verify_flash: Option<(String, f64)>,
     pub last_gen: GenState,
     /// The Job Files tab: the folder read and the reports written.
     pub fl: crate::files::FilesState,
@@ -208,6 +212,7 @@ impl Page {
             save_preset: None,
             dxf_win: None,
             dxf_msg: None,
+            verify_flash: None,
             last_gen: GenState::default(),
             fl: crate::files::FilesState::default(),
             nest: nesttab::NestUi::default(),
@@ -469,6 +474,8 @@ impl Page {
         self.live.watch("prog", prog);
         let dxf = self.dxf_msg.as_ref().map(|(_, e, t)| (t.clone(), *e));
         self.live.watch("dxf", dxf);
+        let verify = self.verify_flash.as_ref().map(|(w, _)| (w.clone(), false));
+        self.live.watch("verify", verify);
         let nest = (!self.nest.announce.is_empty()).then(|| (self.nest.announce.clone(), false));
         self.live.watch("nest", nest);
         let gen_err = (!self.last_gen.err.is_empty()).then(|| (self.last_gen.err.clone(), true));
@@ -750,10 +757,12 @@ impl Page {
             return;
         };
         ui.horizontal(|ui| {
+            // the window's font has no double prime: the classic's `1/2″` is shown `1/2"`
+            let words = t.msg.replace('\u{2033}', "\"");
             let msg = if t.error {
-                RichText::new(&t.msg).color(ui.visuals().error_fg_color)
+                RichText::new(words).color(ui.visuals().error_fg_color)
             } else {
-                RichText::new(&t.msg)
+                RichText::new(words)
             };
             ui.label(msg);
             if t.undo.is_some()
@@ -1091,15 +1100,21 @@ impl Page {
         ui.label(RichText::new(format!("PREVIEW \u{2014} ITEM {}", sel.id)).strong());
         let tile = sel.tile();
         let cut = crate::item::cuttable(&sel, &crate::item::api_item(&sel));
-        if !cut {
-            let chip = if tile.is_some_and(|t| t.est) {
-                "EST \u{2014} DISPLAY ONLY"
-            } else {
-                "PREVIEW ONLY \u{2014} NOT CUT YET"
-            };
-            ui.label(RichText::new(chip).small().strong());
-        } else if let Some(chip) = tile.and_then(|t| t.chip) {
-            ui.label(RichText::new(chip).small());
+        // the bar's chip (the classic's `previewChip`): not cut, or a shape the engine has no model of
+        let chip = if !cut {
+            Some(if tile.is_some_and(|t| t.est) { "EST \u{2014} DISPLAY ONLY" } else { "PREVIEW ONLY \u{2014} NOT CUT YET" })
+        } else if self.mesh_of_selected().is_some_and(|m| m.kind == "proxy") {
+            Some("SHAPE NOT DRAWN YET")
+        } else {
+            None
+        };
+        if let Some(chip) = chip {
+            let warn = ui.visuals().warn_fg_color;
+            egui::Frame::new()
+                .fill(warn.gamma_multiply(0.12))
+                .stroke(egui::Stroke::new(1.0, warn.gamma_multiply(0.7)))
+                .inner_margin(egui::Margin::symmetric(6, 2))
+                .show(ui, |ui| ui.label(RichText::new(chip).small().color(warn)));
         }
         ui.label(dims_for(&sel));
         for n in notes(&sel) {
@@ -1118,6 +1133,7 @@ impl Page {
         self.blank_strip(ui, &sel);
         ui.add_space(8.0);
         self.preview_3d(ui, &sel);
+        self.verify_flash_ui(ui);
     }
 
     /// The selected item's property grid.
@@ -1463,7 +1479,13 @@ impl Page {
             (s.get("allow_a").and_then(|v| v.as_f64()).unwrap_or(0.0), s.get("allow_b").and_then(|v| v.as_f64()).unwrap_or(0.0))
         };
         let est = crate::estflat::estimate(sel, &seam).unwrap_or_default();
-        let rows = crate::computed::rows_est(sel, doc.as_ref(), &refusal, stock, lb, &est);
+        let mut rows = crate::computed::rows_est(sel, doc.as_ref(), &refusal, stock, lb, &est);
+        // the job run's word on the item: refused, or asking (the classic's `selErr` row, first)
+        if let Some(e) = self.t.item_err(&sel.id) {
+            rows.retain(|r| r.k != "Engine");
+            let field = e.ask.as_ref().map(|a| a["field"].as_str());
+            rows.insert(0, crate::computed::engine_row(field));
+        }
         if rows.is_empty() {
             return;
         }
@@ -1480,6 +1502,7 @@ impl Page {
                         match r.tone {
                             crate::computed::Tone::Danger => t = t.color(ui.visuals().error_fg_color),
                             crate::computed::Tone::Accent => t = t.color(ui.visuals().selection.stroke.color),
+                            crate::computed::Tone::Warn => t = t.color(ui.visuals().warn_fg_color),
                             crate::computed::Tone::Plain => {}
                         }
                         ui.label(t);
@@ -2462,7 +2485,8 @@ pub fn spec_line(it: &Item) -> String {
     } else {
         format!("{} / {}", it.get("connIn"), it.get("connOut"))
     };
-    format!("{fit}{g} \u{b7} {conn} \u{b7} {}", it.get("lock"))
+    // the window's font has no double prime: the classic's `1/2″ Lap` is shown `1/2" Lap`
+    format!("{fit}{g} \u{b7} {conn} \u{b7} {}", it.get("lock").replace('\u{2033}', "\""))
 }
 
 /// The preview's notes for an item (the drive side, a flange meeting a Pittsburgh, the
@@ -2555,30 +2579,23 @@ pub fn notes(it: &Item) -> Vec<String> {
     out
 }
 
-/// The run window's summary line.
+/// The run window's summary line, in the classic's words (`runSummary`): the joints, the odd piece,
+/// a dropped stub and the run's feet and size. Its arrow is written `->` (the window's font has none).
 pub fn run_summary(c: &RunCalc) -> String {
     match c {
         RunCalc::Err(e) => (*e).to_string(),
-        RunCalc::Ok {
-            total,
-            joint,
-            n_full,
-            rem,
-            drop,
-            ..
-        } => {
-            let mut s = format!(
-                "{} run: {n_full} \u{d7} {} joint{}",
-                crate::units::feet_in(*total),
-                crate::units::fmt_in(*joint),
-                if *n_full == 1 { "" } else { "s" }
-            );
+        RunCalc::Ok { w, d, total, joint, n_full, rem, drop } => {
+            let frac = crate::units::frac;
+            let mut s = format!("-> {n_full} joint{} @ {}", if *n_full == 1 { "" } else { "s" }, frac(*joint));
             if *rem > 0.0 {
-                s += &format!(" + 1 \u{d7} {} odd piece", crate::units::fmt_in(*rem));
+                s += &format!("  +  1 odd piece @ {}", frac(*rem));
             }
             if *drop {
-                s += " (a stub under 1\" is left off)";
+                s += "  (sub-1\" stub dropped)";
             }
+            let ft = (*total / 12.0).floor();
+            let inch = *total - ft * 12.0;
+            s += &format!("   =   {ft}'{} of {}\u{d7}{}", if inch != 0.0 { format!(" {}", frac(inch)) } else { String::new() }, crate::units::fmt_in(*w), crate::units::fmt_in(*d));
             s
         }
     }
@@ -2593,7 +2610,10 @@ fn or(it: &Item, k: &str, d: &str) -> String {
 }
 
 fn head(ui: &mut Ui, t: &str) {
-    ui.label(RichText::new(t).small().strong());
+    let l = ui.label(RichText::new(t).small().strong());
+    if let Some(tip) = crate::tips::property_tip(t) {
+        l.on_hover_text(tip);
+    }
     ui.end_row();
 }
 
@@ -2651,7 +2671,23 @@ pub fn combo(
     opts: &[(String, String)],
     width: f32,
 ) -> Option<String> {
-    ui.label(label);
+    combo_tipped(ui, salt, label, None, current, opts, width)
+}
+
+/// `combo` with the words shown over its label.
+pub fn combo_tipped(
+    ui: &mut Ui,
+    salt: &str,
+    label: &str,
+    tip: Option<&str>,
+    current: &str,
+    opts: &[(String, String)],
+    width: f32,
+) -> Option<String> {
+    let l = ui.label(label);
+    if let Some(t) = tip {
+        l.on_hover_text(t);
+    }
     combo_aria(ui, salt, label, current, opts, width)
 }
 
@@ -2669,14 +2705,17 @@ pub fn combo_aria(
         .find(|o| o.0 == current)
         .map(|o| o.1.clone())
         .unwrap_or_else(|| current.to_string());
+    // the window's font has no double prime: the classic's `1/2″` is shown `1/2"`
+    let shown = shown.replace('\u{2033}', "\"");
     let mut out = None;
     let ir = egui::ComboBox::from_id_salt(salt)
         .selected_text(shown)
         .width(width)
-        .height(640.0)
+        // a list never taller than half the window, so it opens whole above or below its box
+        .height((ui.ctx().content_rect().height() * 0.45).clamp(160.0, 640.0))
         .show_ui(ui, |ui| {
             for (v, t) in opts {
-                if ui.selectable_label(v == current, t).clicked() {
+                if ui.selectable_label(v == current, t.replace('\u{2033}', "\"")).clicked() {
                     out = Some(v.clone());
                 }
             }
@@ -2728,6 +2767,10 @@ impl Grid {
     ) {
         self.rows.push(ui.cursor().top());
         let l = ui.label(label);
+        let l = match crate::tips::property_tip(label) {
+            Some(t) => l.on_hover_text(t),
+            None => l,
+        };
         let mut s = value.to_string();
         let r = ui
             .add_enabled(
@@ -2774,7 +2817,8 @@ impl Grid {
         opts: &[(String, String)],
     ) {
         self.rows.push(ui.cursor().top());
-        if let Some(v) = combo(ui, &format!("jd-f-{key}"), label, current, opts, 170.0) {
+        let tip = crate::tips::property_tip(label);
+        if let Some(v) = combo_tipped(ui, &format!("jd-f-{key}"), label, tip, current, opts, 170.0) {
             self.changes.push((key.into(), v));
         }
         ui.label("");

@@ -13,6 +13,12 @@ pub const SEAM: &str = "#c23b2c";
 pub const MESH_SEAM: &str = "#7b8ca0";
 /// An edge word's fill (a dimension's is `INK`).
 pub const EDGE_WORD: &str = "#3d4650";
+/// The size boxes' chip: the classic's `--color-accent-900`, from its design system's styles.
+pub const DIM_CHIP: &str = "#1d2d3d";
+
+/// The classic's `letter-spacing` of a size word and of an edge word, in em.
+pub const DIM_SPACING: f32 = 0.04;
+pub const EDGE_SPACING: f32 = 0.09;
 
 /// One thing to paint.
 #[derive(Debug, Clone, PartialEq)]
@@ -20,8 +26,9 @@ pub enum Prim {
     /// A face filled the even-odd way (a ring inside a ring is a hole), as triangles.
     Fill { tris: Vec<[Pos2; 3]>, col: Color32 },
     Line { pts: Vec<Pos2>, w: f32, col: Color32, dash: Option<(f32, f32)> },
-    /// A word with its baseline middle at `at`, turned by `angle` degrees about that point.
-    Text { at: Pos2, txt: String, size: f32, col: Color32, angle: f32, halo: bool, bold: bool },
+    /// A word with its baseline middle at `at`, turned by `angle` degrees about that point, its
+    /// letters `spacing` em apart (the classic's `letter-spacing`: 0.04 a size word, 0.09 an edge word).
+    Text { at: Pos2, txt: String, size: f32, col: Color32, angle: f32, halo: bool, bold: bool, spacing: f32 },
     Disc { c: Pos2, r: f32, col: Color32 },
 }
 
@@ -67,10 +74,10 @@ pub fn prims(sc: &Scene, words: &[Placed], origin: Pos2, k: f32, paper: Color32)
     }
     // the model's own text reads the same size on any screen: 12 px, as the classic's
     for d in &sc.dims {
-        out.push(Prim::Text { at: at([d.lx, d.ly]), txt: d.label.clone(), size: 12.0, col: hex(INK), angle: 0.0, halo: true, bold: false });
+        out.push(Prim::Text { at: at([d.lx, d.ly]), txt: d.label.clone(), size: 12.0, col: hex(INK), angle: 0.0, halo: true, bold: false, spacing: DIM_SPACING });
     }
     for n in &sc.labels {
-        out.push(Prim::Text { at: at([n.x, n.y]), txt: n.txt.clone(), size: 12.0, col: hex(INK), angle: 0.0, halo: true, bold: false });
+        out.push(Prim::Text { at: at([n.x, n.y]), txt: n.txt.clone(), size: 12.0, col: hex(INK), angle: 0.0, halo: true, bold: false, spacing: DIM_SPACING });
     }
     for w in words {
         let dim = w.lab.kind == "dim";
@@ -82,12 +89,13 @@ pub fn prims(sc: &Scene, words: &[Placed], origin: Pos2, k: f32, paper: Color32)
             angle: w.lab.ang as f32,
             halo: true,
             bold: false,
+            spacing: if dim { DIM_SPACING } else { EDGE_SPACING },
         });
     }
     for t in &sc.tags {
         let c = at([t.x, t.y]);
         out.push(Prim::Disc { c, r: 10.0, col: hex(&t.fill).gamma_multiply(0.92) });
-        out.push(Prim::Text { at: pos2(c.x, c.y + 4.3), txt: t.txt.clone(), size: 12.0, col: paper, angle: 0.0, halo: false, bold: true });
+        out.push(Prim::Text { at: pos2(c.x, c.y + 4.3), txt: t.txt.clone(), size: 12.0, col: paper, angle: 0.0, halo: false, bold: true, spacing: 0.0 });
     }
     out
 }
@@ -118,12 +126,15 @@ pub fn paint(p: &Painter, prims: &[Prim], bg: Color32) {
             Prim::Disc { c, r, col } => {
                 p.circle_filled(*c, *r, *col);
             }
-            Prim::Text { at, txt, size, col, angle, halo, bold } => {
+            Prim::Text { at, txt, size, col, angle, halo, bold, spacing } => {
                 let font = egui::FontId::proportional(*size);
                 let a = angle.to_radians();
                 let (s, c) = a.sin_cos();
                 let one = |col: Color32, off: egui::Vec2| {
-                    let g = p.layout_no_wrap(txt.clone(), font.clone(), col);
+                    let mut fmt = egui::TextFormat::simple(font.clone(), col);
+                    fmt.extra_letter_spacing = *spacing * *size;
+                    // the window's font has no arrow or double prime: written `->` and `"`, as everywhere on this page
+                    let g = p.layout_job(egui::text::LayoutJob::single_section(txt.replace('\u{2192}', "->").replace('\u{2033}', "\"").replace('\u{2032}', "'"), fmt));
                     // the baseline's middle (the glyph box's 0.8 down) sits on `at`, the text turned about it
                     let (hx, hy) = (g.size().x / 2.0, g.size().y * 0.8);
                     let corner = *at + off - vec2(hx * c - hy * s, hx * s + hy * c);
